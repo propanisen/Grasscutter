@@ -38,8 +38,8 @@ Last updated: 2026-12-15.
 
 | | Part | Notes |
 | --- | --- | --- |
-| ✅ | Login | With the app from [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android). |
-| ✅ | Game download from the server | About 80 GB with all voice languages, see [Android download mirror](setup.md#android-download-mirror). |
+| ✅ | Login | With the app from [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android); tested with 7.3.0 on 2026-12-17. |
+| ✅ | Game download from the server | About 81 GB for 7.3.0 with all voice languages, see [Android download mirror](setup.md#android-download-mirror). |
 | ✅ | Playing | |
 
 ## Story and quests

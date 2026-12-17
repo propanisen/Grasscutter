@@ -4,6 +4,12 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
+## Unreleased
+
+### Tested
+- Android with 7.3.0 on a phone: installing the app, the launcher window with the server check,
+  login, the game download from the server's mirror and playing work.
+
 ## v7.3.0-1 (2026-12-17)
 
 The server moves to game version **7.3.0**. A 7.2.0 client can no longer connect; players need

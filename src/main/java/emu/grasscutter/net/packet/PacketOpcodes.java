@@ -3117,6 +3117,13 @@ public final class PacketOpcodes {
     public static final int BeyondSaveCostumeReq = 226; // ILHJMDNKNFI
     public static final int BeyondSaveCostumeRsp = 5689; // PFDNKLHBNIF
 
+    // 7.3 Miliastra character creation. The check request has no name in any source; it carries
+    // the chosen body (10000117/10000118) and the client waits for 6254 before the creation screen.
+    public static final int BeyondCreateAvatarCommonCheckReq = 25164; // CPMOOJEBDOA
+    public static final int BeyondCreateAvatarCommonCheckRsp = 6254; // FAOOFCOIIPN (AstaPS)
+    public static final int BeyondCreateAvatarReq = 6927; // BCCIGCMLBPP (AstaPS)
+    public static final int BeyondCreateAvatarRsp = 8786; // OJCFHGIGBEG (AstaPS)
+
     // 7.2 map public-hall entry (4639 captured from the random-public-hall button).
     public static final int BeyondEnterDefaultHallReq = 21802; // 7.3 from AstaPS (not yet verified in game)
     public static final int BeyondEnterRandomPublicHallRsp = 365; // 7.3 from AstaPS (not yet verified in game)

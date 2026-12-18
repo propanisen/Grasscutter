@@ -571,6 +571,15 @@ public class ConfigContainer {
         public WatermarkOptions watermark = new WatermarkOptions();
         public BannerRotationOptions bannerRotation = new BannerRotationOptions();
 
+        /** Event (activity) ids the server leaves out, for example ones that do not work yet. */
+        public int[] disabledActivities = {};
+
+        /**
+         * Miliastra currency every player gets once (new and existing accounts), so the Miliastra
+         * merchant can be used. 0 turns it off.
+         */
+        public int miliastraStartCurrency = 1_000_000;
+
         public static class InventoryLimits {
             public int weapons = Integer.MAX_VALUE;
             public int relics = Integer.MAX_VALUE;

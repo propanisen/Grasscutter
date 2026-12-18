@@ -119,12 +119,32 @@ public final class BeyondAvatarSystem {
         if (definition == null) return null;
         if (avatar.getBeyondCostumeSet() != null) {
             try {
-                return _BeyondCostumeSetInfo.parseFrom(avatar.getBeyondCostumeSet());
+                return complete(_BeyondCostumeSetInfo.parseFrom(avatar.getBeyondCostumeSet()));
             } catch (InvalidProtocolBufferException ignored) {
                 /* Fall back to the starter outfit. */
             }
         }
-        return definition.outfit();
+        return complete(definition.outfit());
+    }
+
+    /**
+     * The client's own outfits (creation screen) list every piece in the costume set and the
+     * clothes once more in the makeup set. Outfits saved before carried only face and hair in the
+     * costume set, and the Look-Kombi screen then hung; the missing pieces are added here.
+     */
+    static _BeyondCostumeSetInfo complete(_BeyondCostumeSetInfo value) {
+        var present = new HashSet<Integer>();
+        value.getCostumeSet().getPieceInfoList().forEach(piece -> present.add(piece.getCostumeId()));
+        var missing =
+                value.getMakeupSet().getPieceInfoList().stream()
+                        .filter(piece -> !present.contains(piece.getCostumeId()))
+                        .toList();
+        if (missing.isEmpty()) return value;
+        var builder = value.toBuilder();
+        var costumes = value.getCostumeSet().toBuilder().clearPieceInfo();
+        missing.forEach(costumes::addPieceInfo);
+        costumes.addAllPieceInfo(value.getCostumeSet().getPieceInfoList());
+        return builder.setCostumeSet(costumes).build();
     }
 
     public static Retcode saveOutfit(Avatar avatar, _BeyondCostumeSetInfo value) {
@@ -135,41 +155,134 @@ public final class BeyondAvatarSystem {
         var definition = Definitions.DATA.get(avatar.getAvatarId());
         if (definition == null
                 || value.getDataIndex() != 0
-                || !validPieces(
-                        value.getCostumeSet(),
-                        definition.clothes(),
-                        player,
-                        avatar.getAvatarId(),
-                        true)
-                || !validPieces(
-                        value.getMakeupSet(),
-                        definition.makeup(),
-                        player,
-                        avatar.getAvatarId(),
-                        false)) return Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
-        if (value.getCostumeSet().getPieceInfoCount() == 0
-                || value.getMakeupSet().getPieceInfoCount() == 0)
+                || !validPieces(value.getCostumeSet(), starterPieces(definition), player, avatar.getAvatarId())
+                || !validPieces(value.getMakeupSet(), starterPieces(definition), player, avatar.getAvatarId()))
+            return Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
+        if (value.getCostumeSet().getPieceInfoCount() == 0)
             return Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
         avatar.setBeyondCostumeSet(value.toByteArray());
         avatar.save();
         return Retcode.RET_SUCC;
     }
 
+    private static Set<Integer> starterPieces(Definition definition) {
+        var all = new HashSet<Integer>(definition.clothes());
+        all.addAll(definition.makeup());
+        return all;
+    }
+
+    /**
+     * The costume set holds clothes, face and hair together (7.3 client), so a piece counts as
+     * owned whether it is clothing or not.
+     */
     private static boolean validPieces(
-            _BeyondCostumeSetDetail detail,
-            Set<Integer> allowed,
-            Player player,
-            int avatarId,
-            boolean clothing) {
+            _BeyondCostumeSetDetail detail, Set<Integer> allowed, Player player, int avatarId) {
         var unique = new HashSet<String>();
         for (var piece : detail.getPieceInfoList()) {
-            if ((!allowed.contains(piece.getCostumeId())
-                            && !BeyondInventorySystem.ownsCostume(
-                                    player, avatarId, piece.getCostumeId(), clothing))
+            int id = piece.getCostumeId();
+            if ((!allowed.contains(id)
+                            && !BeyondInventorySystem.ownsCostume(player, avatarId, id, true)
+                            && !BeyondInventorySystem.ownsCostume(player, avatarId, id, false))
                     || !unique.add(piece.getCostumeId() + ":" + piece.getCostumeSlotIndex()))
                 return false;
         }
         return true;
+    }
+
+    /** Whether a Miliastra body may be created: one of the two Manekin bodies with data. */
+    public static Retcode checkCreate(int avatarId) {
+        return Definitions.DATA.containsKey(avatarId)
+                ? Retcode.RET_SUCC
+                : Retcode.RET_CAN_NOT_FIND_AVATAR;
+    }
+
+    /**
+     * Creates the player's Miliastra character from the creation screen: adds the Manekin body if
+     * the player lacks it, keeps the chosen outfit when it is valid (else the starter outfit), and
+     * makes it the character used in Miliastra halls.
+     */
+    public static Retcode createAvatar(
+            Player player, int avatarId, @javax.annotation.Nullable _BeyondCostumeSetInfo outfit) {
+        if (checkCreate(avatarId) != Retcode.RET_SUCC) return Retcode.RET_CAN_NOT_FIND_AVATAR;
+        var avatar = player.getAvatars().getAvatarById(avatarId);
+        if (avatar == null) {
+            player.addAvatar(new emu.grasscutter.game.avatar.Avatar(avatarId), false);
+            avatar = player.getAvatars().getAvatarById(avatarId);
+            if (avatar == null) return Retcode.RET_FAIL;
+        }
+        if (outfit != null && saveCreatedOutfit(player, avatar, outfit) != Retcode.RET_SUCC) {
+            emu.grasscutter.Grasscutter.getLogger()
+                    .info("Miliastra outfit of {} not valid, starter outfit kept", player.getUid());
+        }
+        player.setBeyondAvatarGuid(avatar.getGuid());
+        player.setBeyondAvatarId(avatarId);
+        unlockMiliastra(player);
+        player.save();
+        return Retcode.RET_SUCC;
+    }
+
+    /**
+     * The creation screen's outfit: its costume list also carries the face and makeup pieces, so
+     * every piece only has to belong to the body's clothes or makeup.
+     */
+    private static Retcode saveCreatedOutfit(
+            Player player, Avatar avatar, _BeyondCostumeSetInfo value) {
+        var definition = Definitions.DATA.get(avatar.getAvatarId());
+        if (definition == null) return Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
+        // Every piece the creation screen offers for this body is allowed: the screen shows the
+        // creator's presets, which are not in the player's wardrobe yet.
+        String body = avatar.getAvatarId() == 10000117 ? "BODY_BOY" : "BODY_GIRL";
+        var catalog = BeyondItemCatalog.data().costumes();
+        var pieces = new java.util.ArrayList<>(value.getCostumeSet().getPieceInfoList());
+        pieces.addAll(value.getMakeupSet().getPieceInfoList());
+        for (var piece : pieces) {
+            var costume = catalog.get(piece.getCostumeId());
+            if (costume == null || (!costume.bodies().isEmpty() && !costume.bodies().contains(body)))
+                return Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
+        }
+        if (value.getCostumeSet().getPieceInfoCount() == 0)
+            return Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
+        avatar.setBeyondCostumeSet(value.toBuilder().setDataIndex(0).build().toByteArray());
+        avatar.save();
+        return Retcode.RET_SUCC;
+    }
+
+    /**
+     * Avatar guids are handed out anew each login, so the stored guid of the Miliastra character
+     * points to another avatar after a relogin. Finds it again by its avatar id; players from
+     * before the id was stored get their Manekin body.
+     */
+    public static void restoreAvatarGuid(Player player) {
+        Avatar avatar = null;
+        if (player.getBeyondAvatarId() != 0)
+            avatar = player.getAvatars().getAvatarById(player.getBeyondAvatarId());
+        if (avatar == null) {
+            for (var candidate : player.getAvatars()) {
+                if (Definitions.DATA.containsKey(candidate.getAvatarId())) {
+                    avatar = candidate;
+                    break;
+                }
+            }
+        }
+        player.setBeyondAvatarGuid(avatar == null ? 0 : avatar.getGuid());
+        if (avatar != null) {
+            player.setBeyondAvatarId(avatar.getAvatarId());
+            unlockMiliastra(player);
+        }
+    }
+
+    /**
+     * Open state 6105 has no condition in the data, and 6107/6108 need a Miliastra level. Without
+     * them the client keeps showing the start tips and asks to create a character again. Tested
+     * in the game: with all three set the prompt is gone.
+     */
+    static final int MILIASTRA_OPEN_STATE = 6105;
+
+    private static void unlockMiliastra(Player player) {
+        var progress = player.getProgressManager();
+        if (player.getOpenStates().getOrDefault(MILIASTRA_OPEN_STATE, 0) == 0)
+            progress.forceSetOpenState(MILIASTRA_OPEN_STATE, 1);
+        progress.tryUnlockOpenStates();
     }
 
     public static Retcode selectAvatar(Player player, long guid) {
@@ -185,11 +298,14 @@ public final class BeyondAvatarSystem {
                 return Retcode.RET_HALL_IN_DUNGEON;
         }
         long previous = player.getBeyondAvatarGuid();
+        int previousId = player.getBeyondAvatarId();
         player.setBeyondAvatarGuid(guid);
+        player.setBeyondAvatarId(avatar.getAvatarId());
         try {
             onSceneEntryDone(player);
         } catch (RuntimeException error) {
             player.setBeyondAvatarGuid(previous);
+            player.setBeyondAvatarId(previousId);
             throw error;
         }
         player.save();

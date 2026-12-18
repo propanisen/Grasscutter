@@ -2,10 +2,11 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// 7.3 dump: param and LJANDMBKAOI echo the request's fields (7 and 3 there).
 message GetShopmallDataRsp {
   repeated uint32 shop_type_list = 8;
   int32 retcode = 4;
   uint32 param = 1;
-  uint32 DPHCDGFOLCN = 20000;
-  uint32 MIOFAOEPJEJ = 20001;
+  uint32 EBPDADGCEHI = 14;
+  uint32 LJANDMBKAOI = 6;
 }

@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 // Pinned 7.2 reference; unresolved field names retained.
 message GMHCCPBEBGB {
-  uint32 BIMBAFAEBNC = 20000;
-  uint32 _obtain_time = 20001;
+  uint32 BIMBAFAEBNC = 3;
+  uint32 _obtain_time = 2;
 }

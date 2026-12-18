@@ -41,7 +41,7 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 | 🟡 | Story | Server-side through Natlan, Nod-Krai Act V and Snezhnaya; in the game up to *An Impromptu Change of Plan* (Liyue). [Story](docs/story.md) |
 | 🟡 | Achievements | Only some kinds are granted. |
 | 🟡 | Domains | Many newer ones are not playable, among them 124 of the 300 Artifact, Talent and Weapon levels. Dvalin works. |
-| ❌ | Miliastra Wonderland | Worked in 7.2 (lobby, costumes and items; no levels). With 7.3 it does not open yet: the game says it is not possible in multiplayer. |
+| 🟡 | Miliastra Wonderland | Figure, hall and merchant work; the Look-Kombi screen and levels do not yet. [Details](docs/status.md#activities) |
 | 🟡 | Spiral Abyss | Floor 1, chamber 1 played; the rest not yet tested. |
 | 🟡 | Battle Pass | Rewards and the daily login mission work; many missions do not count yet. |
 | ❌ | Announcements board | |

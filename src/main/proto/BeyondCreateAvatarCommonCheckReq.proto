@@ -1,0 +1,6 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+// 7.3 CPMOOJEBDOA / 25164: sent by "start" in Miliastra Wonderland before the creation screen.
+message BeyondCreateAvatarCommonCheckReq {
+  uint32 avatar_id = 4;
+}

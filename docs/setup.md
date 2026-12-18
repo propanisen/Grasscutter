@@ -175,6 +175,27 @@ last phase the rotation starts over, or with `loop: false` it stays on the last 
 standard banner is always there. With `enabled: false` (the default) the Chronicle banner of
 `Banners.json` is used.
 
+### Events
+
+The events the server offers come from `ActivityConfig.json` in the server jar. To leave some
+out, for example ones that do not work yet, list their ids under `server.game.gameOptions`:
+
+```json
+"disabledActivities": [5349, 5269]
+```
+
+5349 is the Starlit Gala (a Miliastra Wonderland banner), 5269 Stygian Onslaught; the ids of
+all of them are in `ActivityConfig.json`. The server logs each event it leaves out when it starts.
+Some entries of the events page do not come from this list, and this option does not remove them.
+
+### Miliastra Wonderland
+
+Every account gets the Wonderland currencies once, at its next login:
+`server.game.gameOptions.miliastraStartCurrency` (default `1000000` of each; `0` turns it off).
+The game does not show this balance yet, and the Miliastra merchant takes Primogems for now. To go
+into the Wonderland hall after the figure is made, players use `/gm wonderland`, see
+[status.md](status.md#activities).
+
 ### Battle Pass
 
 The Battle Pass works in part, see [status.md](status.md#shop-and-wishes). To remove it from the
@@ -370,6 +391,7 @@ Players without permissions can use `/gm`. The server's chat message at every lo
 | `/gm oculus status` | Oculi collected and left, per region. |
 | `/gm oculus offer` | Offers your oculi to the statue of this region, if its menu shows no offering. |
 | `/gm oculus collect <region\|all>` | Collects every oculus of a region into the bag (regions below). |
+| `/gm wonderland` | Goes into the Miliastra Wonderland hall, or back to Teyvat from a hall (also `/gm hall`). Needs a Wonderland figure. |
 
 Regions: `mondstadt`, `liyue`, `dragonspine`, `inazuma`, `chasm`, `sumeru`, `fontaine`, `natlan`,
 `nodkrai`, `snezhnaya`, `other` and `all`. Collected oculi do not come back. Offering them gives the

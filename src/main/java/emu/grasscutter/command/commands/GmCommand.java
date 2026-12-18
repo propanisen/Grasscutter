@@ -4,12 +4,14 @@ import emu.grasscutter.command.Command;
 import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandMap;
 import emu.grasscutter.command.CommandOutput;
+import emu.grasscutter.game.beyond.BeyondHallSystem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.game.world.OculusIndex;
 import emu.grasscutter.game.world.OculusIndex.Oculus;
 import emu.grasscutter.game.world.OpenWorldSpawnHelper;
 import emu.grasscutter.game.world.WorldAreaIndex;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import java.util.ArrayList;
 import java.util.List;
@@ -30,7 +32,9 @@ public final class GmCommand implements CommandHandler {
                     "gm oculus collect <region|all> - collect every oculus of a region: they"
                             + " disappear from the map and go into your bag",
                     "gm oculus offer - offer your oculi to the Statue of The Seven of the region"
-                            + " you are in, as its menu would");
+                            + " you are in, as its menu would",
+                    "gm wonderland - go into the Miliastra Wonderland hall, or back to Teyvat"
+                            + " when you are in a hall");
 
     @Override
     public CommandLine createCommandLine(Player sender, Player targetPlayer) {
@@ -40,7 +44,8 @@ public final class GmCommand implements CommandHandler {
         oculus.addSubcommand("status", new OculusStatus(sender, targetPlayer));
         oculus.addSubcommand("collect", new OculusCollect(sender, targetPlayer));
         oculus.addSubcommand("offer", new OculusOffer(sender, targetPlayer));
-        root.addSubcommand("oculus", oculus);
+        root.addSubcommand("oculus", oculus, "oculi");
+        root.addSubcommand("wonderland", new Wonderland(sender, targetPlayer), "hall");
         return root;
     }
 
@@ -89,6 +94,35 @@ public final class GmCommand implements CommandHandler {
             CommandOutput.sendMessage(
                     sender,
                     "Regions, with the oculi the game data has: " + String.join(", ", regions));
+        }
+    }
+
+    /**
+     * The client only enters a hall by itself right after the Wonderland figure is made; the
+     * request it sends from the Teyvat menu later is not known yet.
+     */
+    @CommandLine.Command(name = "wonderland")
+    private static final class Wonderland implements Runnable {
+        private final Player sender;
+        private final Player target;
+
+        private Wonderland(Player sender, Player target) {
+            this.sender = sender;
+            this.target = target;
+        }
+
+        @Override
+        public void run() {
+            if (target.getBeyondAvatarId() == 0) {
+                CommandOutput.sendMessage(
+                        sender, "Make your Wonderland figure first (Paimon menu, Miliastra Wonderland).");
+                return;
+            }
+            boolean inHall = BeyondHallSystem.isHallScene(target.getSceneId());
+            var result =
+                    inHall ? BeyondHallSystem.leaveHall(target) : BeyondHallSystem.enterPublicHall(target);
+            if (result != Retcode.RET_SUCC)
+                CommandOutput.sendMessage(sender, "Not possible right now: " + result.name());
         }
     }
 

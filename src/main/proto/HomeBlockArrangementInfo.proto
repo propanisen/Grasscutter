@@ -13,7 +13,7 @@ import "HomeNpcData.proto";
 import "WeekendDjinnInfo.proto";
 
 message HomeBlockArrangementInfo {
-  repeated HomeFurnitureData deploy_furniure_list = 20000;
+  repeated HomeFurnitureData deploy_furniure_list = 15; // 7.3: the only free HomeFurnitureData field (dump HBPFOLHJPLD); AstaPS agrees
   repeated HomeFurnitureCustomSuiteData furniture_custom_suite_list = 6;
   repeated HomeNpcData deploy_npc_list = 13;
   repeated HomeFurnitureData persistent_furniture_list = 9;

@@ -41,6 +41,10 @@ public class HandlerBuyGoodsReq extends PacketHandler {
         }
 
         var player = session.getPlayer();
+        if (ShopSystem.isMiliastraShop(request.getShopType())) {
+            session.send(buyMiliastra(player, goods, request.getShopType(), buyCount));
+            return;
+        }
         PacketBuyGoodsRsp response;
         synchronized (player.getInventory()) {
             response =
@@ -158,6 +162,20 @@ public class HandlerBuyGoodsReq extends PacketHandler {
         player.addShopLimit(goodsId, buyCount, nextRefresh);
         // Return the server's full goods and updated stock.
         return new PacketBuyGoodsRsp(shopType, buyCount, bought + buyCount, goods, nextRefresh);
+    }
+
+    /** The Miliastra merchant: its goods and currencies live in the Miliastra inventory. */
+    private static PacketBuyGoodsRsp buyMiliastra(
+            Player player, ShopInfo goods, int shopType, int buyCount) {
+        int goodsId = goods.getGoodsId();
+        var limit = player.getGoodsLimit(goodsId);
+        int bought = limit == null ? 0 : limit.getHasBoughtInPeriod();
+        if (goods.getBuyLimit() > 0 && (long) bought + buyCount > goods.getBuyLimit())
+            return new PacketBuyGoodsRsp(Retcode.RET_SHOP_BATCH_BUY_COUNT_LIMIT);
+        var result = emu.grasscutter.game.beyond.BeyondInventorySystem.buy(player, goods, buyCount);
+        if (result != Retcode.RET_SUCC) return new PacketBuyGoodsRsp(result);
+        player.addShopLimit(goodsId, buyCount, 0);
+        return new PacketBuyGoodsRsp(shopType, buyCount, bought + buyCount, goods, 0);
     }
 
     private static boolean hasCostumeUseAction(ItemData item) {

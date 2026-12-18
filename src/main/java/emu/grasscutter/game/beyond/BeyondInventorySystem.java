@@ -22,6 +22,78 @@ public final class BeyondInventorySystem {
 
     public record GrantResult(int definitions, int uniqueUnlocks, long stored, long rejected) {}
 
+    /** Miliastra top-up currency (USE_BYD_MCOIN): the exchange tab turns it into item 232. */
+    public static final int MILIASTRA_MCOIN = 231;
+    /** The Miliastra currency the other goods cost. */
+    public static final int MILIASTRA_COIN = 232;
+
+    /** The currency a Miliastra goods row is paid with. */
+    public static int currencyFor(String costType) {
+        return "USE_BYD_MCOIN".equals(costType) ? MILIASTRA_MCOIN : MILIASTRA_COIN;
+    }
+
+    /** Gives every player the configured start currency once, on login. */
+    public static void grantStartCurrency(Player player) {
+        int amount =
+                emu.grasscutter.Grasscutter.getConfig()
+                        .server
+                        .game
+                        .gameOptions
+                        .miliastraStartCurrency;
+        if (amount <= 0 || player.isMiliastraStartCurrencyGiven()) return;
+        synchronized (player) {
+            var materials = player.getBeyondInventory().getMaterials();
+            for (int id : new int[] {MILIASTRA_MCOIN, MILIASTRA_COIN})
+                materials.put(
+                        id, (int) Math.min(Integer.MAX_VALUE, (long) materials.getOrDefault(id, 0) + amount));
+            player.setMiliastraStartCurrencyGiven(true);
+        }
+        player.save();
+        emu.grasscutter.Grasscutter.getLogger()
+                .info("Miliastra start currency {} given to {}", amount, player.getUid());
+    }
+
+    /**
+     * Buys Miliastra goods: pays with the Miliastra currencies and puts the goods into the
+     * Miliastra inventory (outfits, faces and poses are unlocked, materials stacked).
+     */
+    public static emu.grasscutter.net.proto.RetcodeOuterClass.Retcode buy(
+            Player player, emu.grasscutter.game.shop.ShopInfo goods, int buyCount) {
+        var item = BeyondItemCatalog.data().items().get(goods.getGoodsItem().getId());
+        boolean currency = BeyondItemCatalog.data().currencies().contains(goods.getGoodsItem().getId());
+        if (item == null && !currency)
+            return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_SVR_ERROR;
+        long count = (long) buyCount * goods.getGoodsItem().getCount();
+        synchronized (player) {
+            var state = player.getBeyondInventory();
+            var materials = state.getMaterials();
+            int id = goods.getGoodsItem().getId();
+            boolean unlock = item != null && item.useOnGain();
+            long total = (long) materials.getOrDefault(id, 0) + count;
+            long limit = item == null ? Integer.MAX_VALUE : item.inventoryStackLimit();
+            if (!unlock && total > limit)
+                return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_ITEM_EXCEED_LIMIT;
+            // Paid in Primogems from the normal inventory (see ShopInfo).
+            var costs =
+                    java.util.List.of(
+                            new emu.grasscutter.data.common.ItemParamData(201, goods.getHcoin()));
+            if (goods.getHcoin() > 0 && !player.getInventory().payItems(costs, buyCount))
+                return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_SHOP_CONTENT_NOT_MATCH;
+            if (unlock) {
+                if (!applyUnlock(state, item, (int) (System.currentTimeMillis() / 1000))) {
+                    // Unknown unlock: give the Primogems back.
+                    if (goods.getHcoin() > 0)
+                        player.getInventory()
+                                .addItem(201, goods.getHcoin() * buyCount, ActionReason.Shop);
+                    return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_SVR_ERROR;
+                }
+            } else materials.put(id, (int) total);
+        }
+        player.save();
+        player.sendPacket(new PacketBeyondInventoryDataNotify(player));
+        return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_SUCC;
+    }
+
     public static GrantResult grantAll(Player player, int amount) {
         if (amount <= 0) throw new IllegalArgumentException("Amount must be positive");
         var catalog = BeyondItemCatalog.data();
@@ -151,6 +223,13 @@ public final class BeyondInventorySystem {
         synchronized (player) {
             var state = player.getBeyondInventory();
             var data = PLAMDHLIDCC.newBuilder().putAllNFDNIEOLBOE(state.getMaterials());
+            // Trial (7.3): the only bool of this notify, unset so far; the client keeps offering
+            // the Miliastra character creation although a Manekin body exists.
+            boolean hasBody = false;
+            for (var avatar : player.getAvatars()) {
+                if (BeyondAvatarSystem.outfit(avatar) != null) hasBody = true;
+            }
+            data.setOBOFHKLPDHL(hasBody);
             // Starting appearance remains available on accounts that have never run a grant
             // command.
             var costumes = new TreeMap<>(state.getCostumes());
@@ -201,6 +280,8 @@ public final class BeyondInventorySystem {
                                             .newBuilder()
                                             .setBIMBAFAEBNC(id)
                                             .setObtainTime(time)));
+            emu.grasscutter.game.shop.ShopProbe.apply(
+                    data, emu.grasscutter.game.shop.ShopProbe.INVENTORY_OMIT);
             return data.build();
         }
     }

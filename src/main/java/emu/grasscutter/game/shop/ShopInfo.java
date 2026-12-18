@@ -48,6 +48,12 @@ public class ShopInfo {
                                 .filter(x -> x != null && x.getId() != 0)
                                 .map(x -> new ItemParamData(x.getId(), x.getCount()))
                                 .toList();
+        // Miliastra goods cost Primogems for now: the merchant shows the Primogem field, while
+        // the way its own currency reaches the client is not known yet (tested 2026-12-18).
+        if (ShopSystem.isMiliastraShop(sgd.getShopType()) && sgd.getMiliastraPrice() > 0) {
+            this.costItemList = new ArrayList<>();
+            this.hcoin = sgd.getMiliastraPrice();
+        }
         this.secondarySheetId = sgd.getSubTabId();
         this.shopRefreshType = sgd.getRefreshType();
         this.shopRefreshParam = sgd.getRefreshParam();

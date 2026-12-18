@@ -90,6 +90,10 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter private int beyondProfilePictureId;
 
     @Getter @Setter private long beyondAvatarGuid;
+    /** The Miliastra character's avatar id; its guid changes with every login. */
+    @Getter @Setter private int beyondAvatarId;
+    /** Whether the one-time Miliastra start currency was given. */
+    @Getter @Setter private boolean miliastraStartCurrencyGiven;
     private emu.grasscutter.game.beyond.BeyondInventoryState beyondInventory;
 
     public synchronized emu.grasscutter.game.beyond.BeyondInventoryState getBeyondInventory() {
@@ -2084,6 +2088,8 @@ public class Player implements PlayerHook, FieldFetch {
         session.send(new PacketAvatarDataNotify(this));
         session.send(new PacketCraftingAvatarDataNotify());
         session.send(new PacketAvatarWeaponSkinDataNotify(this));
+        emu.grasscutter.game.beyond.BeyondAvatarSystem.restoreAvatarGuid(this);
+        emu.grasscutter.game.beyond.BeyondInventorySystem.grantStartCurrency(this);
         session.send(new PacketBeyondAvatarCostumeDataNotify(this));
         session.send(new PacketBeyondInventoryDataNotify(this));
         session.send(new PacketBeyondGachaBriefInfoNotify());

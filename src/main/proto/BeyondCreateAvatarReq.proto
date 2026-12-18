@@ -1,0 +1,13 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "_BeyondCostumeSetInfo.proto";
+// 7.3 BCCIGCMLBPP / 6927 (name from AstaPS).
+message BeyondCreateAvatarReq {
+  uint32 HHOOPCFFAJO = 1;
+  string avatar_name = 2;
+  uint32 DDHOENECDCP = 5;
+  uint32 avatar_id = 6;
+  _BeyondCostumeSetInfo avatar_costume_set = 11;
+  uint32 MDNEAOKALNF = 12;
+  uint32 DLGGMDAHIBD = 13;
+}

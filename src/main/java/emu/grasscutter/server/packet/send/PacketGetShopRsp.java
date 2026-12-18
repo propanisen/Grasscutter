@@ -15,12 +15,23 @@ import java.util.*;
 public class PacketGetShopRsp extends BasePacket {
     public PacketGetShopRsp(Player player, int shopType) {
         super(PacketOpcodes.GetShopRsp);
+        var shop = buildShop(player, shopType);
+        player.save();
+        this.setData(
+                GetShopRspOuterClass.GetShopRsp.newBuilder()
+                        .setShop(shop)
+                        .setShopType(shopType)
+                        .build());
+    }
 
+    /** One shop with its goods and the player's purchase counts; the caller saves the player. */
+    public static Shop.Builder buildShop(Player player, int shopType) {
         Shop.Builder shop =
                 Shop.newBuilder()
                         .setShopType(shopType)
-                        .setCityId(1) // mock
-                        .setCityReputationLevel(10); // mock
+                        .setCityId(1); // mock
+        // No city reputation: in 7.3 field 7 makes every goods show "Höchstmenge an Stellae
+        // Fortunae erreicht" and blocks buying when it is 10.
 
         ShopSystem manager = Grasscutter.getGameServer().getShopSystem();
         if (manager.getShopData().get(shopType) != null) {
@@ -93,8 +104,8 @@ public class PacketGetShopRsp extends BasePacket {
             }
         }
 
-        player.save();
-        this.setData(GetShopRspOuterClass.GetShopRsp.newBuilder().setShop(shop).build());
+        emu.grasscutter.game.shop.ShopProbe.apply(shop);
+        return shop;
     }
 
     /** Returns buyLimit when the player already owns this costume item; otherwise 0. */

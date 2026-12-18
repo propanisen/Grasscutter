@@ -46,6 +46,11 @@ public class ActivityManager extends BasePlayerManager {
         try {
             DataLoader.loadBundledList("ActivityConfig.json", ActivityConfigItem.class)
                     .forEach(item -> {
+                        if (isDisabled(item.getActivityId())) {
+                            Grasscutter.getLogger()
+                                    .info("Event {} is turned off in the config.", item.getActivityId());
+                            return;
+                        }
                         item.onLoad();
                         var activityData = GameData.getActivityDataMap().get(item.getActivityId());
                         if (activityData == null) {
@@ -75,6 +80,14 @@ public class ActivityManager extends BasePlayerManager {
         } catch (Exception e) {
             Grasscutter.getLogger().warn("Unable to load activities config.", e);
         }
+    }
+
+    /** Whether {@code disabledActivities} in the config turns this event off. */
+    static boolean isDisabled(int activityId) {
+        for (int id : Grasscutter.getConfig().server.game.gameOptions.disabledActivities) {
+            if (id == activityId) return true;
+        }
+        return false;
     }
 
     public ActivityManager(Player player) {

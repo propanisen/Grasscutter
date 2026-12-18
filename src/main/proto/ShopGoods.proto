@@ -8,18 +8,20 @@ import "ItemParam.proto";
 
 message ShopGoods {
   uint32 bought_num = 10;
-  repeated uint32 MEODDILKAAD = 20000;
+  repeated uint32 MEODDILKAAD = 12; // pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
   ItemParam goods_item = 9;
   repeated ItemParam cost_item_list = 1;
   uint32 goods_id = 3;
   uint32 min_level = 2;
   uint32 max_level = 5;
-  uint32 ELPGDNACFOA = 20001;
+  uint32 ELPGDNACFOA = 275; // disable_type per AstaPS 7.3; free uint32 in the dump
   uint32 next_refresh_time = 15;
   uint32 end_time = 11;
-  uint32 mcoin = 6;
+  uint32 mcoin = 6; // tested in 7.3: AstaPS's 6/7 swap shows the price as Mora
   uint32 hcoin = 8;
-  uint32 buy_limit = 4;
+  // Not 4: in 7.3 field 4 makes goods show "Höchstmenge an Stellae Fortunae erreicht" and blocks
+  // buying (tested 2026-12-18). The limit reaches the client through single_limit (14).
+  uint32 buy_limit = 20016;
   uint32 scoin = 7;
   uint32 begin_time = 13;
   uint32 HBFOJABHIND = 20005;

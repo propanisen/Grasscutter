@@ -6,10 +6,43 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+## v7.3.0-2 (2026-12-18)
+
 ### Added
 - `tools/windows-client-7.3.0.py` downloads the Windows client 7.3.0 from the official download
   server while it still hands out 7.3.0 (see docs/setup.md, Requirements). Tested with a full
   download.
+- `server.game.gameOptions.disabledActivities` turns single events off by id (see
+  docs/setup.md, Events).
+- `/gm oculi` works as another name for `/gm oculus`.
+- Miliastra Wonderland: every account gets 1,000,000 of each Wonderland currency once, at its
+  next login (`server.game.gameOptions.miliastraStartCurrency`, 0 turns it off). The game does
+  not show it yet.
+- `shopprobe` (console, permission `server.shopprobe`): test switches that leave single shop and
+  Wonderland inventory fields out, to find field numbers. Nothing is kept after a restart.
+- `/gm wonderland` (or `/gm hall`) goes into the Miliastra Wonderland hall, and back to Teyvat
+  from a hall. The game enters the hall by itself only right after the Wonderland figure is made.
+  Not yet tested in the game.
+
+### Fixed
+- Miliastra Wonderland (7.3): the game kept asking to make a figure, even after making one. The
+  figure now unlocks the Wonderland, and after a new login the figure is no longer Venti. Tested
+  in the game.
+- Miliastra merchant (7.3): it was empty or showed the Teyvat shop. It now shows its tabs and
+  goods; goods are paid with Primogems for now, and bought goods show "maximum quantity". Tested
+  in the game.
+- Shops (7.3): every purchase was blocked by "maximum Masterless Stella Fortuna reached". The
+  buy limit used the wrong field number. Tested in the game.
+- Miliastra outfits are saved the way the game lists them (every piece in the costume set), and
+  outfits from the creation screen are no longer turned down as not owned. The outfit screen
+  (Look-Kombi) still hangs. Not yet tested in the game beyond that.
+- Tutorial tips: read tips are stored under their codex ID too, so the full codex shows them as
+  read (AstaPS #319). Not yet tested in the game.
+- Serenitea Pot: placed furniture used a placeholder field number with 7.3.0, so it never reached
+  the game. Not yet tested in the game.
+- Logging in during a quest step with a rewind point (for example "Talk to the Count at the
+  Northland Bank") moved the player back to that point from anywhere in Liyue Harbor. It now
+  applies only within 30 m of the point instead of 200 m. Tested in the game.
 
 ### Tested
 - Android with 7.3.0 on a phone: installing the app, the launcher window with the server check,

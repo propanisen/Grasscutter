@@ -476,7 +476,7 @@ public class GameMainQuest {
 
     /** Resume reviewed parallel stages without replaying completed talks or resetting counters. */
     /** How near (in meters) a login must be to a quest's rewind point to be moved there. */
-    static final double LOGIN_REWIND_RADIUS = 200;
+    static final double LOGIN_REWIND_RADIUS = 30;
 
     public List<Position> resumeOnLogin() {
         if (this.questManager == null) this.questManager = getOwner().getQuestManager();

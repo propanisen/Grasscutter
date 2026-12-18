@@ -34,6 +34,22 @@ public class ShopGoodsData extends GameResource {
 
     private int refreshParam;
 
+    /** Miliastra goods: the price, in the obfuscated 7.2 column. */
+    @SerializedName("GJFKJNDOKBP")
+    private int miliastraPrice;
+
+    /** Miliastra goods: USE_BYD_MCOIN when paid with the top-up currency. */
+    @SerializedName("KACIKPGMJPB")
+    private String miliastraCostType;
+
+    public int getMiliastraPrice() {
+        return miliastraPrice;
+    }
+
+    public String getMiliastraCostType() {
+        return miliastraCostType;
+    }
+
     @Override
     public void onLoad() {
         // Most rows ship no costItems at all, and ShopInfo streams this straight from the

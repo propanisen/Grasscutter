@@ -89,7 +89,7 @@ the map follows is not tested yet.
 | | Part | Notes |
 | --- | --- | --- |
 | ✅ | Wishes | The weekly banner rotation is not tested yet. |
-| ✅ | Shops | No real money; Genesis Crystals come by welcome mail. |
+| ✅ | Shops | No real money; Genesis Crystals come by welcome mail. With 7.3 every purchase was blocked by "maximum Masterless Stella Fortuna reached"; fixed and tested. |
 | 🟡 | Battle Pass | See below. |
 
 **Battle Pass:**
@@ -108,12 +108,24 @@ the map follows is not tested yet.
 | ✅ | Cooking | |
 | 🟡 | Domains | See below. |
 | 🟡 | Spiral Abyss | Floor 1, chamber 1 cleared. The rest is not tested yet. |
-| ❌ | Miliastra Wonderland | Worked in 7.2 (lobby, costumes and items; no levels, tasks or rewards). With 7.3 it does not open yet: the game says it is not possible in multiplayer. |
+| 🟡 | Miliastra Wonderland | See below. |
 | ✅ | Ley Line Outcrops | Both kinds give their rewards. Resin is only taken with `resinUsage` on. |
 | ❔ | Stygian Onslaught | |
 | 🟡 | Serenitea Pot | Choosing a realm and entering work; placing furniture is not tested yet. |
 | ❔ | Imaginarium Theater | |
 | ❔ | Fishing, crafting, forging | |
+
+**Miliastra Wonderland (7.3):**
+- Works in the game: making the Wonderland figure (it stays after a new login), the hall with
+  the figure, the Wonderland level in the profile, the Miliastra merchant with its tabs and
+  goods. Bought goods show "maximum quantity" and cannot be bought twice.
+- Goods are paid with Primogems for now. The Wonderland currencies (1,000,000 each, given once
+  per account) are held by the server but not shown by the game yet.
+- The game goes into the hall by itself only right after the figure is made. After that, use
+  `/gm wonderland` (and again to go back to Teyvat; not yet tested in the game).
+- Known bugs: the outfit screen (Look-Kombi) shows "no clothing" and cannot be left; a new
+  login gets out of it. "Popular Wonderlands" says the data could not be loaded. Bought bundles are not
+  unpacked. No levels, editor, tasks or rewards.
 
 **Domains:**
 - Dvalin's weekly boss domain works, with both phases and the reward.

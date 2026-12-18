@@ -281,6 +281,11 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                         return false;
                     }
                 }
+                // The Miliastra level is not kept: it counts as reached once the player has
+                // created a Miliastra character (the client shows the start tips until then).
+                case OPEN_STATE_COND_PLAYER_BEYOND_LEVEL -> {
+                    if (this.player.getBeyondAvatarId() == 0) return false;
+                }
                 // ToDo: Implement.
                 case OPEN_STATE_OFFERING_LEVEL, OPEN_STATE_CITY_REPUTATION_LEVEL -> {
                     // Unsupported offering and reputation requirements must not auto-unlock.

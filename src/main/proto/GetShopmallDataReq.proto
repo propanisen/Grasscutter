@@ -1,0 +1,8 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+// 7.3 GetShopmallDataReq / 29180 (dump). The Miliastra merchant sends param 104000
+// (SHOP_TYPE_BEYOND_RECOMMEND); the Teyvat shop sends none.
+message GetShopmallDataReq {
+  uint32 param = 7;
+  uint32 LJANDMBKAOI = 3;
+}

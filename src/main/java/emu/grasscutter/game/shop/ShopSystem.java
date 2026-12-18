@@ -63,26 +63,14 @@ public class ShopSystem extends BaseGameSystem {
             } else {
                 Grasscutter.getLogger().error("Unable to load shop data. Shop data size is 0.");
             }
-
-            if (GAME_OPTIONS.enableShopItems) {
-                // Shop.json is the curated source and every one of its shops also exists in the
-                // excel data, so appending there would list those items twice. Fill only the
-                // shops it does not define.
-                GameData.getShopGoodsDataEntries()
-                        .forEach((k, v) -> {
-                            int shopId = k.intValue();
-                            if (getShopData().containsKey(shopId)) return;
-
-                            var items = new ArrayList<ShopInfo>(v.size());
-                            for (ShopGoodsData sgd : v) {
-                                items.add(new ShopInfo(sgd));
-                            }
-                            getShopData().put(shopId, items);
-                        });
-            }
         } catch (Exception e) {
             Grasscutter.getLogger().error("Unable to load shop data.", e);
         }
+    }
+
+    /** The Miliastra merchant's SHOP_TYPE_BEYOND_* shops, 100000-105000. */
+    public static boolean isMiliastraShop(int shopId) {
+        return shopId >= 100000 && shopId <= 105999;
     }
 
     private void loadShopChest() {
@@ -118,7 +106,38 @@ public class ShopSystem extends BaseGameSystem {
      * Lists the 5-star artifacts. Called on its own after the resources finish loading, because the
      * shop system is built before them and has no item data to work from yet.
      */
+    /**
+     * Fills the shops that Shop.json does not define from the excel data. Runs after the resources
+     * have loaded: the shop system itself is built before them, when the excel data is still empty.
+     */
+    private void loadExcelShops() {
+        // Shop.json is the curated source and every one of its shops also exists in the
+        // excel data, so appending there would list those items twice. Fill only the
+        // shops it does not define. The Miliastra merchant's shops are not in Shop.json,
+        // so they always come from the excel data.
+        GameData.getShopGoodsDataEntries()
+                .forEach((k, v) -> {
+                    int shopId = k.intValue();
+                    if (getShopData().containsKey(shopId)) return;
+                    if (!GAME_OPTIONS.enableShopItems && !isMiliastraShop(shopId)) return;
+
+                    var items = new ArrayList<ShopInfo>(v.size());
+                    for (ShopGoodsData sgd : v) {
+                        items.add(new ShopInfo(sgd));
+                    }
+                    getShopData().put(shopId, items);
+                });
+    }
+
     public synchronized void loadArtifactShop() {
+        loadExcelShops();
+        Grasscutter.getLogger()
+                .info(
+                        "Miliastra merchant: {} goods",
+                        getShopData().int2ObjectEntrySet().stream()
+                                .filter(e -> isMiliastraShop(e.getIntKey()))
+                                .mapToInt(e -> e.getValue().size())
+                                .sum());
         this.artifactShop.install(getShopData());
     }
 

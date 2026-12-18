@@ -6,6 +6,11 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+### Added
+- `tools/windows-client-7.3.0.py` downloads the Windows client 7.3.0 from the official download
+  server while it still hands out 7.3.0 (see docs/setup.md, Requirements). Tested with a full
+  download.
+
 ### Tested
 - Android with 7.3.0 on a phone: installing the app, the launcher window with the server check,
   login, the game download from the server's mirror and playing work.

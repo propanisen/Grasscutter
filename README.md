@@ -24,6 +24,10 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 > **Back up your game client.** The official launcher updates the game to the newest version,
 > and a newer client cannot connect to this server. Keep a copy of your 7.3.0 game folder, and if
 > you play on Android, a copy of the 7.3.0 app (APK) and its game data too.
+>
+> No 7.3.0 client yet? [tools/windows-client-7.3.0.py](tools/windows-client-7.3.0.py) downloads it
+> from the official server, as long as that still hands out 7.3.0
+> ([details](docs/setup.md#requirements)).
 
 ## What works
 

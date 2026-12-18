@@ -32,6 +32,19 @@ it as a service and updating it. The short version is in the [README](../README.
 [GCLauncher](https://github.com/propanisen/GCLauncher) applies it and starts the game, through
 Proton on Linux and directly on Windows.
 
+**Getting the 7.3.0 client:** [tools/windows-client-7.3.0.py](../tools/windows-client-7.3.0.py)
+downloads the Windows client 7.3.0 from the official download server, the same files the official
+launcher fetches. It checks every piece against its md5, and running it again after a stop goes on
+where it stopped. It works only while the official server still hands out 7.3.0.
+
+```bash
+python3 tools/windows-client-7.3.0.py "/path/to/7.3.0" --languages en
+```
+
+The game is about 143 GB, each voice language 15–19 GB more (`en`, `ja`, `ko`, `zh`, `all` or
+`none`; without `--languages` it asks). Needs Python 3.8+ and zstd support: built into Python 3.14,
+older versions need `pip install zstandard`. Tested with a full download.
+
 The server runs anywhere Java 21 does. These instructions use Debian/Ubuntu; it is developed and
 played on a Debian 13 container.
 

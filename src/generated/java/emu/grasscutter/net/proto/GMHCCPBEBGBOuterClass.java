@@ -31,13 +31,13 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 BIMBAFAEBNC = 20000;</code>
+     * <code>uint32 BIMBAFAEBNC = 3;</code>
      * @return The bIMBAFAEBNC.
      */
     int getBIMBAFAEBNC();
 
     /**
-     * <code>uint32 _obtain_time = 20001;</code>
+     * <code>uint32 _obtain_time = 2;</code>
      * @return The obtainTime.
      */
     int getObtainTime();
@@ -88,10 +88,10 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB.class, emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB.Builder.class);
     }
 
-    public static final int BIMBAFAEBNC_FIELD_NUMBER = 20000;
+    public static final int BIMBAFAEBNC_FIELD_NUMBER = 3;
     private int bIMBAFAEBNC_ = 0;
     /**
-     * <code>uint32 BIMBAFAEBNC = 20000;</code>
+     * <code>uint32 BIMBAFAEBNC = 3;</code>
      * @return The bIMBAFAEBNC.
      */
     @java.lang.Override
@@ -99,10 +99,10 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
       return bIMBAFAEBNC_;
     }
 
-    public static final int _OBTAIN_TIME_FIELD_NUMBER = 20001;
+    public static final int _OBTAIN_TIME_FIELD_NUMBER = 2;
     private int ObtainTime_ = 0;
     /**
-     * <code>uint32 _obtain_time = 20001;</code>
+     * <code>uint32 _obtain_time = 2;</code>
      * @return The obtainTime.
      */
     @java.lang.Override
@@ -124,23 +124,23 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (bIMBAFAEBNC_ != 0) {
-        output.writeUInt32(20000, bIMBAFAEBNC_);
-      }
       if (ObtainTime_ != 0) {
-        output.writeUInt32(20001, ObtainTime_);
+        output.writeUInt32(2, ObtainTime_);
+      }
+      if (bIMBAFAEBNC_ != 0) {
+        output.writeUInt32(3, bIMBAFAEBNC_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (bIMBAFAEBNC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, bIMBAFAEBNC_);
-      }
       if (ObtainTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, ObtainTime_);
+          .computeUInt32Size(2, ObtainTime_);
+      }
+      if (bIMBAFAEBNC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, bIMBAFAEBNC_);
       }
       return size;
     }
@@ -405,16 +405,16 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                bIMBAFAEBNC_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160000
-              case 160008: {
+              case 16: {
                 ObtainTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
+              } // case 16
+              case 24: {
+                bIMBAFAEBNC_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -434,7 +434,7 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bIMBAFAEBNC_ ;
       /**
-       * <code>uint32 BIMBAFAEBNC = 20000;</code>
+       * <code>uint32 BIMBAFAEBNC = 3;</code>
        * @return The bIMBAFAEBNC.
        */
       @java.lang.Override
@@ -442,7 +442,7 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
         return bIMBAFAEBNC_;
       }
       /**
-       * <code>uint32 BIMBAFAEBNC = 20000;</code>
+       * <code>uint32 BIMBAFAEBNC = 3;</code>
        * @param value The bIMBAFAEBNC to set.
        * @return This builder for chaining.
        */
@@ -454,7 +454,7 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BIMBAFAEBNC = 20000;</code>
+       * <code>uint32 BIMBAFAEBNC = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearBIMBAFAEBNC() {
@@ -466,7 +466,7 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int ObtainTime_ ;
       /**
-       * <code>uint32 _obtain_time = 20001;</code>
+       * <code>uint32 _obtain_time = 2;</code>
        * @return The obtainTime.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
         return ObtainTime_;
       }
       /**
-       * <code>uint32 _obtain_time = 20001;</code>
+       * <code>uint32 _obtain_time = 2;</code>
        * @param value The obtainTime to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _obtain_time = 20001;</code>
+       * <code>uint32 _obtain_time = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearObtainTime() {
@@ -561,9 +561,9 @@ public final class GMHCCPBEBGBOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021GMHCCPBEBGB.proto\"<\n\013GMHCCPBEBGB\022\025\n\013BI" +
-      "MBAFAEBNC\030\240\234\001 \001(\r\022\026\n\014_obtain_time\030\241\234\001 \001(" +
-      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021GMHCCPBEBGB.proto\"8\n\013GMHCCPBEBGB\022\023\n\013BI" +
+      "MBAFAEBNC\030\003 \001(\r\022\024\n\014_obtain_time\030\002 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

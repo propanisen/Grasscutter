@@ -37,17 +37,29 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getBoughtNum();
 
     /**
-     * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+     * <pre>
+     * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+     * </pre>
+     *
+     * <code>repeated uint32 MEODDILKAAD = 12;</code>
      * @return A list containing the mEODDILKAAD.
      */
     java.util.List<java.lang.Integer> getMEODDILKAADList();
     /**
-     * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+     * <pre>
+     * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+     * </pre>
+     *
+     * <code>repeated uint32 MEODDILKAAD = 12;</code>
      * @return The count of mEODDILKAAD.
      */
     int getMEODDILKAADCount();
     /**
-     * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+     * <pre>
+     * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+     * </pre>
+     *
+     * <code>repeated uint32 MEODDILKAAD = 12;</code>
      * @param index The index of the element to return.
      * @return The mEODDILKAAD at the given index.
      */
@@ -111,7 +123,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getMaxLevel();
 
     /**
-     * <code>uint32 ELPGDNACFOA = 20001;</code>
+     * <pre>
+     * disable_type per AstaPS 7.3; free uint32 in the dump
+     * </pre>
+     *
+     * <code>uint32 ELPGDNACFOA = 275;</code>
      * @return The eLPGDNACFOA.
      */
     int getELPGDNACFOA();
@@ -129,6 +145,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getEndTime();
 
     /**
+     * <pre>
+     * tested in 7.3: AstaPS's 6/7 swap shows the price as Mora
+     * </pre>
+     *
      * <code>uint32 mcoin = 6;</code>
      * @return The mcoin.
      */
@@ -141,7 +161,12 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getHcoin();
 
     /**
-     * <code>uint32 buy_limit = 4;</code>
+     * <pre>
+     * Not 4: in 7.3 field 4 makes goods show "Höchstmenge an Stellae Fortunae erreicht" and blocks
+     * buying (tested 2026-12-18). The limit reaches the client through single_limit (14).
+     * </pre>
+     *
+     * <code>uint32 buy_limit = 20016;</code>
      * @return The buyLimit.
      */
     int getBuyLimit();
@@ -335,12 +360,16 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return boughtNum_;
     }
 
-    public static final int MEODDILKAAD_FIELD_NUMBER = 20000;
+    public static final int MEODDILKAAD_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mEODDILKAAD_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+     * <pre>
+     * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+     * </pre>
+     *
+     * <code>repeated uint32 MEODDILKAAD = 12;</code>
      * @return A list containing the mEODDILKAAD.
      */
     @java.lang.Override
@@ -349,14 +378,22 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return mEODDILKAAD_;
     }
     /**
-     * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+     * <pre>
+     * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+     * </pre>
+     *
+     * <code>repeated uint32 MEODDILKAAD = 12;</code>
      * @return The count of mEODDILKAAD.
      */
     public int getMEODDILKAADCount() {
       return mEODDILKAAD_.size();
     }
     /**
-     * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+     * <pre>
+     * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+     * </pre>
+     *
+     * <code>repeated uint32 MEODDILKAAD = 12;</code>
      * @param index The index of the element to return.
      * @return The mEODDILKAAD at the given index.
      */
@@ -465,10 +502,14 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return maxLevel_;
     }
 
-    public static final int ELPGDNACFOA_FIELD_NUMBER = 20001;
+    public static final int ELPGDNACFOA_FIELD_NUMBER = 275;
     private int eLPGDNACFOA_ = 0;
     /**
-     * <code>uint32 ELPGDNACFOA = 20001;</code>
+     * <pre>
+     * disable_type per AstaPS 7.3; free uint32 in the dump
+     * </pre>
+     *
+     * <code>uint32 ELPGDNACFOA = 275;</code>
      * @return The eLPGDNACFOA.
      */
     @java.lang.Override
@@ -501,6 +542,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     public static final int MCOIN_FIELD_NUMBER = 6;
     private int mcoin_ = 0;
     /**
+     * <pre>
+     * tested in 7.3: AstaPS's 6/7 swap shows the price as Mora
+     * </pre>
+     *
      * <code>uint32 mcoin = 6;</code>
      * @return The mcoin.
      */
@@ -520,10 +565,15 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return hcoin_;
     }
 
-    public static final int BUY_LIMIT_FIELD_NUMBER = 4;
+    public static final int BUY_LIMIT_FIELD_NUMBER = 20016;
     private int buyLimit_ = 0;
     /**
-     * <code>uint32 buy_limit = 4;</code>
+     * <pre>
+     * Not 4: in 7.3 field 4 makes goods show "Höchstmenge an Stellae Fortunae erreicht" and blocks
+     * buying (tested 2026-12-18). The limit reaches the client through single_limit (14).
+     * </pre>
+     *
+     * <code>uint32 buy_limit = 20016;</code>
      * @return The buyLimit.
      */
     @java.lang.Override
@@ -788,9 +838,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (goodsId_ != 0) {
         output.writeUInt32(3, goodsId_);
       }
-      if (buyLimit_ != 0) {
-        output.writeUInt32(4, buyLimit_);
-      }
       if (maxLevel_ != 0) {
         output.writeUInt32(5, maxLevel_);
       }
@@ -812,6 +859,13 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (endTime_ != 0) {
         output.writeUInt32(11, endTime_);
       }
+      if (getMEODDILKAADList().size() > 0) {
+        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(mEODDILKAADMemoizedSerializedSize);
+      }
+      for (int i = 0; i < mEODDILKAAD_.size(); i++) {
+        output.writeUInt32NoTag(mEODDILKAAD_.getInt(i));
+      }
       if (beginTime_ != 0) {
         output.writeUInt32(13, beginTime_);
       }
@@ -821,6 +875,9 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (nextRefreshTime_ != 0) {
         output.writeUInt32(15, nextRefreshTime_);
       }
+      if (eLPGDNACFOA_ != 0) {
+        output.writeUInt32(275, eLPGDNACFOA_);
+      }
       if (discountEndTime_ != 0) {
         output.writeUInt32(420, discountEndTime_);
       }
@@ -829,16 +886,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       }
       if (discountBeginTime_ != 0) {
         output.writeUInt32(1611, discountBeginTime_);
-      }
-      if (getMEODDILKAADList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(mEODDILKAADMemoizedSerializedSize);
-      }
-      for (int i = 0; i < mEODDILKAAD_.size(); i++) {
-        output.writeUInt32NoTag(mEODDILKAAD_.getInt(i));
-      }
-      if (eLPGDNACFOA_ != 0) {
-        output.writeUInt32(20001, eLPGDNACFOA_);
       }
       if (hBFOJABHIND_ != 0) {
         output.writeUInt32(20005, hBFOJABHIND_);
@@ -875,6 +922,9 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (dCMBDJMCGGP_ != 0) {
         output.writeUInt32(20015, dCMBDJMCGGP_);
       }
+      if (buyLimit_ != 0) {
+        output.writeUInt32(20016, buyLimit_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -895,10 +945,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (goodsId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, goodsId_);
-      }
-      if (buyLimit_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, buyLimit_);
       }
       if (maxLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -928,6 +974,20 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(11, endTime_);
       }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < mEODDILKAAD_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(mEODDILKAAD_.getInt(i));
+        }
+        size += dataSize;
+        if (!getMEODDILKAADList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        mEODDILKAADMemoizedSerializedSize = dataSize;
+      }
       if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, beginTime_);
@@ -939,6 +999,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (nextRefreshTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(15, nextRefreshTime_);
+      }
+      if (eLPGDNACFOA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(275, eLPGDNACFOA_);
       }
       if (discountEndTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -956,24 +1020,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (discountBeginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1611, discountBeginTime_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < mEODDILKAAD_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mEODDILKAAD_.getInt(i));
-        }
-        size += dataSize;
-        if (!getMEODDILKAADList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        mEODDILKAADMemoizedSerializedSize = dataSize;
-      }
-      if (eLPGDNACFOA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, eLPGDNACFOA_);
       }
       if (hBFOJABHIND_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1030,6 +1076,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (dCMBDJMCGGP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20015, dCMBDJMCGGP_);
+      }
+      if (buyLimit_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20016, buyLimit_);
       }
       return size;
     }
@@ -1734,11 +1784,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00000010;
                 break;
               } // case 24
-              case 32: {
-                buyLimit_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 32
               case 40: {
                 maxLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
@@ -1776,6 +1821,22 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00000200;
                 break;
               } // case 88
+              case 96: {
+                int v = input.readUInt32();
+                ensureMEODDILKAADIsMutable();
+                mEODDILKAAD_.addInt(v);
+                break;
+              } // case 96
+              case 98: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureMEODDILKAADIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  mEODDILKAAD_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 98
               case 104: {
                 beginTime_ = input.readUInt32();
                 bitField0_ |= 0x00004000;
@@ -1791,6 +1852,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00000100;
                 break;
               } // case 120
+              case 2200: {
+                eLPGDNACFOA_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 2200
               case 3360: {
                 discountEndTime_ = input.readUInt32();
                 bitField0_ |= 0x04000000;
@@ -1814,27 +1880,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00010000;
                 break;
               } // case 12888
-              case 160000: {
-                int v = input.readUInt32();
-                ensureMEODDILKAADIsMutable();
-                mEODDILKAAD_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureMEODDILKAADIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  mEODDILKAAD_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                eLPGDNACFOA_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 160008
               case 160040: {
                 hBFOJABHIND_ = input.readUInt32();
                 bitField0_ |= 0x00008000;
@@ -1902,6 +1947,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x08000000;
                 break;
               } // case 160120
+              case 160128: {
+                buyLimit_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 160128
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1959,7 +2009,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+       * <pre>
+       * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+       * </pre>
+       *
+       * <code>repeated uint32 MEODDILKAAD = 12;</code>
        * @return A list containing the mEODDILKAAD.
        */
       public java.util.List<java.lang.Integer>
@@ -1968,14 +2022,22 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return mEODDILKAAD_;
       }
       /**
-       * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+       * <pre>
+       * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+       * </pre>
+       *
+       * <code>repeated uint32 MEODDILKAAD = 12;</code>
        * @return The count of mEODDILKAAD.
        */
       public int getMEODDILKAADCount() {
         return mEODDILKAAD_.size();
       }
       /**
-       * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+       * <pre>
+       * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+       * </pre>
+       *
+       * <code>repeated uint32 MEODDILKAAD = 12;</code>
        * @param index The index of the element to return.
        * @return The mEODDILKAAD at the given index.
        */
@@ -1983,7 +2045,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return mEODDILKAAD_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+       * <pre>
+       * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+       * </pre>
+       *
+       * <code>repeated uint32 MEODDILKAAD = 12;</code>
        * @param index The index to set the value at.
        * @param value The mEODDILKAAD to set.
        * @return This builder for chaining.
@@ -1998,7 +2064,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+       * <pre>
+       * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+       * </pre>
+       *
+       * <code>repeated uint32 MEODDILKAAD = 12;</code>
        * @param value The mEODDILKAAD to add.
        * @return This builder for chaining.
        */
@@ -2011,7 +2081,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+       * <pre>
+       * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+       * </pre>
+       *
+       * <code>repeated uint32 MEODDILKAAD = 12;</code>
        * @param values The mEODDILKAAD to add.
        * @return This builder for chaining.
        */
@@ -2025,7 +2099,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 MEODDILKAAD = 20000;</code>
+       * <pre>
+       * pre_goods_id_list; 7.3 dump field 12, AstaPS agrees
+       * </pre>
+       *
+       * <code>repeated uint32 MEODDILKAAD = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearMEODDILKAAD() {
@@ -2486,7 +2564,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int eLPGDNACFOA_ ;
       /**
-       * <code>uint32 ELPGDNACFOA = 20001;</code>
+       * <pre>
+       * disable_type per AstaPS 7.3; free uint32 in the dump
+       * </pre>
+       *
+       * <code>uint32 ELPGDNACFOA = 275;</code>
        * @return The eLPGDNACFOA.
        */
       @java.lang.Override
@@ -2494,7 +2576,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return eLPGDNACFOA_;
       }
       /**
-       * <code>uint32 ELPGDNACFOA = 20001;</code>
+       * <pre>
+       * disable_type per AstaPS 7.3; free uint32 in the dump
+       * </pre>
+       *
+       * <code>uint32 ELPGDNACFOA = 275;</code>
        * @param value The eLPGDNACFOA to set.
        * @return This builder for chaining.
        */
@@ -2506,7 +2592,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 ELPGDNACFOA = 20001;</code>
+       * <pre>
+       * disable_type per AstaPS 7.3; free uint32 in the dump
+       * </pre>
+       *
+       * <code>uint32 ELPGDNACFOA = 275;</code>
        * @return This builder for chaining.
        */
       public Builder clearELPGDNACFOA() {
@@ -2582,6 +2672,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int mcoin_ ;
       /**
+       * <pre>
+       * tested in 7.3: AstaPS's 6/7 swap shows the price as Mora
+       * </pre>
+       *
        * <code>uint32 mcoin = 6;</code>
        * @return The mcoin.
        */
@@ -2590,6 +2684,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return mcoin_;
       }
       /**
+       * <pre>
+       * tested in 7.3: AstaPS's 6/7 swap shows the price as Mora
+       * </pre>
+       *
        * <code>uint32 mcoin = 6;</code>
        * @param value The mcoin to set.
        * @return This builder for chaining.
@@ -2602,6 +2700,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
+       * <pre>
+       * tested in 7.3: AstaPS's 6/7 swap shows the price as Mora
+       * </pre>
+       *
        * <code>uint32 mcoin = 6;</code>
        * @return This builder for chaining.
        */
@@ -2646,7 +2748,12 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int buyLimit_ ;
       /**
-       * <code>uint32 buy_limit = 4;</code>
+       * <pre>
+       * Not 4: in 7.3 field 4 makes goods show "Höchstmenge an Stellae Fortunae erreicht" and blocks
+       * buying (tested 2026-12-18). The limit reaches the client through single_limit (14).
+       * </pre>
+       *
+       * <code>uint32 buy_limit = 20016;</code>
        * @return The buyLimit.
        */
       @java.lang.Override
@@ -2654,7 +2761,12 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return buyLimit_;
       }
       /**
-       * <code>uint32 buy_limit = 4;</code>
+       * <pre>
+       * Not 4: in 7.3 field 4 makes goods show "Höchstmenge an Stellae Fortunae erreicht" and blocks
+       * buying (tested 2026-12-18). The limit reaches the client through single_limit (14).
+       * </pre>
+       *
+       * <code>uint32 buy_limit = 20016;</code>
        * @param value The buyLimit to set.
        * @return This builder for chaining.
        */
@@ -2666,7 +2778,12 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 buy_limit = 4;</code>
+       * <pre>
+       * Not 4: in 7.3 field 4 makes goods show "Höchstmenge an Stellae Fortunae erreicht" and blocks
+       * buying (tested 2026-12-18). The limit reaches the client through single_limit (14).
+       * </pre>
+       *
+       * <code>uint32 buy_limit = 20016;</code>
        * @return This builder for chaining.
        */
       public Builder clearBuyLimit() {
@@ -3528,25 +3645,25 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\017ShopGoods.proto\032\021AOGBDADBNNH.proto\032\017It" +
-      "emParam.proto\"\215\005\n\tShopGoods\022\022\n\nbought_nu" +
-      "m\030\n \001(\r\022\025\n\013MEODDILKAAD\030\240\234\001 \003(\r\022\036\n\ngoods_" +
-      "item\030\t \001(\0132\n.ItemParam\022\"\n\016cost_item_list" +
-      "\030\001 \003(\0132\n.ItemParam\022\020\n\010goods_id\030\003 \001(\r\022\021\n\t" +
-      "min_level\030\002 \001(\r\022\021\n\tmax_level\030\005 \001(\r\022\025\n\013EL" +
-      "PGDNACFOA\030\241\234\001 \001(\r\022\031\n\021next_refresh_time\030\017" +
-      " \001(\r\022\020\n\010end_time\030\013 \001(\r\022\r\n\005mcoin\030\006 \001(\r\022\r\n" +
-      "\005hcoin\030\010 \001(\r\022\021\n\tbuy_limit\030\004 \001(\r\022\r\n\005scoin" +
-      "\030\007 \001(\r\022\022\n\nbegin_time\030\r \001(\r\022\025\n\013HBFOJABHIN" +
-      "D\030\245\234\001 \001(\r\022\034\n\023discount_begin_time\030\313\014 \001(\r\022" +
-      "\025\n\013AJCBLGEDLFK\030\246\234\001 \001(\r\022\024\n\014single_limit\030\016" +
-      " \001(\r\022\025\n\013NGPHJJIEDEH\030\250\234\001 \001(\010\022\025\n\013MMMFLNHED" +
-      "NI\030\251\234\001 \003(\r\022\025\n\013LDCJFLOPNMP\030\252\234\001 \001(\r\022\025\n\013AIA" +
-      "LJDFIEAI\030\253\234\001 \003(\r\022\025\n\013EKBHAAKJINF\030\254\234\001 \001(\r\022" +
-      "\"\n\013KAGKMENGAFH\030\353\010 \003(\0132\014.AOGBDADBNNH\022\025\n\013M" +
-      "BMIKDBJNAN\030\256\234\001 \001(\010\022\032\n\021discount_end_time\030" +
-      "\244\003 \001(\r\022\025\n\013DCMBDJMCGGP\030\257\234\001 \001(\rB0\n\031emu.gra" +
-      "sscutter.net.protoB\023ShopGoodsOuterClassb" +
-      "\006proto3"
+      "emParam.proto\"\214\005\n\tShopGoods\022\022\n\nbought_nu" +
+      "m\030\n \001(\r\022\023\n\013MEODDILKAAD\030\014 \003(\r\022\036\n\ngoods_it" +
+      "em\030\t \001(\0132\n.ItemParam\022\"\n\016cost_item_list\030\001" +
+      " \003(\0132\n.ItemParam\022\020\n\010goods_id\030\003 \001(\r\022\021\n\tmi" +
+      "n_level\030\002 \001(\r\022\021\n\tmax_level\030\005 \001(\r\022\024\n\013ELPG" +
+      "DNACFOA\030\223\002 \001(\r\022\031\n\021next_refresh_time\030\017 \001(" +
+      "\r\022\020\n\010end_time\030\013 \001(\r\022\r\n\005mcoin\030\006 \001(\r\022\r\n\005hc" +
+      "oin\030\010 \001(\r\022\023\n\tbuy_limit\030\260\234\001 \001(\r\022\r\n\005scoin\030" +
+      "\007 \001(\r\022\022\n\nbegin_time\030\r \001(\r\022\025\n\013HBFOJABHIND" +
+      "\030\245\234\001 \001(\r\022\034\n\023discount_begin_time\030\313\014 \001(\r\022\025" +
+      "\n\013AJCBLGEDLFK\030\246\234\001 \001(\r\022\024\n\014single_limit\030\016 " +
+      "\001(\r\022\025\n\013NGPHJJIEDEH\030\250\234\001 \001(\010\022\025\n\013MMMFLNHEDN" +
+      "I\030\251\234\001 \003(\r\022\025\n\013LDCJFLOPNMP\030\252\234\001 \001(\r\022\025\n\013AIAL" +
+      "JDFIEAI\030\253\234\001 \003(\r\022\025\n\013EKBHAAKJINF\030\254\234\001 \001(\r\022\"" +
+      "\n\013KAGKMENGAFH\030\353\010 \003(\0132\014.AOGBDADBNNH\022\025\n\013MB" +
+      "MIKDBJNAN\030\256\234\001 \001(\010\022\032\n\021discount_end_time\030\244" +
+      "\003 \001(\r\022\025\n\013DCMBDJMCGGP\030\257\234\001 \001(\rB0\n\031emu.gras" +
+      "scutter.net.protoB\023ShopGoodsOuterClassb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

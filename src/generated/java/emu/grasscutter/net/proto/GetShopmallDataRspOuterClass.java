@@ -60,18 +60,22 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
     int getParam();
 
     /**
-     * <code>uint32 DPHCDGFOLCN = 20000;</code>
-     * @return The dPHCDGFOLCN.
+     * <code>uint32 EBPDADGCEHI = 14;</code>
+     * @return The eBPDADGCEHI.
      */
-    int getDPHCDGFOLCN();
+    int getEBPDADGCEHI();
 
     /**
-     * <code>uint32 MIOFAOEPJEJ = 20001;</code>
-     * @return The mIOFAOEPJEJ.
+     * <code>uint32 LJANDMBKAOI = 6;</code>
+     * @return The lJANDMBKAOI.
      */
-    int getMIOFAOEPJEJ();
+    int getLJANDMBKAOI();
   }
   /**
+   * <pre>
+   * 7.3 dump: param and LJANDMBKAOI echo the request's fields (7 and 3 there).
+   * </pre>
+   *
    * Protobuf type {@code GetShopmallDataRsp}
    */
   public static final class GetShopmallDataRsp extends
@@ -166,26 +170,26 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
       return param_;
     }
 
-    public static final int DPHCDGFOLCN_FIELD_NUMBER = 20000;
-    private int dPHCDGFOLCN_ = 0;
+    public static final int EBPDADGCEHI_FIELD_NUMBER = 14;
+    private int eBPDADGCEHI_ = 0;
     /**
-     * <code>uint32 DPHCDGFOLCN = 20000;</code>
-     * @return The dPHCDGFOLCN.
+     * <code>uint32 EBPDADGCEHI = 14;</code>
+     * @return The eBPDADGCEHI.
      */
     @java.lang.Override
-    public int getDPHCDGFOLCN() {
-      return dPHCDGFOLCN_;
+    public int getEBPDADGCEHI() {
+      return eBPDADGCEHI_;
     }
 
-    public static final int MIOFAOEPJEJ_FIELD_NUMBER = 20001;
-    private int mIOFAOEPJEJ_ = 0;
+    public static final int LJANDMBKAOI_FIELD_NUMBER = 6;
+    private int lJANDMBKAOI_ = 0;
     /**
-     * <code>uint32 MIOFAOEPJEJ = 20001;</code>
-     * @return The mIOFAOEPJEJ.
+     * <code>uint32 LJANDMBKAOI = 6;</code>
+     * @return The lJANDMBKAOI.
      */
     @java.lang.Override
-    public int getMIOFAOEPJEJ() {
-      return mIOFAOEPJEJ_;
+    public int getLJANDMBKAOI() {
+      return lJANDMBKAOI_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -209,6 +213,9 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
       if (retcode_ != 0) {
         output.writeInt32(4, retcode_);
       }
+      if (lJANDMBKAOI_ != 0) {
+        output.writeUInt32(6, lJANDMBKAOI_);
+      }
       if (getShopTypeListList().size() > 0) {
         output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(shopTypeListMemoizedSerializedSize);
@@ -216,11 +223,8 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
       for (int i = 0; i < shopTypeList_.size(); i++) {
         output.writeUInt32NoTag(shopTypeList_.getInt(i));
       }
-      if (dPHCDGFOLCN_ != 0) {
-        output.writeUInt32(20000, dPHCDGFOLCN_);
-      }
-      if (mIOFAOEPJEJ_ != 0) {
-        output.writeUInt32(20001, mIOFAOEPJEJ_);
+      if (eBPDADGCEHI_ != 0) {
+        output.writeUInt32(14, eBPDADGCEHI_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -233,6 +237,10 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(4, retcode_);
+      }
+      if (lJANDMBKAOI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, lJANDMBKAOI_);
       }
       {
         int dataSize = 0;
@@ -248,13 +256,9 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
         }
         shopTypeListMemoizedSerializedSize = dataSize;
       }
-      if (dPHCDGFOLCN_ != 0) {
+      if (eBPDADGCEHI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, dPHCDGFOLCN_);
-      }
-      if (mIOFAOEPJEJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, mIOFAOEPJEJ_);
+          .computeUInt32Size(14, eBPDADGCEHI_);
       }
       return size;
     }
@@ -286,10 +290,10 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
           != other.getRetcode()) return false;
       if (getParam()
           != other.getParam()) return false;
-      if (getDPHCDGFOLCN()
-          != other.getDPHCDGFOLCN()) return false;
-      if (getMIOFAOEPJEJ()
-          != other.getMIOFAOEPJEJ()) return false;
+      if (getEBPDADGCEHI()
+          != other.getEBPDADGCEHI()) return false;
+      if (getLJANDMBKAOI()
+          != other.getLJANDMBKAOI()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -309,10 +313,10 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
       hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + PARAM_FIELD_NUMBER;
       hash = (53 * hash) + getParam();
-      hash = (37 * hash) + DPHCDGFOLCN_FIELD_NUMBER;
-      hash = (53 * hash) + getDPHCDGFOLCN();
-      hash = (37 * hash) + MIOFAOEPJEJ_FIELD_NUMBER;
-      hash = (53 * hash) + getMIOFAOEPJEJ();
+      hash = (37 * hash) + EBPDADGCEHI_FIELD_NUMBER;
+      hash = (53 * hash) + getEBPDADGCEHI();
+      hash = (37 * hash) + LJANDMBKAOI_FIELD_NUMBER;
+      hash = (53 * hash) + getLJANDMBKAOI();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -411,6 +415,10 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * 7.3 dump: param and LJANDMBKAOI echo the request's fields (7 and 3 there).
+     * </pre>
+     *
      * Protobuf type {@code GetShopmallDataRsp}
      */
     public static final class Builder extends
@@ -447,8 +455,8 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
         shopTypeList_ = emptyIntList();
         retcode_ = 0;
         param_ = 0;
-        dPHCDGFOLCN_ = 0;
-        mIOFAOEPJEJ_ = 0;
+        eBPDADGCEHI_ = 0;
+        lJANDMBKAOI_ = 0;
         return this;
       }
 
@@ -493,10 +501,10 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
           result.param_ = param_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.dPHCDGFOLCN_ = dPHCDGFOLCN_;
+          result.eBPDADGCEHI_ = eBPDADGCEHI_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.mIOFAOEPJEJ_ = mIOFAOEPJEJ_;
+          result.lJANDMBKAOI_ = lJANDMBKAOI_;
         }
       }
 
@@ -529,11 +537,11 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
         if (other.getParam() != 0) {
           setParam(other.getParam());
         }
-        if (other.getDPHCDGFOLCN() != 0) {
-          setDPHCDGFOLCN(other.getDPHCDGFOLCN());
+        if (other.getEBPDADGCEHI() != 0) {
+          setEBPDADGCEHI(other.getEBPDADGCEHI());
         }
-        if (other.getMIOFAOEPJEJ() != 0) {
-          setMIOFAOEPJEJ(other.getMIOFAOEPJEJ());
+        if (other.getLJANDMBKAOI() != 0) {
+          setLJANDMBKAOI(other.getLJANDMBKAOI());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -569,6 +577,11 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
                 bitField0_ |= 0x00000002;
                 break;
               } // case 32
+              case 48: {
+                lJANDMBKAOI_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 48
               case 64: {
                 int v = input.readUInt32();
                 ensureShopTypeListIsMutable();
@@ -585,16 +598,11 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
                 input.popLimit(limit);
                 break;
               } // case 66
-              case 160000: {
-                dPHCDGFOLCN_ = input.readUInt32();
+              case 112: {
+                eBPDADGCEHI_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160000
-              case 160008: {
-                mIOFAOEPJEJ_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160008
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -760,66 +768,66 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private int dPHCDGFOLCN_ ;
+      private int eBPDADGCEHI_ ;
       /**
-       * <code>uint32 DPHCDGFOLCN = 20000;</code>
-       * @return The dPHCDGFOLCN.
+       * <code>uint32 EBPDADGCEHI = 14;</code>
+       * @return The eBPDADGCEHI.
        */
       @java.lang.Override
-      public int getDPHCDGFOLCN() {
-        return dPHCDGFOLCN_;
+      public int getEBPDADGCEHI() {
+        return eBPDADGCEHI_;
       }
       /**
-       * <code>uint32 DPHCDGFOLCN = 20000;</code>
-       * @param value The dPHCDGFOLCN to set.
+       * <code>uint32 EBPDADGCEHI = 14;</code>
+       * @param value The eBPDADGCEHI to set.
        * @return This builder for chaining.
        */
-      public Builder setDPHCDGFOLCN(int value) {
+      public Builder setEBPDADGCEHI(int value) {
 
-        dPHCDGFOLCN_ = value;
+        eBPDADGCEHI_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DPHCDGFOLCN = 20000;</code>
+       * <code>uint32 EBPDADGCEHI = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDPHCDGFOLCN() {
+      public Builder clearEBPDADGCEHI() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        dPHCDGFOLCN_ = 0;
+        eBPDADGCEHI_ = 0;
         onChanged();
         return this;
       }
 
-      private int mIOFAOEPJEJ_ ;
+      private int lJANDMBKAOI_ ;
       /**
-       * <code>uint32 MIOFAOEPJEJ = 20001;</code>
-       * @return The mIOFAOEPJEJ.
+       * <code>uint32 LJANDMBKAOI = 6;</code>
+       * @return The lJANDMBKAOI.
        */
       @java.lang.Override
-      public int getMIOFAOEPJEJ() {
-        return mIOFAOEPJEJ_;
+      public int getLJANDMBKAOI() {
+        return lJANDMBKAOI_;
       }
       /**
-       * <code>uint32 MIOFAOEPJEJ = 20001;</code>
-       * @param value The mIOFAOEPJEJ to set.
+       * <code>uint32 LJANDMBKAOI = 6;</code>
+       * @param value The lJANDMBKAOI to set.
        * @return This builder for chaining.
        */
-      public Builder setMIOFAOEPJEJ(int value) {
+      public Builder setLJANDMBKAOI(int value) {
 
-        mIOFAOEPJEJ_ = value;
+        lJANDMBKAOI_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MIOFAOEPJEJ = 20001;</code>
+       * <code>uint32 LJANDMBKAOI = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMIOFAOEPJEJ() {
+      public Builder clearLJANDMBKAOI() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        mIOFAOEPJEJ_ = 0;
+        lJANDMBKAOI_ = 0;
         onChanged();
         return this;
       }
@@ -889,11 +897,11 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\030GetShopmallDataRsp.proto\"z\n\022GetShopmal" +
+      "\n\030GetShopmallDataRsp.proto\"v\n\022GetShopmal" +
       "lDataRsp\022\026\n\016shop_type_list\030\010 \003(\r\022\017\n\007retc" +
-      "ode\030\004 \001(\005\022\r\n\005param\030\001 \001(\r\022\025\n\013DPHCDGFOLCN\030" +
-      "\240\234\001 \001(\r\022\025\n\013MIOFAOEPJEJ\030\241\234\001 \001(\rB\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "ode\030\004 \001(\005\022\r\n\005param\030\001 \001(\r\022\023\n\013EBPDADGCEHI\030" +
+      "\016 \001(\r\022\023\n\013LJANDMBKAOI\030\006 \001(\rB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -904,7 +912,7 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
     internal_static_GetShopmallDataRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetShopmallDataRsp_descriptor,
-        new java.lang.String[] { "ShopTypeList", "Retcode", "Param", "DPHCDGFOLCN", "MIOFAOEPJEJ", });
+        new java.lang.String[] { "ShopTypeList", "Retcode", "Param", "EBPDADGCEHI", "LJANDMBKAOI", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

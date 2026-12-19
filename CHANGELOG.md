@@ -8,6 +8,12 @@ are listed under **Unreleased**.
 
 ## v7.3.0-3 (2026-12-19)
 
+> [!IMPORTANT]
+> **The resource pack was updated to the 7.3.0 game data.** Update it together with the jar:
+> run `git -C resources pull` in the server folder (or download
+> [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource) again), then restart
+> the server. With the old pack, the 7.3 quests, items and characters are missing.
+
 ### Changed
 - Needs the updated resource pack (Grasscutter-Resource with the 7.3.0 game data): update it
   with `git -C resources pull`. It adds the 7.3 quests, items, characters and Miliastra

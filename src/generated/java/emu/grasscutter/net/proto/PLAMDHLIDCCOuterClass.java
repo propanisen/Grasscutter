@@ -183,48 +183,88 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     java.util.List<emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP> 
         getMMBNDNKGEDDList();
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP getMMBNDNKGEDD(int index);
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     int getMMBNDNKGEDDCount();
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAPOrBuilder> 
         getMMBNDNKGEDDOrBuilderList();
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAPOrBuilder getMMBNDNKGEDDOrBuilder(
         int index);
 
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB> 
         getLAINGBDDAIGList();
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB getLAINGBDDAIG(int index);
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     int getLAINGBDDAIGCount();
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGBOrBuilder> 
         getLAINGBDDAIGOrBuilderList();
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGBOrBuilder getLAINGBDDAIGOrBuilder(
@@ -256,8 +296,9 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
   }
   /**
    * <pre>
-   * 7.3 BAJBOIMOEOF (dump): lists placed by their entry layout (2026-12-18); emoji (444) and
-   * transfer effect (4) lists share a layout, so that pair may be swapped. uint32 15/8/14 unplaced.
+   * 7.3 BAJBOIMOEOF (dump): lists placed by their entry layout (2026-12-18). Field 444 is the
+   * transfer effect list and 4 the emoji list (AstaPS names). Bool 1 is is_random (AstaPS).
+   * uint32 14 transfer_effect_id, 15 costume_post_id (AstaPS); 8 unknown.
    * </pre>
    *
    * Protobuf type {@code PLAMDHLIDCC}
@@ -609,6 +650,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP> mMBNDNKGEDD_;
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     @java.lang.Override
@@ -616,6 +661,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       return mMBNDNKGEDD_;
     }
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     @java.lang.Override
@@ -624,6 +673,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       return mMBNDNKGEDD_;
     }
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     @java.lang.Override
@@ -631,6 +684,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       return mMBNDNKGEDD_.size();
     }
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     @java.lang.Override
@@ -638,6 +695,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       return mMBNDNKGEDD_.get(index);
     }
     /**
+     * <pre>
+     * transfer effects
+     * </pre>
+     *
      * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
      */
     @java.lang.Override
@@ -650,6 +711,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB> lAINGBDDAIG_;
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     @java.lang.Override
@@ -657,6 +722,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       return lAINGBDDAIG_;
     }
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     @java.lang.Override
@@ -665,6 +734,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       return lAINGBDDAIG_;
     }
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     @java.lang.Override
@@ -672,6 +745,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       return lAINGBDDAIG_.size();
     }
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     @java.lang.Override
@@ -679,6 +756,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       return lAINGBDDAIG_.get(index);
     }
     /**
+     * <pre>
+     * emojis
+     * </pre>
+     *
      * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
      */
     @java.lang.Override
@@ -1073,8 +1154,9 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
     }
     /**
      * <pre>
-     * 7.3 BAJBOIMOEOF (dump): lists placed by their entry layout (2026-12-18); emoji (444) and
-     * transfer effect (4) lists share a layout, so that pair may be swapped. uint32 15/8/14 unplaced.
+     * 7.3 BAJBOIMOEOF (dump): lists placed by their entry layout (2026-12-18). Field 444 is the
+     * transfer effect list and 4 the emoji list (AstaPS names). Bool 1 is is_random (AstaPS).
+     * uint32 14 transfer_effect_id, 15 costume_post_id (AstaPS); 8 unknown.
      * </pre>
      *
      * Protobuf type {@code PLAMDHLIDCC}
@@ -2876,6 +2958,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP, emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP.Builder, emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAPOrBuilder> mMBNDNKGEDDBuilder_;
 
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP> getMMBNDNKGEDDList() {
@@ -2886,6 +2972,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public int getMMBNDNKGEDDCount() {
@@ -2896,6 +2986,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP getMMBNDNKGEDD(int index) {
@@ -2906,6 +3000,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public Builder setMMBNDNKGEDD(
@@ -2921,6 +3019,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public Builder setMMBNDNKGEDD(
@@ -2935,6 +3037,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public Builder addMMBNDNKGEDD(emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP value) {
@@ -2949,6 +3055,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public Builder addMMBNDNKGEDD(
@@ -2964,6 +3074,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public Builder addMMBNDNKGEDD(
@@ -2978,6 +3092,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public Builder addMMBNDNKGEDD(
@@ -2992,6 +3110,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public Builder addAllMMBNDNKGEDD(
@@ -3007,6 +3129,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public Builder clearMMBNDNKGEDD() {
@@ -3020,6 +3146,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public Builder removeMMBNDNKGEDD(int index) {
@@ -3033,6 +3163,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP.Builder getMMBNDNKGEDDBuilder(
@@ -3040,6 +3174,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetMMBNDNKGEDDFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAPOrBuilder getMMBNDNKGEDDOrBuilder(
@@ -3050,6 +3188,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAPOrBuilder> 
@@ -3061,6 +3203,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP.Builder addMMBNDNKGEDDBuilder() {
@@ -3068,6 +3214,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
             emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP.getDefaultInstance());
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP.Builder addMMBNDNKGEDDBuilder(
@@ -3076,6 +3226,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP.getDefaultInstance());
       }
       /**
+       * <pre>
+       * transfer effects
+       * </pre>
+       *
        * <code>repeated .KPIHCLPPNAP MMBNDNKGEDD = 444;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP.Builder> 
@@ -3110,6 +3264,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB, emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB.Builder, emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGBOrBuilder> lAINGBDDAIGBuilder_;
 
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB> getLAINGBDDAIGList() {
@@ -3120,6 +3278,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public int getLAINGBDDAIGCount() {
@@ -3130,6 +3292,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB getLAINGBDDAIG(int index) {
@@ -3140,6 +3306,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public Builder setLAINGBDDAIG(
@@ -3155,6 +3325,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public Builder setLAINGBDDAIG(
@@ -3169,6 +3343,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public Builder addLAINGBDDAIG(emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB value) {
@@ -3183,6 +3361,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public Builder addLAINGBDDAIG(
@@ -3198,6 +3380,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public Builder addLAINGBDDAIG(
@@ -3212,6 +3398,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public Builder addLAINGBDDAIG(
@@ -3226,6 +3416,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public Builder addAllLAINGBDDAIG(
@@ -3241,6 +3435,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public Builder clearLAINGBDDAIG() {
@@ -3254,6 +3452,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public Builder removeLAINGBDDAIG(int index) {
@@ -3267,6 +3469,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB.Builder getLAINGBDDAIGBuilder(
@@ -3274,6 +3480,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetLAINGBDDAIGFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGBOrBuilder getLAINGBDDAIGOrBuilder(
@@ -3284,6 +3494,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGBOrBuilder> 
@@ -3295,6 +3509,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB.Builder addLAINGBDDAIGBuilder() {
@@ -3302,6 +3520,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
             emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB.getDefaultInstance());
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB.Builder addLAINGBDDAIGBuilder(
@@ -3310,6 +3532,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB.getDefaultInstance());
       }
       /**
+       * <pre>
+       * emojis
+       * </pre>
+       *
        * <code>repeated .GMHCCPBEBGB LAINGBDDAIG = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB.Builder> 

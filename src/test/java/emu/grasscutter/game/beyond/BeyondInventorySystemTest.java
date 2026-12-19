@@ -10,6 +10,7 @@ import emu.grasscutter.command.commands.GiveCommand;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo;
 import emu.grasscutter.net.proto.PLAMDHLIDCCOuterClass.PLAMDHLIDCC;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
@@ -45,14 +46,14 @@ final class BeyondInventorySystemTest {
         assertTrue(state.getPoses().keySet().containsAll(List.of(611001, 621001)));
         assertTrue(state.getEmojis().containsKey(1001));
         assertTrue(state.getTransferEffects().containsKey(1001));
-        assertEquals(11, state.getHallThemes().size());
+        assertEquals(12, state.getHallThemes().size());
         assertEquals(7, state.getMaterials().get(233));
         assertEquals(7, state.getMaterials().get(250001));
         assertFalse(
                 state.getMaterials().containsKey(260001)); // Used-on-gain clothes become ownership.
         var packet =
                 player.packets.stream()
-                        .filter(p -> p.getOpcode() == 6288)
+                        .filter(p -> p.getOpcode() == PacketOpcodes.BeyondInventoryDataNotify)
                         .findFirst()
                         .orElseThrow();
         var snapshot = PLAMDHLIDCC.parseFrom(packet.getData());
@@ -60,10 +61,12 @@ final class BeyondInventorySystemTest {
         assertTrue(
                 snapshot.getGGLPFPHKDLFList().stream().anyMatch(c -> c.getCostumeId() == 260001));
         assertTrue(snapshot.getAHKINKOGLJNList().stream().anyMatch(p -> p.getPoseId() == 611001));
-        assertTrue(player.packets.stream().anyMatch(p -> p.getOpcode() == 26451));
-        // Native inventory currency map is field 9, key 1 / value 2 in each entry.
+        assertTrue(
+                player.packets.stream()
+                        .anyMatch(p -> p.getOpcode() == PacketOpcodes.BeyondHallUnlockNotify));
+        // Native inventory currency map is field 11 (7.3), key 1 / value 2 in each entry.
         var wire = CodedInputStream.newInstance(packet.getData());
-        for (int tag; (tag = wire.readTag()) != 74; ) {
+        for (int tag; (tag = wire.readTag()) != 90; ) {
             assertNotEquals(0, tag);
             wire.skipField(tag);
         }
@@ -126,7 +129,8 @@ final class BeyondInventorySystemTest {
                 BeyondAvatarSystem.saveOutfit(player, avatar, changed));
         BeyondInventorySystem.grantAll(player, 1);
         assertEquals(Retcode.RET_SUCC, BeyondAvatarSystem.saveOutfit(player, avatar, changed));
-        assertEquals(changed, BeyondAvatarSystem.outfit(avatar));
+        // Pieces of the makeup set that the costume set lost are added back (BeyondAvatarSystem.complete).
+        assertEquals(BeyondAvatarSystem.complete(changed), BeyondAvatarSystem.outfit(avatar));
         assertFalse(BeyondInventorySystem.ownsCostume(player, 10000117, 260001, true));
         assertFalse(BeyondInventorySystem.ownsCostume(player, 10000118, 260001, false));
         assertTrue(

@@ -12,7 +12,7 @@ message AvatarDataNotify {
   repeated uint32 owned_costume_list = 9;
   map<uint32, AvatarTeam> avatar_team_map = 5;
   repeated AvatarRenameInfo avatar_rename_list = 12;
-  repeated uint32 _owned_trace_effect_list = 20001;
+  repeated uint32 owned_trace_effect_list = 1; // 7.3: field 1 (costumes are field 9)
   repeated uint64 temp_avatar_guid_list = 6;
   repeated uint32 owned_flycloak_list = 13;
   uint64 choose_avatar_guid = 10;

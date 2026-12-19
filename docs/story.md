@@ -7,10 +7,10 @@
 
 How far the story gets on this server. Everything else is in [status.md](status.md).
 
-Last updated: 2026-12-15.
+Last updated: 2026-12-19.
 
 <!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
-Main story works up to: **An Impromptu Change of Plan**, Chapter I, Act I (Liyue).
+Main story works up to: **An Organization Known as Wangsheng**, Chapter I, Act II (Liyue).
 
 ## Played in the game
 
@@ -19,7 +19,8 @@ Played from a new account, now at Adventure Rank 51:
 | Part | State |
 | --- | --- |
 | Prologue, Acts I to III | ✅ Finished, with the workarounds below. |
-| Chapter I, Act I (Liyue) | 🟡 Up to *An Impromptu Change of Plan* finished, then *Moulder of Mountains* and *Custodian of Clouds*; *Wangshu* is open. |
+| Chapter I, Act I (Liyue) | ✅ Finished. |
+| Chapter I, Act II (Liyue) | 🟡 *An Organization Known as Wangsheng* finished; *Moonfinger* is open. |
 | Story Quests and side quests | ✅ Ten finished, see the list below. |
 | *Caribert* (after Sumeru) | 🟡 Runs on a test account, with skipped steps. |
 | Snezhnaya Act I | 🟡 The start was tried on a test account. |
@@ -63,7 +64,13 @@ counts skipped steps: the walk reaches the end, but those parts are not played.
 | Nod-Krai Act VI | stops at step 602731 |
 | Nod-Krai Acts VII to X | not reached yet |
 | Snezhnaya, Acts I to IV | complete |
+| Snezhnaya, Acts V to VIII (7.2 and 7.3) | complete, 23 steps skipped; start conditions derived, see below |
 | Story Quests of Amber, Razor, Yoimiya and Ayaka | complete |
+
+The 7.3 game data has no start conditions for the quest steps new in 7.2 and 7.3, and the quest
+table has no finish conditions for them either. The server takes the finish conditions from the
+per-quest files and starts each step once the steps before it in order are finished, as in the
+7.2 data. Whether the game plays them in that order is not yet tested.
 
 ## Why some steps are skipped
 

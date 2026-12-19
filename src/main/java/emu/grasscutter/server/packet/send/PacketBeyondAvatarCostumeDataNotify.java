@@ -16,7 +16,7 @@ public final class PacketBeyondAvatarCostumeDataNotify extends BasePacket {
         for (var avatar : player.getAvatars()) {
             var outfit = BeyondAvatarSystem.outfit(avatar);
             if (outfit == null) continue;
-            data.addAvatarDataList(
+            var entry =
                     BeyondAvatarCostumeData.newBuilder()
                             .setAvatarGuid(avatar.getGuid())
                             .addCostumeSetList(outfit)
@@ -27,7 +27,9 @@ public final class PacketBeyondAvatarCostumeDataNotify extends BasePacket {
                             .setDisplayInfo(
                                     BeyondCostumeDisplayInfo.newBuilder()
                                             .setAvatarGuid(avatar.getGuid())
-                                            .addDisplayStyleIndexList(0)));
+                                            .addDisplayStyleIndexList(0));
+            emu.grasscutter.game.shop.ShopProbe.set(entry, emu.grasscutter.game.shop.ShopProbe.COSTUME_SET);
+            data.addAvatarDataList(entry);
         }
         setData(data);
     }

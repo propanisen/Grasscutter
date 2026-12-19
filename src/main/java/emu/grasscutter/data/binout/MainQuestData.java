@@ -89,6 +89,9 @@ public class MainQuestData {
         // Materialized BinOutput preserves reviewed prerequisites, including 36301.
         private List<QuestData.QuestAcceptCondition> acceptCond;
         private LogicType acceptCondComb;
+        // The 7.2 and 7.3 QuestExcel rows have no finish or fail conditions; BinOutput has them.
+        private List<QuestData.QuestContentCondition> finishCond;
+        private List<QuestData.QuestContentCondition> failCond;
         // The flattened QuestExcel row may lose this multi-objective rule.
         private LogicType finishCondComb;
         private LogicType failCondComb;

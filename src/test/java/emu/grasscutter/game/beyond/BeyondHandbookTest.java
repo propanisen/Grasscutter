@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.CodedInputStream;
 import emu.grasscutter.ServerResourceFixture;
+import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.LGBAAILOFOGOuterClass.LGBAAILOFOG;
 import emu.grasscutter.server.packet.send.PacketBeyondHandbookDataNotify;
 import java.util.List;
@@ -39,9 +40,9 @@ final class BeyondHandbookTest {
         assertFalse(state.getJJKHKIJEBBF());
 
         var packet = new PacketBeyondHandbookDataNotify();
-        assertEquals(5579, packet.getOpcode());
+        assertEquals(PacketOpcodes.BeyondHandbookDataNotify, packet.getOpcode());
         var wire = CodedInputStream.newInstance(packet.getData());
-        assertEquals(90, wire.readTag()); // Native task collection at field 11, wire type 2.
+        assertEquals(114, wire.readTag()); // Native task collection at field 14 (7.3), wire type 2.
         var task = CodedInputStream.newInstance(wire.readByteArray());
         assertEquals(8, task.readTag()); // Native task ID at field 1.
         assertEquals(1, task.readUInt32());

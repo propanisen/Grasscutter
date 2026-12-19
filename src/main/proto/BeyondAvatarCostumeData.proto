@@ -5,15 +5,15 @@ import "BeyondCostumePlanName.proto";
 import "Uint32Pair.proto";
 import "_BeyondCostumeSetInfo.proto";
 import "_BeyondExpressionInfo.proto";
-// Pinned 7.2 reference; unresolved field names retained.
+// 7.3 JMJFLDJOFDA (in notify 26274). MDNEAOKALNF is also in the creation request (value 4 there).
 message BeyondAvatarCostumeData {
-  uint32 OBNGHILBAGG = 20000;
+  uint32 MDNEAOKALNF = 7;
   uint64 avatar_guid = 11;
   repeated BeyondCostumePlanName plan_name_list = 14;
-  uint32 BCBABNKEGGF = 20002;
+  uint32 OMNALEIEJCD = 10;
   BeyondCostumeDisplayInfo display_info = 8;
-  repeated _BeyondExpressionInfo EOCDEFCJCME = 20003;
-  uint32 JLHJEOJBCCM = 20004;
+  repeated _BeyondExpressionInfo expression_list = 12;
+  uint32 OICAGJBJBDA = 13;
   repeated Uint32Pair style_order_list = 9;
   repeated _BeyondCostumeSetInfo costume_set_list = 1;
 }

@@ -1,0 +1,39 @@
+{
+    "RegionInfo": {
+        "ResourceUrl": "{mirror}/client_game_res/7.3_live",
+        "NextResourceUrl": "{mirror}/client_game_res/7.3_live",
+        "ResourceUrlBak": "7.3_live",
+        "ResourceUrlBackup": "",
+        "DataUrl": "{mirror}/client_design_data/7.3_live",
+        "DataUrlBackup": "",
+        "NextResVersionConfig": {
+            "Branch": "7.3_live",
+            "Md5": "0",
+            "ReleaseTotalSize": "0",
+            "Relogin": false,
+            "Version": 0
+        },
+        "ResVersionConfig": {
+            "Branch": "7.3_live",
+            "VersionSuffix": "0000000000",
+            "Version": 50108615,
+            "ReleaseTotalSize": "0",
+            "Relogin": false,
+            "Md5": "{\"remoteName\": \"res_versions_remote\", \"md5\": \"375cd9291213e76af412b39a068dcfad\", \"hash\": \"1d18dfab87f9f48a\", \"fileSize\": 382662}\n{\"remoteName\": \"res_versions_external\", \"md5\": \"375cd9291213e76af412b39a068dcfad\", \"hash\": \"1d18dfab87f9f48a\", \"fileSize\": 382662}"
+        },
+        "GameBiz": "hk4e_global",
+        "AreaType": "OVERSEAS",
+        "ClientDataVersion": 50111167,
+        "ClientDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"60963f018ff20529bbf4c147dec0b2d0\", \"hash\": \"1fbe01188b30b30c\", \"fileSize\": 71416}",
+        "ClientSilenceDataVersion": 49615968,
+        "ClientSilenceDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"467660a0be27940bff89714f2ba0043d\", \"hash\": \"591e28f632cedd5b\", \"fileSize\": 521}",
+        "ClientVersionSuffix": "0000000000",
+        "ClientSilenceVersionSuffix": "0000000000",
+        "UseGateserverDomainName": false,
+        "GateserverIp": "127.0.0.1",
+        "GateserverPort": 22102,
+        "PrivacyPolicyUrl": "",
+        "CdkeyUrl": ""
+    },
+    "Retcode": 0
+}

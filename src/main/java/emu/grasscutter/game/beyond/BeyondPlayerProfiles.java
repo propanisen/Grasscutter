@@ -31,6 +31,27 @@ public final class BeyondPlayerProfiles {
                 .build();
     }
 
+    /**
+     * The server's chat account (uid 99) has no saved player. The client asks for its Wonderland
+     * profile at login (from the server chat) and, with only an "invalid uid" answer, threw
+     * ArgumentOutOfRangeException in its own log; it gets a plain profile instead.
+     */
+    public static _BeyondPlayerSocialInfo serverAccount() {
+        var account = emu.grasscutter.config.Configuration.GAME_INFO.serverAccount;
+        int avatarId = account != null ? account.avatarId : 10000007;
+        var builder =
+                _BeyondPlayerSocialInfo.newBuilder()
+                        .setUid(emu.grasscutter.GameConstants.SERVER_CONSOLE_UID)
+                        .setNickname(account != null && account.nickName != null ? account.nickName : "Server")
+                        .setSignature(account != null && account.signature != null ? account.signature : "")
+                        .setNameCardId(account != null ? account.nameCardId : 210001)
+                        .setProfilePicture(ProfilePictureHelper.toProto(avatarId));
+        if (BeyondProfilePictureTable.find(900003) != null)
+            builder.setBeyondProfilePicture(
+                    _BeyondProfilePicture.newBuilder().setProfilePictureId(900003));
+        return builder.build();
+    }
+
     public static _BeyondProfilePicture picture(Player player) {
         int id = player.getBeyondProfilePictureId();
         // The installed default Beyond mannequin portrait. Do not turn it into a photo slot.

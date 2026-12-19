@@ -281,6 +281,45 @@ python3 mirror.py --to /opt/gc-mirror
   "Full Resources"** in its download menu. No root is needed.
 - Details and all options: [server-mirror/README.md](https://github.com/propanisen/Grasscutter-Android/blob/main/server-mirror/README.md).
 
+### Windows hotfix data
+
+Optional. Without it, Windows clients start and play as before: the server then sends no hotfix
+data, and the client keeps what it has installed. Do this only if you want to hand the hotfix out.
+
+Tested with 7.3.0: a client without the hotfix downloads it from the mirror and passes its file
+check. It does not fix the Miliastra outfit screen ("No clothes available").
+
+After the release, the official servers hand out extra data on top of the installed client
+(about 750 MB for 7.3.0). A client that only ever connects to this server never gets it. The
+server admin can download it once and hand it out from the same `/mirror` folder as the Android
+data (`server.http.mirrorPath` must be set).
+
+**First start the official game once yourself.** The data only exists after that download; the
+script below cannot fetch it on its own, and players get it only after you have done this.
+
+1. Start the game once **without any patch** (official launcher, or `GenshinImpact.exe` straight
+   from the game folder, with the Grasscutter patch turned off), log in with your own account and
+   wait until the resource download has finished. Close the game at the login screen.
+2. Run, with the server's folders:
+
+   ```sh
+   python3 tools/windows-hotfix-mirror.py <game folder> --mirror /opt/gc-mirror --data /opt/grasscutter/data
+   ```
+
+   It copies the downloaded files from `GenshinImpact_Data/Persistent` into the mirror and writes
+   `data/version/7.3.0/OSRELWin7.3.0.json`. The server reads that file at every login, so no
+   restart is needed. If the game runs on another computer, run the script there with local
+   folders and copy the two results to the server.
+
+Do this again after each official hotfix.
+
+The release also ships this region file, switched off, as
+`data/version/7.3.0/OSRELWin7.3.0.json.disabled`. It was made from the official hotfix of
+December 2026 (resource revision 50108615, data revision 50111167, silence data 49615968). It
+works only when the mirror holds exactly these files, so normally let the script write the file.
+To switch it on by hand, rename it to `OSRELWin7.3.0.json`; to switch the hotfix off again, rename
+it back or delete it.
+
 ## Running as a service
 
 To keep the server running in the background with its console reachable, run it in `tmux` from a

@@ -1894,7 +1894,7 @@ public final class PacketOpcodes {
     // public static final int AIMLBCCMNNN = -667;
     // public static final int FNHPGMMDIKP = -668;
     // public static final int CPMENKGAIKE = -669;
-    public static final int _GetPlayerMutelistRsp = 0; // 7.2 CmdId unknown (7.1: 1171)
+    public static final int _GetPlayerMutelistRsp = 26641; // 7.3 dump GetPlayerMutelistRsp {FriendBrief 15, retcode 6}
     // public static final int GHJJJIPJBCG = -670;
     public static final int GCGMessagePackNotify = 1527; // 7.1: 22983
     public static final int GetUgcRsp = 7771; // 7.1: 27887

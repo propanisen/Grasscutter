@@ -6,6 +6,54 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+## v7.3.0-3 (2026-12-19)
+
+### Changed
+- Needs the updated resource pack (Grasscutter-Resource with the 7.3.0 game data): update it
+  with `git -C resources pull`. It adds the 7.3 quests, items, characters and Miliastra
+  outfits. The full test run passes with it (1890 tests; only the three MongoDB tests that need
+  a live database fail on the test machine). The pack also brings the Pyro Regisvine in Liyue
+  back to its spot; before, a different boss appeared there (not yet tested in the game).
+
+### Added
+- `tools/windows-hotfix-mirror.py` hands the official Windows hotfix data out from the download
+  mirror: the admin downloads it once with the unpatched game, the script copies it into the mirror
+  and writes the matching region file (see "Windows hotfix data" in `docs/setup.md`). Optional:
+  without it, Windows clients start as before. Tested: a client without the hotfix downloads it
+  from the mirror.
+- `data/version/7.3.0/OSRELWin7.3.0.json.disabled`: the region file for the hotfix of December
+  2026, switched off. Rename it to `.json` once the mirror holds that hotfix (see
+  `docs/setup.md`).
+- `shopprobe` has more switches for the Miliastra inventory and outfit fields (`inv`, `invsend`,
+  `invadd`, `costume`, `costumeunset`).
+
+### Fixed
+- Odette: her automatic attacks on her summoned partner now fire (AstaPS #322). Not yet tested in
+  the game.
+- Morning Wind Chronicled Wish: Danica and Anastasya are in the card list (AstaPS #317). Not yet
+  tested in the game.
+- Costumes and trace effects (7.3): the owned trace effects list moved to field 1 of
+  `AvatarDataNotify`, so the game sees them again (AstaPS). Not yet tested in the game.
+- Snezhnaya (Chapter VII): Acts II and IV to VIII had no start rule, so the story could stop
+  after an act. Each act now starts at Adventure Rank 18 once the act before it is finished, as
+  the game's notices and guides describe it. Not yet tested in the game.
+- Quests of 7.2 and 7.3: the quest table of the new game data has no finish or fail conditions
+  for 1337 steps (Snezhnaya Acts V to VIII, the new World Quests and others), so those steps
+  could never finish. The server now takes them from the per-quest files instead. Their start
+  conditions are missing in every data file; in the 120 quests where every step lacks one, each
+  step now starts once the steps before it in order are finished, as in the 7.2 data (derived).
+  On the story walk, Snezhnaya Acts V to VIII now play to the end (23 steps skipped for missing
+  scene scripts); before, Act V stopped after its first step. Not yet tested in the game.
+- The mute list the game asks for at every login now gets an (empty) answer. Not yet tested in
+  the game.
+- The server chat account (uid 99) now has a Miliastra profile, so the game no longer logs an
+  error for it at login. Not yet tested in the game.
+- Miliastra outfits and inventory use the 7.3.0 field numbers for the outfit data, emojis and
+  transfer effects. The outfit screen (Look-Kombi) still shows "No clothes available"; the
+  Windows hotfix data does not change that.
+- Miliastra tests still expected 7.2 values (packet numbers, field numbers, 21 banners, 12 hall
+  themes, restored outfit pieces). The banner test waits for the 7.3 number of one field.
+
 ## v7.3.0-2 (2026-12-18)
 
 ### Added

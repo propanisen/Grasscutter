@@ -27,6 +27,23 @@ public final class ShopProbe {
     /** Miliastra inventory notify (1976) field numbers left out, to find which list breaks the client. */
     public static final Set<Integer> INVENTORY_OMIT = ConcurrentHashMap.newKeySet();
 
+    /** Miliastra outfit data (26274, per figure) uint32 fields forced to a value. */
+    public static final Map<Integer, Long> COSTUME_SET = new ConcurrentHashMap<>();
+
+    public static void set(com.google.protobuf.Message.Builder message, Map<Integer, Long> values) {
+        var descriptor = message.getDescriptorForType();
+        values.forEach((number, value) -> {
+            var field = descriptor.findFieldByNumber(number);
+            if (field == null || field.isRepeated()) return;
+            switch (field.getJavaType()) {
+                case INT -> message.setField(field, value.intValue());
+                case LONG -> message.setField(field, value);
+                case BOOLEAN -> message.setField(field, value != 0);
+                default -> {}
+            }
+        });
+    }
+
     public static void apply(com.google.protobuf.Message.Builder message, Set<Integer> omit) {
         var descriptor = message.getDescriptorForType();
         for (int number : omit) {
@@ -70,6 +87,8 @@ public final class ShopProbe {
                 + SHOP_OMIT
                 + ", inventory omit "
                 + INVENTORY_OMIT
+                + ", costume set "
+                + COSTUME_SET
                 + ", currency cost items "
                 + (currencyCostItems ? "on" : "off");
     }

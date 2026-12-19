@@ -45,6 +45,9 @@ import java.util.List;
  * after step 400428 this way. Steps numbered from 99 on, which follow a separate branch, are left
  * out. Whether the game plays these steps in this order is not yet tested.
  *
+ * <p>{@link PlaceholderOrderChain} runs after all tables and chains the steps of quests that still
+ * wait for quest 0 in every step (the quests new in 7.2 and 7.3) by their order.
+ *
  * <p>The 3.7 table is applied first. A condition is replaced only while it is still the quest 0
  * placeholder, so newer data that fixes a step wins.
  */
@@ -73,7 +76,8 @@ public final class RestoredAcceptConditions {
                 + applyBypass(read(STATE_DEADLOCK_DERIVED))
                 + applyBypass(read(ROLLBACK_BRANCH_DERIVED))
                 + applyBypass(read(ORDER_CHAIN_3_7))
-                + apply(read(ORDER_GAP_DERIVED));
+                + apply(read(ORDER_GAP_DERIVED))
+                + PlaceholderOrderChain.apply();
     }
 
     /**

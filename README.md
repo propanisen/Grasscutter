@@ -38,7 +38,7 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 | ✅ | Wishes, shops | |
 | ✅ | Adventure Rank, World Level, reward multiplier | |
 | ✅ | Android 7.3 | Played with the 7.3.0 app, including the game download from the server. |
-| 🟡 | Story | Server-side through Natlan, Nod-Krai Act V and Snezhnaya; in the game up to *An Impromptu Change of Plan* (Liyue). [Story](docs/story.md) |
+| 🟡 | Story | Server-side through Natlan, Nod-Krai Act V and Snezhnaya; in the game up to *An Organization Known as Wangsheng* (Liyue). [Story](docs/story.md) |
 | 🟡 | Achievements | Only some kinds are granted. |
 | 🟡 | Domains | Many newer ones are not playable, among them 124 of the 300 Artifact, Talent and Weapon levels. Dvalin works. |
 | 🟡 | Miliastra Wonderland | Figure, hall and merchant work; the Look-Kombi screen and levels do not yet. [Details](docs/status.md#activities) |
@@ -54,8 +54,9 @@ Why, since when and what exactly: [docs/status.md](docs/status.md).
 
 The table comes from playing with 7.2.0. With 7.3.0 so far tested in the game, on PC and on Android: login, mail,
 reviving, achievements, the map, cooking, forging, crafting, weapon and character level-ups, the
-friend list and domains. The story walk (server-side) finishes the same 709 main quests as with
-7.2.0. The rest is still to be checked with 7.3.0.
+friend list and domains. The story walk (server-side) finishes 711 main quests, now including
+Snezhnaya Acts V to VIII from 7.2 and 7.3 (not yet tested in the game). The rest is still to be
+checked with 7.3.0.
 
 ## Different from the official game
 
@@ -118,6 +119,9 @@ You need Java 21, MongoDB, the resource pack and a patched 7.3.0 game client.
    in the server console. Log in with that name and password. The first login on a new server
    takes longer (the server prepares the world once and caches it in `cache/`); later ones are
    quicker.
+
+**Updating from v7.3.0-2 or older?** The resource pack now has the 7.3.0 game data. Update it as
+well: `git -C resources pull`.
 
 **Coming from 7.2.0?** Accounts and save data carry over: back up the database, replace the jar
 and the start scripts, keep the rest. Step by step, with going back:

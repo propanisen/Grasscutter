@@ -126,5 +126,53 @@
     "after": [1701],
     "name": "Snezhnaya Act III (\"Light and Shadow, Intertwined\")",
     "source": "Unlock: \"Mistilteinn\", the last part of Act II \"Wraith's Nocturne\", completed (Game8 https://game8.co/games/Genshin-Impact/archives/405036; allthings.how 7.1 walkthrough https://allthings.how/genshin-impact-7-1-archon-quest-walkthrough-snezhnaya-act-3-and-act-4/, also Adventure Rank 18). Chapter 1701 ends with 7009, which names no next quest. Rank matches needPlayerLevel of chapter 1702."
+  },
+  {
+    "chapter": 1701,
+    "head": 7005,
+    "rank": 18,
+    "after": [1700],
+    "name": "Snezhnaya Act II (\"Wraith's Nocturne\")",
+    "source": "Unlock: Adventure Rank 18 and Act I completed (allthings.how 7.0 https://allthings.how/genshin-impact-7-0-snezhnaya-odette-alyosha-and-everything-new/; questroutes https://questroutes.com/guides/snezhnaya-archon-quest-order/). Act I ends with 7014, whose suggested next quest is 7005; this rule starts it if the suggestion does not. Rank matches needPlayerLevel of chapter 1701."
+  },
+  {
+    "chapter": 1703,
+    "head": 7018,
+    "rank": 18,
+    "after": [1702],
+    "name": "Snezhnaya Act IV (\"A Rekviem for the Underworld\")",
+    "source": "Unlock: Adventure Rank 18 and Act III \"White Night, Like A Dream Upon Waking\" completed (timesaver.gg 7.1 https://timesaver.gg/blog/genshin-7-1-archon-quest; allthings.how 7.1 walkthrough https://allthings.how/genshin-impact-7-1-archon-quest-walkthrough-snezhnaya-act-3-and-act-4/). Chapter 1702 ends with 7017, whose suggested next quest is 7018. Rank matches needPlayerLevel of chapter 1703."
+  },
+  {
+    "chapter": 1704,
+    "head": 7030,
+    "rank": 18,
+    "after": [1703],
+    "name": "Snezhnaya Act V (\"Hour of Ruin\")",
+    "source": "Unlock: Adventure Rank 18 and Act IV \"A Rekviem for the Underworld\" completed (timesaver.gg 7.2 https://timesaver.gg/blog/genshin-7-2-archon-quest; theclick.gg https://www.theclick.gg/genshin-impact-7-2-archon-quests/; Animon Life https://www.animonlifeofficial.com/animon-hub/genshin-impact-7-2-archon-quest-hour-of-ruin). Chapter 1703 ends with 7020, which names no next quest. Rank matches needPlayerLevel of chapter 1704."
+  },
+  {
+    "chapter": 1705,
+    "head": 7023,
+    "rank": 18,
+    "after": [1704],
+    "name": "Snezhnaya Act VI (\"A Yesterday Sent From Beyond\")",
+    "source": "Unlock: Adventure Rank 18 and Act V completed (timesaver.gg 7.2 https://timesaver.gg/blog/genshin-7-2-archon-quest; theclick.gg https://www.theclick.gg/genshin-impact-7-2-archon-quests/; Animon Life https://www.animonlifeofficial.com/animon-hub/genshin-impact-7-2-archon-quest-hour-of-ruin). Chapter 1704 ends with 7031, whose suggested next quest is 7023. Rank matches needPlayerLevel of chapter 1705."
+  },
+  {
+    "chapter": 1706,
+    "head": 7033,
+    "rank": 18,
+    "after": [1705],
+    "name": "Snezhnaya Act VII",
+    "source": "Unlock: Adventure Rank 18 and Act VI \"A Yesterday Sent From Beyond\" completed (HoYoLAB 7.3 update notice https://www.hoyolab.com/article/47807626; timesaver.gg 7.3 https://timesaver.gg/blog/genshin-7-3-archon-quest). Chapter 1705 ends with 7028, which names no next quest. Rank matches needPlayerLevel of chapter 1706."
+  },
+  {
+    "chapter": 1707,
+    "head": 7035,
+    "rank": 18,
+    "after": [1706],
+    "name": "Snezhnaya Act VIII (\"The World She Loves\")",
+    "source": "Unlock: Adventure Rank 18 and Act VII completed (HoYoLAB 7.3 update notice https://www.hoyolab.com/article/47807626; timesaver.gg 7.3 https://timesaver.gg/blog/genshin-7-3-archon-quest). Chapter 1706 ends with 7034, which names no next quest. Rank matches needPlayerLevel of chapter 1707."
   }
 ]

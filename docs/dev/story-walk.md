@@ -84,6 +84,14 @@ These lists are made by `tools/storywalk-md.py` after each walk and copied to th
   script that is only a stub in the resource pack; since 2026-12-12 the server skips that step
   with a chat message (tested in the game on 2026-12-13: the quest goes on with "Take a picture
   for Paimon")
+- **Snezhnaya Acts V to VIII (chapters 1704 to 1707, 7.2 and 7.3)**: complete on the walk of
+  2026-12-19 from a snapshot after Act IV (main quests 7030, 7031, 7023, 7028, 7033 to 7037);
+  23 steps skipped because their scenes have no scripts. Each act starts by the act start rules
+  (AR 18, after the act before it). The 7.3 data has neither start nor finish conditions for
+  these steps in the quest table: the finish conditions come from the per-quest files, and the
+  steps are chained by their order (`PlaceholderOrderChain`, derived, not yet tested in the
+  game). Main quests 7025 to 7027 and 7029 carry the chapter id of Act VI but are not part of
+  the act and are not started.
 
 In total about 6900 quest steps finish on the walk (story, Story Quests and world quests; most of
 them by the walk's own actions, the rest on their own or skipped), and it ends at Adventure Rank

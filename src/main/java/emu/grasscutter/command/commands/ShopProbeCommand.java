@@ -51,6 +51,11 @@ public final class ShopProbeCommand implements CommandHandler {
                         case "goods" -> toggle(ShopProbe.GOODS_OMIT, first, second);
                         case "shop" -> toggle(ShopProbe.SHOP_OMIT, first, second);
                         case "inv" -> toggle(ShopProbe.INVENTORY_OMIT, first, second);
+                        case "costume" ->
+                                ShopProbe.COSTUME_SET.put(
+                                        Integer.parseInt(first), Long.parseLong(second));
+                        case "costumeunset" -> ShopProbe.COSTUME_SET.remove(Integer.parseInt(first));
+                        case "invadd" -> sendInventoryAs(first == null ? 25278 : Integer.parseInt(first), second);
                         case "invsend" ->
                                 emu.grasscutter.Grasscutter.getGameServer()
                                         .getPlayers()
@@ -73,6 +78,7 @@ public final class ShopProbeCommand implements CommandHandler {
                             ShopProbe.GOODS_OMIT.clear();
                             ShopProbe.SHOP_OMIT.clear();
                             ShopProbe.INVENTORY_OMIT.clear();
+                            ShopProbe.COSTUME_SET.clear();
                             ShopProbe.GOODS_SET.clear();
                             ShopProbe.currencyCostItems = false;
                         }
@@ -104,6 +110,45 @@ public final class ShopProbeCommand implements CommandHandler {
             packet.setData(notify.build());
             emu.grasscutter.Grasscutter.getGameServer().getPlayers().values().forEach(p -> p.sendPacket(packet));
             CommandOutput.sendMessage(sender, "Sent " + notify.getPropMapCount() + " test properties");
+        }
+
+        /**
+         * Sends the Miliastra inventory lists of every online player again under another CmdId,
+         * renumbering the fields ("from:to,..."; default for 7.3 PPNGJHPDFDK 25278: costumes 13,
+         * suits 2->5, drawings 3->6, emojis 4->10, poses 1028->9, transfer effects 444->4).
+         */
+        private void sendInventoryAs(int opcode, String mapping) {
+            var map = new java.util.HashMap<Integer, Integer>();
+            String spec = mapping != null ? mapping : "13:13,2:5,3:6,4:10,1028:9,444:4";
+            for (var pair : spec.split(",")) {
+                var parts = pair.split(":");
+                map.put(Integer.parseInt(parts[0]), Integer.parseInt(parts[1]));
+            }
+            int sent = 0;
+            for (var player : emu.grasscutter.Grasscutter.getGameServer().getPlayers().values()) {
+                var snapshot = emu.grasscutter.game.beyond.BeyondInventorySystem.snapshot(player);
+                var out = new java.io.ByteArrayOutputStream();
+                var coded = com.google.protobuf.CodedOutputStream.newInstance(out);
+                try {
+                    for (var entry : snapshot.getAllFields().entrySet()) {
+                        var field = entry.getKey();
+                        Integer target = map.get(field.getNumber());
+                        if (target == null || !field.isRepeated()
+                                || field.getJavaType() != com.google.protobuf.Descriptors.FieldDescriptor.JavaType.MESSAGE)
+                            continue;
+                        for (var item : (java.util.List<?>) entry.getValue())
+                            coded.writeMessage(target, (com.google.protobuf.Message) item);
+                    }
+                    coded.flush();
+                } catch (java.io.IOException error) {
+                    throw new IllegalStateException(error);
+                }
+                var packet = new emu.grasscutter.net.packet.BasePacket(opcode);
+                packet.setData(out.toByteArray());
+                player.sendPacket(packet);
+                sent++;
+            }
+            CommandOutput.sendMessage(sender, "Inventory sent as " + opcode + " to " + sent + " players, fields " + spec);
         }
 
         private static void toggle(java.util.Set<Integer> set, String field, String value) {

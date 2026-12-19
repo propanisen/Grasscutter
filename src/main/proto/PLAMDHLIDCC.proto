@@ -7,8 +7,9 @@ import "BeyondOwnedCostumeInfo.proto";
 import "FMFGHJOMDCM.proto";
 import "GMHCCPBEBGB.proto";
 import "KPIHCLPPNAP.proto";
-// 7.3 BAJBOIMOEOF (dump): lists placed by their entry layout (2026-12-18); emoji (444) and
-// transfer effect (4) lists share a layout, so that pair may be swapped. uint32 15/8/14 unplaced.
+// 7.3 BAJBOIMOEOF (dump): lists placed by their entry layout (2026-12-18). Field 444 is the
+// transfer effect list and 4 the emoji list (AstaPS names). Bool 1 is is_random (AstaPS).
+// uint32 14 transfer_effect_id, 15 costume_post_id (AstaPS); 8 unknown.
 message PLAMDHLIDCC {
   uint32 FEOKACJEDCE = 20000;
   uint32 GMGGIEDNLPF = 20001;
@@ -19,7 +20,7 @@ message PLAMDHLIDCC {
   bool OBOFHKLPDHL = 1;
   repeated BDCGCFADGKB DEJPKKGFBIB = 3;
   repeated FMFGHJOMDCM DAJMFPCDFDO = 10;
-  repeated KPIHCLPPNAP MMBNDNKGEDD = 444;
-  repeated GMHCCPBEBGB LAINGBDDAIG = 4;
+  repeated KPIHCLPPNAP MMBNDNKGEDD = 444; // transfer effects
+  repeated GMHCCPBEBGB LAINGBDDAIG = 4; // emojis
   repeated BHPINMNMLDI AHKINKOGLJN = 1028;
 }

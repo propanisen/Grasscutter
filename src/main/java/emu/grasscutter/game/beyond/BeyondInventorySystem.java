@@ -223,13 +223,8 @@ public final class BeyondInventorySystem {
         synchronized (player) {
             var state = player.getBeyondInventory();
             var data = PLAMDHLIDCC.newBuilder().putAllNFDNIEOLBOE(state.getMaterials());
-            // Trial (7.3): the only bool of this notify, unset so far; the client keeps offering
-            // the Miliastra character creation although a Manekin body exists.
-            boolean hasBody = false;
-            for (var avatar : player.getAvatars()) {
-                if (BeyondAvatarSystem.outfit(avatar) != null) hasBody = true;
-            }
-            data.setOBOFHKLPDHL(hasBody);
+            // Bool 1 is is_random (AstaPS name), left unset. An earlier trial set it once a figure
+            // existed, against the repeated creation prompt; the open states fixed that prompt.
             // Starting appearance remains available on accounts that have never run a grant
             // command.
             var costumes = new TreeMap<>(state.getCostumes());
@@ -266,14 +261,16 @@ public final class BeyondInventorySystem {
                     .forEach((id, time) ->
                             data.addAHKINKOGLJN(
                                     BHPINMNMLDI.newBuilder().setPoseId(id).setObtainTime(time)));
-            sorted(state.getEmojis())
+            // 7.3 (as AstaPS): field 444 holds transfer effects {id 1, obtain 14}, field 4 emojis
+            // {id 3, obtain 2}; they were the other way round.
+            sorted(state.getTransferEffects())
                     .forEach((id, time) ->
                             data.addMMBNDNKGEDD(
                                     KPIHCLPPNAP
                                             .newBuilder()
                                             .setBGLLMEOJFOO(id)
                                             .setObtainTime(time)));
-            sorted(state.getTransferEffects())
+            sorted(state.getEmojis())
                     .forEach((id, time) ->
                             data.addLAINGBDDAIG(
                                     GMHCCPBEBGB

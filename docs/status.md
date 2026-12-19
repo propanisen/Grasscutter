@@ -13,7 +13,7 @@ quests, see [story.md](story.md). What changed when is in the [changelog](../CHA
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-15.
+Last updated: 2026-12-19.
 
 ## Account and menus
 
@@ -46,7 +46,7 @@ Last updated: 2026-12-15.
 
 | | Part | Notes |
 | --- | --- | --- |
-| 🟡 | Archon Quests | The Mondstadt Prologue and the first Liyue quest are played to the end. |
+| 🟡 | Archon Quests | The Mondstadt Prologue and Liyue Act I are played to the end. On the server-side story walk, Snezhnaya up to Act VIII (7.3) is complete; not yet tested in the game. |
 | 🟡 | Story Quests | Several finished, see [story.md](story.md#played-in-the-game). |
 | 🟡 | World quests | Some finished; 345 broken ones are not offered. |
 | 🟡 | Quests without scene scripts | The broken steps are skipped, with a chat message. |

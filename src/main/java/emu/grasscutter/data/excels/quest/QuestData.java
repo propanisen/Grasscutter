@@ -116,6 +116,8 @@ public class QuestData extends GameResource {
         this.finishExec = effectiveExecList(this.finishExec, additionalData.getFinishExec());
         this.failExec = effectiveExecList(this.failExec, additionalData.getFailExec());
         this.gainItems = effectiveGainItems(this.gainItems, additionalData.getGainItems());
+        this.finishCond = effectiveConditions(this.finishCond, additionalData.getFinishCond());
+        this.failCond = effectiveConditions(this.failCond, additionalData.getFailCond());
         this.finishCondComb =
                 effectiveConditionCombinator(
                         this.finishCondComb, additionalData.getFinishCondComb(), this.finishCond);
@@ -140,6 +142,18 @@ public class QuestData extends GameResource {
 
         // Keep this data-only merge free of Grasscutter bootstrap side effects:
         // resource-level diagnostics are emitted by ResourceLoader after loading.
+    }
+
+    /**
+     * Keep the QuestExcel conditions when it has any. The 7.2 and 7.3 rows have none (703001,
+     * the first step of Act V of Chapter VII, would never finish), so use the BinOutput ones.
+     */
+    static List<QuestContentCondition> effectiveConditions(
+            List<QuestContentCondition> excel, List<QuestContentCondition> bin) {
+        if (excel != null && !excel.isEmpty()) return excel;
+        if (bin == null) return excel;
+        var usable = bin.stream().filter(p -> p != null && p.getType() != null).toList();
+        return usable.isEmpty() ? excel : usable;
     }
 
     /**

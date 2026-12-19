@@ -45,7 +45,7 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 | 🟡 | Spiral Abyss | Floor 1, chamber 1 played; the rest not yet tested. |
 | 🟡 | Battle Pass | Rewards and the daily login mission work; many missions do not count yet. |
 | ❌ | Announcements board | |
-| 🟡 | Serenitea Pot | It can be entered; furniture is not tested yet. |
+| 🟡 | Serenitea Pot | It can be entered and left; furniture is not tested yet. |
 | ✅ | Ley Line Outcrops | |
 | 🟡 | Co-op | Walking together works; domains together do not. |
 
@@ -66,8 +66,9 @@ On purpose, and mostly adjustable in `config.json`:
   materials) and materials.
 - **Welcome mails** with 1,000,000 Primogems, 10,000,000 Mora and 100,000 Genesis Crystals.
 - **One permanent wish banner** on which every 5-star can be chosen, paid with Intertwined Fates
-  (bought with Primogems). Or,
-  switched on in `config.json`, the event banners of every version, a new one each week.
+  (bought with Primogems, also right in the wish screen). Or, switched on in `config.json`, the
+  event character banners of every version, a new one each week, with the choose-any banner as an
+  extra tab.
 - **`/gm` for players**: `/gm help` lists what you can do, `/gm oculus collect <region|all>`
   collects all oculi of a region.
 - **Release notes** come by mail; feedback and community buttons lead to this project.

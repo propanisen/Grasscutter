@@ -32,8 +32,7 @@ public final class PacketOpcodes {
     public static final int HomeChangeModuleReq = 24314; // 7.1: 9972
     public static final int HomeChooseModuleReq = 3170;
     public static final int HomeEnterEditModeFinishReq = 5785;
-    public static final int HomeGetBasicInfoReq =
-            0; // 7.1 CmdId unknown (kitkat names this empty message, not trusted)
+    public static final int HomeGetBasicInfoReq = 25828; // 7.3 (named dump)
     public static final int HomeGetOnlineStatusReq = -5; // 7.1: 6555
     public static final int HomeSceneInitFinishReq = 4701; // 7.3 (named dump, AstaPS); was 25828
     public static final int MusicGameCreateBeatmapReq = 0;
@@ -1066,6 +1065,8 @@ public final class PacketOpcodes {
     // public static final int SaveAkaFesArchitectDungeonReq = -369;
     // public static final int JLPIHENCHNE = 4263;
     public static final int McoinExchangeHcoinRsp = 29414; // 7.1: 27147
+    public static final int McoinExchangeHcoinBuyGoodsReq = 24469; // 7.3 dump
+    public static final int McoinExchangeHcoinBuyGoodsRsp = 9978; // 7.3 dump
     // public static final int DPOIKBLHNHH = -370;
     public static final int _GetBeyondPlayerSocialInfoReq = 25554; // 7.1: 4086
     public static final int DeathZoneObserveNotify = 2668; // 7.1: 26031

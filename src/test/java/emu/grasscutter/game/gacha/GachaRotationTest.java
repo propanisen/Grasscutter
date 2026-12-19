@@ -109,6 +109,35 @@ class GachaRotationTest {
         }
     }
 
+    @Test
+    void theRotationAlsoOffersTheChronicleBannerBeforeTheStandardBanner() {
+        assertTrue(GachaSystem.rotationChronicle(options(false, true)).isEmpty());
+        var off = options(true);
+        off.chronicle = false;
+        assertTrue(GachaSystem.rotationChronicle(off).isEmpty());
+
+        var chronicle = GachaSystem.rotationChronicle(options(true));
+        assertEquals(1, chronicle.size());
+        var banner = chronicle.getFirst();
+        assertEquals(GachaBanner.BannerType.CHRONICLE, banner.getBannerType());
+        assertFalse(GachaRotation.rotates(banner, options(true)));
+        // Beginner 10000 and the event banners (1990 and up) come first, the standard banner (1000)
+        // last.
+        assertTrue(banner.getTabSortId() > 1000 && banner.getTabSortId() < 1990);
+    }
+
+    @Test
+    void theRotationLeavesOutTheWeaponBannersUnlessAsked() {
+        var weapon = banner("WEAPON", 1796184000);
+        var character = banner("CHARACTER", 1796184000);
+        var rotation = options(true);
+        assertTrue(GachaSystem.skippedInRotation(weapon, rotation));
+        assertFalse(GachaSystem.skippedInRotation(character, rotation));
+        rotation.weaponBanners = true;
+        assertFalse(GachaSystem.skippedInRotation(weapon, rotation));
+        assertFalse(GachaSystem.skippedInRotation(weapon, options(false, true)));
+    }
+
     private static BannerRotationOptions options(boolean loop) {
         return options(true, loop);
     }

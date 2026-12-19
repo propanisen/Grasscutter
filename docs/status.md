@@ -88,7 +88,7 @@ the map follows is not tested yet.
 
 | | Part | Notes |
 | --- | --- | --- |
-| ✅ | Wishes | The weekly banner rotation is not tested yet. |
+| ✅ | Wishes | Tested in the game on 7.3: the Chronicle banner (choosing, cancelling the course, animation, skipping), buying Fates in the wish screen, and the weekly rotation with the Chronicle banner as an extra tab. |
 | ✅ | Shops | No real money; Genesis Crystals come by welcome mail. With 7.3 every purchase was blocked by "maximum Masterless Stella Fortuna reached"; fixed and tested. |
 | 🟡 | Battle Pass | See below. |
 
@@ -111,7 +111,7 @@ the map follows is not tested yet.
 | 🟡 | Miliastra Wonderland | See below. |
 | ✅ | Ley Line Outcrops | Both kinds give their rewards. Resin is only taken with `resinUsage` on. |
 | ❔ | Stygian Onslaught | |
-| 🟡 | Serenitea Pot | Choosing a realm and entering work; placing furniture is not tested yet. |
+| 🟡 | Serenitea Pot | Choosing a realm, entering and leaving (over the map) work; placing furniture is not tested yet. |
 | ❔ | Imaginarium Theater | |
 | ❔ | Fishing, crafting, forging | |
 

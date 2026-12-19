@@ -161,18 +161,23 @@ starting with Venti, together with the standard and beginner banners. Switch it 
   "enabled": true,
   "start": "",
   "weeks": 1,
-  "loop": true
+  "loop": true,
+  "chronicle": true,
+  "weaponBanners": false
 }
 ```
 
-The banners come from `Banners.rotation.json` in the server jar, which then replaces the
-Chronicle banner. Banners with the same `beginTime` form one phase, such as a character banner and
+The banners come from `Banners.rotation.json` in the server jar, which then takes the place of
+`Banners.json`. Banners with the same `beginTime` form one phase, such as a character banner and
 its weapon banner. The phases keep the order of their `beginTime`; the
 dates themselves no longer matter. From `start` on, each phase runs for `weeks` weeks. Leave
 `start` empty and the server fills in the day it first runs with the rotation on (04:00 UTC), so
 a new server always begins with the first banner; or set a time such as `2026-12-02T04:00:00Z`. After the
 last phase the rotation starts over, or with `loop: false` it stays on the last phase. The
-standard banner is always there. With `enabled: false` (the default) the Chronicle banner of
+standard banner is always there. With `chronicle: true` (the default) the Chronicle banner of
+`Banners.json` stays as an extra tab between the rotating banners and the standard banner, so any
+5-star can still be chosen. The event weapon banners are left out unless `weaponBanners` is
+`true`. With `enabled: false` (the default) the Chronicle banner of
 `Banners.json` is used.
 
 ### Events

@@ -69,14 +69,48 @@ public class GachaSystem extends BaseGameSystem {
         return rotation != null && rotation.enabled ? "Banners.rotation.json" : "Banners";
     }
 
+    /** With the rotation on, its event weapon banners only show with {@code bannerRotation.weaponBanners}. */
+    static boolean skippedInRotation(GachaBanner banner, BannerRotationOptions rotation) {
+        return rotation != null
+                && rotation.enabled
+                && !rotation.weaponBanners
+                && banner.getBannerType() == GachaBanner.BannerType.WEAPON;
+    }
+
+    /** Sort id of the Chronicle banner next to the rotation: after the event banners, before the standard one. */
+    static final int ROTATION_CHRONICLE_SORT_ID = 1500;
+
+    /**
+     * With the rotation on, the Chronicle banner of Banners.json as an extra tab between the
+     * rotating banners and the standard banner ({@code bannerRotation.chronicle}).
+     */
+    static List<GachaBanner> rotationChronicle(BannerRotationOptions rotation) {
+        if (rotation == null || !rotation.enabled || !rotation.chronicle) return List.of();
+        try {
+            var chronicle = new ArrayList<GachaBanner>();
+            for (var banner : DataLoader.loadBundledTableToList("Banners", GachaBanner.class)) {
+                if (banner.getBannerType() != GachaBanner.BannerType.CHRONICLE) continue;
+                banner.sortId = ROTATION_CHRONICLE_SORT_ID;
+                chronicle.add(banner);
+            }
+            return chronicle;
+        } catch (Exception e) {
+            Grasscutter.getLogger().warn("The Chronicle banner could not be added to the rotation.", e);
+            return List.of();
+        }
+    }
+
     public synchronized void load() {
         getGachaBanners().clear();
         int autoScheduleId = 1000;
         int autoSortId = 9000;
         try {
             var banners =
-                    DataLoader.loadBundledTableToList(
-                            bannerTable(GAME_OPTIONS.bannerRotation), GachaBanner.class);
+                    new ArrayList<>(
+                            DataLoader.loadBundledTableToList(
+                                    bannerTable(GAME_OPTIONS.bannerRotation), GachaBanner.class));
+            banners.removeIf(banner -> skippedInRotation(banner, GAME_OPTIONS.bannerRotation));
+            banners.addAll(rotationChronicle(GAME_OPTIONS.bannerRotation));
             if (!banners.isEmpty()) {
                 for (var banner : banners) {
                     banner.onLoad();
@@ -370,7 +404,7 @@ public class GachaSystem extends BaseGameSystem {
         BannerPools pools = new BannerPools(banner, player);
         List<GachaItem> list = new ArrayList<>();
         int stardust = 0, starglitter = 0;
-        boolean anyGold = false; // 本次响应是否含 5★，用于触发捕获明光
+        boolean anyRadiance = false; // a lost 50/50 turned by Capturing Radiance in this response
 
         if (banner.isRemoveC6FromPool()) { // The ultimate form of pity (non-vanilla)
             pools.rateUpItems4 = removeC6FromPool(pools.rateUpItems4, player);
@@ -407,8 +441,10 @@ public class GachaSystem extends BaseGameSystem {
             // Create gacha item
             GachaItem.Builder gachaItem = GachaItem.newBuilder();
             // Plays the Capturing Radiance animation on this card
-            if (pull.capturedRadiance()) gachaItem.setIsFlashCard(true);
-            if (itemData.getRankLevel() == 5) anyGold = true; // 出金 -> 客户端播捕获明光
+            if (pull.capturedRadiance()) {
+                gachaItem.setIsFlashCard(true);
+                anyRadiance = true;
+            }
             int addStardust = 0, addStarglitter = 0;
             boolean isTransferItem = false;
 
@@ -526,7 +562,7 @@ public class GachaSystem extends BaseGameSystem {
         }
 
         // Packets
-        player.sendPacket(new PacketDoGachaRsp(banner, list, gachaInfo, anyGold));
+        player.sendPacket(new PacketDoGachaRsp(banner, list, gachaInfo, anyRadiance));
 
         if (banner.isChronicleMixedBanner()) {
             player.sendPacket(new PacketGachaSimpleInfoNotify(false));

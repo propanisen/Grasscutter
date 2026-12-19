@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "McoinExchangeHcoinBuyGoodsRspOuterClass";
+
+import "ShopGoods.proto";
+
+// 7.3: CmdId 9978.
+message McoinExchangeHcoinBuyGoodsRsp {
+  repeated ShopGoods goods_list = 2;
+  uint32 shop_type = 15;
+  uint32 mcoin_cost = 5;
+  uint32 hcoin = 11;
+  uint32 buy_count = 7;
+  int32 retcode = 13;
+}

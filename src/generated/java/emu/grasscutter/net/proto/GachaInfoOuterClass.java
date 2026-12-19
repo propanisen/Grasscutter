@@ -145,17 +145,17 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
     int getGachaSortId();
 
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
      * @return A list containing the displayChronicle5ItemList.
      */
     java.util.List<java.lang.Integer> getDisplayChronicle5ItemListList();
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
      * @return The count of displayChronicle5ItemList.
      */
     int getDisplayChronicle5ItemListCount();
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
      * @param index The index of the element to return.
      * @return The displayChronicle5ItemList at the given index.
      */
@@ -298,6 +298,8 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
    * ELHMLLLJKGC (12) is ten_cost_item_id and NBFNKAHGNGJ (2039) cur_schedule_daily_gacha_times:
    * NT reuses those obfuscated names in DoGachaRsp, where 7.1 had the named fields. The two
    * unnamed bools 514 and 1859 take is_new_wish and HMOJLEMLHDK, which the server sets together.
+   * 7.3: the Chronicled Wish choice list is the third repeated uint32 (829); 981 and 472 are the
+   * up5 and up4 display lists.
    * </pre>
    *
    * Protobuf type {@code GachaInfo}
@@ -629,12 +631,12 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return gachaSortId_;
     }
 
-    public static final int DISPLAY_CHRONICLE_5_ITEM_LIST_FIELD_NUMBER = 20010;
+    public static final int DISPLAY_CHRONICLE_5_ITEM_LIST_FIELD_NUMBER = 829;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList displayChronicle5ItemList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
      * @return A list containing the displayChronicle5ItemList.
      */
     @java.lang.Override
@@ -643,14 +645,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return displayChronicle5ItemList_;
     }
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
      * @return The count of displayChronicle5ItemList.
      */
     public int getDisplayChronicle5ItemListCount() {
       return displayChronicle5ItemList_.size();
     }
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
      * @param index The index of the element to return.
      * @return The displayChronicle5ItemList at the given index.
      */
@@ -1022,6 +1024,13 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       if (isNewWish_ != false) {
         output.writeBool(769, isNewWish_);
       }
+      if (getDisplayChronicle5ItemListList().size() > 0) {
+        output.writeUInt32NoTag(6634);
+        output.writeUInt32NoTag(displayChronicle5ItemListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < displayChronicle5ItemList_.size(); i++) {
+        output.writeUInt32NoTag(displayChronicle5ItemList_.getInt(i));
+      }
       if (getDisplayUp5ItemListList().size() > 0) {
         output.writeUInt32NoTag(7850);
         output.writeUInt32NoTag(displayUp5ItemListMemoizedSerializedSize);
@@ -1046,13 +1055,6 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
       if (hMOJLEMLHDK_ != false) {
         output.writeBool(1936, hMOJLEMLHDK_);
-      }
-      if (getDisplayChronicle5ItemListList().size() > 0) {
-        output.writeUInt32NoTag(160082);
-        output.writeUInt32NoTag(displayChronicle5ItemListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < displayChronicle5ItemList_.size(); i++) {
-        output.writeUInt32NoTag(displayChronicle5ItemList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -1145,6 +1147,20 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
       {
         int dataSize = 0;
+        for (int i = 0; i < displayChronicle5ItemList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(displayChronicle5ItemList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getDisplayChronicle5ItemListList().isEmpty()) {
+          size += 2;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        displayChronicle5ItemListMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
         for (int i = 0; i < displayUp5ItemList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(displayUp5ItemList_.getInt(i));
@@ -1183,20 +1199,6 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       if (hMOJLEMLHDK_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(1936, hMOJLEMLHDK_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < displayChronicle5ItemList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(displayChronicle5ItemList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getDisplayChronicle5ItemListList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        displayChronicle5ItemListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -1459,6 +1461,8 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
      * ELHMLLLJKGC (12) is ten_cost_item_id and NBFNKAHGNGJ (2039) cur_schedule_daily_gacha_times:
      * NT reuses those obfuscated names in DoGachaRsp, where 7.1 had the named fields. The two
      * unnamed bools 514 and 1859 take is_new_wish and HMOJLEMLHDK, which the server sets together.
+     * 7.3: the Chronicled Wish choice list is the third repeated uint32 (829); 981 and 472 are the
+     * up5 and up4 display lists.
      * </pre>
      *
      * Protobuf type {@code GachaInfo}
@@ -1952,6 +1956,22 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00040000;
                 break;
               } // case 6152
+              case 6632: {
+                int v = input.readUInt32();
+                ensureDisplayChronicle5ItemListIsMutable();
+                displayChronicle5ItemList_.addInt(v);
+                break;
+              } // case 6632
+              case 6634: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureDisplayChronicle5ItemListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  displayChronicle5ItemList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 6634
               case 7848: {
                 int v = input.readUInt32();
                 ensureDisplayUp5ItemListIsMutable();
@@ -2006,22 +2026,6 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00010000;
                 break;
               } // case 15488
-              case 160080: {
-                int v = input.readUInt32();
-                ensureDisplayChronicle5ItemListIsMutable();
-                displayChronicle5ItemList_.addInt(v);
-                break;
-              } // case 160080
-              case 160082: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureDisplayChronicle5ItemListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  displayChronicle5ItemList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160082
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2687,7 +2691,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00008000;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
        * @return A list containing the displayChronicle5ItemList.
        */
       public java.util.List<java.lang.Integer>
@@ -2696,14 +2700,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return displayChronicle5ItemList_;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
        * @return The count of displayChronicle5ItemList.
        */
       public int getDisplayChronicle5ItemListCount() {
         return displayChronicle5ItemList_.size();
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
        * @param index The index of the element to return.
        * @return The displayChronicle5ItemList at the given index.
        */
@@ -2711,7 +2715,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return displayChronicle5ItemList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
        * @param index The index to set the value at.
        * @param value The displayChronicle5ItemList to set.
        * @return This builder for chaining.
@@ -2726,7 +2730,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
        * @param value The displayChronicle5ItemList to add.
        * @return This builder for chaining.
        */
@@ -2739,7 +2743,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
        * @param values The displayChronicle5ItemList to add.
        * @return This builder for chaining.
        */
@@ -2753,7 +2757,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 829;</code>
        * @return This builder for chaining.
        */
       public Builder clearDisplayChronicle5ItemList() {
@@ -3638,7 +3642,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017GachaInfo.proto\032\021GachaUpInfo.proto\"\207\006\n" +
+      "\n\017GachaInfo.proto\032\021GachaUpInfo.proto\"\206\006\n" +
       "\tGachaInfo\022!\n\031gacha_preview_prefab_path\030" +
       "\r \001(\t\022\030\n\020ten_cost_item_id\030\007 \001(\r\022\022\n\ngacha" +
       "_type\030\013 \001(\r\022\022\n\nbegin_time\030\006 \001(\r\022\023\n\013sched" +
@@ -3648,18 +3652,18 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       "cha_record_url\030\002 \001(\t\022\025\n\rcost_item_num\030\t " +
       "\001(\r\022\026\n\016gacha_prob_url\030\004 \001(\t\022\031\n\021gacha_pre" +
       "fab_path\030\n \001(\t\022\020\n\010end_time\030\014 \001(\r\022\025\n\rgach" +
-      "a_sort_id\030\010 \001(\r\022\'\n\035display_chronicle_5_i" +
-      "tem_list\030\252\234\001 \003(\r\022\024\n\013HMOJLEMLHDK\030\220\017 \001(\010\022\036" +
-      "\n\025display_up4_item_list\030\330\003 \003(\r\022\024\n\013is_new" +
-      "_wish\030\201\006 \001(\010\022\036\n\025display_up5_item_list\030\325\007" +
-      " \003(\r\022!\n\030gacha_record_url_oversea\030\234\004 \001(\t\022" +
-      "\037\n\026gacha_prob_url_oversea\030\223\t \001(\t\022\026\n\rtitl" +
-      "e_textmap\030\255\r \001(\t\022\031\n\021wish_max_progress\030a " +
-      "\001(\r\022\026\n\rwish_progress\030\321\014 \001(\r\022\'\n\036cur_sched" +
-      "ule_daily_gacha_times\030\256\004 \001(\r\022\025\n\014wish_ite" +
-      "m_id\030\247\013 \001(\r\022)\n\022gacha_up_info_list\030\276\r \003(\013" +
-      "2\014.GachaUpInfoB0\n\031emu.grasscutter.net.pr" +
-      "otoB\023GachaInfoOuterClassb\006proto3"
+      "a_sort_id\030\010 \001(\r\022&\n\035display_chronicle_5_i" +
+      "tem_list\030\275\006 \003(\r\022\024\n\013HMOJLEMLHDK\030\220\017 \001(\010\022\036\n" +
+      "\025display_up4_item_list\030\330\003 \003(\r\022\024\n\013is_new_" +
+      "wish\030\201\006 \001(\010\022\036\n\025display_up5_item_list\030\325\007 " +
+      "\003(\r\022!\n\030gacha_record_url_oversea\030\234\004 \001(\t\022\037" +
+      "\n\026gacha_prob_url_oversea\030\223\t \001(\t\022\026\n\rtitle" +
+      "_textmap\030\255\r \001(\t\022\031\n\021wish_max_progress\030a \001" +
+      "(\r\022\026\n\rwish_progress\030\321\014 \001(\r\022\'\n\036cur_schedu" +
+      "le_daily_gacha_times\030\256\004 \001(\r\022\025\n\014wish_item" +
+      "_id\030\247\013 \001(\r\022)\n\022gacha_up_info_list\030\276\r \003(\0132" +
+      "\014.GachaUpInfoB0\n\031emu.grasscutter.net.pro" +
+      "toB\023GachaInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

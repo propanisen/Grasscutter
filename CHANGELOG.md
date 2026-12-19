@@ -6,6 +6,43 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+## v7.3.0-4 (2026-12-19)
+
+> [!IMPORTANT]
+> **Update the resource pack together with the jar:** run `git -C resources pull` in the server
+> folder (or download [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource)
+> again), then restart the server. Coming from v7.3.0-2 or older, the old pack lacks the 7.3
+> quests, items and characters.
+
+### Changed
+- Tested in the game, from v7.3.0-3: Odette (partner attacks and burst), the Pyro Regisvine,
+  Painted Echoes (trace effects, kept after a relog) and the login without the mute list error.
+
+### Added
+- With the weekly banner rotation on, the Chronicle banner (choose any 5-star) is offered too,
+  as its own tab between the rotating banners and the standard banner. Order: beginners' wish,
+  rotating banners, Chronicle, standard. New option `bannerRotation.chronicle` (default `true`)
+  turns it off.
+- The weekly rotation no longer shows the event weapon banners: beginners' wish, event character
+  banner, Chronicle, standard. New option `bannerRotation.weaponBanners` (default `false`) brings
+  them back.
+- docs/differences.md lists the general store that sells 5-star artifacts of every set (20,000 Mora each).
+
+### Fixed
+- Chronicled Wish (7.3): the banner showed "A000" instead of the characters to choose from, and
+  confirming a choice did nothing. The choice list was still on a placeholder field number; it is
+  field 829 in 7.3. Tested in the game: Danica and Anastasya can be chosen, and "Cancel course"
+  frees the choice for another one, as in the official game.
+- Wishes on the Chronicled Wish and other Epitomized Path banners always played the Capturing
+  Radiance animation, even without a 5-star. Field 400 of the wish response means "50/50 won by
+  Capturing Radiance" in 7.3; it is now only set for such a pull. Tested in the game: the
+  animation matches the result again and wishes can be skipped.
+- Buying Intertwined or Acquaint Fates in the wish screen (7.3) hung until the game reported a
+  connection timeout: the request (24469) had no handler. It now buys the Fates with Primogems,
+  exchanging Genesis Crystals first when needed. Tested in the game: the purchase dialog
+  (Primogems plus Genesis Crystals) goes through without hanging.
+- Serenitea Pot (7.3): the realm's basic-info request (25828) was not handled; it is now answered.
+
 ## v7.3.0-3 (2026-12-19)
 
 > [!IMPORTANT]

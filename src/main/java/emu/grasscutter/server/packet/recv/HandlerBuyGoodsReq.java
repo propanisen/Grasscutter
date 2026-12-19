@@ -22,36 +22,41 @@ public class HandlerBuyGoodsReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
         var request = BuyGoodsReq.parseFrom(payload);
+        session.send(
+                buy(
+                        session,
+                        request.getShopType(),
+                        request.getGoods().getGoodsId(),
+                        request.getBuyCount()));
+    }
+
+    /** Buys goods of a shop; also used by the wish screen's purchase (McoinExchangeHcoinBuyGoodsReq). */
+    static PacketBuyGoodsRsp buy(GameSession session, int shopType, int goodsId, int buyCount) {
         var shop = session.getServer().getShopSystem();
-        var catalog = shop.getShopData().get(request.getShopType());
-        int buyCount = request.getBuyCount();
+        var catalog = shop.getShopData().get(shopType);
         if (catalog == null || buyCount <= 0) {
-            session.send(new PacketBuyGoodsRsp(Retcode.RET_SVR_ERROR));
-            return;
+            return new PacketBuyGoodsRsp(Retcode.RET_SVR_ERROR);
         }
-        int goodsId = request.getGoods().getGoodsId();
         var goods =
                 catalog.stream()
                         .filter(item -> item.getGoodsId() == goodsId)
                         .findFirst()
                         .orElse(null);
         if (goods == null || goods.getGoodsItem() == null || goods.getGoodsItem().getCount() <= 0) {
-            session.send(new PacketBuyGoodsRsp(Retcode.RET_SVR_ERROR));
-            return;
+            return new PacketBuyGoodsRsp(Retcode.RET_SVR_ERROR);
         }
 
         var player = session.getPlayer();
-        if (ShopSystem.isMiliastraShop(request.getShopType())) {
-            session.send(buyMiliastra(player, goods, request.getShopType(), buyCount));
-            return;
+        if (ShopSystem.isMiliastraShop(shopType)) {
+            return buyMiliastra(player, goods, shopType, buyCount);
         }
         PacketBuyGoodsRsp response;
         synchronized (player.getInventory()) {
             response =
                     purchase(
-                            player, shop.getArtifactShop(), goods, request.getShopType(), buyCount);
+                            player, shop.getArtifactShop(), goods, shopType, buyCount);
         }
-        session.send(response);
+        return response;
     }
 
     private static PacketBuyGoodsRsp purchase(

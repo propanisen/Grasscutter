@@ -31,14 +31,22 @@ because they do not work yet are listed in [status.md](status.md) instead.
 | What | Official game | Here | Setting |
 | --- | --- | --- | --- |
 | Banners | A new event banner every three weeks, plus the standard and weapon banners. | One permanent Chronicle banner. | `data/Banners.json` |
-| Banner rotation | A new event banner every three weeks. | A new one every week, off by default. | `bannerRotation`, see [setup.md](setup.md#wish-banners) |
+| Banner rotation | A new event banner every three weeks. | A new character banner every week, off by default, without the weapon banners; the Chronicle banner stays as an extra tab. | `bannerRotation`, see [setup.md](setup.md#wish-banners) |
 
-**Chronicle banner** (*晨风之诗*): every 5-star character and weapon of 7.2 can be picked as the
+**Chronicle banner** (*晨风之诗*): every 5-star character and weapon up to 7.3 can be picked as the
 Epitomized Path target. It costs Intertwined Fates, bought in the shop with Primogems.
 
-**Banner rotation:** replaces the Chronicle banner. The event banners of every version from 1.0 on
+**Banner rotation:** the event banners of every version from 1.0 on
 run one after another, starting with Venti on the server's first day. After the last one it starts
-over. All players see the same banner.
+over. All players see the same banner. The Chronicle banner stays as its own tab between the
+rotating banners and the standard banner (`bannerRotation.chronicle`). Intertwined Fates can also
+be bought right in the wish screen with Primogems or Genesis Crystals.
+
+## Shops
+
+| What | Official game | Here | Setting |
+| --- | --- | --- | --- |
+| Artifacts | Only from domains, bosses and chests. | The general store (shop 1004) sells 5-star pieces of every artifact set for 20,000 Mora each, with random substats. | |
 
 ## Menus and pages
 

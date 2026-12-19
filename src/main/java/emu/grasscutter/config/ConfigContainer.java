@@ -787,6 +787,15 @@ public class ConfigContainer {
 
         /** Start over after the last banner; off stays on the last one. */
         public boolean loop = true;
+
+        /**
+         * Also offer the Chronicle banner of Banners.json (choose any 5-star), between the rotating
+         * banners and the standard banner.
+         */
+        public boolean chronicle = true;
+
+        /** Also rotate the event weapon banners; off shows only the event character banners. */
+        public boolean weaponBanners = false;
     }
 
     public static class JoinOptions {

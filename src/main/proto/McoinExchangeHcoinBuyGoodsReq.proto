@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "McoinExchangeHcoinBuyGoodsReqOuterClass";
+
+import "ShopGoods.proto";
+
+// 7.3: buying goods in the wish screen, paying with Primogems and exchanging Genesis Crystals
+// first when the Primogems are not enough (CmdId 24469).
+message McoinExchangeHcoinBuyGoodsReq {
+  ShopGoods goods = 13;
+  uint32 hcoin = 14;
+  uint32 mcoin_cost = 12;
+  uint32 shop_type = 8;
+  uint32 buy_count = 7;
+}

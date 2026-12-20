@@ -1023,7 +1023,7 @@ public final class TeamManager extends BasePlayerDataManager {
 
         if (dieType == PlayerDieType.PlayerDieType_PLAYER_DIE_DRAWN) {
 
-            this.getPlayer().sendPacket(new PacketWorldPlayerDieNotify(dieType, killedBy));
+            sendPlayerDieNotify(this.getPlayer().getScene(), this.getPlayer(), dieType, killedBy);
         } else {
 
             int replaceIndex = getDeadAvatarReplacement();
@@ -1051,7 +1051,8 @@ public final class TeamManager extends BasePlayerDataManager {
                 reAlertMonstersAfterDeathSwap(next);
             } else {
 
-                this.getPlayer().sendPacket(new PacketWorldPlayerDieNotify(dieType, killedBy));
+                sendPlayerDieNotify(
+                        this.getPlayer().getScene(), this.getPlayer(), dieType, killedBy);
 
                 PlayerTeamDeathEvent event =
                         new PlayerTeamDeathEvent(
@@ -1202,6 +1203,32 @@ public final class TeamManager extends BasePlayerDataManager {
             }
         }
         return false;
+    }
+
+    public static void sendPlayerDieNotify(
+            Scene scene, Player player, PlayerDieType dieType, int killerEntityId) {
+        if (player == null) return;
+        if (scene != null
+                && scene.getSceneType() == SceneType.SCENE_DUNGEON
+                && scene.getDungeonManager() != null) {
+            scene.getDungeonManager().sendPlayerDieNotify(player, dieType, killerEntityId);
+            return;
+        }
+        player.sendPacket(new PacketWorldPlayerDieNotify(dieType, killerEntityId));
+    }
+
+    public void reviveDeadAvatars(float ratio) {
+        if (this.getPlayer() != null && this.getPlayer().getStaminaManager() != null) {
+            this.getPlayer().getStaminaManager().stopSustainedStaminaHandler();
+        }
+        float clamped = Math.max(0.1f, Math.min(1f, ratio));
+        for (EntityAvatar entity : this.getActiveTeam()) {
+            if (entity == null) continue;
+            float curHp = entity.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP);
+            if (!entity.isAlive() || curHp <= 0f) {
+                entity.reviveToRatio(clamped);
+            }
+        }
     }
 
     public void respawnTeam() {

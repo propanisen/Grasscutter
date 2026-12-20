@@ -6,6 +6,13 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+### Fixed
+- Domains: when the whole team fell or drowned, the game showed 0 revives and none of Revive,
+  Restart or Leave could be chosen. The server now sends the domain's own death notice with the
+  revives left (from the domain data, often 10) and answers all three choices: Revive brings the
+  fallen characters back at 40 % HP at the domain's checkpoint, Restart starts the domain again,
+  Leave exits it (AstaPS #328, with the 7.3 field numbers of the reply). Tested in the game.
+
 ## v7.3.0-5 (2026-12-20)
 
 > [!IMPORTANT]

@@ -13,7 +13,7 @@ quests, see [story.md](story.md). What changed when is in the [changelog](../CHA
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-19.
+Last updated: 2026-12-20.
 
 ## Account and menus
 
@@ -134,6 +134,8 @@ the map follows is not tested yet.
 - Of the 300 Artifact, Talent and Weapon levels, 124 are not playable: 28 cannot be entered, 96
   open but have no starter key.
 - Domains opened by a puzzle work. Most others with scripts are not tested yet.
+- When the whole team falls in a domain, the death screen shows the revives left, and Revive,
+  Restart and Leave work (tested 2026-12-20).
 - A domain in the Chasm scene 1024 gave its reward, but the exit portal did not appear.
 - The numbers are explained in
   [dev/quest-data-gaps.md](dev/quest-data-gaps.md#missing-scene-scripts).

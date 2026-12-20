@@ -6,6 +6,10 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+### Changed
+- Tested in the game, from v7.3.0-5: no guards inside Nasha Town any more, and the crafting
+  bench in Mondstadt works with the new bench handling as well.
+
 ### Fixed
 - Domains: when the whole team fell or drowned, the game showed 0 revives and none of Revive,
   Restart or Leave could be chosen. The server now sends the domain's own death notice with the

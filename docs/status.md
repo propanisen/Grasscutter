@@ -114,7 +114,7 @@ the map follows is not tested yet.
 | ❔ | Stygian Onslaught | |
 | 🟡 | Serenitea Pot | Choosing a realm, entering and leaving (over the map) work; placing furniture is not tested yet. |
 | ❔ | Imaginarium Theater | |
-| 🟡 | Fishing, crafting, forging | Crafting at the Liyue Harbor bench is tested in the game with v7.3.0-5; the Mondstadt bench was tested before that change. Forging was tested on 7.3; fishing not yet. |
+| 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3; fishing not yet. |
 
 **Miliastra Wonderland (7.3):**
 - Works in the game: making the Wonderland figure (it stays after a new login), the hall with
@@ -136,7 +136,8 @@ the map follows is not tested yet.
 - Domains opened by a puzzle work. Most others with scripts are not tested yet.
 - When the whole team falls in a domain, the death screen shows the revives left, and Revive,
   Restart and Leave work (tested 2026-12-20).
-- A domain in the Chasm scene 1024 gave its reward, but the exit portal did not appear.
+- The domain in scene 1024 (dungeon 24) gives its reward and then leaves on its own after the
+  countdown, as in the official game (tested 2026-12-20).
 - The numbers are explained in
   [dev/quest-data-gaps.md](dev/quest-data-gaps.md#missing-scene-scripts).
 

@@ -1109,7 +1109,7 @@ public final class QuestManager extends BasePlayerManager {
                 .forEach(type -> queueEvent(type));
         if (isQuestingActive()) LiyueRescuePlotRecovery.replayReportedCompletion(quest);
         // Keep replay checks on the quest event queue, after any queued begin actions.
-        eventExecutor.submit(() -> conditions.forEach(this::recheckWithEventParams));
+        eventExecutor.submit(() -> conditions.forEach(c -> recheckWithEventParams(quest, c)));
         if (isQuestingActive()) eventExecutor.submit(() -> GateStepSupport.finishIfGate(quest));
     }
 
@@ -1124,11 +1124,15 @@ public final class QuestManager extends BasePlayerManager {
         };
     }
 
-    private void recheckWithEventParams(QuestData.QuestContentCondition condition) {
+    private void recheckWithEventParams(GameQuest quest, QuestData.QuestContentCondition condition) {
         var type = condition.getType();
         if (type == null) return;
         int[] params = condition.getParam();
         switch (type) {
+            case QUEST_CONTENT_COMPLETE_TALK -> {
+                int talkId = sharedTalkAlreadyDone(quest, condition);
+                if (talkId > 0) triggerEvent(type, "", talkId);
+            }
             case QUEST_CONTENT_ADD_QUEST_PROGRESS -> {
                 int progressId = replayableProgressId(player, condition);
                 if (progressId > 0) triggerEvent(type, "", progressId);
@@ -1148,6 +1152,35 @@ public final class QuestManager extends BasePlayerManager {
             }
             case QUEST_CONTENT_PLAYER_LEVEL_UP -> triggerEvent(type, "", player.getLevel());
         }
+    }
+
+    /**
+     * A step can wait for the same talk that already finished an earlier step of its quest: in
+     * "A Teapot to Call Home: Part I", step 1100808 waits for talk 1100815, which finished step
+     * 1100815 just before it. The talk is never offered again, so the step would wait forever.
+     * Returns the talk id when it is done and another, finished step of the same quest waited for
+     * it too; otherwise 0. A talk done for some other reason does not count.
+     */
+    static int sharedTalkAlreadyDone(GameQuest quest, QuestData.QuestContentCondition condition) {
+        int[] params = condition.getParam();
+        if (quest == null || params == null || params.length == 0 || params[0] <= 0) return 0;
+        int talkId = params[0];
+        var main = quest.getMainQuest();
+        if (main == null || main.getTalks() == null || !main.getTalks().containsKey(talkId)) return 0;
+        for (var other : main.getChildQuests().values()) {
+            if (other == quest
+                    || other.getState() != QuestState.QUEST_STATE_FINISHED
+                    || other.getQuestData() == null
+                    || other.getQuestData().getFinishCond() == null) continue;
+            for (var cond : other.getQuestData().getFinishCond()) {
+                if (cond != null
+                        && cond.getType() == QuestContent.QUEST_CONTENT_COMPLETE_TALK
+                        && cond.getParam() != null
+                        && cond.getParam().length > 0
+                        && cond.getParam()[0] == talkId) return talkId;
+            }
+        }
+        return 0;
     }
 
     static int replayableProgressId(Player owner, QuestData.QuestContentCondition condition) {

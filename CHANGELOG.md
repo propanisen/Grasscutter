@@ -25,6 +25,12 @@ are listed under **Unreleased**.
   starts or when the player logs in, like the other unplayable steps (152 steps of Archon, Story
   and World Quests). *A Teapot to Call Home: Part I* no longer stops after the talk with Krst.
   Tested in the game.
+- A quest step that waits for a talk already done for an earlier step of the same quest now
+  counts it, when the step starts or the player logs in. *A Teapot to Call Home: Part I* no longer
+  stops at step 1100808, which waits for the talk that finished step 1100815. Tested in the game.
+- The server answers the 7.3 client's "teapot scene loaded" message (`HomeSceneInitFinishRsp`,
+  CmdId 20565); before, it never answered. The missing main house in the realm (see the status
+  page) is not fixed by it.
 
 ### Removed
 - `data/version/7.0.0/`: login region data for game version 7.0, which this server no longer

@@ -113,7 +113,7 @@ the map follows is not tested yet.
 | 🟡 | Miliastra Wonderland | See below. |
 | ✅ | Ley Line Outcrops | Both kinds give their rewards. Resin is only taken with `resinUsage` on. |
 | ❔ | Stygian Onslaught | |
-| 🟡 | Serenitea Pot | Choosing a realm, entering and leaving (over the map) work; placing furniture is not tested yet. |
+| 🟡 | Serenitea Pot | Choosing a realm, entering and leaving (over the map) work; placing furniture is not tested yet. On 7.3 the main house is missing in the realm, although the server sends it in the layout; Tubby floats about 10 m above the ground. |
 | ❔ | Imaginarium Theater | |
 | 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3; fishing not yet. |
 

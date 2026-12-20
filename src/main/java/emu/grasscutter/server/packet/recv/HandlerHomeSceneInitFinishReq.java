@@ -37,7 +37,8 @@ public class HandlerHomeSceneInitFinishReq extends PacketHandler {
                 });
         session.send(new PacketHomeMarkPointNotify(session.getPlayer()));
 
-        // The recovered 7.2 protocol has this request but no named response. Never emit opcode 0.
+        // 7.3 waits for this response before it places the realm's furniture and main house.
+        // Never emit opcode 0.
         if (PacketOpcodes.HomeSceneInitFinishRsp > 0) {
             session.send(new PacketHomeSceneInitFinishRsp());
         }

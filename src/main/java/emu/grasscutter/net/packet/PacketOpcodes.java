@@ -814,7 +814,6 @@ public final class PacketOpcodes {
     public static final int BattlePassCurScheduleUpdateNotify = 8565; // 7.1: 25334
     public static final int PlayerStartMatchReq = 8810; // 7.1: 25847
     // public static final int BPKLFJKJJBJ = -274;
-    // public static final int EGAJDNEHANH = 20565;
     public static final int GetShopRsp = 1570; // 7.1: 22081
     public static final int AllSeenMonsterNotify = 23458; // 7.1: 7462
     public static final int ClientScriptEventNotify = 7754; // 7.1: 4227
@@ -3047,7 +3046,7 @@ public final class PacketOpcodes {
     public static final int HomeGetOnlineStatusRsp = 1013; // 7.1: 23294
     public static final int HomeModuleUnlockNotify = 25739;
     public static final int HomePreChangeEditModeNotify = 25310; // 7.1: 1974
-    public static final int HomeSceneInitFinishRsp = 0; // 7.1 CmdId unknown (7.0: 1)
+    public static final int HomeSceneInitFinishRsp = 20565; // 7.3 (named dump); without it the realm stays empty
     public static final int HomeUpdateArrangementInfoRsp = 6503; // 7.1: 20044
     public static final int java = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int LaunchFireworksRsp = -1077; // 7.1: 3595

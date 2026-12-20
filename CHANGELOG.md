@@ -6,6 +6,17 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+## v7.3.0-6 (2026-12-20)
+
+> [!IMPORTANT]
+> **Update the resource pack together with the jar:** run `git -C resources pull` in the server
+> folder (or download [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource)
+> again), then restart the server. Coming from v7.3.0-4 or older, the pack of v7.3.0-5 is needed
+> too: it adds the block files of 31 scenes.
+>
+> **Also replace `data/DungeonDrop.json`** with the one from this release: an existing install
+> keeps its old `data/` folder, and the old file leaves six artifact domains without rewards.
+
 ### Changed
 - Tested in the game, from v7.3.0-5: no guards inside Nasha Town any more, and the crafting
   bench in Mondstadt works with the new bench handling as well.

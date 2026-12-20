@@ -3,6 +3,7 @@ package emu.grasscutter.game.home;
 import com.google.protobuf.InvalidProtocolBufferException;
 import dev.morphia.annotations.Entity;
 import dev.morphia.annotations.Id;
+import emu.grasscutter.GameConstants;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.HomeworldDefaultSaveData;
@@ -38,6 +39,9 @@ public class HomeSceneItem {
     int tmpVersion;
     // Retain layout fields that are not yet represented by the server's editable model.
     byte[] arrangementData;
+    // Game version whose field numbers arrangementData uses. Raw bytes saved by another
+    // client version carry other field numbers and are dropped instead of being resent.
+    String arrangementDataVersion;
 
     public static HomeSceneItem parseFrom(HomeworldDefaultSaveData defaultItem, int sceneId) {
         return HomeSceneItem.of()
@@ -85,6 +89,7 @@ public class HomeSceneItem {
 
         this.tmpVersion = arrangementInfo.getTmpVersion();
         this.arrangementData = arrangementInfo.toByteArray();
+        this.arrangementDataVersion = GameConstants.VERSION;
     }
 
     public int getRoomSceneId() {
@@ -160,7 +165,7 @@ public class HomeSceneItem {
 
     public HomeSceneArrangementInfo toProto() {
         var proto = HomeSceneArrangementInfo.newBuilder();
-        if (arrangementData != null) {
+        if (arrangementData != null && GameConstants.VERSION.equals(arrangementDataVersion)) {
             try {
                 proto.mergeFrom(arrangementData);
             } catch (InvalidProtocolBufferException exception) {

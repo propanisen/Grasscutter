@@ -4,7 +4,12 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
-## Unreleased
+## v7.3.0-7 (2026-12-20)
+
+> [!IMPORTANT]
+> **Update the resource pack together with the jar:** run `git -C resources pull` in the server
+> folder (or download [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource)
+> again), then restart the server.
 
 ### Added
 - Challenges made of parts: the Lua functions `CreateFatherChallenge`, `AttachChildChallenge`
@@ -31,6 +36,16 @@ are listed under **Unreleased**.
 - The server answers the 7.3 client's "teapot scene loaded" message (`HomeSceneInitFinishRsp`,
   CmdId 20565); before, it never answered. The missing main house in the realm (see the status
   page) is not fixed by it.
+- Serenitea Pot: the client asked again and again which realm to choose, because the current
+  realm (`HomeBasicInfo.cur_module_id`) went out on its 7.2 field number. It now uses 7.3 field 9
+  and the question no longer comes. Tested in the game.
+- A teapot layout saved by a 7.2 client is no longer sent back unchanged to a 7.3 client. 7.2 kept
+  the placed furniture on a field that 7.3 reads as furniture groups. The saved bytes are now only
+  resent if they were saved under the same game version; the furniture list the server keeps
+  itself is still sent. Not yet tested in the game.
+- 17 protocol classes that were not regenerated after earlier field corrections in the `.proto`
+  files (for example `DeleteFriendReq`, `Reliquary`, `SetEquipBatchRsp`) are generated again, so a
+  build from the repository matches the `.proto` files.
 
 ### Removed
 - `data/version/7.0.0/`: login region data for game version 7.0, which this server no longer

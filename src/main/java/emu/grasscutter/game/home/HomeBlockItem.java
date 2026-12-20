@@ -2,6 +2,7 @@ package emu.grasscutter.game.home;
 
 import com.google.protobuf.InvalidProtocolBufferException;
 import dev.morphia.annotations.*;
+import emu.grasscutter.GameConstants;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.binout.HomeworldDefaultSaveData;
 import emu.grasscutter.game.home.suite.HomeSuiteItem;
@@ -25,6 +26,9 @@ public class HomeBlockItem {
     List<HomeNPCItem> deployNPCList;
     List<HomeSuiteItem> suiteList;
     byte[] arrangementData;
+    // See HomeSceneItem.arrangementDataVersion: 7.2 saves put all furniture on field 1,
+    // which 7.3 reads as furniture groups.
+    String arrangementDataVersion;
 
     public static HomeBlockItem parseFrom(HomeworldDefaultSaveData.HomeBlock homeBlock) {
         // create from default setting
@@ -77,6 +81,7 @@ public class HomeBlockItem {
                         .map(HomeSuiteItem::parseFrom)
                         .toList();
         this.arrangementData = homeBlockArrangementInfo.toByteArray();
+        this.arrangementDataVersion = GameConstants.VERSION;
     }
 
     public int calComfort() {
@@ -86,7 +91,7 @@ public class HomeBlockItem {
 
     public HomeBlockArrangementInfo toProto() {
         var proto = HomeBlockArrangementInfo.newBuilder();
-        if (arrangementData != null) {
+        if (arrangementData != null && GameConstants.VERSION.equals(arrangementDataVersion)) {
             try {
                 proto.mergeFrom(arrangementData);
             } catch (InvalidProtocolBufferException exception) {

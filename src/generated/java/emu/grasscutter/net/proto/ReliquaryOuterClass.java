@@ -31,17 +31,17 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
      * @return A list containing the purchasedAppendPropIdList.
      */
     java.util.List<java.lang.Integer> getPurchasedAppendPropIdListList();
     /**
-     * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
      * @return The count of purchasedAppendPropIdList.
      */
     int getPurchasedAppendPropIdListCount();
     /**
-     * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The purchasedAppendPropIdList at the given index.
      */
@@ -65,17 +65,17 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
     int getAppendPropIdList(int index);
 
     /**
-     * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+     * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
      * @return A list containing the definiteAppendPropIdList.
      */
     java.util.List<java.lang.Integer> getDefiniteAppendPropIdListList();
     /**
-     * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+     * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
      * @return The count of definiteAppendPropIdList.
      */
     int getDefiniteAppendPropIdListCount();
     /**
-     * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+     * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The definiteAppendPropIdList at the given index.
      */
@@ -156,12 +156,12 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.ReliquaryOuterClass.Reliquary.class, emu.grasscutter.net.proto.ReliquaryOuterClass.Reliquary.Builder.class);
     }
 
-    public static final int _PURCHASED_APPEND_PROP_ID_LIST_FIELD_NUMBER = 20000;
+    public static final int _PURCHASED_APPEND_PROP_ID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList PurchasedAppendPropIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
      * @return A list containing the purchasedAppendPropIdList.
      */
     @java.lang.Override
@@ -170,14 +170,14 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       return PurchasedAppendPropIdList_;
     }
     /**
-     * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
      * @return The count of purchasedAppendPropIdList.
      */
     public int getPurchasedAppendPropIdListCount() {
       return PurchasedAppendPropIdList_.size();
     }
     /**
-     * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The purchasedAppendPropIdList at the given index.
      */
@@ -216,12 +216,12 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
     }
     private int appendPropIdListMemoizedSerializedSize = -1;
 
-    public static final int _DEFINITE_APPEND_PROP_ID_LIST_FIELD_NUMBER = 20001;
+    public static final int _DEFINITE_APPEND_PROP_ID_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList DefiniteAppendPropIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+     * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
      * @return A list containing the definiteAppendPropIdList.
      */
     @java.lang.Override
@@ -230,14 +230,14 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       return DefiniteAppendPropIdList_;
     }
     /**
-     * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+     * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
      * @return The count of definiteAppendPropIdList.
      */
     public int getDefiniteAppendPropIdListCount() {
       return DefiniteAppendPropIdList_.size();
     }
     /**
-     * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+     * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The definiteAppendPropIdList at the given index.
      */
@@ -339,14 +339,14 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         output.writeBool(6, IsRelicStarred_);
       }
       if (getPurchasedAppendPropIdListList().size() > 0) {
-        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(PurchasedAppendPropIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < PurchasedAppendPropIdList_.size(); i++) {
         output.writeUInt32NoTag(PurchasedAppendPropIdList_.getInt(i));
       }
       if (getDefiniteAppendPropIdListList().size() > 0) {
-        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(DefiniteAppendPropIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < DefiniteAppendPropIdList_.size(); i++) {
@@ -398,7 +398,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         }
         size += dataSize;
         if (!getPurchasedAppendPropIdListList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -412,7 +412,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         }
         size += dataSize;
         if (!getDefiniteAppendPropIdListList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -818,13 +818,13 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00000008;
                 break;
               } // case 48
-              case 160000: {
+              case 56: {
                 int v = input.readUInt32();
                 ensurePurchasedAppendPropIdListIsMutable();
                 PurchasedAppendPropIdList_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensurePurchasedAppendPropIdListIsMutable();
@@ -833,14 +833,14 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
+              } // case 58
+              case 64: {
                 int v = input.readUInt32();
                 ensureDefiniteAppendPropIdListIsMutable();
                 DefiniteAppendPropIdList_.addInt(v);
                 break;
-              } // case 160008
-              case 160010: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDefiniteAppendPropIdListIsMutable();
@@ -849,7 +849,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160010
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -875,7 +875,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
        * @return A list containing the purchasedAppendPropIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -884,14 +884,14 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return PurchasedAppendPropIdList_;
       }
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
        * @return The count of purchasedAppendPropIdList.
        */
       public int getPurchasedAppendPropIdListCount() {
         return PurchasedAppendPropIdList_.size();
       }
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
        * @param index The index of the element to return.
        * @return The purchasedAppendPropIdList at the given index.
        */
@@ -899,7 +899,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return PurchasedAppendPropIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The purchasedAppendPropIdList to set.
        * @return This builder for chaining.
@@ -914,7 +914,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
        * @param value The purchasedAppendPropIdList to add.
        * @return This builder for chaining.
        */
@@ -927,7 +927,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
        * @param values The purchasedAppendPropIdList to add.
        * @return This builder for chaining.
        */
@@ -941,7 +941,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 20000;</code>
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPurchasedAppendPropIdList() {
@@ -1043,7 +1043,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+       * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
        * @return A list containing the definiteAppendPropIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1052,14 +1052,14 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return DefiniteAppendPropIdList_;
       }
       /**
-       * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+       * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
        * @return The count of definiteAppendPropIdList.
        */
       public int getDefiniteAppendPropIdListCount() {
         return DefiniteAppendPropIdList_.size();
       }
       /**
-       * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+       * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
        * @param index The index of the element to return.
        * @return The definiteAppendPropIdList at the given index.
        */
@@ -1067,7 +1067,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return DefiniteAppendPropIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+       * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The definiteAppendPropIdList to set.
        * @return This builder for chaining.
@@ -1082,7 +1082,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+       * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
        * @param value The definiteAppendPropIdList to add.
        * @return This builder for chaining.
        */
@@ -1095,7 +1095,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+       * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
        * @param values The definiteAppendPropIdList to add.
        * @return This builder for chaining.
        */
@@ -1109,7 +1109,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 _definite_append_prop_id_list = 20001;</code>
+       * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDefiniteAppendPropIdList() {
@@ -1344,13 +1344,13 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017Reliquary.proto\"\337\001\n\tReliquary\022(\n\036_purc" +
-      "hased_append_prop_id_list\030\240\234\001 \003(\r\022\033\n\023app" +
-      "end_prop_id_list\030\005 \003(\r\022\'\n\035_definite_appe" +
-      "nd_prop_id_list\030\241\234\001 \003(\r\022\031\n\021_is_relic_sta" +
-      "rred\030\006 \001(\010\022\024\n\014main_prop_id\030\004 \001(\r\022\025\n\rprom" +
-      "ote_level\030\003 \001(\r\022\013\n\003exp\030\002 \001(\r\022\r\n\005level\030\001 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\017Reliquary.proto\"\333\001\n\tReliquary\022&\n\036_purc" +
+      "hased_append_prop_id_list\030\007 \003(\r\022\033\n\023appen" +
+      "d_prop_id_list\030\005 \003(\r\022%\n\035_definite_append" +
+      "_prop_id_list\030\010 \003(\r\022\031\n\021_is_relic_starred" +
+      "\030\006 \001(\010\022\024\n\014main_prop_id\030\004 \001(\r\022\025\n\rpromote_" +
+      "level\030\003 \001(\r\022\013\n\003exp\030\002 \001(\r\022\r\n\005level\030\001 \001(\rB" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

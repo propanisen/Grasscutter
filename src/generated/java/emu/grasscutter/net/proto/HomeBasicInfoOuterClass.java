@@ -82,12 +82,20 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
     int getLevel();
 
     /**
-     * <code>uint32 cur_module_id = 3;</code>
+     * <pre>
+     * 7.3: tested in game, with 9 the client knows the chosen realm (no realm choice popup)
+     * </pre>
+     *
+     * <code>uint32 cur_module_id = 9;</code>
      * @return The curModuleId.
      */
     int getCurModuleId();
 
     /**
+     * <pre>
+     * 7.3: unverified (dump fields 1/3/13 unnamed; 3 tested without effect)
+     * </pre>
+     *
      * <code>uint32 cur_room_scene_id = 1;</code>
      * @return The curRoomSceneId.
      */
@@ -252,10 +260,14 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       return level_;
     }
 
-    public static final int CUR_MODULE_ID_FIELD_NUMBER = 3;
+    public static final int CUR_MODULE_ID_FIELD_NUMBER = 9;
     private int curModuleId_ = 0;
     /**
-     * <code>uint32 cur_module_id = 3;</code>
+     * <pre>
+     * 7.3: tested in game, with 9 the client knows the chosen realm (no realm choice popup)
+     * </pre>
+     *
+     * <code>uint32 cur_module_id = 9;</code>
      * @return The curModuleId.
      */
     @java.lang.Override
@@ -266,6 +278,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
     public static final int CUR_ROOM_SCENE_ID_FIELD_NUMBER = 1;
     private int curRoomSceneId_ = 0;
     /**
+     * <pre>
+     * 7.3: unverified (dump fields 1/3/13 unnamed; 3 tested without effect)
+     * </pre>
+     *
      * <code>uint32 cur_room_scene_id = 1;</code>
      * @return The curRoomSceneId.
      */
@@ -305,14 +321,14 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(2, getLimitedShopInfo());
       }
-      if (curModuleId_ != 0) {
-        output.writeUInt32(3, curModuleId_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(ownerNickName_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 4, ownerNickName_);
       }
       if (exp_ != 0L) {
         output.writeUInt64(5, exp_);
+      }
+      if (curModuleId_ != 0) {
+        output.writeUInt32(9, curModuleId_);
       }
       if (isInEditMode_ != false) {
         output.writeBool(10, isInEditMode_);
@@ -338,16 +354,16 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getLimitedShopInfo());
       }
-      if (curModuleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, curModuleId_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(ownerNickName_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(4, ownerNickName_);
       }
       if (exp_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(5, exp_);
+      }
+      if (curModuleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, curModuleId_);
       }
       if (isInEditMode_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -737,11 +753,6 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                curModuleId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 24
               case 34: {
                 ownerNickName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
@@ -752,6 +763,11 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
                 bitField0_ |= 0x00000100;
                 break;
               } // case 40
+              case 72: {
+                curModuleId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 72
               case 80: {
                 isInEditMode_ = input.readBool();
                 bitField0_ |= 0x00000008;
@@ -1110,7 +1126,11 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private int curModuleId_ ;
       /**
-       * <code>uint32 cur_module_id = 3;</code>
+       * <pre>
+       * 7.3: tested in game, with 9 the client knows the chosen realm (no realm choice popup)
+       * </pre>
+       *
+       * <code>uint32 cur_module_id = 9;</code>
        * @return The curModuleId.
        */
       @java.lang.Override
@@ -1118,7 +1138,11 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return curModuleId_;
       }
       /**
-       * <code>uint32 cur_module_id = 3;</code>
+       * <pre>
+       * 7.3: tested in game, with 9 the client knows the chosen realm (no realm choice popup)
+       * </pre>
+       *
+       * <code>uint32 cur_module_id = 9;</code>
        * @param value The curModuleId to set.
        * @return This builder for chaining.
        */
@@ -1130,7 +1154,11 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 cur_module_id = 3;</code>
+       * <pre>
+       * 7.3: tested in game, with 9 the client knows the chosen realm (no realm choice popup)
+       * </pre>
+       *
+       * <code>uint32 cur_module_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurModuleId() {
@@ -1142,6 +1170,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private int curRoomSceneId_ ;
       /**
+       * <pre>
+       * 7.3: unverified (dump fields 1/3/13 unnamed; 3 tested without effect)
+       * </pre>
+       *
        * <code>uint32 cur_room_scene_id = 1;</code>
        * @return The curRoomSceneId.
        */
@@ -1150,6 +1182,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return curRoomSceneId_;
       }
       /**
+       * <pre>
+       * 7.3: unverified (dump fields 1/3/13 unnamed; 3 tested without effect)
+       * </pre>
+       *
        * <code>uint32 cur_room_scene_id = 1;</code>
        * @param value The curRoomSceneId to set.
        * @return This builder for chaining.
@@ -1162,6 +1198,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
+       * <pre>
+       * 7.3: unverified (dump fields 1/3/13 unnamed; 3 tested without effect)
+       * </pre>
+       *
        * <code>uint32 cur_room_scene_id = 1;</code>
        * @return This builder for chaining.
        */
@@ -1275,7 +1315,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       ".HomeLimitedShopInfo\022\025\n\013JDHBFLPNNFK\030\240\234\001 " +
       "\001(\r\022\027\n\017is_in_edit_mode\030\n \001(\010\022\026\n\016home_own" +
       "er_uid\030\r \001(\r\022\r\n\005level\030\017 \001(\r\022\025\n\rcur_modul" +
-      "e_id\030\003 \001(\r\022\031\n\021cur_room_scene_id\030\001 \001(\r\022\013\n" +
+      "e_id\030\t \001(\r\022\031\n\021cur_room_scene_id\030\001 \001(\r\022\013\n" +
       "\003exp\030\005 \001(\004B\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };

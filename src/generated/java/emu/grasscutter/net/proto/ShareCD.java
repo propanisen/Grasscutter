@@ -37,7 +37,7 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
     int getHABMJKBLIMA();
 
     /**
-     * <code>uint64 _cd_end_time = 20001;</code>
+     * <code>uint64 _cd_end_time = 8;</code>
      * @return The cdEndTime.
      */
     long getCdEndTime();
@@ -95,10 +95,10 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       return hABMJKBLIMA_;
     }
 
-    public static final int _CD_END_TIME_FIELD_NUMBER = 20001;
+    public static final int _CD_END_TIME_FIELD_NUMBER = 8;
     private long CdEndTime_ = 0L;
     /**
-     * <code>uint64 _cd_end_time = 20001;</code>
+     * <code>uint64 _cd_end_time = 8;</code>
      * @return The cdEndTime.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (CdEndTime_ != 0L) {
+        output.writeUInt64(8, CdEndTime_);
+      }
       if (hABMJKBLIMA_ != 0) {
         output.writeUInt32(20000, hABMJKBLIMA_);
-      }
-      if (CdEndTime_ != 0L) {
-        output.writeUInt64(20001, CdEndTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (CdEndTime_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(8, CdEndTime_);
+      }
       if (hABMJKBLIMA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20000, hABMJKBLIMA_);
-      }
-      if (CdEndTime_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(20001, CdEndTime_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
+              case 64: {
+                CdEndTime_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               case 160000: {
                 hABMJKBLIMA_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 160000
-              case 160008: {
-                CdEndTime_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -459,7 +459,7 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
 
       private long CdEndTime_ ;
       /**
-       * <code>uint64 _cd_end_time = 20001;</code>
+       * <code>uint64 _cd_end_time = 8;</code>
        * @return The cdEndTime.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
         return CdEndTime_;
       }
       /**
-       * <code>uint64 _cd_end_time = 20001;</code>
+       * <code>uint64 _cd_end_time = 8;</code>
        * @param value The cdEndTime to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint64 _cd_end_time = 20001;</code>
+       * <code>uint64 _cd_end_time = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearCdEndTime() {
@@ -554,9 +554,9 @@ public final class ShareCD extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\016_ShareCD.proto\"9\n\010_ShareCD\022\025\n\013HABMJKBL" +
-      "IMA\030\240\234\001 \001(\r\022\026\n\014_cd_end_time\030\241\234\001 \001(\004B\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\016_ShareCD.proto\"7\n\010_ShareCD\022\025\n\013HABMJKBL" +
+      "IMA\030\240\234\001 \001(\r\022\024\n\014_cd_end_time\030\010 \001(\004B\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

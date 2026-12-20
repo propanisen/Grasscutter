@@ -31,7 +31,7 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_enter_room_scene = 20000;</code>
+     * <code>bool is_enter_room_scene = 9;</code>
      * @return The isEnterRoomScene.
      */
     boolean getIsEnterRoomScene();
@@ -78,10 +78,10 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.HomeSceneJumpReqOuterClass.HomeSceneJumpReq.class, emu.grasscutter.net.proto.HomeSceneJumpReqOuterClass.HomeSceneJumpReq.Builder.class);
     }
 
-    public static final int IS_ENTER_ROOM_SCENE_FIELD_NUMBER = 20000;
+    public static final int IS_ENTER_ROOM_SCENE_FIELD_NUMBER = 9;
     private boolean isEnterRoomScene_ = false;
     /**
-     * <code>bool is_enter_room_scene = 20000;</code>
+     * <code>bool is_enter_room_scene = 9;</code>
      * @return The isEnterRoomScene.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isEnterRoomScene_ != false) {
-        output.writeBool(20000, isEnterRoomScene_);
+        output.writeBool(9, isEnterRoomScene_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
       int size = 0;
       if (isEnterRoomScene_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, isEnterRoomScene_);
+          .computeBoolSize(9, isEnterRoomScene_);
       }
       return size;
     }
@@ -363,11 +363,11 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 160000: {
+              case 72: {
                 isEnterRoomScene_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +387,7 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
 
       private boolean isEnterRoomScene_ ;
       /**
-       * <code>bool is_enter_room_scene = 20000;</code>
+       * <code>bool is_enter_room_scene = 9;</code>
        * @return The isEnterRoomScene.
        */
       @java.lang.Override
@@ -395,7 +395,7 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
         return isEnterRoomScene_;
       }
       /**
-       * <code>bool is_enter_room_scene = 20000;</code>
+       * <code>bool is_enter_room_scene = 9;</code>
        * @param value The isEnterRoomScene to set.
        * @return This builder for chaining.
        */
@@ -407,7 +407,7 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool is_enter_room_scene = 20000;</code>
+       * <code>bool is_enter_room_scene = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEnterRoomScene() {
@@ -482,9 +482,9 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026HomeSceneJumpReq.proto\"1\n\020HomeSceneJum" +
-      "pReq\022\035\n\023is_enter_room_scene\030\240\234\001 \001(\010B\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\026HomeSceneJumpReq.proto\"/\n\020HomeSceneJum" +
+      "pReq\022\033\n\023is_enter_room_scene\030\t \001(\010B\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

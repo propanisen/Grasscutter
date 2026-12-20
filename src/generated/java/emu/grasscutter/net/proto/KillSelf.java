@@ -31,7 +31,7 @@ public final class KillSelf extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float duration = 20000;</code>
+     * <code>float duration = 1;</code>
      * @return The duration.
      */
     float getDuration();
@@ -78,10 +78,10 @@ public final class KillSelf extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.KillSelf._KillSelf.class, emu.grasscutter.net.proto.KillSelf._KillSelf.Builder.class);
     }
 
-    public static final int DURATION_FIELD_NUMBER = 20000;
+    public static final int DURATION_FIELD_NUMBER = 1;
     private float duration_ = 0F;
     /**
-     * <code>float duration = 20000;</code>
+     * <code>float duration = 1;</code>
      * @return The duration.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class KillSelf extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (java.lang.Float.floatToRawIntBits(duration_) != 0) {
-        output.writeFloat(20000, duration_);
+        output.writeFloat(1, duration_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class KillSelf extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (java.lang.Float.floatToRawIntBits(duration_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20000, duration_);
+          .computeFloatSize(1, duration_);
       }
       return size;
     }
@@ -364,11 +364,11 @@ public final class KillSelf extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160005: {
+              case 13: {
                 duration_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160005
+              } // case 13
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -388,7 +388,7 @@ public final class KillSelf extends com.google.protobuf.GeneratedFile {
 
       private float duration_ ;
       /**
-       * <code>float duration = 20000;</code>
+       * <code>float duration = 1;</code>
        * @return The duration.
        */
       @java.lang.Override
@@ -396,7 +396,7 @@ public final class KillSelf extends com.google.protobuf.GeneratedFile {
         return duration_;
       }
       /**
-       * <code>float duration = 20000;</code>
+       * <code>float duration = 1;</code>
        * @param value The duration to set.
        * @return This builder for chaining.
        */
@@ -408,7 +408,7 @@ public final class KillSelf extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>float duration = 20000;</code>
+       * <code>float duration = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearDuration() {
@@ -483,9 +483,9 @@ public final class KillSelf extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017_KillSelf.proto\"\037\n\t_KillSelf\022\022\n\010durati" +
-      "on\030\240\234\001 \001(\002B\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\n\017_KillSelf.proto\"\035\n\t_KillSelf\022\020\n\010durati" +
+      "on\030\001 \001(\002B\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

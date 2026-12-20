@@ -16,6 +16,6 @@ public final class HandlerPlayerCancelMatchReq extends PacketHandler {
         if (p == null) return;
         if (!StygianMatchmaking.of(p.getServer()).reserved(p.getUid())) return;
         var f = StygianProtocol.fields(payload);
-        StygianMatchmaking.of(p.getServer()).cancel(p, f.getOrDefault(15, 0));
+        StygianMatchmaking.of(p.getServer()).cancel(p, f.getOrDefault(1, 0)); // 7.3: match_type 1
     }
 }

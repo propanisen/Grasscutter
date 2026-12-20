@@ -150,7 +150,13 @@ the map follows is not tested yet.
 
 **Co-Op Mode** (PC and Android together):
 - Joining a friend's world and walking around together works.
-- Domains together do not work: the co-op domain lobby is missing.
-- After the guest leaves, the host stays in co-op mode. "Disband" does nothing; log in again.
+- Domains together work through "Co-Op" at the domain entrance: two players who search for the
+  same domain are matched, confirm, and enter it together (tested 2026-12-20). Inviting a friend
+  into a domain team (the co-op lobby) is not there yet.
+- Puzzles for two players work, for example the heart-shaped chest on the island near Yaoguang
+  Shoal (tested 2026-12-20).
+- "Back to my world" for the guest and "Disband" for the host work (tested 2026-12-20).
+- When a guest closes the game instead, their character stays in the host's world for about 30
+  seconds, until the server notices the lost connection.
 - Friend requests to an offline player now come with the friend list (fixed, not yet tested).
 - Once, the first Android login right after a server restart dropped; the next one worked.

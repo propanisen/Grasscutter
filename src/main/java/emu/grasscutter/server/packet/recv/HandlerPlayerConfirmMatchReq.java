@@ -17,6 +17,6 @@ public final class HandlerPlayerConfirmMatchReq extends PacketHandler {
         if (!StygianMatchmaking.of(p.getServer()).reserved(p.getUid())) return;
         var f = StygianProtocol.fields(payload);
         StygianMatchmaking.of(p.getServer())
-                .confirm(p, f.getOrDefault(4, 0), f.getOrDefault(10, 0) != 0, false);
+                .confirm(p, f.getOrDefault(10, 0), f.getOrDefault(15, 0) != 0, false); // 7.3: match_type 10, is_agreed 15
     }
 }

@@ -140,43 +140,40 @@ public final class StygianProtocol {
         }
     }
 
-    // ---- 7.2.0 Matchmaking responses & notifications ----
+    // ---- 7.3 matchmaking responses & notifications (field numbers from the named 7.3 dump) ----
 
-    /** PlayerStartMatchRsp (21663): retcode = 3, match_type = 5, dungeon_id = 8. */
+    /** PlayerStartMatchRsp: match_type = 9, dungeon_id = 12, retcode = 15. */
     public static BasePacket startMatch(int type, int dungeon, int code) {
-        return packet(PacketOpcodes.PlayerStartMatchRsp, 3, code, 5, type, 8, dungeon);
+        return packet(PacketOpcodes.PlayerStartMatchRsp, 15, code, 9, type, 12, dungeon);
     }
 
     /**
-     * PlayerMatchInfoNotify (29576): match_type = 5, estimate = 7, begin = 9, host = 13, dungeon =
-     * 14.
+     * PlayerMatchInfoNotify: dungeon_id = 4, estimate_match_cost_time = 6, match_type = 7,
+     * match_begin_time = 11, host_uid = 13.
      */
     public static BasePacket matchInfo(int dungeon, int host, int now) {
         return packet(
-                PacketOpcodes.PlayerMatchInfoNotify, 5, 1, 7, 60, 9, now, 13, host, 14, dungeon);
+                PacketOpcodes.PlayerMatchInfoNotify, 7, 1, 6, 60, 11, now, 13, host, 4, dungeon);
     }
 
-    /**
-     * PlayerMatchSuccNotify (20579): dungeon = 6, match_type = 7, confirm_end_time = 14, host_uid =
-     * 15.
-     */
+    /** PlayerMatchSuccNotify: dungeon_id = 6, host_uid = 7, match_type = 13, confirm_end_time = 15. */
     public static BasePacket matchSuccess(int dungeon, int host, int end) {
-        return packet(PacketOpcodes.PlayerMatchSuccNotify, 6, dungeon, 7, 1, 14, end, 15, host);
+        return packet(PacketOpcodes.PlayerMatchSuccNotify, 6, dungeon, 13, 1, 15, end, 7, host);
     }
 
-    /** PlayerMatchStopNotify (5621): host_uid = 2, reason = 3, match_type = 5. */
+    /** PlayerMatchStopNotify: reason = 7, host_uid = 11, match_type = 15. */
     public static BasePacket matchStop(int host, int reason) {
-        return packet(PacketOpcodes.PlayerMatchStopNotify, 2, host, 3, reason, 5, 1);
+        return packet(PacketOpcodes.PlayerMatchStopNotify, 11, host, 7, reason, 15, 1);
     }
 
-    /** PlayerCancelMatchRsp (28081): retcode = 2, match_type = 10. */
+    /** PlayerCancelMatchRsp: match_type = 4, retcode = 6. */
     public static BasePacket cancelMatch(int type, int code) {
-        return packet(PacketOpcodes.PlayerCancelMatchRsp, 2, code, 10, type);
+        return packet(PacketOpcodes.PlayerCancelMatchRsp, 6, code, 4, type);
     }
 
     /**
-     * PlayerConfirmMatchRsp (26126): match_type = 1, retcode = 10, is_agreed = 13.
-     * PlayerGuestConfirmMatchRsp (20355): is_agreed = 4, retcode = 6, match_type = 13.
+     * PlayerConfirmMatchRsp: match_type = 2, retcode = 3, is_agreed = 7. The guest variant has no
+     * name in the 7.3 dump; it keeps its 7.2 numbers (is_agreed = 4, retcode = 6, match_type = 13).
      */
     public static BasePacket confirmMatch(int type, boolean agree, boolean guest, int code) {
         return guest
@@ -188,18 +185,18 @@ public final class StygianProtocol {
                         code,
                         13,
                         type)
-                : packet(PacketOpcodes.PlayerConfirmMatchRsp, 1, type, 10, code, 13, agree ? 1 : 0);
+                : packet(PacketOpcodes.PlayerConfirmMatchRsp, 2, type, 3, code, 7, agree ? 1 : 0);
     }
 
-    /** PlayerMatchAgreedResultNotify (23917): target_uid = 7, match_type = 9, reason = 15. */
+    /** PlayerMatchAgreedResultNotify: target_uid = 10, reason = 11, match_type = 13. */
     public static BasePacket matchAgreedResult(int targetUid, int matchType, int reason) {
         return packet(
                 PacketOpcodes.PlayerMatchAgreedResultNotify,
-                7,
+                10,
                 targetUid,
-                9,
+                13,
                 matchType,
-                15,
+                11,
                 reason);
     }
 }

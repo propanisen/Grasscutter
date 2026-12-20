@@ -10,7 +10,20 @@ are listed under **Unreleased**.
 - Tested in the game, from v7.3.0-5: no guards inside Nasha Town any more, and the crafting
   bench in Mondstadt works with the new bench handling as well.
 
+### Added
+- Co-op domains: "Co-Op" at a domain entrance now searches for another player. Two players who
+  search for the same domain are matched, both confirm, the guest joins the host's world and both
+  enter the domain together. The matchmaking packets use their 7.3 field numbers; until now only
+  the three Stygian queues were matched, with 7.2 numbers. Tested in the game with PC and phone.
+
 ### Fixed
+- Co-op: "Disband" (host) and leaving the co-op world did nothing, so the host stayed in co-op
+  mode alone (1/4) until logging in again. The 7.3 request (8236) is now handled. Tested in the
+  game.
+- Six artifact domains (Midsummer Courtyard, Valley of Remembrance, Domain of Guyun) gave no
+  reward at all and the reward tree could be used again and again: their 2-star artifact list in
+  `data/DungeonDrop.json` was empty, so the whole reward was refused. The lists are filled again.
+  Update `data/DungeonDrop.json` from this release; the server reloads it without a restart.
 - Domains: when the whole team fell or drowned, the game showed 0 revives and none of Revive,
   Restart or Leave could be chosen. The server now sends the domain's own death notice with the
   revives left (from the domain data, often 10) and answers all three choices: Revive brings the

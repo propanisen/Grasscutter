@@ -1879,6 +1879,8 @@ public final class PacketOpcodes {
     public static final int _PlayerSetStrangerChatSettingReq = 4689; // 7.1: 24352
     public static final int ClientTransmitReq = 21720; // 7.1: 7378
     public static final int BackMyWorldReq = 26567; // 7.1: 24714
+    /** 7.3, unnamed in the dump (scene_id = 6, point_id = 12): "Dissolve team" / leave co-op. */
+    public static final int MpLeaveReq = 8236;
     // public static final int LHKOPAOHLEL = -661;
     public static final int _CustomGalleryProgressUpdateNotify = 22299; // 7.1: 7623
     public static final int StoreItemChangeNotify = 21789; // 7.1: 26018

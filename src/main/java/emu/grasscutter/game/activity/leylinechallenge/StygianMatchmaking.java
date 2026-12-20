@@ -12,7 +12,10 @@ import emu.grasscutter.server.game.GameServer;
 import java.util.*;
 
 /**
- * Restricted to the three resource-backed Stygian dungeon queues (20003-20005), using 7.2.0 CmdIDs.
+ * Matchmaking for domains (match type 1): the three Stygian dungeon queues (20003-20005), tied to
+ * the Stygian schedule and world level, and every other domain this server can play, where two
+ * players who ask for the same domain are matched. After both confirm, the guest joins the host's
+ * world and both enter the domain together.
  */
 public final class StygianMatchmaking {
     private static final Map<GameServer, StygianMatchmaking> INSTANCES = new HashMap<>();
@@ -48,17 +51,30 @@ public final class StygianMatchmaking {
                 && p.getSceneLoadState() == SceneLoadState.LOADED;
     }
 
+    static boolean isStygian(int dungeon) {
+        return dungeon >= 20003 && dungeon <= 20005;
+    }
+
+    /** A domain other players can be matched for: known, and its scene can be played here. */
+    static boolean isMatchableDomain(int dungeon) {
+        var data = GameData.getDungeonDataMap().get(dungeon);
+        return data != null
+                && emu.grasscutter.scripts.SceneScriptIndex.get().canPlayScene(data.getSceneId());
+    }
+
     private boolean current(StygianMatchQueue.Run r) {
-        var schedule = LeyLineChallengeData.currentSchedule();
-        if (!LeyLineChallengeData.isScheduleActive(schedule) || schedule.id() != r.schedule)
-            return false;
+        if (isStygian(r.dungeon)) {
+            var schedule = LeyLineChallengeData.currentSchedule();
+            if (!LeyLineChallengeData.isScheduleActive(schedule) || schedule.id() != r.schedule)
+                return false;
+        }
         for (int uid : r.members) {
             Source s = sources.get(uid);
             Player p = server.getPlayerByUid(uid);
             if (s == null
                     || p != s.player()
                     || !p.isOnline()
-                    || p.getWorldLevel() != s.worldLevel()) return false;
+                    || (isStygian(r.dungeon) && p.getWorldLevel() != s.worldLevel())) return false;
             if (r.stage != StygianMatchQueue.Stage.LOADING
                     && (!eligible(p) || p.getScene() != s.scene())) return false;
             if (r.stage == StygianMatchQueue.Stage.LOADING) {
@@ -75,24 +91,35 @@ public final class StygianMatchmaking {
     }
 
     public synchronized void start(Player p, int type, int dungeon, int playId, int matchId) {
-        var schedule = LeyLineChallengeData.currentSchedule();
+        boolean stygian = isStygian(dungeon);
+        var schedule = stygian ? LeyLineChallengeData.currentSchedule() : null;
         int code = 0;
         if (type != 1
-                || dungeon < 20003
-                || dungeon > 20005
                 || playId != 0
                 || matchId != 0
-                || !GameData.getDungeonDataMap().containsKey(dungeon)
-                || !LeyLineChallengeData.isScheduleActive(schedule)) code = 1101;
+                || (stygian
+                        ? !GameData.getDungeonDataMap().containsKey(dungeon)
+                                || !LeyLineChallengeData.isScheduleActive(schedule)
+                        : !isMatchableDomain(dungeon))) code = 1101;
         else if (!eligible(p)) code = 1204;
         else if (queue.get(p.getUid()) != null) code = 1562;
         p.sendPacket(StygianProtocol.startMatch(type, dungeon, code));
-        if (code != 0) return;
-        queue.enqueue(p.getUid(), dungeon, schedule.id(), p.getWorldLevel(), now());
+        if (code != 0) {
+            Grasscutter.getLogger()
+                    .info("Domain matching refused uid={} dungeon={} code={}", p.getUid(), dungeon, code);
+            return;
+        }
+        // Outside Stygian any two players asking for the same domain are matched.
+        queue.enqueue(
+                p.getUid(),
+                dungeon,
+                stygian ? schedule.id() : 0,
+                stygian ? p.getWorldLevel() : 0,
+                now());
         sources.put(p.getUid(), new Source(p, p.getScene(), p.getWorldLevel()));
         p.sendPacket(StygianProtocol.matchInfo(dungeon, p.getUid(), (int) now()));
         Grasscutter.getLogger()
-                .info("Stygian matching queued uid={} dungeon={}", p.getUid(), dungeon);
+                .info("Domain matching queued uid={} dungeon={}", p.getUid(), dungeon);
         scheduleTick();
     }
 
@@ -119,6 +146,9 @@ public final class StygianMatchmaking {
         queue.confirm(p.getUid(), now());
         if (r.stage == StygianMatchQueue.Stage.PERMITS) {
             send(r, StygianProtocol.matchAgreedResult(r.host, 1, 0));
+            // The client's permit after the agreement has no known 7.3 number: once everyone
+            // agreed, the transfer starts on the next tick.
+            for (int uid : r.members) queue.permit(uid, r.host, now());
         }
     }
 
@@ -186,6 +216,23 @@ public final class StygianMatchmaking {
     private void enterMatched(StygianMatchQueue.Run r) {
         Player host = server.getPlayerByUid(r.host);
         Player guest = server.getPlayerByUid(r.members.get(1));
+        if (!isStygian(r.dungeon)) {
+            var dungeons = server.getDungeonSystem();
+            // The host opens the domain; the guest, now in the host's world, joins the same run.
+            if (!dungeons.enterDungeon(host, 0, r.dungeon, true)
+                    || !dungeons.enterDungeon(guest, 0, r.dungeon, true)) {
+                stop(r, 6);
+                return;
+            }
+            Grasscutter.getLogger()
+                    .info(
+                            "Domain matched entry host={} guest={} dungeon={}",
+                            host.getUid(),
+                            guest.getUid(),
+                            r.dungeon);
+            stop(r, 1);
+            return;
+        }
         var previous = guest.getScene();
         var position = new Position(guest.getPosition());
         int difficulty = LeyLineChallengeData.difficultyForDungeon(r.dungeon);

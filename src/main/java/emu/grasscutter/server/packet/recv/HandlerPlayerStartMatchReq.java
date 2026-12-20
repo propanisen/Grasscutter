@@ -8,8 +8,9 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.server.game.GameSession;
 
 /**
- * 7.2.0 PlayerStartMatchReq (20106): uint32 mp_play_id = 1; uint32 dungeon_id = 4; uint32 match_id
- * = 11; MatchType.Value match_type = 12;
+ * 7.3 PlayerStartMatchReq: uint32 mp_play_id = 1; uint32 match_id = 2; uint32 dungeon_id = 11;
+ * MatchType match_type = 15. Domains (match type 1) are matched with another player who asks for
+ * the same domain.
  */
 @Opcodes(PacketOpcodes.PlayerStartMatchReq)
 public final class HandlerPlayerStartMatchReq extends PacketHandler {
@@ -18,10 +19,9 @@ public final class HandlerPlayerStartMatchReq extends PacketHandler {
         var p = session.getPlayer();
         if (p == null) return;
         var f = StygianProtocol.fields(payload);
-        int matchType = f.getOrDefault(12, 0);
-        int dungeon = f.getOrDefault(4, 0);
-        if (matchType != 1 || dungeon < 20003 || dungeon > 20005) return;
+        int matchType = f.getOrDefault(15, 0);
+        int dungeon = f.getOrDefault(11, 0);
         StygianMatchmaking.of(p.getServer())
-                .start(p, matchType, dungeon, f.getOrDefault(1, 0), f.getOrDefault(11, 0));
+                .start(p, matchType, dungeon, f.getOrDefault(1, 0), f.getOrDefault(2, 0));
     }
 }

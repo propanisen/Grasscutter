@@ -47,7 +47,7 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 | ❌ | Announcements board | |
 | 🟡 | Serenitea Pot | It can be entered and left; furniture is not tested yet. |
 | ✅ | Ley Line Outcrops | |
-| 🟡 | Co-op | Walking together works; domains together do not. |
+| 🟡 | Co-op | Walking together, two-player puzzles and domains through matchmaking work; the co-op domain lobby (inviting friends) is not there yet. |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
 Why, since when and what exactly: [docs/status.md](docs/status.md).

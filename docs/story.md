@@ -52,6 +52,9 @@ An automatic test, the *story walk*, plays every quest step on the server. It ca
 or what the client shows, so "complete" here does not mean "tested in the game". "Complete" also
 counts skipped steps: the walk reaches the end, but those parts are not played.
 
+Every chapter from Mondstadt to Snezhnaya, as far as the 7.3 data goes (Snezhnaya Act VIII),
+is complete in the story walk.
+
 | Chapter | Story walk |
 | --- | --- |
 | Prologue (Mondstadt) | complete |

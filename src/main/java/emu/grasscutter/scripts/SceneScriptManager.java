@@ -87,6 +87,9 @@ public class SceneScriptManager {
     private final Map<Integer, SceneGroupInstance> cachedSceneGroupsInstances;
     private ScriptMonsterTideService scriptMonsterTideService;
     private final List<ScriptMonsterTideService> monsterTides = new ArrayList<>();
+    /** Challenges made of parts that Lua created but has not started yet, by challenge index. */
+    private final Map<Integer, emu.grasscutter.game.dungeons.challenge.FatherChallenge>
+            pendingFatherChallenges = new ConcurrentHashMap<>();
     private boolean restoringMonster;
     private ScriptMonsterSpawnService scriptMonsterSpawnService;
 
@@ -1236,6 +1239,27 @@ public class SceneScriptManager {
             this.monsterTides.remove(tide);
             if (this.scriptMonsterTideService == tide) this.scriptMonsterTideService = null;
         }
+    }
+
+    /**
+     * Stops one tide (EndMonsterTide): no more monsters follow. The monsters already in the scene
+     * stay; the group's own script decides what happens to them.
+     */
+    public Map<Integer, emu.grasscutter.game.dungeons.challenge.FatherChallenge>
+            getPendingFatherChallenges() {
+        return this.pendingFatherChallenges;
+    }
+
+    public synchronized boolean endMonsterTide(int groupId, String source) {
+        boolean found = false;
+        for (var tide : getMonsterTides(groupId)) {
+            if (!source.equals(tide.getSource())) continue;
+            tide.unload();
+            this.monsterTides.remove(tide);
+            if (this.scriptMonsterTideService == tide) this.scriptMonsterTideService = null;
+            found = true;
+        }
+        return found;
     }
 
     public synchronized void unloadCurrentMonsterTide() {

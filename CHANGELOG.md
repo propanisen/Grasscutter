@@ -6,6 +6,22 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+### Added
+- Challenges made of parts: the Lua functions `CreateFatherChallenge`, `AttachChildChallenge`
+  and `StartFatherChallenge` are implemented (134 scripts use them). Each part adds its success or
+  fail weight; the whole challenge succeeds or fails at its counts, and when its time runs out it
+  succeeds only if enough parts did. Parts that guard a gadget, survive, kill monsters or trigger
+  in time are tracked; parts of other kinds never decide. Tested in the game with the three
+  Guizhong Ballistas in *Turning Point* (Liyue Act III), which could not be finished before.
+
+### Fixed
+- Endless monster waves: the Lua function `EndMonsterTide` is implemented (4 scripts). In
+  *Turning Point* the Fatui no longer keep coming after the script ends a wave. Tested in the game.
+- A quest talk that sends the player into a dungeon from away from its entrance is no longer
+  blocked, if a running quest step waits for exactly that dungeon and entry point. The guard in
+  Liyue Harbor who leads to the Jade Chamber (*Turning Point*) stands about 190 m from the entry.
+  Tested in the game.
+
 ## v7.3.0-6 (2026-12-20)
 
 > [!IMPORTANT]

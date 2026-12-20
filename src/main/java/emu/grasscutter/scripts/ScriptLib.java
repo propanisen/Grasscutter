@@ -445,16 +445,55 @@ public class ScriptLib {
     }
 
     public int AttachChildChallenge(
-            int var1, int var2, int var3, int[] var4, LuaTable var5, LuaTable var6) {
-        logger.warn(
-                "[LUA] Call unimplemented AttachChildChallenge with {} {} {} {} {} {}",
-                var1,
-                var2,
-                var3,
-                var4,
-                var5,
-                var6);
+            int fatherIndex,
+            int childIndex,
+            int childId,
+            int[] params,
+            LuaTable unused,
+            LuaTable weights) {
+        logger.debug(
+                "[LUA] Call AttachChildChallenge with {} {} {} {}",
+                fatherIndex,
+                childIndex,
+                childId,
+                params);
+        var father = findFatherChallenge(fatherIndex);
+        if (father == null) return 1;
+        father.attach(
+                childIndex,
+                childId,
+                params,
+                tableInt(weights, "success", 1),
+                tableInt(weights, "fail", 1));
+        return 0;
+    }
 
+    @Nullable private emu.grasscutter.game.dungeons.challenge.FatherChallenge findFatherChallenge(
+            int fatherIndex) {
+        var pending = getSceneScriptManager().getPendingFatherChallenges().get(fatherIndex);
+        if (pending != null) return pending;
+        var running = getSceneScriptManager().getScene().getChallenge();
+        if (running instanceof emu.grasscutter.game.dungeons.challenge.FatherChallenge father
+                && father.getChallengeIndex() == fatherIndex
+                && father.inProgress()) return father;
+        logger.warn("[LUA] No father challenge with index {}", fatherIndex);
+        return null;
+    }
+
+    private static int tableInt(LuaTable table, String key, int fallback) {
+        if (table == null) return fallback;
+        var value = table.get(key);
+        return value.isnumber() ? value.toint() : fallback;
+    }
+
+    /**
+     * EndMonsterTide(context, groupId, tideId, endType): stops the tide started by AutoMonsterTide
+     * with this id. Quests use tides of 999 monsters that a timer ends, so without it the monsters
+     * never stop coming.
+     */
+    public int EndMonsterTide(int groupId, int tideId, int endType) {
+        logger.debug("[LUA] Call EndMonsterTide with {},{},{}", groupId, tideId, endType);
+        this.getSceneScriptManager().endMonsterTide(groupId, Integer.toString(tideId));
         return 0;
     }
 
@@ -668,14 +707,25 @@ public class ScriptLib {
         return 0;
     }
 
-    public int CreateFatherChallenge(int var1, int var2, int var3, LuaTable var4) {
-        logger.warn(
-                "[LUA] Call unimplemented CreateFatherChallenge with {} {} {} {}",
-                var1,
-                var2,
-                var3,
-                var4);
-
+    public int CreateFatherChallenge(
+            int challengeIndex, int challengeId, int timeLimit, LuaTable settings) {
+        logger.debug(
+                "[LUA] Call CreateFatherChallenge with {} {} {}",
+                challengeIndex,
+                challengeId,
+                timeLimit);
+        var group = this.currentGroup.get();
+        if (group == null) return 1;
+        var father =
+                new emu.grasscutter.game.dungeons.challenge.FatherChallenge(
+                        getSceneScriptManager().getScene(),
+                        group,
+                        challengeIndex,
+                        challengeId,
+                        timeLimit,
+                        tableInt(settings, "success", 1),
+                        tableInt(settings, "fail", 1));
+        getSceneScriptManager().getPendingFatherChallenges().put(challengeIndex, father);
         return 0;
     }
 
@@ -2049,9 +2099,27 @@ public class ScriptLib {
         return 0;
     }
 
-    public int StartFatherChallenge(int var1) {
-        logger.warn("[LUA] Call unimplemented StartFatherChallenge with {}", var1);
-
+    public int StartFatherChallenge(int challengeIndex) {
+        logger.debug("[LUA] Call StartFatherChallenge with {}", challengeIndex);
+        var father = getSceneScriptManager().getPendingFatherChallenges().remove(challengeIndex);
+        if (father == null) return 1;
+        var scene = getSceneScriptManager().getScene();
+        var existing = scene.getChallenge();
+        if (existing != null && existing.inProgress()) {
+            logger.warn(
+                    "StartFatherChallenge {}: another challenge is in progress", challengeIndex);
+            return 1;
+        }
+        scene.setChallenge(father);
+        father.start();
+        logger.info(
+                "Father challenge {} started: id={} time={} parts={} success={} fail={}",
+                challengeIndex,
+                father.getChallengeId(),
+                father.getTimeLimit(),
+                father.getChildren().size(),
+                father.getSuccessCount(),
+                father.getFailCount());
         return 0;
     }
 

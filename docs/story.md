@@ -10,17 +10,18 @@ How far the story gets on this server. Everything else is in [status.md](status.
 Last updated: 2026-12-20.
 
 <!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
-Main story works up to: **Three Poignant Perfumes**, Chapter I, Act II (Liyue).
+Main story works up to: **The Fond Farewell**, Chapter I, Act III (Liyue).
 
 ## Played in the game
 
-Played from a new account, now at Adventure Rank 54:
+Played from a new account, now at Adventure Rank 55:
 
 | Part | State |
 | --- | --- |
 | Prologue, Acts I to III | ✅ Finished, with the workarounds below. |
 | Chapter I, Act I (Liyue) | ✅ Finished. |
-| Chapter I, Act II (Liyue) | 🟡 *An Organization Known as Wangsheng*, *Moonfinger* and *Three Poignant Perfumes* finished; *The Realm Within* is open. |
+| Chapter I, Act II (Liyue) | ✅ Finished. |
+| Chapter I, Act III (Liyue) | ✅ Finished, from *The Floating Palace* to *The Fond Farewell*, including the fight with the three Guizhong Ballistas in *Turning Point*. |
 | Story Quests and side quests | ✅ Ten finished, see the list below. |
 | *Caribert* (after Sumeru) | 🟡 Runs on a test account, with skipped steps. |
 | Snezhnaya Act I | 🟡 The start was tried on a test account. |
@@ -43,6 +44,9 @@ details are in [dev/story-playtest.md](dev/story-playtest.md).
 **Defeat Dvalin** (Prologue Act III). Climbing onto him does not work in the story fight.
 - Shoot the weak spot with a bow instead, for example with the trial Venti.
 - In his weekly boss domain, climbing works.
+
+**Rex Lapis' body after Liyue Act III.** It still lies on Yujing Terrace after *The Fond Farewell*.
+The game shows it by itself: no server script or scene tag places it there.
 
 If a quest gets stuck for you, please open an issue with its name and the step it shows.
 

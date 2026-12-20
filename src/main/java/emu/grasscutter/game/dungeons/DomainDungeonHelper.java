@@ -449,7 +449,16 @@ public final class DomainDungeonHelper {
                             new Object[] {player.getUid(), n, n2});
             return false;
         }
-        if (!DomainDungeonHelper.isNearEntryPoint(player.getPosition(), pointData)) {
+        // A quest talk can send the player into its dungeon from wherever the speaker stands: the
+        // guard at Liyue Harbour (npc 2456) opens dungeon 102 at point 185, about 190 m away. Allow
+        // it only for the dungeon and point a running step waits for.
+        if (!DomainDungeonHelper.isNearEntryPoint(player.getPosition(), pointData)
+                && questEntersDungeon(player, n, n2)) {
+            Grasscutter.getLogger()
+                    .info(
+                            "Quest dungeon enter uid={} dungeon={} point={} away from the entry",
+                            new Object[] {player.getUid(), n2, n});
+        } else if (!DomainDungeonHelper.isNearEntryPoint(player.getPosition(), pointData)) {
             Position position = DomainDungeonHelper.resolveEntryAnchor(pointData);
             Position position2 = player.getPosition();
             Grasscutter.getLogger()

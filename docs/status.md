@@ -46,10 +46,11 @@ Last updated: 2026-12-20.
 
 | | Part | Notes |
 | --- | --- | --- |
-| 🟡 | Archon Quests | The Mondstadt Prologue and Liyue Act I are played to the end, Liyue Act II up to *Three Poignant Perfumes*. On the server-side story walk, Nod-Krai Acts VI to X and Snezhnaya up to Act VIII (7.3) are complete; not yet tested in the game beyond the start of Nod-Krai Act VI. |
+| 🟡 | Archon Quests | The Mondstadt Prologue and Liyue Acts I to III are played to the end. On the server-side story walk, Nod-Krai Acts VI to X and Snezhnaya up to Act VIII (7.3) are complete; not yet tested in the game beyond the start of Nod-Krai Act VI. |
 | 🟡 | Story Quests | Several finished, see [story.md](story.md#played-in-the-game). |
 | 🟡 | World quests | Some finished; 345 broken ones are not offered. |
 | 🟡 | Quests without scene scripts | The broken steps are skipped, with a chat message. |
+| 🟡 | Challenges made of parts | Lua `CreateFatherChallenge`, `AttachChildChallenge` and `StartFatherChallenge` (134 scripts) work for parts that guard a gadget, survive, kill monsters or trigger in time. Tested in the game in *Turning Point* (Liyue Act III). Parts of other kinds, such as counting triggers, never decide: such a challenge fails when its time runs out. |
 | 🟡 | Stuck quests | `/quest skip` (operators) and `/gm quest skip` (players) finish the current step the regular way, as an emergency fallback only. Not yet tested in the game. |
 | ❔ | Commissions | |
 | ❔ | Events | |

@@ -310,4 +310,49 @@ class UnplayableQuestsTest {
                         emu.grasscutter.data.binout.MainQuestData.class);
         assertEquals(QuestType.AQ, UnplayableQuests.typeOf(main));
     }
+
+    @Test
+    void aStepThatOnlyWaitsForTalksMissingFromTheTalkDataCannotFinish() {
+        var previous = UnplayableQuests.talkKnown;
+        UnplayableQuests.talkKnown = id -> id == 1100802;
+        try {
+            // A Teapot to Call Home, step 1100803: talk 1100803 has only its dialog line left.
+            var missing =
+                    step(
+                            1100803,
+                            11008,
+                            "\"finishCond\":[{\"type\":\"QUEST_CONTENT_COMPLETE_TALK\",\"param\":[1100803,0]}]");
+            assertEquals(
+                    "talk 1100803 is missing from the talk data",
+                    UnplayableQuests.missingTalkReason(missing));
+
+            var known =
+                    step(
+                            1100802,
+                            11008,
+                            "\"finishCond\":[{\"type\":\"QUEST_CONTENT_COMPLETE_TALK\",\"param\":[1100802,0]}]");
+            assertNull(UnplayableQuests.missingTalkReason(known));
+
+            // Either talk may finish the step: one that exists keeps it playable.
+            var either =
+                    step(
+                            1,
+                            11008,
+                            "\"finishCondComb\":\"LOGIC_OR\",\"finishCond\":["
+                                    + "{\"type\":\"QUEST_CONTENT_COMPLETE_TALK\",\"param\":[1100803,0]},"
+                                    + "{\"type\":\"QUEST_CONTENT_COMPLETE_TALK\",\"param\":[1100802,0]}]");
+            assertNull(UnplayableQuests.missingTalkReason(either));
+
+            // A step that waits for something else as well is left alone.
+            var mixed =
+                    step(
+                            2,
+                            11008,
+                            "\"finishCond\":[{\"type\":\"QUEST_CONTENT_COMPLETE_TALK\",\"param\":[1100803,0]},"
+                                    + "{\"type\":\"QUEST_CONTENT_FINISH_PLOT\",\"param\":[1,0]}]");
+            assertNull(UnplayableQuests.missingTalkReason(mixed));
+        } finally {
+            UnplayableQuests.talkKnown = previous;
+        }
+    }
 }

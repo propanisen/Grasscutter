@@ -21,6 +21,15 @@ are listed under **Unreleased**.
   blocked, if a running quest step waits for exactly that dungeon and entry point. The guard in
   Liyue Harbor who leads to the Jade Chamber (*Turning Point*) stands about 190 m from the entry.
   Tested in the game.
+- Quest steps that only wait for a talk missing from the talk data are skipped when the quest
+  starts or when the player logs in, like the other unplayable steps (152 steps of Archon, Story
+  and World Quests). *A Teapot to Call Home: Part I* no longer stops after the talk with Krst.
+  Tested in the game.
+
+### Removed
+- `data/version/7.0.0/`: login region data for game version 7.0, which this server no longer
+  supports.
+- `tools/data-patch-7.2.0/`: a one-time fix for the 7.2.0 resources, no longer used.
 
 ## v7.3.0-6 (2026-12-20)
 

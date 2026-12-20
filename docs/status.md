@@ -79,7 +79,7 @@ the map follows is not tested yet.
 | --- | --- | --- |
 | ✅ | Lowering the World Level in the menu | There is no waiting time. |
 | ✅ | Reward multiplier | `rates.rewards`, see [setup.md](setup.md#rewards). |
-| 🟡 | Adventure Rank, World Level | The first Ascension Quest is finished; the later ones are not tested yet. |
+| 🟡 | Adventure Rank, World Level | Ascension Quests up to Adventure Rank 55 finished in the game; the one at Adventure Rank 58 is not tested yet. |
 | 🟡 | Achievements | Quests, regions, waypoints, chests and oculi; other kinds not checked. Ley Line blossoms and the Mondstadt/Liyue chest counts are fixed but not yet tested. |
 | ✅ | Characters above level 90 | Raised to 95 and 100 in the menu. A 5-star character drawn again at C6 brings one Masterless Stella Fortuna, the material for it (tested in the game). |
 | ❌ | City reputation | No levels, requests or bounties. The chat says so. |

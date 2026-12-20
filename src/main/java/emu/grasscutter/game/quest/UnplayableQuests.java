@@ -577,9 +577,42 @@ public final class UnplayableQuests {
         return type != null && SKIPPED_TYPES.contains(type);
     }
 
+    /** Whether the client has a talk with this id: from the talk table or a quest's talk list. */
+    static IntPredicate talkKnown =
+            id ->
+                    GameData.getTalkConfigDataMap().containsKey(id)
+                            || GameData.getQuestTalkMap().containsKey(id);
+
+    /**
+     * Why a step that only waits for talks can never finish, or null: none of its talks exists in
+     * the talk data, so the client never starts one (A Teapot to Call Home, step 1100803, waits for
+     * talk 1100803, of which only the dialog line is left).
+     */
+    static String missingTalkReason(QuestData quest) {
+        if (quest == null) return null;
+        var conds = nonNull(quest.getFinishCond());
+        if (conds.isEmpty()) return null;
+        var possible = new int[conds.size()];
+        Integer missing = null;
+        for (int i = 0; i < conds.size(); i++) {
+            var cond = conds.get(i);
+            if (cond == null
+                    || cond.getType() != QuestContent.QUEST_CONTENT_COMPLETE_TALK
+                    || cond.getParam() == null
+                    || cond.getParam().length == 0
+                    || cond.getParam()[0] <= 0) return null;
+            int talk = cond.getParam()[0];
+            if (talkKnown.test(talk)) possible[i] = 1;
+            else if (missing == null) missing = talk;
+        }
+        if (missing == null || LogicType.calculate(quest.getFinishCondComb(), possible)) return null;
+        return "talk " + missing + " is missing from the talk data";
+    }
+
     /** Skips a step that just started if it cannot work. */
     static void onQuestStarted(GameQuest quest) {
-        var reason = get().reason(quest.getSubQuestId());
+        var listed = get().reason(quest.getSubQuestId());
+        var reason = listed != null ? listed : missingTalkReason(quest.getQuestData());
         if (reason == null) return;
         var main = GameData.getMainQuestDataMap().get(quest.getMainQuestId());
         if (main == null || !skipsSteps(typeOf(main))) return;

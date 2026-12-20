@@ -573,6 +573,19 @@ public final class NodKraiExploreSpawnHelper {
         return ep != null && ep.id >= 20000;
     }
 
+    /**
+     * Towns where chests keep no guards: {x, z, radius}. Towns have no hostile monsters in the
+     * game, and five level-88 guards attacked players arriving in Nasha Town.
+     */
+    static final double[][] TOWNS = {
+        {1665.0, 9460.0, 220.0}, // Nasha Town
+    };
+
+    static boolean inTown(double x, double z) {
+        for (var town : TOWNS) if (Math.hypot(x - town[0], z - town[1]) <= town[2]) return true;
+        return false;
+    }
+
     private static boolean isExcludedGuardSpot(ExplorePoint ep) {
         if (ep == null || ep.pos == null) return true;
         if (isFontainePoint(ep) || isNatlanPoint(ep) || isSumeru36Point(ep)) {
@@ -663,6 +676,7 @@ public final class NodKraiExploreSpawnHelper {
     }
 
     private static int[] guardMonsterIds(ExplorePoint ep) {
+        if (ep == null || ep.pos == null || inTown(ep.pos.getX(), ep.pos.getZ())) return new int[0];
         if (isFontainePoint(ep)) {
             // Common/mora: 3-5 clockwork and primordial beasts. Exquisite and above: one elite.
             if ("chest_common".equals(ep.kind) || "chest_mora".equals(ep.kind)) {

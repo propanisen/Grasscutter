@@ -30,6 +30,11 @@ public final class TalkConfigData extends GameResource {
             alternate = {"_npcId"})
     private List<Integer> npcId;
 
+    @SerializedName(
+            value = "nextTalks",
+            alternate = {"_nextTalks"})
+    private List<Integer> nextTalks;
+
     @Override
     public void onLoad() {
         this.finishExec =

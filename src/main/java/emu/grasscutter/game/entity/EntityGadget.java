@@ -945,8 +945,9 @@ public class EntityGadget extends EntityBaseGadget {
                         .setConfigId(this.getConfigId())
                         .setGadgetState(this.getState())
                         .setIsEnableInteract(
-                                emu.grasscutter.game.entity.gadget.GatherInteractHelper
-                                        .safeClientInteractEnabled(this))
+                                !isCraftingBenchModel(this.getGadgetId())
+                                        && emu.grasscutter.game.entity.gadget.GatherInteractHelper
+                                                .safeClientInteractEnabled(this))
                         .setAuthorityPeerId(this.getScene().getWorld().getHostPeerId());
 
         if (this.metaGadget != null) {
@@ -994,5 +995,17 @@ public class EntityGadget extends EntityBaseGadget {
         }
 
         return PlatformInfoOuterClass.PlatformInfo.newBuilder();
+    }
+
+    /** Crafting bench model placed by scene groups (Mondstadt, Liyue Harbor and others). */
+    static final int CRAFTING_BENCH_GADGET_ID = 70130004;
+
+    /**
+     * The bench's own interaction is off; the client still draws it and shows "Craft". With it
+     * on, the Liyue Harbor bench (group 133107141) showed no prompt, so MQ1012 ("grind the silk
+     * flowers") could not go on. Tested in the game in Liyue Harbor: bench visible, prompt there.
+     */
+    static boolean isCraftingBenchModel(int gadgetId) {
+        return gadgetId == CRAFTING_BENCH_GADGET_ID;
     }
 }

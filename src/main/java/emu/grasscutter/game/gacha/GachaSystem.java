@@ -31,6 +31,8 @@ import org.greenrobot.eventbus.Subscribe;
 public class GachaSystem extends BaseGameSystem {
     private static final int starglitterId = 221;
     private static final int stardustId = 222;
+    /** Masterless Stella Fortuna, the cost of the Lv. 95 and Lv. 100 breakthroughs. */
+    static final int masterlessStellaId = 104300;
     private final Int2ObjectMap<GachaBanner> gachaBanners;
     private WatchService watchService;
 
@@ -403,7 +405,7 @@ public class GachaSystem extends BaseGameSystem {
         gachaInfo.addTotalPulls(times);
         BannerPools pools = new BannerPools(banner, player);
         List<GachaItem> list = new ArrayList<>();
-        int stardust = 0, starglitter = 0;
+        int stardust = 0, starglitter = 0, masterlessStella = 0;
         boolean anyRadiance = false; // a lost 50/50 turned by Capturing Radiance in this response
 
         if (banner.isRemoveC6FromPool()) { // The ultimate form of pity (non-vanilla)
@@ -466,6 +468,24 @@ public class GachaSystem extends BaseGameSystem {
                 default:
                     if (constellation >= 6) { // C6, give consolation starglitter
                         addStarglitter = (itemData.getRankLevel() == 5) ? 25 : 5;
+                        int addMasterless =
+                                masterlessStellaFor(itemData.getRankLevel(), constellation);
+                        if (addMasterless > 0) {
+                            boolean firstMasterless =
+                                    masterlessStella == 0
+                                            && inventory
+                                                            .getInventoryTab(ItemType.ITEM_MATERIAL)
+                                                            .getItemById(masterlessStellaId)
+                                                    == null;
+                            gachaItem.addTransferItems(
+                                    GachaTransferItem.newBuilder()
+                                            .setItem(
+                                                    ItemParam.newBuilder()
+                                                            .setItemId(masterlessStellaId)
+                                                            .setCount(addMasterless))
+                                            .setIsTransferItemNew(firstMasterless));
+                            masterlessStella += addMasterless;
+                        }
                     } else { // C0-C5, give constellation item
                         if (banner.isRemoveC6FromPool()
                                 && constellation
@@ -560,6 +580,9 @@ public class GachaSystem extends BaseGameSystem {
         if (starglitter > 0) {
             inventory.addItem(starglitterId, starglitter);
         }
+        if (masterlessStella > 0) {
+            inventory.addItem(masterlessStellaId, masterlessStella);
+        }
 
         // Packets
         player.sendPacket(new PacketDoGachaRsp(banner, list, gachaInfo, anyRadiance));
@@ -571,6 +594,15 @@ public class GachaSystem extends BaseGameSystem {
         // Battle Pass trigger
         player.getBattlePassManager()
                 .triggerMission(WatcherTriggerType.TRIGGER_GACHA_NUM, 0, times);
+    }
+
+    /**
+     * A 5-star character drawn again at C6 also brings one Masterless Stella Fortuna, the
+     * material of the Lv. 95/100 breakthroughs (CONST_VALUE_RARE_GROWTH_PARAM names rank 5,
+     * item 104300 and constellation 6).
+     */
+    static int masterlessStellaFor(int rankLevel, int constellation) {
+        return rankLevel == 5 && constellation >= 6 ? 1 : 0;
     }
 
     static int projectedConstellation(

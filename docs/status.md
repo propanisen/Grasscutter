@@ -46,10 +46,11 @@ Last updated: 2026-12-19.
 
 | | Part | Notes |
 | --- | --- | --- |
-| 🟡 | Archon Quests | The Mondstadt Prologue and Liyue Act I are played to the end. On the server-side story walk, Snezhnaya up to Act VIII (7.3) is complete; not yet tested in the game. |
+| 🟡 | Archon Quests | The Mondstadt Prologue and Liyue Act I are played to the end, Liyue Act II up to *Three Poignant Perfumes*. On the server-side story walk, Nod-Krai Acts VI to X and Snezhnaya up to Act VIII (7.3) are complete; not yet tested in the game beyond the start of Nod-Krai Act VI. |
 | 🟡 | Story Quests | Several finished, see [story.md](story.md#played-in-the-game). |
 | 🟡 | World quests | Some finished; 345 broken ones are not offered. |
 | 🟡 | Quests without scene scripts | The broken steps are skipped, with a chat message. |
+| 🟡 | Stuck quests | `/quest skip` (operators) and `/gm quest skip` (players) finish the current step the regular way, as an emergency fallback only. Not yet tested in the game. |
 | ❔ | Commissions | |
 | ❔ | Events | |
 
@@ -79,7 +80,7 @@ the map follows is not tested yet.
 | ✅ | Reward multiplier | `rates.rewards`, see [setup.md](setup.md#rewards). |
 | 🟡 | Adventure Rank, World Level | The first Ascension Quest is finished; the later ones are not tested yet. |
 | 🟡 | Achievements | Quests, regions, waypoints, chests and oculi; other kinds not checked. Ley Line blossoms and the Mondstadt/Liyue chest counts are fixed but not yet tested. |
-| ✅ | Characters above level 90 | Raised to 95 and 100 in the menu. |
+| ✅ | Characters above level 90 | Raised to 95 and 100 in the menu. A 5-star character drawn again at C6 brings one Masterless Stella Fortuna, the material for it (tested in the game). |
 | ❌ | City reputation | No levels, requests or bounties. The chat says so. |
 | ❔ | Adventurer Handbook | The domain list works, the rest is not tested. |
 | ❔ | Offerings | |
@@ -113,7 +114,7 @@ the map follows is not tested yet.
 | ❔ | Stygian Onslaught | |
 | 🟡 | Serenitea Pot | Choosing a realm, entering and leaving (over the map) work; placing furniture is not tested yet. |
 | ❔ | Imaginarium Theater | |
-| ❔ | Fishing, crafting, forging | |
+| 🟡 | Fishing, crafting, forging | Crafting at the Liyue Harbor bench is tested in the game with v7.3.0-5; the Mondstadt bench was tested before that change. Forging was tested on 7.3; fishing not yet. |
 
 **Miliastra Wonderland (7.3):**
 - Works in the game: making the Wonderland figure (it stays after a new login), the hall with

@@ -7,23 +7,24 @@
 
 How far the story gets on this server. Everything else is in [status.md](status.md).
 
-Last updated: 2026-12-19.
+Last updated: 2026-12-20.
 
 <!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
-Main story works up to: **An Organization Known as Wangsheng**, Chapter I, Act II (Liyue).
+Main story works up to: **Three Poignant Perfumes**, Chapter I, Act II (Liyue).
 
 ## Played in the game
 
-Played from a new account, now at Adventure Rank 51:
+Played from a new account, now at Adventure Rank 54:
 
 | Part | State |
 | --- | --- |
 | Prologue, Acts I to III | ✅ Finished, with the workarounds below. |
 | Chapter I, Act I (Liyue) | ✅ Finished. |
-| Chapter I, Act II (Liyue) | 🟡 *An Organization Known as Wangsheng* finished; *Moonfinger* is open. |
+| Chapter I, Act II (Liyue) | 🟡 *An Organization Known as Wangsheng*, *Moonfinger* and *Three Poignant Perfumes* finished; *The Realm Within* is open. |
 | Story Quests and side quests | ✅ Ten finished, see the list below. |
 | *Caribert* (after Sumeru) | 🟡 Runs on a test account, with skipped steps. |
 | Snezhnaya Act I | 🟡 The start was tried on a test account. |
+| Nod-Krai Act VI | 🟡 On a test account up to *The Night the Moon Returns Home*, steps 602703/602704 (Columbina): entering the night version of Nasha Town works. |
 
 Finished Story Quests and side quests: *Kaeya's Troubles*, *Kaeya's Gain*,
 *Mystery of the Arcadian Ruins*, *License to Glide*, *Glide With the Wind*, *Outrider Style*,
@@ -61,8 +62,7 @@ counts skipped steps: the walk reaches the end, but those parts are not played.
 | Chapter IV (Fontaine) | complete |
 | Chapter V (Natlan) | complete, many steps skipped |
 | Nod-Krai, Prelude to Act V | complete |
-| Nod-Krai Act VI | stops at step 602731 |
-| Nod-Krai Acts VII to X | not reached yet |
+| Nod-Krai Acts VI to X | complete, 16 steps skipped (entering a scene, quest variables set by the client) |
 | Snezhnaya, Acts I to IV | complete |
 | Snezhnaya, Acts V to VIII (7.2 and 7.3) | complete, 23 steps skipped; start conditions derived, see below |
 | Story Quests of Amber, Razor, Yoimiya and Ayaka | complete |

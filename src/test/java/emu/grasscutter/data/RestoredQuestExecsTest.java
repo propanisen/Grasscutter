@@ -69,6 +69,15 @@ class RestoredQuestExecsTest {
         assertEquals(QuestExec.QUEST_EXEC_REFRESH_GROUP_SUITE, kaeya.beginExec.get(0).getType());
     }
 
+    @Test
+    void nodKraiActSixUnlocksTheEntranceToNightNashaTown() {
+        var entries = RestoredQuestExecs.read(RestoredQuestExecs.MANUAL);
+        var opening = entries.stream().filter(e -> e.subId == 602701).findFirst().orElseThrow();
+        var exec = opening.beginExec.get(0);
+        assertEquals(QuestExec.QUEST_EXEC_UNLOCK_POINT, exec.getType());
+        assertArrayEquals(new String[] {"3", "1814"}, exec.getParam());
+    }
+
     private static List<QuestData.QuestExecParam> nonNull(List<QuestData.QuestExecParam> list) {
         return list == null ? List.of() : list;
     }

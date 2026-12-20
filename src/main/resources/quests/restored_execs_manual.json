@@ -1,3 +1,4 @@
 [
-{"subId":800921,"beginExec":[{"type":"QUEST_EXEC_REGISTER_DYNAMIC_GROUP","param":["3","133302728"],"param_str":""}]}
+{"subId":800921,"beginExec":[{"type":"QUEST_EXEC_REGISTER_DYNAMIC_GROUP","param":["3","133302728"],"param_str":""}]},
+{"subId":602701,"beginExec":[{"type":"QUEST_EXEC_UNLOCK_POINT","param":["3","1814"],"param_str":""}]}
 ]

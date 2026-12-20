@@ -61,6 +61,7 @@ public final class RestoredAcceptConditions {
     static final String STATE_DEADLOCK_DERIVED = "/quests/state_deadlock_derived.json";
     static final String ROLLBACK_BRANCH_DERIVED = "/quests/rollback_branch_derived.json";
     static final String ORDER_CHAIN_3_7 = "/quests/order_chain_3_7.json";
+    static final String SIDE_STEPS_DERIVED = "/quests/side_steps_derived.json";
     static final String ORDER_GAP_DERIVED = "/quests/order_gap_derived.json";
 
     private RestoredAcceptConditions() {}
@@ -76,6 +77,7 @@ public final class RestoredAcceptConditions {
                 + applyBypass(read(STATE_DEADLOCK_DERIVED))
                 + applyBypass(read(ROLLBACK_BRANCH_DERIVED))
                 + applyBypass(read(ORDER_CHAIN_3_7))
+                + applyBypass(read(SIDE_STEPS_DERIVED))
                 + apply(read(ORDER_GAP_DERIVED))
                 + PlaceholderOrderChain.apply();
     }
@@ -130,6 +132,14 @@ public final class RestoredAcceptConditions {
      * 324) waited for the first talk with Marjorie, so it came after the talk or not at all; in
      * the 3.7 data both steps start once the quest is open. About 4500 steps differ like this; only
      * steps checked in the game are listed.
+     *
+     * <p>{@code /quests/side_steps_derived.json} is derived for quests whose hidden side steps the
+     * 7.3 data orders in front of the first visible step. In "The Night the Moon Returns Home"
+     * (Nod-Krai Act VI) 602701 waited for the last of 23 hidden steps, while every talk that moves
+     * those steps is only offered while the visible step 602703 runs: the quest never showed and
+     * stopped at 602731. The visible steps now start in order from the quest's opening step, and
+     * the hidden steps start together once 602703 runs. 602704 starts with 602703 too: the talk
+     * that finishes 602703 is only offered while 602704 runs.
      */
     static int applyBypass(List<Entry> entries) {
         int replaced = 0;

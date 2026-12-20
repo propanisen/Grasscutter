@@ -34,7 +34,9 @@ public final class GmCommand implements CommandHandler {
                     "gm oculus offer - offer your oculi to the Statue of The Seven of the region"
                             + " you are in, as its menu would",
                     "gm wonderland - go into the Miliastra Wonderland hall, or back to Teyvat"
-                            + " when you are in a hall");
+                            + " when you are in a hall",
+                    "gm quest skip [quest] [rounds|all] - finish the current step of a quest the"
+                            + " normal way, e.g. when it is stuck");
 
     @Override
     public CommandLine createCommandLine(Player sender, Player targetPlayer) {
@@ -46,6 +48,15 @@ public final class GmCommand implements CommandHandler {
         oculus.addSubcommand("offer", new OculusOffer(sender, targetPlayer));
         root.addSubcommand("oculus", oculus, "oculi");
         root.addSubcommand("wonderland", new Wonderland(sender, targetPlayer), "hall");
+        // The same skip the admin command /quest skip has, for the player's own quests.
+        var quest = new CommandLine(new QuestRoot(sender));
+        quest.addSubcommand(
+                "skip",
+                new QuestCommand()
+                        .createCommandLine(sender, targetPlayer)
+                        .getSubcommands()
+                        .get("skip"));
+        root.addSubcommand("quest", quest);
         return root;
     }
 
@@ -60,6 +71,20 @@ public final class GmCommand implements CommandHandler {
         @Override
         public void run() {
             sendHelp(sender);
+        }
+    }
+
+    @CommandLine.Command(name = "quest")
+    private static final class QuestRoot implements Runnable {
+        private final Player sender;
+
+        private QuestRoot(Player sender) {
+            this.sender = sender;
+        }
+
+        @Override
+        public void run() {
+            CommandOutput.sendMessage(sender, SUBCOMMANDS.getLast());
         }
     }
 

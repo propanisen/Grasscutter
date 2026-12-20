@@ -38,7 +38,7 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 | ✅ | Wishes, shops | |
 | ✅ | Adventure Rank, World Level, reward multiplier | |
 | ✅ | Android 7.3 | Played with the 7.3.0 app, including the game download from the server. |
-| 🟡 | Story | Server-side through Natlan, Nod-Krai Act V and Snezhnaya; in the game up to *An Organization Known as Wangsheng* (Liyue). [Story](docs/story.md) |
+| 🟡 | Story | Server-side through Natlan, Nod-Krai Act X and Snezhnaya Act VIII; in the game up to *Three Poignant Perfumes* (Liyue). [Story](docs/story.md) |
 | 🟡 | Achievements | Only some kinds are granted. |
 | 🟡 | Domains | Many newer ones are not playable, among them 124 of the 300 Artifact, Talent and Weapon levels. Dvalin works. |
 | 🟡 | Miliastra Wonderland | Figure, hall and merchant work; the Look-Kombi screen and levels do not yet. [Details](docs/status.md#activities) |

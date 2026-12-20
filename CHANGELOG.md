@@ -6,6 +6,44 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+## v7.3.0-5 (2026-12-20)
+
+> [!IMPORTANT]
+> **Update the resource pack together with the jar:** run `git -C resources pull` in the server
+> folder (or download [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource)
+> again), then restart the server. This release needs the new pack: it adds the block files of
+> 31 scenes, without which quest rooms such as the night version of Nasha Town cannot be entered.
+
+### Added
+- `/quest skip [mainQuestId] [steps|all]` for operators and `/gm quest skip` for players finish
+  the current quest step the regular way, as if it had been played (AstaPS #325). Meant only as
+  an emergency fallback for a stuck quest; stuck quests are fixed at the cause. Not yet tested in
+  the game.
+- A 5-star character drawn again at C6 also brings one Masterless Stella Fortuna, the material
+  for the Lv. 95 and Lv. 100 breakthroughs, next to the 25 Masterless Starglitter. The wish card
+  shows it. Tested in the game.
+
+### Fixed
+- Nod-Krai Act VI never started: the first steps of its quests only wait for a placeholder in
+  the 7.3 data. It now starts after Act V at Adventure Rank 28, like Acts V and VII. The story
+  walk now gets through Nod-Krai Act X and Snezhnaya Act VIII.
+- Nod-Krai Act VI, *The Night the Moon Returns Home*: the quest stopped at step 602731 and its
+  entrance to the night version of Nasha Town was locked. The hidden steps come in the right
+  order now and the entrance is unlocked when the quest starts. Tested in the game up to the talk
+  with Columbina (steps 602703 and 602704).
+- Liyue Chapter I Act II: after buying the silk flowers the quest did not go on. The follow-up
+  talk with Zhongli was turned down because the client reports it with the flower seller, the
+  person the conversation started with. Follow-up talks now accept the NPCs of the talks that
+  lead to them; 784 talk chains in the data change NPC like this. Tested in the game.
+- Liyue Chapter I Act II, "grind the silk flowers": the bench in Liyue Harbor offered no "Craft",
+  so the quest could not go on. The bench placed by the server hid the prompt; its own
+  interaction is now off, the bench stays visible and "Craft" works. Tested in the game in Liyue
+  Harbor; the other benches of this kind (Mondstadt and others) are not yet tested with it.
+- 31 scenes had group scripts but no block file, so their quest rooms could not be entered (for
+  example dungeon 1282 of Nod-Krai Act VI). The resource pack now has them.
+- Nasha Town: chests at explore points no longer bring level-88 guards inside the town. Not yet
+  tested in the game, and other towns are not checked yet.
+
 ## v7.3.0-4 (2026-12-19)
 
 > [!IMPORTANT]

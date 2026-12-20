@@ -29,6 +29,10 @@ public final class RestoredQuestExecs {
      * Actions that no data set has but the scripts show. Caribert 800921 waits for "13330272801",
      * which only the script of the dynamic group 133302728 sends; nothing loads that group, and
      * 800918 drops it again, so 800921 loads it.
+     *
+     * <p>Nod-Krai Act VI enters the night version of Nasha Town (dungeon 1282) through the entry
+     * at point 1814, which the data only locks again at the end (602705). Without the unlock the
+     * entry never showed and "Go to Nasha Town" could not finish, so 602701 unlocks it.
      */
     static final String MANUAL = "/quests/restored_execs_manual.json";
 

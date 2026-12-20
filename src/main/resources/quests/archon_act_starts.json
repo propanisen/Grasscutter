@@ -96,6 +96,14 @@
     "source": "Unlock: \"In the Shifting Light of the Moon\" opens after Act IV \"An Elegy for Faded Moonlight\" (Game8 quest guide); act order from the Fandom change history https://genshin-impact.fandom.com/wiki/Song_of_the_Welkin_Moon/Change_History. Chapter 1604 (Act IV) ends with 6020, which names no next quest. Rank matches needPlayerLevel of chapter 1605."
   },
   {
+    "chapter": 1606,
+    "head": 6024,
+    "rank": 28,
+    "after": [1605],
+    "name": "Song of the Welkin Moon Act VI \"Melting Moonlight in the Morning Mist\" (Nod-Krai)",
+    "source": "Unlock: Act V \"A Nocturne of the Far North\" completed (Game8 unlock guide https://game8.co/games/Genshin-Impact/archives/567336, search snippet; the page itself refuses automated fetches). Chapter 1605 ends with 6026, which names no next quest; 6024 suggests 6027 and 6027 suggests 6028. In the 7.3 data the first steps of 6024, 6027 and 6028 only wait for the quest 0 placeholder. Rank matches needPlayerLevel of chapter 1606."
+  },
+  {
     "chapter": 1607,
     "head": 6003,
     "rank": 28,

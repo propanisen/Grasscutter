@@ -39,4 +39,12 @@ class GmCommandTest {
         assertEquals("", metadata.permission());
         assertEquals("gm", metadata.label());
     }
+
+    @Test
+    void playersCanSkipTheirOwnQuestSteps() {
+        var quest = new GmCommand().createCommandLine(null, null).getSubcommands().get("quest");
+        assertNotNull(quest);
+        assertTrue(quest.getSubcommands().containsKey("skip"));
+        assertTrue(GmCommand.SUBCOMMANDS.getLast().startsWith("gm quest skip"));
+    }
 }

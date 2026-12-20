@@ -4,6 +4,26 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
+## v7.3.0-8 (2026-12-20)
+
+> [!IMPORTANT]
+> **Update the resource pack together with the jar:** run `git -C resources pull` in the server
+> folder (or download [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource)
+> again), then restart the server.
+
+### Fixed
+- Serenitea Pot: the main house is back in the realm on 7.3, and Tubby no longer floats in the
+  air. The 7.3 client keeps placed furniture, the main house included, on field 9 of
+  `HomeBlockArrangementInfo` and the fixed furniture on field 15; the server had the two the other
+  way round. So the client never saw the realm's house and asked to place one. A layout already
+  saved under v7.3.0-1 to v7.3.0-7 (placed furniture stored as fixed furniture) is moved back once
+  when it is loaded. Tested in the game: the house stands, Tubby stands next to it, and the quest
+  goes on.
+
+### Known issues
+- Tubby's realm overview (trust rank, realm name, adeptal energy, companions) shows placeholder
+  values on 7.3.
+
 ## v7.3.0-7 (2026-12-20)
 
 > [!IMPORTANT]

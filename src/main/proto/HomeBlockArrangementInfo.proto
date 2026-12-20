@@ -13,10 +13,10 @@ import "HomeNpcData.proto";
 import "WeekendDjinnInfo.proto";
 
 message HomeBlockArrangementInfo {
-  repeated HomeFurnitureData deploy_furniure_list = 15; // 7.3: the only free HomeFurnitureData field (dump HBPFOLHJPLD); AstaPS agrees
+  repeated HomeFurnitureData deploy_furniure_list = 9; // 7.3: tested in game, the client saves placed furniture and the main house here
   repeated HomeFurnitureCustomSuiteData furniture_custom_suite_list = 6;
   repeated HomeNpcData deploy_npc_list = 13;
-  repeated HomeFurnitureData persistent_furniture_list = 9;
+  repeated HomeFurnitureData persistent_furniture_list = 15; // 7.3: the other HomeFurnitureData field
   repeated WeekendDjinnInfo weekend_djinn_info_list = 12;
   repeated HomeAnimalData deploy_animal_list = 7;
   repeated HomeFurnitureGroupData furniture_group_list = 1;

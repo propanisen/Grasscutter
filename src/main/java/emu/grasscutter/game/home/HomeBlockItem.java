@@ -29,6 +29,10 @@ public class HomeBlockItem {
     // See HomeSceneItem.arrangementDataVersion: 7.2 saves put all furniture on field 1,
     // which 7.3 reads as furniture groups.
     String arrangementDataVersion;
+    // 1 = the furniture lists are known to use the 7.3 meaning. Versions v7.3.0-1 to -7 had the
+    // deployed (7.3 field 9) and persistent (field 15) lists swapped, so a layout saved by a 7.3
+    // client landed in persistentFurnitureList with an empty deployFurnitureList.
+    int furnitureListRevision;
 
     public static HomeBlockItem parseFrom(HomeworldDefaultSaveData.HomeBlock homeBlock) {
         // create from default setting
@@ -82,6 +86,7 @@ public class HomeBlockItem {
                         .toList();
         this.arrangementData = homeBlockArrangementInfo.toByteArray();
         this.arrangementDataVersion = GameConstants.VERSION;
+        this.furnitureListRevision = 1;
     }
 
     public int calComfort() {
@@ -147,6 +152,13 @@ public class HomeBlockItem {
         }
         if (this.suiteList == null) {
             this.suiteList = List.of();
+        }
+        if (this.furnitureListRevision < 1) {
+            if (this.deployFurnitureList.isEmpty() && !this.persistentFurnitureList.isEmpty()) {
+                this.deployFurnitureList = this.persistentFurnitureList;
+                this.persistentFurnitureList = List.of();
+            }
+            this.furnitureListRevision = 1;
         }
     }
 }

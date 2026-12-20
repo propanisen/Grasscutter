@@ -48,6 +48,47 @@ final class HomeLegacyArrangementBytesTest {
         assertFalse(scene.toProto().getUnknownFields().asMap().isEmpty());
     }
 
+    @Test
+    void layoutSavedWithSwappedListsIsMovedBackOnce() {
+        var house = HomeFurnitureItem.of()
+                        .furnitureId(3750102)
+                        .guid(200101002)
+                        .spawnPos(new emu.grasscutter.game.world.Position(803.56f, 318.15f, 120.93f))
+                        .spawnRot(new emu.grasscutter.game.world.Position())
+                        .build();
+        var block = block(null, GameConstants.VERSION);
+        block.setDeployFurnitureList(java.util.List.of());
+        block.setPersistentFurnitureList(java.util.List.of(house));
+        var proto = block.toProto();
+        assertEquals(1, proto.getDeployFurniureListCount());
+        assertEquals(3750102, proto.getDeployFurniureList(0).getFurnitureId());
+        assertEquals(0, proto.getPersistentFurnitureListCount());
+        assertEquals(1, block.getFurnitureListRevision());
+
+        // Once migrated, a persistent-only list stays where it is.
+        block.setDeployFurnitureList(java.util.List.of());
+        block.setPersistentFurnitureList(java.util.List.of(house));
+        assertEquals(1, block.toProto().getPersistentFurnitureListCount());
+    }
+
+    @Test
+    void sevenThreeClientPutsPlacedFurnitureOnField9() throws Exception {
+        // Logged from a 7.3 client saving its realm: the main house arrived on field 9.
+        var furniture = new ByteArrayOutputStream();
+        var f = CodedOutputStream.newInstance(furniture);
+        f.writeUInt32(1, 3750102);
+        f.flush();
+        var out = new ByteArrayOutputStream();
+        var coded = CodedOutputStream.newInstance(out);
+        coded.writeByteArray(9, furniture.toByteArray());
+        coded.flush();
+        var info =
+                emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass
+                        .HomeBlockArrangementInfo.parseFrom(out.toByteArray());
+        assertEquals(1, info.getDeployFurniureListCount());
+        assertEquals(3750102, info.getDeployFurniureList(0).getFurnitureId());
+    }
+
     private static HomeBlockItem block(byte[] data, String version) {
         return HomeBlockItem.of()
                 .blockId(1)

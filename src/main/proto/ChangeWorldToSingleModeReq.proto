@@ -1,0 +1,6 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 dump: empty, CmdId 26157. Sent when a player leaves co-op for their own world.
+message ChangeWorldToSingleModeReq {}

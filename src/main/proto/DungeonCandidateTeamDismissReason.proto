@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum DungeonCandidateTeamDismissReason {
+  DungeonCandidateTeamDismissReason_NORMAL = 0;
+  DungeonCandidateTeamDismissReason_DIE = 1;
+  DungeonCandidateTeamDismissReason_DISCONNECT = 2;
+}

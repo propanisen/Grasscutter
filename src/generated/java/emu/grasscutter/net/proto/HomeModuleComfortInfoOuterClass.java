@@ -48,13 +48,21 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
     int getWorldSceneBlockComfortValueList(int index);
 
     /**
-     * <code>uint32 room_scene_comfort_value = 8;</code>
+     * <pre>
+     * 7.3: by struct offset (0x24); tested in game with module_id = 8
+     * </pre>
+     *
+     * <code>uint32 room_scene_comfort_value = 5;</code>
      * @return The roomSceneComfortValue.
      */
     int getRoomSceneComfortValue();
 
     /**
-     * <code>uint32 module_id = 5;</code>
+     * <pre>
+     * 7.3: by struct offset (0x20)
+     * </pre>
+     *
+     * <code>uint32 module_id = 8;</code>
      * @return The moduleId.
      */
     int getModuleId();
@@ -132,10 +140,14 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
     }
     private int worldSceneBlockComfortValueListMemoizedSerializedSize = -1;
 
-    public static final int ROOM_SCENE_COMFORT_VALUE_FIELD_NUMBER = 8;
+    public static final int ROOM_SCENE_COMFORT_VALUE_FIELD_NUMBER = 5;
     private int roomSceneComfortValue_ = 0;
     /**
-     * <code>uint32 room_scene_comfort_value = 8;</code>
+     * <pre>
+     * 7.3: by struct offset (0x24); tested in game with module_id = 8
+     * </pre>
+     *
+     * <code>uint32 room_scene_comfort_value = 5;</code>
      * @return The roomSceneComfortValue.
      */
     @java.lang.Override
@@ -143,10 +155,14 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
       return roomSceneComfortValue_;
     }
 
-    public static final int MODULE_ID_FIELD_NUMBER = 5;
+    public static final int MODULE_ID_FIELD_NUMBER = 8;
     private int moduleId_ = 0;
     /**
-     * <code>uint32 module_id = 5;</code>
+     * <pre>
+     * 7.3: by struct offset (0x20)
+     * </pre>
+     *
+     * <code>uint32 module_id = 8;</code>
      * @return The moduleId.
      */
     @java.lang.Override
@@ -169,8 +185,8 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (moduleId_ != 0) {
-        output.writeUInt32(5, moduleId_);
+      if (roomSceneComfortValue_ != 0) {
+        output.writeUInt32(5, roomSceneComfortValue_);
       }
       if (getWorldSceneBlockComfortValueListList().size() > 0) {
         output.writeUInt32NoTag(58);
@@ -179,16 +195,16 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
       for (int i = 0; i < worldSceneBlockComfortValueList_.size(); i++) {
         output.writeUInt32NoTag(worldSceneBlockComfortValueList_.getInt(i));
       }
-      if (roomSceneComfortValue_ != 0) {
-        output.writeUInt32(8, roomSceneComfortValue_);
+      if (moduleId_ != 0) {
+        output.writeUInt32(8, moduleId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (moduleId_ != 0) {
+      if (roomSceneComfortValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, moduleId_);
+          .computeUInt32Size(5, roomSceneComfortValue_);
       }
       {
         int dataSize = 0;
@@ -204,9 +220,9 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
         }
         worldSceneBlockComfortValueListMemoizedSerializedSize = dataSize;
       }
-      if (roomSceneComfortValue_ != 0) {
+      if (moduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, roomSceneComfortValue_);
+          .computeUInt32Size(8, moduleId_);
       }
       return size;
     }
@@ -490,8 +506,8 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
                 done = true;
                 break;
               case 40: {
-                moduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                roomSceneComfortValue_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 40
               case 56: {
@@ -511,8 +527,8 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
                 break;
               } // case 58
               case 64: {
-                roomSceneComfortValue_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                moduleId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 64
               default: {
@@ -618,7 +634,11 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
 
       private int roomSceneComfortValue_ ;
       /**
-       * <code>uint32 room_scene_comfort_value = 8;</code>
+       * <pre>
+       * 7.3: by struct offset (0x24); tested in game with module_id = 8
+       * </pre>
+       *
+       * <code>uint32 room_scene_comfort_value = 5;</code>
        * @return The roomSceneComfortValue.
        */
       @java.lang.Override
@@ -626,7 +646,11 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
         return roomSceneComfortValue_;
       }
       /**
-       * <code>uint32 room_scene_comfort_value = 8;</code>
+       * <pre>
+       * 7.3: by struct offset (0x24); tested in game with module_id = 8
+       * </pre>
+       *
+       * <code>uint32 room_scene_comfort_value = 5;</code>
        * @param value The roomSceneComfortValue to set.
        * @return This builder for chaining.
        */
@@ -638,7 +662,11 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 room_scene_comfort_value = 8;</code>
+       * <pre>
+       * 7.3: by struct offset (0x24); tested in game with module_id = 8
+       * </pre>
+       *
+       * <code>uint32 room_scene_comfort_value = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearRoomSceneComfortValue() {
@@ -650,7 +678,11 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
 
       private int moduleId_ ;
       /**
-       * <code>uint32 module_id = 5;</code>
+       * <pre>
+       * 7.3: by struct offset (0x20)
+       * </pre>
+       *
+       * <code>uint32 module_id = 8;</code>
        * @return The moduleId.
        */
       @java.lang.Override
@@ -658,7 +690,11 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
         return moduleId_;
       }
       /**
-       * <code>uint32 module_id = 5;</code>
+       * <pre>
+       * 7.3: by struct offset (0x20)
+       * </pre>
+       *
+       * <code>uint32 module_id = 8;</code>
        * @param value The moduleId to set.
        * @return This builder for chaining.
        */
@@ -670,7 +706,11 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 module_id = 5;</code>
+       * <pre>
+       * 7.3: by struct offset (0x20)
+       * </pre>
+       *
+       * <code>uint32 module_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearModuleId() {
@@ -748,7 +788,7 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
       "\n\033HomeModuleComfortInfo.proto\"z\n\025HomeMod" +
       "uleComfortInfo\022,\n$world_scene_block_comf" +
       "ort_value_list\030\007 \003(\r\022 \n\030room_scene_comfo" +
-      "rt_value\030\010 \001(\r\022\021\n\tmodule_id\030\005 \001(\rB\033\n\031emu" +
+      "rt_value\030\005 \001(\r\022\021\n\tmodule_id\030\010 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

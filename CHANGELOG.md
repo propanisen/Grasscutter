@@ -4,12 +4,24 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
-## v7.3.0-8 (2026-12-20)
+## v7.3.0-8 (2026-12-21)
 
 > [!IMPORTANT]
-> **Update the resource pack together with the jar:** run `git -C resources pull` in the server
-> folder (or download [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource)
-> again), then restart the server.
+> **New: update script.** From this release on, `ServerUpdate.sh` (Linux) and `ServerUpdate.cmd`
+> (Windows) update the server for you: the jar, the start scripts, `data/` and the resource pack.
+> `config.json` and the database stay as they are.
+>
+> **Coming from v7.3.0-7 or older:** your server folder has no update script yet, and `git pull`
+> does not help (a server from the release zip is not a git folder). Get the script once with the
+> one-line command in [Updating](docs/setup.md#updating), then run it. From then on, run
+> `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`) for every update.
+>
+> **Resource pack:** the script updates it when `resources/` was cloned with git. If you unpacked
+> it from a zip, download [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource)
+> again yourself.
+>
+> **Renamed:** `start.sh` is now `ServerStart.sh`, next to `ServerStart.cmd` on Windows. An old
+> `start.sh` is left in place.
 
 ### Fixed
 - Serenitea Pot: the main house is back in the realm on 7.3, and Tubby no longer floats in the
@@ -19,10 +31,46 @@ are listed under **Unreleased**.
   saved under v7.3.0-1 to v7.3.0-7 (placed furniture stored as fixed furniture) is moved back once
   when it is loaded. Tested in the game: the house stands, Tubby stands next to it, and the quest
   goes on.
+- Serenitea Pot: own characters can be placed as companions again; before, the companion list
+  offered only Paimon. The realm comfort (`HomeModuleComfortInfo`) carries the realm ID on field 8
+  and the room comfort on field 5 in 7.3; the two were swapped. Tested in the game.
+- Serenitea Pot: the client's two realm requests at scene entry (realm unlock info and placed
+  furniture counts) are answered again; on 7.3 they arrived under new numbers and went
+  unanswered. The furniture count reply now lists the placed furniture of the current realm.
+  Tested in the game: both requests get their reply.
+- Co-Op Mode: a domain left by the host no longer keeps the other players inside. Their game
+  counted down "leaving automatically" and then stayed at 1 second; the server now takes them
+  out to the domain entrance. Tested in the game.
+- Co-Op Mode: leaving a friend's world uses the 7.3 request (command 26157); before, this
+  number was mapped to another request. Tested in the game.
+- 7.3 protocol check: every command number in use was compared with the 7.3 protocol names.
+  Fixed: `GetUgcBriefInfoReq` (24156), `SceneEntityUpdateNotify` (26485, with its 7.3 fields),
+  `_MoveTeamRsp` (24279), `InterruptGalleryReq` (5935); added `DelUgcReq`,
+  `UgcSetUpAvatarTeamReq` and 45 numbers for requests the server knew only by name. Not yet
+  tested in the game, apart from the co-op parts above.
+
+### Added
+- Co-Op Mode: inviting friends from your world into a domain team ("Co-Op Challenge" at the
+  domain entrance). The host invites, the others accept, change characters and get ready. The
+  host's "Enter" waits until every invited player has answered and everyone is ready; then all
+  enter together. If everybody else refuses or leaves, the host gets a refusal and can invite
+  again or enter alone. Tested in the game with two players, up to finishing the domain and
+  claiming the reward.
+- Update scripts `ServerUpdate.sh` and `ServerUpdate.cmd`: they fetch the newest release, check it,
+  back up the old files, replace the jar and scripts, update `data/` without overwriting files you
+  changed, and update the resource pack. `config.json` and the database stay as they are. See
+  [Updating](docs/setup.md#updating). Tested on Linux; the Windows version is not yet tested.
+- The release zip contains `RELEASE-NOTES.md`; the update script shows its important notes first.
+
+### Changed
+- `start.sh` is now `ServerStart.sh`, next to `ServerStart.cmd`.
+- A closed game is noticed after 15 seconds instead of 30, so a co-op partner sees the player
+  leave sooner. The 7.3 game sends no logout message when it closes. Tested in the game.
 
 ### Known issues
-- Tubby's realm overview (trust rank, realm name, adeptal energy, companions) shows placeholder
-  values on 7.3.
+- Tubby's realm overview still shows placeholder values on 7.3 (trust rank, realm name, adeptal
+  energy, companions, realm currency), although the server sends the values, and it cannot be
+  closed. Workaround: do not open it; if you are stuck, an admin can `kick` you.
 
 ## v7.3.0-7 (2026-12-20)
 

@@ -69,7 +69,7 @@ played on a Debian 13 container.
    git clone --depth 1 https://github.com/propanisen/Grasscutter-Resource.git resources
    ```
 
-4. Start the server once with `./start.sh` (Windows: `ServerStart.cmd`). It writes `config.json`.
+4. Start the server once with `./ServerStart.sh` (Windows: `ServerStart.cmd`). It writes `config.json`.
    Stop it with `stop`.
 
 5. Set the address that game clients connect to. In `config.json`, set both
@@ -339,7 +339,7 @@ Requires=mongod.service
 [Service]
 Type=forking
 WorkingDirectory=/opt/grasscutter
-ExecStart=/usr/bin/tmux new-session -d -s grasscutter "/opt/grasscutter/start.sh"
+ExecStart=/usr/bin/tmux new-session -d -s grasscutter "/opt/grasscutter/ServerStart.sh"
 ExecStop=/usr/bin/tmux send-keys -t grasscutter "stop" Enter
 ExecStopPost=/bin/sleep 5
 ExecStopPost=-/usr/bin/tmux kill-session -t grasscutter
@@ -355,10 +355,59 @@ tmux attach -t grasscutter   # console; leave it with Ctrl+B, then D
 
 ## Updating
 
-Stop the server, replace `grasscutter-7.3.0.jar` with the one from the new release, and start it
-again. `config.json`, `data/` and the database are kept.
+> [!IMPORTANT]
+> **Update script, new in v7.3.0-8.** Coming from v7.3.0-7 or older, your server folder has no
+> `ServerUpdate.sh` / `ServerUpdate.cmd` yet. `git pull` does not bring them: a server unpacked
+> from the release zip is not a git folder. Get the script once as shown under
+> [First time](#first-time-coming-from-v730-7-or-older) below; after that it updates itself
+> with every release.
 
-**Update the resource pack as well**, while the server is stopped:
+Stop the server, then run the update script in the server folder:
+
+```sh
+./ServerUpdate.sh          # Windows: ServerUpdate.cmd
+```
+
+It asks GitHub for the newest release and does the rest:
+
+- downloads the release zip and checks it against `SHA256SUMS`;
+- shows the important notes of the release (for example when the database changes) and asks
+  before it changes anything;
+- backs up the old jar, start scripts and changed `data/` files to `backups/<date>-before-<tag>/`;
+- replaces the jar, the start and update scripts and the README;
+- updates `data/`: a file you have not changed is replaced. A file you changed is kept, and the
+  release version is put next to it as `<name>.new` to compare;
+- runs `git -C resources pull` when `resources/` is a git clone.
+
+`config.json`, the database, `plugins/` and keys are never touched. `./ServerUpdate.sh --check`
+(Windows: `ServerUpdate.cmd -Check`) only says whether a newer release exists; `--yes` (`-Yes`)
+skips the questions. To go back, copy the files from the backup folder into the server folder.
+
+The script knows which data files you changed only from its second run on. On the first run every
+`data/` file that differs from the release is replaced; the old one is in the backup folder.
+
+### First time, coming from v7.3.0-7 or older
+
+These versions have no update script yet. Get it once in the server folder:
+
+```sh
+curl -fsSL -o ServerUpdate.sh https://raw.githubusercontent.com/propanisen/Grasscutter/main/ServerUpdate.sh
+sh ServerUpdate.sh
+```
+
+On Windows, in PowerShell in the server folder:
+
+```powershell
+Invoke-WebRequest -OutFile ServerUpdate.cmd https://raw.githubusercontent.com/propanisen/Grasscutter/main/ServerUpdate.cmd
+.\ServerUpdate.cmd
+```
+
+The script is also attached to every release. From then on each update brings the newest script
+along. `start.sh` was renamed to `ServerStart.sh`; an old `start.sh` stays in place for services
+that still call it.
+
+**By hand:** replace `grasscutter-7.3.0.jar` with the one from the new release, keep `config.json`,
+`data/` and the database, and update the resource pack while the server is stopped:
 
 ```sh
 git -C resources pull
@@ -392,7 +441,7 @@ unchanged (tested with a copy of a 7.2.0 database).
    [releases](https://github.com/propanisen/Grasscutter/releases) and unpack it somewhere else.
 4. Copy these files from it into the server folder:
    - `grasscutter-7.3.0.jar`. You can delete `grasscutter-7.2.0.jar` afterwards.
-   - `start.sh` and `ServerStart.cmd`. They start the new jar. If you start the server another way,
+   - `ServerStart.sh` (called `start.sh` before v7.3.0-8) and `ServerStart.cmd`. They start the new jar. If you start the server another way,
      change `grasscutter-7.2.0.jar` to `grasscutter-7.3.0.jar` there.
 5. Keep `config.json`, `resources/` and the database. Keep `data/` if you changed files in it;
    otherwise you can take the `data/` folder of the new zip.

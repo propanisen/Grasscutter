@@ -2213,6 +2213,12 @@ public class Player implements PlayerHook, FieldFetch {
 
             if (server != null) {
                 server.getChatSystem().clearHistoryOnLogout(this);
+                emu.grasscutter.game.dungeons.DungeonCandidateTeams.of(server)
+                        .leave(
+                                this,
+                                emu.grasscutter.net.proto.DungeonCandidateTeamPlayerLeaveReasonOuterClass
+                                        .DungeonCandidateTeamPlayerLeaveReason
+                                        .DungeonCandidateTeamPlayerLeaveReason_DISCONNECT);
             }
 
             getStaminaManager().stopSustainedStaminaHandler();

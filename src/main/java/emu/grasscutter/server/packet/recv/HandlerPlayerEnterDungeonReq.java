@@ -14,6 +14,15 @@ public class HandlerPlayerEnterDungeonReq extends PacketHandler {
         // Auto template
         PlayerEnterDungeonReq req = PlayerEnterDungeonReq.parseFrom(payload);
 
+        // Co-op domain team: the creator waits until every member is ready.
+        if (DomainDungeonHelper.canEnterDungeonFromOpenWorld(
+                        session.getPlayer(), req.getPointId(), req.getDungeonId())
+                && emu.grasscutter.game.dungeons.DungeonCandidateTeams.of(session.getServer())
+                        .holdCreatorEnter(
+                                session.getPlayer(), req.getPointId(), req.getDungeonId())) {
+            return;
+        }
+
         var success =
                 DomainDungeonHelper.canEnterDungeonFromOpenWorld(
                                 session.getPlayer(), req.getPointId(), req.getDungeonId())
@@ -28,5 +37,6 @@ public class HandlerPlayerEnterDungeonReq extends PacketHandler {
                 .sendPacket(
                         new PacketPlayerEnterDungeonRsp(
                                 req.getPointId(), req.getDungeonId(), success));
+
     }
 }

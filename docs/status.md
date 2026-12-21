@@ -13,7 +13,7 @@ quests, see [story.md](story.md). What changed when is in the [changelog](../CHA
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-20.
+Last updated: 2026-12-21.
 
 ## Account and menus
 
@@ -113,7 +113,7 @@ the map follows is not tested yet.
 | 🟡 | Miliastra Wonderland | See below. |
 | ✅ | Ley Line Outcrops | Both kinds give their rewards. Resin is only taken with `resinUsage` on. |
 | ❔ | Stygian Onslaught | |
-| 🟡 | Serenitea Pot | Choosing a realm, entering and leaving (over the map) work; the realm question no longer comes on every visit. The main house stands in the realm and Tubby next to it; placing and saving furniture works. Tubby's realm overview shows placeholder values on 7.3. |
+| 🟡 | Serenitea Pot | Choosing a realm, entering and leaving (over the map) work; the realm question no longer comes on every visit. The main house stands in the realm and Tubby next to it; placing and saving furniture works, and own characters can be placed as companions. Tubby's realm overview shows placeholder values on 7.3. |
 | ❔ | Imaginarium Theater | |
 | 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3; fishing not yet. |
 
@@ -146,18 +146,24 @@ the map follows is not tested yet.
 
 | | Part | Notes |
 | --- | --- | --- |
-| 🟡 | Co-Op Mode, friends | See below. |
+| ✅ | Co-Op Mode, friends | See below. |
 | ❔ | Chat | Commands work (`/` or `!` in front). `/gm help` lists them. |
 
 **Co-Op Mode** (PC and Android together):
 - Joining a friend's world and walking around together works.
 - Domains together work through "Co-Op" at the domain entrance: two players who search for the
-  same domain are matched, confirm, and enter it together (tested 2026-12-20). Inviting a friend
-  into a domain team (the co-op lobby) is not there yet.
+  same domain are matched, confirm, and enter it together (tested 2026-12-20).
+- Inviting friends from your world into a domain team works ("Co-Op Challenge" at the domain
+  entrance): invite, accept, change characters, get ready. The host waits until everyone has
+  answered and is ready; then all enter together. Finishing the domain, claiming the reward
+  and leaving work; when the host leaves, the others are taken out after the countdown
+  (tested 2026-12-21).
 - Puzzles for two players work, for example the heart-shaped chest on the island near Yaoguang
   Shoal (tested 2026-12-20).
-- "Back to my world" for the guest and "Disband" for the host work (tested 2026-12-20).
-- When a guest closes the game instead, their character stays in the host's world for about 30
-  seconds, until the server notices the lost connection.
+- "Back to my world" for the guest and "Disband" for the host work (tested 2026-12-20 and
+  2026-12-21).
+- When a player closes the game instead, their character stays in the other world for about 15
+  seconds, until the server notices the lost connection (the game sends no logout message; tested
+  2026-12-21).
 - Friend requests to an offline player now come with the friend list (fixed, not yet tested).
 - Once, the first Android login right after a server restart dropped; the next one worked.

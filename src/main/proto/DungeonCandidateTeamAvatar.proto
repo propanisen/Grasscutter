@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AvatarInfo.proto";
+
+// 7.3 dump (the ugc_avatar_info oneof member 146 is left out).
+message DungeonCandidateTeamAvatar {
+  AvatarInfo avatar_info = 6;
+  uint32 player_uid = 5;
+}

@@ -145,7 +145,10 @@ public final class GameServer extends KcpServer implements Iterable<Player> {
         channelConfig.setMtu(1400);
         channelConfig.setSndwnd(256);
         channelConfig.setRcvwnd(256);
-        channelConfig.setTimeoutMillis(30 * 1000); // 30s
+        // The 7.3 client sends no logout request when it closes; the server only notices a closed
+        // game when nothing arrives for this long. 15 s instead of 30 s, so a co-op partner sees the
+        // player leave sooner; the client pings every few seconds while it runs.
+        channelConfig.setTimeoutMillis(15 * 1000);
         channelConfig.setUseConvChannel(true);
         channelConfig.setAckNoDelay(false);
 

@@ -47,7 +47,7 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 | ❌ | Announcements board | |
 | 🟡 | Serenitea Pot | It can be entered and left; furniture is not tested yet. |
 | ✅ | Ley Line Outcrops | |
-| 🟡 | Co-op | Walking together, two-player puzzles and domains through matchmaking work; the co-op domain lobby (inviting friends) is not there yet. |
+| ✅ | Co-op | Walking together, two-player puzzles, domains through matchmaking and inviting friends into a domain team work. |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
 Why, since when and what exactly: [docs/status.md](docs/status.md).
@@ -113,7 +113,7 @@ You need Java 21, MongoDB, the resource pack and a patched 7.3.0 game client.
    [latest release](https://github.com/propanisen/Grasscutter/releases/latest) and unpack it.
 2. Put the resource pack into `resources/`:
    `git clone --depth 1 https://github.com/propanisen/Grasscutter-Resource.git resources`
-3. Start the server once with `./start.sh` (Windows: `ServerStart.cmd`). It writes `config.json`.
+3. Start the server once with `./ServerStart.sh` (Windows: `ServerStart.cmd`). It writes `config.json`.
 4. Set `server.http.accessAddress` and `server.game.accessAddress` in `config.json` to the
    server's LAN IP, start it again, and open TCP `8088` and UDP `22101`.
 5. Create an account at `http://<server>:8088/account` in a browser, or with `account create <name>`
@@ -121,8 +121,15 @@ You need Java 21, MongoDB, the resource pack and a patched 7.3.0 game client.
    takes longer (the server prepares the world once and caches it in `cache/`); later ones are
    quicker.
 
-**Updating from v7.3.0-2 or older?** The resource pack now has the 7.3.0 game data. Update it as
-well: `git -C resources pull`.
+**Updating:** stop the server and run `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`). It
+fetches the newest release, backs up the old files, keeps `config.json`, your changed `data/` files
+and the database, and updates the resource pack.
+
+> [!IMPORTANT]
+> **Coming from v7.3.0-7 or older?** Your server folder has no update script yet, and `git pull`
+> does not bring it (a server from the release zip is not a git folder). Get it once with the
+> one-line command in [Updating](docs/setup.md#first-time-coming-from-v730-7-or-older), then run
+> it. `start.sh` is now called `ServerStart.sh`.
 
 **Coming from 7.2.0?** Accounts and save data carry over: back up the database, replace the jar
 and the start scripts, keep the rest. Step by step, with going back:

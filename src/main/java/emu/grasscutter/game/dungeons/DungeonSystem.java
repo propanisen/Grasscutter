@@ -406,6 +406,29 @@ public final class DungeonSystem extends BaseGameSystem {
         // which specifically happen when player quits a dungeon
         // by teleporting to map waypoints.
         // From testing, 200ms seem reasonable.
+        if (this.server != null
+                && !guestLeavingSharedRun
+                && !towerDungeon
+                && scene.getPlayerCount() > 1) {
+            // The host left a shared domain: the run failed for everyone and the guests' client
+            // counts down "leaving automatically" and then waits for the server (seen in game on
+            // 7.3, stuck at 1 s). Take the remaining players out to the same entrance.
+            var others = new java.util.ArrayList<>(scene.getPlayers());
+            others.remove(player);
+            int exitScene = prevScene;
+            var exitPos = prevPos.clone();
+            this.server
+                    .getScheduler()
+                    .scheduleDelayedTask(
+                            () -> {
+                                for (Player other : others) {
+                                    if (other.isOnline() && other.getScene() == scene) {
+                                        exitDungeon(other, exitScene, exitPos);
+                                    }
+                                }
+                            },
+                            2);
+        }
         return player.getWorld().queueTransferPlayerToScene(player, prevScene, prevPos, 200);
     }
 

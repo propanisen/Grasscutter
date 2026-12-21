@@ -31,19 +31,31 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 GCAIFOFDGIC = 20000;</code>
+     * <pre>
+     * 7.3 dump, by struct order
+     * </pre>
+     *
+     * <code>uint32 GCAIFOFDGIC = 2;</code>
      * @return The gCAIFOFDGIC.
      */
     int getGCAIFOFDGIC();
 
     /**
-     * <code>uint32 NDCOJDIGMAN = 20001;</code>
+     * <pre>
+     * 7.3 dump, by struct order
+     * </pre>
+     *
+     * <code>uint32 NDCOJDIGMAN = 9;</code>
      * @return The nDCOJDIGMAN.
      */
     int getNDCOJDIGMAN();
 
     /**
-     * <code>int32 retcode = 20002;</code>
+     * <pre>
+     * 7.3 dump
+     * </pre>
+     *
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -90,10 +102,14 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.MoveTeamRsp._MoveTeamRsp.class, emu.grasscutter.net.proto.MoveTeamRsp._MoveTeamRsp.Builder.class);
     }
 
-    public static final int GCAIFOFDGIC_FIELD_NUMBER = 20000;
+    public static final int GCAIFOFDGIC_FIELD_NUMBER = 2;
     private int gCAIFOFDGIC_ = 0;
     /**
-     * <code>uint32 GCAIFOFDGIC = 20000;</code>
+     * <pre>
+     * 7.3 dump, by struct order
+     * </pre>
+     *
+     * <code>uint32 GCAIFOFDGIC = 2;</code>
      * @return The gCAIFOFDGIC.
      */
     @java.lang.Override
@@ -101,10 +117,14 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
       return gCAIFOFDGIC_;
     }
 
-    public static final int NDCOJDIGMAN_FIELD_NUMBER = 20001;
+    public static final int NDCOJDIGMAN_FIELD_NUMBER = 9;
     private int nDCOJDIGMAN_ = 0;
     /**
-     * <code>uint32 NDCOJDIGMAN = 20001;</code>
+     * <pre>
+     * 7.3 dump, by struct order
+     * </pre>
+     *
+     * <code>uint32 NDCOJDIGMAN = 9;</code>
      * @return The nDCOJDIGMAN.
      */
     @java.lang.Override
@@ -112,10 +132,14 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
       return nDCOJDIGMAN_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 20002;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 20002;</code>
+     * <pre>
+     * 7.3 dump
+     * </pre>
+     *
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -138,13 +162,13 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (gCAIFOFDGIC_ != 0) {
-        output.writeUInt32(20000, gCAIFOFDGIC_);
-      }
-      if (nDCOJDIGMAN_ != 0) {
-        output.writeUInt32(20001, nDCOJDIGMAN_);
+        output.writeUInt32(2, gCAIFOFDGIC_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(20002, retcode_);
+        output.writeInt32(7, retcode_);
+      }
+      if (nDCOJDIGMAN_ != 0) {
+        output.writeUInt32(9, nDCOJDIGMAN_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +176,15 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (gCAIFOFDGIC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, gCAIFOFDGIC_);
-      }
-      if (nDCOJDIGMAN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, nDCOJDIGMAN_);
+          .computeUInt32Size(2, gCAIFOFDGIC_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(20002, retcode_);
+          .computeInt32Size(7, retcode_);
+      }
+      if (nDCOJDIGMAN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, nDCOJDIGMAN_);
       }
       return size;
     }
@@ -432,21 +456,21 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160000: {
+              case 16: {
                 gCAIFOFDGIC_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                nDCOJDIGMAN_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160008
-              case 160016: {
+              } // case 16
+              case 56: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
+              } // case 56
+              case 72: {
+                nDCOJDIGMAN_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +490,11 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
 
       private int gCAIFOFDGIC_ ;
       /**
-       * <code>uint32 GCAIFOFDGIC = 20000;</code>
+       * <pre>
+       * 7.3 dump, by struct order
+       * </pre>
+       *
+       * <code>uint32 GCAIFOFDGIC = 2;</code>
        * @return The gCAIFOFDGIC.
        */
       @java.lang.Override
@@ -474,7 +502,11 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
         return gCAIFOFDGIC_;
       }
       /**
-       * <code>uint32 GCAIFOFDGIC = 20000;</code>
+       * <pre>
+       * 7.3 dump, by struct order
+       * </pre>
+       *
+       * <code>uint32 GCAIFOFDGIC = 2;</code>
        * @param value The gCAIFOFDGIC to set.
        * @return This builder for chaining.
        */
@@ -486,7 +518,11 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 GCAIFOFDGIC = 20000;</code>
+       * <pre>
+       * 7.3 dump, by struct order
+       * </pre>
+       *
+       * <code>uint32 GCAIFOFDGIC = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGCAIFOFDGIC() {
@@ -498,7 +534,11 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
 
       private int nDCOJDIGMAN_ ;
       /**
-       * <code>uint32 NDCOJDIGMAN = 20001;</code>
+       * <pre>
+       * 7.3 dump, by struct order
+       * </pre>
+       *
+       * <code>uint32 NDCOJDIGMAN = 9;</code>
        * @return The nDCOJDIGMAN.
        */
       @java.lang.Override
@@ -506,7 +546,11 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
         return nDCOJDIGMAN_;
       }
       /**
-       * <code>uint32 NDCOJDIGMAN = 20001;</code>
+       * <pre>
+       * 7.3 dump, by struct order
+       * </pre>
+       *
+       * <code>uint32 NDCOJDIGMAN = 9;</code>
        * @param value The nDCOJDIGMAN to set.
        * @return This builder for chaining.
        */
@@ -518,7 +562,11 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 NDCOJDIGMAN = 20001;</code>
+       * <pre>
+       * 7.3 dump, by struct order
+       * </pre>
+       *
+       * <code>uint32 NDCOJDIGMAN = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearNDCOJDIGMAN() {
@@ -530,7 +578,11 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 20002;</code>
+       * <pre>
+       * 7.3 dump
+       * </pre>
+       *
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,7 +590,11 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 20002;</code>
+       * <pre>
+       * 7.3 dump
+       * </pre>
+       *
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -550,7 +606,11 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>int32 retcode = 20002;</code>
+       * <pre>
+       * 7.3 dump
+       * </pre>
+       *
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -625,10 +685,10 @@ public final class MoveTeamRsp extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022_MoveTeamRsp.proto\"O\n\014_MoveTeamRsp\022\025\n\013" +
-      "GCAIFOFDGIC\030\240\234\001 \001(\r\022\025\n\013NDCOJDIGMAN\030\241\234\001 \001" +
-      "(\r\022\021\n\007retcode\030\242\234\001 \001(\005B\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "\n\022_MoveTeamRsp.proto\"I\n\014_MoveTeamRsp\022\023\n\013" +
+      "GCAIFOFDGIC\030\002 \001(\r\022\023\n\013NDCOJDIGMAN\030\t \001(\r\022\017" +
+      "\n\007retcode\030\007 \001(\005B\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

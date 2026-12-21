@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 dump, CmdId 9186.
+message DungeonCandidateTeamInviteNotify {
+  uint32 dungeon_id = 15;
+  uint32 valid_deadline_time_sec = 5;
+  uint32 player_uid = 1;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum DungeonCandidateTeamPlayerLeaveReason {
+  DungeonCandidateTeamPlayerLeaveReason_NORMAL = 0;
+  DungeonCandidateTeamPlayerLeaveReason_DIE = 1;
+  DungeonCandidateTeamPlayerLeaveReason_BE_KICK = 2;
+  DungeonCandidateTeamPlayerLeaveReason_DISCONNECT = 3;
+}

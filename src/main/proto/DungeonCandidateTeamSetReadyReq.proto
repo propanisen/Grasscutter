@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 dump, CmdId 20785.
+message DungeonCandidateTeamSetReadyReq {
+  bool is_ready = 6;
+}

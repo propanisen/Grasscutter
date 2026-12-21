@@ -68,7 +68,8 @@ _build_jar.log
 _transmuter_classes/
 
 /*.sh
-!start.sh
+!ServerStart.sh
+!ServerUpdate.sh
 
 GM Handbook*.txt
 handbook.html

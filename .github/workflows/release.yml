@@ -49,23 +49,11 @@ jobs:
       - name: Build jar
         run: ./gradlew jar -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g
 
-      # Everything needed to run the server except the resource pack and MongoDB.
-      - name: Package
-        run: |
-          set -eux
-          name="grasscutter-${TAG#v}"
-          mkdir -p "dist/$name"
-          cp grasscutter-7.3.0.jar start.sh ServerStart.cmd LICENSE LICENSE-ClassGraph.txt README.md "dist/$name/"
-          cp -r data "dist/$name/data"
-          chmod +x "dist/$name/start.sh"
-          cp grasscutter-7.3.0.jar dist/
-          ( cd dist && zip -qr "$name.zip" "$name" && sha256sum "$name.zip" grasscutter-7.3.0.jar > SHA256SUMS && cat SHA256SUMS )
-          echo "PACKAGE=$name" >> "$GITHUB_ENV"
-
       # The release notes are the changelog section for this tag, followed by download hints.
       - name: Release notes
         run: |
           set -eu
+          PACKAGE="grasscutter-${TAG#v}"
           awk -v tag="$TAG" '
             /^## / { if (found) exit; if (index($0, "## " tag " ") == 1 || $0 == "## " tag) { found = 1; next } }
             found { print }
@@ -75,16 +63,36 @@ jobs:
 
           ### Download
 
-          **\`${PACKAGE}.zip\`** contains \`grasscutter-7.3.0.jar\`, the \`data/\` folder, start scripts
-          (\`start.sh\`, \`ServerStart.cmd\`) and the licences. To update an existing install, replace only
-          \`grasscutter-7.3.0.jar\`, keep \`config.json\` and \`data/\`, and update the resource pack with
-          \`git -C resources pull\`.
+          **\`${PACKAGE}.zip\`** contains \`grasscutter-7.3.0.jar\`, the \`data/\` folder, the start and
+          update scripts (\`ServerStart.sh\`, \`ServerStart.cmd\`, \`ServerUpdate.sh\`, \`ServerUpdate.cmd\`)
+          and the licences.
+
+          **Updating an existing install:** stop the server and run \`./ServerUpdate.sh\` (Windows:
+          \`ServerUpdate.cmd\`) in the server folder. It keeps \`config.json\`, your changed \`data/\`
+          files and the database, backs up the old files and updates the resource pack. Coming from
+          v7.3.0-7 or older, download \`ServerUpdate.sh\` or \`ServerUpdate.cmd\` from this release
+          into the server folder first. Details: [Updating](https://github.com/propanisen/Grasscutter/blob/main/docs/setup.md#updating).
 
           You also need Java 21, MongoDB and the resource pack from
           [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource) in \`resources/\`.
           See the [README](https://github.com/propanisen/Grasscutter#install) for setup.
           EOF
           cat notes.md
+
+      # Everything needed to run the server except the resource pack and MongoDB.
+      - name: Package
+        run: |
+          set -eux
+          name="grasscutter-${TAG#v}"
+          mkdir -p "dist/$name"
+          cp grasscutter-7.3.0.jar ServerStart.sh ServerStart.cmd ServerUpdate.sh ServerUpdate.cmd LICENSE LICENSE-ClassGraph.txt README.md "dist/$name/"
+          cp notes.md "dist/$name/RELEASE-NOTES.md"
+          cp -r data "dist/$name/data"
+          chmod +x "dist/$name/ServerStart.sh" "dist/$name/ServerUpdate.sh"
+          cp ServerUpdate.sh ServerUpdate.cmd dist/
+          cp grasscutter-7.3.0.jar dist/
+          ( cd dist && zip -qr "$name.zip" "$name" && sha256sum "$name.zip" grasscutter-7.3.0.jar > SHA256SUMS && cat SHA256SUMS )
+          echo "PACKAGE=$name" >> "$GITHUB_ENV"
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
@@ -95,4 +103,6 @@ jobs:
           files: |
             dist/${{ env.PACKAGE }}.zip
             dist/grasscutter-7.3.0.jar
+            dist/ServerUpdate.sh
+            dist/ServerUpdate.cmd
             dist/SHA256SUMS

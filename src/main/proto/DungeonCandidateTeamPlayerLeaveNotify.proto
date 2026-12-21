@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DungeonCandidateTeamPlayerLeaveReason.proto";
+
+// 7.3 dump, CmdId 8162.
+message DungeonCandidateTeamPlayerLeaveNotify {
+  uint32 player_uid = 5;
+  DungeonCandidateTeamPlayerLeaveReason reason = 2;
+}

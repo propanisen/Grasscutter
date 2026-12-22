@@ -16,6 +16,10 @@ public class FurnitureMakeSlotItem {
     int beginTime;
     int durTime;
 
+    public boolean isFinished() {
+        return emu.grasscutter.utils.Utils.getCurrentSeconds() >= beginTime + durTime;
+    }
+
     public FurnitureMakeDataOuterClass.FurnitureMakeData toProto() {
         return FurnitureMakeDataOuterClass.FurnitureMakeData.newBuilder()
                 .setIndex(index)

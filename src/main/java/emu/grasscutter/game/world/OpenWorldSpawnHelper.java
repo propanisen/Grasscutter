@@ -43,6 +43,7 @@ import emu.grasscutter.game.inventory.MaterialType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.scripts.data.SceneGadget;
 import emu.grasscutter.scripts.data.SceneGroup;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -375,6 +376,7 @@ public final class OpenWorldSpawnHelper {
                 try {
                     SnezhnayaExploreSpawnHelper.markClaimed((EntityGadget) entityGadget);
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                 }
             }
         } catch (Throwable throwable) {

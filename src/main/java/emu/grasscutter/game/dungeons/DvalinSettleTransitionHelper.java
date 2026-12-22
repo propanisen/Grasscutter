@@ -7,6 +7,7 @@ import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -100,6 +101,7 @@ public final class DvalinSettleTransitionHelper {
                             }
                         });
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }

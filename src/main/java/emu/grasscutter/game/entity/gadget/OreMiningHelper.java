@@ -16,6 +16,7 @@ import emu.grasscutter.net.proto.AttackResultOuterClass;
 import emu.grasscutter.net.proto.HitCollisionOuterClass;
 import emu.grasscutter.net.proto.VectorOuterClass;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.List;
 import java.util.Map;
 
@@ -82,6 +83,7 @@ public final class OreMiningHelper {
             try {
                 emu.grasscutter.game.world.OpenWorldSpawnHelper.onGathered(entityGadget, 101005);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             Grasscutter.getLogger()
                     .info(
@@ -155,6 +157,7 @@ public final class OreMiningHelper {
                     return changed ? builder.build() : result;
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             try {
                 ElementType elem = ElementType.getTypeByValue(result.getElementType());
@@ -167,6 +170,7 @@ public final class OreMiningHelper {
                     }
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
 
@@ -210,6 +214,7 @@ public final class OreMiningHelper {
                     }
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         return findNearestBreakable(scene, hint);
@@ -262,6 +267,7 @@ public final class OreMiningHelper {
             VectorOuterClass.Vector v = hit.getHitPoint();
             return new Position(v.getX(), v.getY(), v.getZ());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return null;
         }
     }
@@ -316,6 +322,7 @@ public final class OreMiningHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return resolveMiningDamage(entityGadget, incoming, attackerId);
     }
@@ -362,6 +369,7 @@ public final class OreMiningHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Official feel: claymore mines fastest; catalyst/bow slowest.
@@ -490,6 +498,7 @@ public final class OreMiningHelper {
                 return gadgetData.getJsonName();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return "";
     }

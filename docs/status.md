@@ -13,7 +13,7 @@ quests, see [story.md](story.md). What changed when is in the [changelog](../CHA
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-21.
+Last updated: 2026-12-22.
 
 ## Account and menus
 
@@ -113,7 +113,7 @@ the map follows is not tested yet.
 | 🟡 | Miliastra Wonderland | See below. |
 | ✅ | Ley Line Outcrops | Both kinds give their rewards. Resin is only taken with `resinUsage` on. |
 | ❔ | Stygian Onslaught | |
-| 🟡 | Serenitea Pot | Choosing a realm, entering and leaving (over the map) work; the realm question no longer comes on every visit. The main house stands in the realm and Tubby next to it; placing and saving furniture works, and own characters can be placed as companions. Tubby's realm overview shows placeholder values on 7.3. |
+| ✅ | Serenitea Pot | Played on 7.3: entering and leaving (over the map), building and saving outside and in the main house, companions with their Companionship EXP, Realm Currency, the Realm Depot, making and cancelling furnishings, and Trust Rank up to 4 with its rewards. Not tested yet: changing the realm, music, visits by friends, the travelling salesman. Not working yet: Paimon as a companion, gardening. |
 | ❔ | Imaginarium Theater | |
 | 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3; fishing not yet. |
 

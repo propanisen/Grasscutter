@@ -13,6 +13,7 @@ import emu.grasscutter.game.props.ElementType;
 import emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.lang.reflect.Method;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -153,6 +154,7 @@ public final class DPSReactionHelper {
                 named = fromText(ownerAbility);
                 if (named != null) return upgradeBloomIfMoonTeam(named, attacker);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
 
@@ -321,6 +323,7 @@ public final class DPSReactionHelper {
                 indexAbilityNode(root);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -413,6 +416,7 @@ public final class DPSReactionHelper {
                     scanEntityFields(avatar, flags);
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         return flags;
@@ -454,6 +458,7 @@ public final class DPSReactionHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -474,6 +479,7 @@ public final class DPSReactionHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return null;
     }
@@ -500,6 +506,7 @@ public final class DPSReactionHelper {
                 if (v >= 0.4f && v <= 2.5f && Math.abs(v - result.getDamage()) > 1f) return v;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return null;
     }
@@ -532,6 +539,7 @@ public final class DPSReactionHelper {
             System.arraycopy(buf, 0, out, 0, n);
             return out;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return new int[0];
         }
     }
@@ -547,6 +555,7 @@ public final class DPSReactionHelper {
             if (ability == null || ability.getData() == null) return null;
             return ability.getData().abilityName;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return null;
         }
     }
@@ -671,6 +680,7 @@ public final class DPSReactionHelper {
                             ints,
                             tags);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 }

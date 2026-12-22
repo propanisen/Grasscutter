@@ -5,6 +5,7 @@ import com.google.gson.reflect.TypeToken;
 import emu.grasscutter.data.common.DynamicFloat;
 import emu.grasscutter.game.world.*;
 import emu.grasscutter.utils.JsonAdapters.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import emu.grasscutter.utils.objects.JObject;
 import it.unimi.dsi.fastutil.ints.IntList;
 import java.io.*;
@@ -154,6 +155,7 @@ public final class JsonUtils {
         try {
             return gson.fromJson(jsonData, classType);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             return null;
         }
     }
@@ -162,6 +164,7 @@ public final class JsonUtils {
         try {
             return gson.fromJson(jsonData, type);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             return null;
         }
     }

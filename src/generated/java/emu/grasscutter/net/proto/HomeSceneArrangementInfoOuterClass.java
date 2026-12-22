@@ -46,25 +46,45 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder();
 
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> 
         getStairListList();
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getStairList(int index);
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     int getStairListCount();
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> 
         getStairListOrBuilderList();
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getStairListOrBuilder(
         int index);
@@ -115,25 +135,45 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getIILKHACKPAIOrBuilder();
 
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> 
         getDoorListList();
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getDoorList(int index);
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     int getDoorListCount();
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> 
         getDoorListOrBuilderList();
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getDoorListOrBuilder(
         int index);
@@ -235,10 +275,14 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     int getComfortValue();
 
     /**
-     * <code>bool OADJEMPMKIF = 20005;</code>
-     * @return The oADJEMPMKIF.
+     * <pre>
+     * 7.3: true in every layout a client saved; the other unnamed bool is field 6
+     * </pre>
+     *
+     * <code>bool is_set_born_pos = 1;</code>
+     * @return The isSetBornPos.
      */
-    boolean getOADJEMPMKIF();
+    boolean getIsSetBornPos();
 
     /**
      * <code>bool KGGKIAHPDGO = 20006;</code>
@@ -325,18 +369,26 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return bornRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
     }
 
-    public static final int STAIR_LIST_FIELD_NUMBER = 20000;
+    public static final int STAIR_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> stairList_;
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> getStairListList() {
       return stairList_;
     }
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> 
@@ -344,21 +396,33 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return stairList_;
     }
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     @java.lang.Override
     public int getStairListCount() {
       return stairList_.size();
     }
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getStairList(int index) {
       return stairList_.get(index);
     }
     /**
-     * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+     * <pre>
+     * 7.3: tested in game together with door_list = 5
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData stair_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getStairListOrBuilder(
@@ -444,18 +508,26 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return iILKHACKPAI_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : iILKHACKPAI_;
     }
 
-    public static final int DOOR_LIST_FIELD_NUMBER = 20003;
+    public static final int DOOR_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> doorList_;
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> getDoorListList() {
       return doorList_;
     }
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> 
@@ -463,21 +535,33 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return doorList_;
     }
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     @java.lang.Override
     public int getDoorListCount() {
       return doorList_.size();
     }
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getDoorList(int index) {
       return doorList_.get(index);
     }
     /**
-     * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+     * <pre>
+     * 7.3: tested in game together with stair_list = 9
+     * </pre>
+     *
+     * <code>repeated .HomeFurnitureData door_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getDoorListOrBuilder(
@@ -652,15 +736,19 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return comfortValue_;
     }
 
-    public static final int OADJEMPMKIF_FIELD_NUMBER = 20005;
-    private boolean oADJEMPMKIF_ = false;
+    public static final int IS_SET_BORN_POS_FIELD_NUMBER = 1;
+    private boolean isSetBornPos_ = false;
     /**
-     * <code>bool OADJEMPMKIF = 20005;</code>
-     * @return The oADJEMPMKIF.
+     * <pre>
+     * 7.3: true in every layout a client saved; the other unnamed bool is field 6
+     * </pre>
+     *
+     * <code>bool is_set_born_pos = 1;</code>
+     * @return The isSetBornPos.
      */
     @java.lang.Override
-    public boolean getOADJEMPMKIF() {
-      return oADJEMPMKIF_;
+    public boolean getIsSetBornPos() {
+      return isSetBornPos_;
     }
 
     public static final int KGGKIAHPDGO_FIELD_NUMBER = 20006;
@@ -699,6 +787,9 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (isSetBornPos_ != false) {
+        output.writeBool(1, isSetBornPos_);
+      }
       if (comfortValue_ != 0) {
         output.writeUInt32(2, comfortValue_);
       }
@@ -707,6 +798,12 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       }
       if (sceneId_ != 0) {
         output.writeUInt32(4, sceneId_);
+      }
+      for (int i = 0; i < doorList_.size(); i++) {
+        output.writeMessage(5, doorList_.get(i));
+      }
+      for (int i = 0; i < stairList_.size(); i++) {
+        output.writeMessage(9, stairList_.get(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(10, getBornRot());
@@ -729,20 +826,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       for (int i = 0; i < blockPlacePosList_.size(); i++) {
         output.writeMessage(624, blockPlacePosList_.get(i));
       }
-      for (int i = 0; i < stairList_.size(); i++) {
-        output.writeMessage(20000, stairList_.get(i));
-      }
       if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(20001, getMEEACPBAEJN());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         output.writeMessage(20002, getIILKHACKPAI());
-      }
-      for (int i = 0; i < doorList_.size(); i++) {
-        output.writeMessage(20003, doorList_.get(i));
-      }
-      if (oADJEMPMKIF_ != false) {
-        output.writeBool(20005, oADJEMPMKIF_);
       }
       if (kGGKIAHPDGO_ != false) {
         output.writeBool(20006, kGGKIAHPDGO_);
@@ -751,6 +839,10 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (isSetBornPos_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, isSetBornPos_);
+      }
       if (comfortValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, comfortValue_);
@@ -763,6 +855,24 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, sceneId_);
       }
+
+          {
+            final int count = doorList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(doorList_.get(i));
+            }
+            size += 1 * count;
+          }
+
+          {
+            final int count = stairList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(stairList_.get(i));
+            }
+            size += 1 * count;
+          }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(10, getBornRot());
@@ -801,15 +911,6 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
             }
             size += 2 * count;
           }
-
-          {
-            final int count = stairList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(stairList_.get(i));
-            }
-            size += 3 * count;
-          }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20001, getMEEACPBAEJN());
@@ -817,19 +918,6 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20002, getIILKHACKPAI());
-      }
-
-          {
-            final int count = doorList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(doorList_.get(i));
-            }
-            size += 3 * count;
-          }
-      if (oADJEMPMKIF_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20005, oADJEMPMKIF_);
       }
       if (kGGKIAHPDGO_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -903,8 +991,8 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           != other.getBgmId()) return false;
       if (getComfortValue()
           != other.getComfortValue()) return false;
-      if (getOADJEMPMKIF()
-          != other.getOADJEMPMKIF()) return false;
+      if (getIsSetBornPos()
+          != other.getIsSetBornPos()) return false;
       if (getKGGKIAHPDGO()
           != other.getKGGKIAHPDGO()) return false;
       if (getTmpVersion()
@@ -966,9 +1054,9 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       hash = (53 * hash) + getBgmId();
       hash = (37 * hash) + COMFORT_VALUE_FIELD_NUMBER;
       hash = (53 * hash) + getComfortValue();
-      hash = (37 * hash) + OADJEMPMKIF_FIELD_NUMBER;
+      hash = (37 * hash) + IS_SET_BORN_POS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOADJEMPMKIF());
+          getIsSetBornPos());
       hash = (37 * hash) + KGGKIAHPDGO_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getKGGKIAHPDGO());
@@ -1181,7 +1269,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         sceneId_ = 0;
         bgmId_ = 0;
         comfortValue_ = 0;
-        oADJEMPMKIF_ = false;
+        isSetBornPos_ = false;
         kGGKIAHPDGO_ = false;
         tmpVersion_ = 0;
         return this;
@@ -1304,7 +1392,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           result.comfortValue_ = comfortValue_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.oADJEMPMKIF_ = oADJEMPMKIF_;
+          result.isSetBornPos_ = isSetBornPos_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
           result.kGGKIAHPDGO_ = kGGKIAHPDGO_;
@@ -1458,8 +1546,8 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         if (other.getComfortValue() != 0) {
           setComfortValue(other.getComfortValue());
         }
-        if (other.getOADJEMPMKIF() != false) {
-          setOADJEMPMKIF(other.getOADJEMPMKIF());
+        if (other.getIsSetBornPos() != false) {
+          setIsSetBornPos(other.getIsSetBornPos());
         }
         if (other.getKGGKIAHPDGO() != false) {
           setKGGKIAHPDGO(other.getKGGKIAHPDGO());
@@ -1491,6 +1579,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
+              case 8: {
+                isSetBornPos_ = input.readBool();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 8
               case 16: {
                 comfortValue_ = input.readUInt32();
                 bitField0_ |= 0x00001000;
@@ -1508,6 +1601,32 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
                 bitField0_ |= 0x00000400;
                 break;
               } // case 32
+              case 42: {
+                emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.parser(),
+                        extensionRegistry);
+                if (doorListBuilder_ == null) {
+                  ensureDoorListIsMutable();
+                  doorList_.add(m);
+                } else {
+                  doorListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 42
+              case 74: {
+                emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.parser(),
+                        extensionRegistry);
+                if (stairListBuilder_ == null) {
+                  ensureStairListIsMutable();
+                  stairList_.add(m);
+                } else {
+                  stairListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 74
               case 82: {
                 input.readMessage(
                     internalGetBornRotFieldBuilder().getBuilder(),
@@ -1565,19 +1684,6 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
                 }
                 break;
               } // case 4994
-              case 160002: {
-                emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.parser(),
-                        extensionRegistry);
-                if (stairListBuilder_ == null) {
-                  ensureStairListIsMutable();
-                  stairList_.add(m);
-                } else {
-                  stairListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 160002
               case 160010: {
                 input.readMessage(
                     internalGetMEEACPBAEJNFieldBuilder().getBuilder(),
@@ -1592,24 +1698,6 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
                 bitField0_ |= 0x00000010;
                 break;
               } // case 160018
-              case 160026: {
-                emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.parser(),
-                        extensionRegistry);
-                if (doorListBuilder_ == null) {
-                  ensureDoorListIsMutable();
-                  doorList_.add(m);
-                } else {
-                  doorListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 160026
-              case 160040: {
-                oADJEMPMKIF_ = input.readBool();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 160040
               case 160048: {
                 kGGKIAHPDGO_ = input.readBool();
                 bitField0_ |= 0x00004000;
@@ -1764,7 +1852,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> stairListBuilder_;
 
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> getStairListList() {
         if (stairListBuilder_ == null) {
@@ -1774,7 +1866,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public int getStairListCount() {
         if (stairListBuilder_ == null) {
@@ -1784,7 +1880,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getStairList(int index) {
         if (stairListBuilder_ == null) {
@@ -1794,7 +1894,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public Builder setStairList(
           int index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
@@ -1809,7 +1913,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public Builder setStairList(
           int index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder builderForValue) {
@@ -1823,7 +1931,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public Builder addStairList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
         if (stairListBuilder_ == null) {
@@ -1837,7 +1949,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public Builder addStairList(
           int index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
@@ -1852,7 +1968,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public Builder addStairList(
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder builderForValue) {
@@ -1866,7 +1986,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public Builder addStairList(
           int index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder builderForValue) {
@@ -1880,7 +2004,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public Builder addAllStairList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> values) {
@@ -1895,7 +2023,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public Builder clearStairList() {
         if (stairListBuilder_ == null) {
@@ -1908,7 +2040,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public Builder removeStairList(int index) {
         if (stairListBuilder_ == null) {
@@ -1921,14 +2057,22 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder getStairListBuilder(
           int index) {
         return internalGetStairListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getStairListOrBuilder(
           int index) {
@@ -1938,7 +2082,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> 
            getStairListOrBuilderList() {
@@ -1949,14 +2097,22 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder addStairListBuilder() {
         return internalGetStairListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder addStairListBuilder(
           int index) {
@@ -1964,7 +2120,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeFurnitureData stair_list = 20000;</code>
+       * <pre>
+       * 7.3: tested in game together with door_list = 5
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData stair_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder> 
            getStairListBuilderList() {
@@ -2355,7 +2515,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> doorListBuilder_;
 
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> getDoorListList() {
         if (doorListBuilder_ == null) {
@@ -2365,7 +2529,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public int getDoorListCount() {
         if (doorListBuilder_ == null) {
@@ -2375,7 +2543,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getDoorList(int index) {
         if (doorListBuilder_ == null) {
@@ -2385,7 +2557,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public Builder setDoorList(
           int index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
@@ -2400,7 +2576,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public Builder setDoorList(
           int index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder builderForValue) {
@@ -2414,7 +2594,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public Builder addDoorList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
         if (doorListBuilder_ == null) {
@@ -2428,7 +2612,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public Builder addDoorList(
           int index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
@@ -2443,7 +2631,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public Builder addDoorList(
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder builderForValue) {
@@ -2457,7 +2649,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public Builder addDoorList(
           int index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder builderForValue) {
@@ -2471,7 +2667,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public Builder addAllDoorList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> values) {
@@ -2486,7 +2686,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public Builder clearDoorList() {
         if (doorListBuilder_ == null) {
@@ -2499,7 +2703,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public Builder removeDoorList(int index) {
         if (doorListBuilder_ == null) {
@@ -2512,14 +2720,22 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder getDoorListBuilder(
           int index) {
         return internalGetDoorListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getDoorListOrBuilder(
           int index) {
@@ -2529,7 +2745,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> 
            getDoorListOrBuilderList() {
@@ -2540,14 +2760,22 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder addDoorListBuilder() {
         return internalGetDoorListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder addDoorListBuilder(
           int index) {
@@ -2555,7 +2783,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeFurnitureData door_list = 20003;</code>
+       * <pre>
+       * 7.3: tested in game together with stair_list = 9
+       * </pre>
+       *
+       * <code>repeated .HomeFurnitureData door_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder> 
            getDoorListBuilderList() {
@@ -3378,34 +3610,46 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
 
-      private boolean oADJEMPMKIF_ ;
+      private boolean isSetBornPos_ ;
       /**
-       * <code>bool OADJEMPMKIF = 20005;</code>
-       * @return The oADJEMPMKIF.
+       * <pre>
+       * 7.3: true in every layout a client saved; the other unnamed bool is field 6
+       * </pre>
+       *
+       * <code>bool is_set_born_pos = 1;</code>
+       * @return The isSetBornPos.
        */
       @java.lang.Override
-      public boolean getOADJEMPMKIF() {
-        return oADJEMPMKIF_;
+      public boolean getIsSetBornPos() {
+        return isSetBornPos_;
       }
       /**
-       * <code>bool OADJEMPMKIF = 20005;</code>
-       * @param value The oADJEMPMKIF to set.
+       * <pre>
+       * 7.3: true in every layout a client saved; the other unnamed bool is field 6
+       * </pre>
+       *
+       * <code>bool is_set_born_pos = 1;</code>
+       * @param value The isSetBornPos to set.
        * @return This builder for chaining.
        */
-      public Builder setOADJEMPMKIF(boolean value) {
+      public Builder setIsSetBornPos(boolean value) {
 
-        oADJEMPMKIF_ = value;
+        isSetBornPos_ = value;
         bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool OADJEMPMKIF = 20005;</code>
+       * <pre>
+       * 7.3: true in every layout a client saved; the other unnamed bool is field 6
+       * </pre>
+       *
+       * <code>bool is_set_born_pos = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOADJEMPMKIF() {
+      public Builder clearIsSetBornPos() {
         bitField0_ = (bitField0_ & ~0x00002000);
-        oADJEMPMKIF_ = false;
+        isSetBornPos_ = false;
         onChanged();
         return this;
       }
@@ -3542,21 +3786,21 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       "\n\036HomeSceneArrangementInfo.proto\032\036HomeBl" +
       "ockArrangementInfo.proto\032\030HomeBlockPlace" +
       "Info.proto\032\027HomeFurnitureData.proto\032\014Vec" +
-      "tor.proto\"\227\004\n\030HomeSceneArrangementInfo\022\031" +
-      "\n\010born_rot\030\n \001(\0132\007.Vector\022(\n\nstair_list\030" +
-      "\240\234\001 \003(\0132\022.HomeFurnitureData\022&\n\nmain_hous" +
-      "e\030\r \001(\0132\022.HomeFurnitureData\022\036\n\013MEEACPBAE" +
-      "JN\030\241\234\001 \001(\0132\007.Vector\022\036\n\013IILKHACKPAI\030\242\234\001 \001" +
-      "(\0132\007.Vector\022\'\n\tdoor_list\030\243\234\001 \003(\0132\022.HomeF" +
-      "urnitureData\022\031\n\010born_pos\030\003 \001(\0132\007.Vector\022" +
-      "\032\n\tdjinn_pos\030\013 \001(\0132\007.Vector\0222\n\024block_pla" +
-      "ce_pos_list\030\360\004 \003(\0132\023.HomeBlockPlaceInfo\022" +
-      ">\n\033block_arrangement_info_list\030\017 \003(\0132\031.H" +
-      "omeBlockArrangementInfo\022\020\n\010scene_id\030\004 \001(" +
-      "\r\022\016\n\006bgm_id\030\016 \001(\r\022\025\n\rcomfort_value\030\002 \001(\r" +
-      "\022\025\n\013OADJEMPMKIF\030\245\234\001 \001(\010\022\025\n\013KGGKIAHPDGO\030\246" +
-      "\234\001 \001(\010\022\023\n\013tmp_version\030\014 \001(\rB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "tor.proto\"\225\004\n\030HomeSceneArrangementInfo\022\031" +
+      "\n\010born_rot\030\n \001(\0132\007.Vector\022&\n\nstair_list\030" +
+      "\t \003(\0132\022.HomeFurnitureData\022&\n\nmain_house\030" +
+      "\r \001(\0132\022.HomeFurnitureData\022\036\n\013MEEACPBAEJN" +
+      "\030\241\234\001 \001(\0132\007.Vector\022\036\n\013IILKHACKPAI\030\242\234\001 \001(\013" +
+      "2\007.Vector\022%\n\tdoor_list\030\005 \003(\0132\022.HomeFurni" +
+      "tureData\022\031\n\010born_pos\030\003 \001(\0132\007.Vector\022\032\n\td" +
+      "jinn_pos\030\013 \001(\0132\007.Vector\0222\n\024block_place_p" +
+      "os_list\030\360\004 \003(\0132\023.HomeBlockPlaceInfo\022>\n\033b" +
+      "lock_arrangement_info_list\030\017 \003(\0132\031.HomeB" +
+      "lockArrangementInfo\022\020\n\010scene_id\030\004 \001(\r\022\016\n" +
+      "\006bgm_id\030\016 \001(\r\022\025\n\rcomfort_value\030\002 \001(\r\022\027\n\017" +
+      "is_set_born_pos\030\001 \001(\010\022\025\n\013KGGKIAHPDGO\030\246\234\001" +
+      " \001(\010\022\023\n\013tmp_version\030\014 \001(\rB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3571,7 +3815,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     internal_static_HomeSceneArrangementInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeSceneArrangementInfo_descriptor,
-        new java.lang.String[] { "BornRot", "StairList", "MainHouse", "MEEACPBAEJN", "IILKHACKPAI", "DoorList", "BornPos", "DjinnPos", "BlockPlacePosList", "BlockArrangementInfoList", "SceneId", "BgmId", "ComfortValue", "OADJEMPMKIF", "KGGKIAHPDGO", "TmpVersion", });
+        new java.lang.String[] { "BornRot", "StairList", "MainHouse", "MEEACPBAEJN", "IILKHACKPAI", "DoorList", "BornPos", "DjinnPos", "BlockPlacePosList", "BlockArrangementInfoList", "SceneId", "BgmId", "ComfortValue", "IsSetBornPos", "KGGKIAHPDGO", "TmpVersion", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.getDescriptor();

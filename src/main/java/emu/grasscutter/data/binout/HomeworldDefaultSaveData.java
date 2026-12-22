@@ -37,13 +37,16 @@ public class HomeworldDefaultSaveData {
 
     @SerializedName(
             value = "doorLists",
-            alternate = {"BHCPEAOPIDC", "NIHOJFEKFPG"})
+            alternate = {"doorList", "BHCPEAOPIDC", "NIHOJFEKFPG"})
     List<HomeFurniture> doorLists;
 
     @SerializedName(
             value = "stairLists",
-            alternate = {"AABEPENIFLN", "EPGELGEFJFK"})
+            alternate = {"stairList", "AABEPENIFLN", "EPGELGEFJFK"})
     List<HomeFurniture> stairLists;
+
+    int tmpVersion;
+    boolean isSetBornPos;
 
     @Data
     @FieldDefaults(level = AccessLevel.PRIVATE)
@@ -61,7 +64,7 @@ public class HomeworldDefaultSaveData {
 
         @SerializedName(
                 value = "persistentFurnitures",
-                alternate = {"GJGNLIINBGB", "MLIODLGDFHJ"})
+                alternate = {"persistentFurnitureList", "GJGNLIINBGB", "MLIODLGDFHJ"})
         List<HomeFurniture> persistentFurnitures;
     }
 
@@ -83,5 +86,7 @@ public class HomeworldDefaultSaveData {
                 value = "rot",
                 alternate = {"LKCKOOGFDBM", "HEOCEHKEBFM"})
         Position rot;
+
+        int parentFurnitureIndex;
     }
 }

@@ -27,6 +27,7 @@ import emu.grasscutter.server.packet.send.PacketEntityFightPropChangeReasonNotif
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2LongMap;
 import it.unimi.dsi.fastutil.ints.Int2LongMaps;
 import it.unimi.dsi.fastutil.ints.Int2LongOpenHashMap;
@@ -177,6 +178,7 @@ public final class ClorindeBoLUtil {
                         new PacketAvatarFightPropUpdateNotify(
                                 avatar.getAvatar(), FightProperty.FIGHT_PROP_CUR_HP_DEBTS));
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
             }
         }
         if (avatar.getScene() != null) {
@@ -186,6 +188,7 @@ public final class ClorindeBoLUtil {
                                 new PacketEntityFightPropUpdateNotify(
                                         avatar, FightProperty.FIGHT_PROP_CUR_HP_DEBTS));
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
             }
         }
         syncClorindeDebtTiers(avatar, bol, maxHp, true);
@@ -630,6 +633,7 @@ public final class ClorindeBoLUtil {
         try {
             avatar.onAbilityValueUpdate();
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         Player player = avatar.getPlayer();
         if (player == null) {
@@ -725,6 +729,7 @@ public final class ClorindeBoLUtil {
                 return action.ratio.get(props, 0f);
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         return 0f;
     }
@@ -736,6 +741,7 @@ public final class ClorindeBoLUtil {
                     return 1.0f;
                 }
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
             }
         }
         return HEAL_TO_BOL_RATIO;
@@ -923,10 +929,12 @@ public final class ClorindeBoLUtil {
                             return e.getKey();
                         }
                     } catch (Exception ignored) {
+                        SilentErrors.note(ignored);
                     }
                 }
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         return null;
     }

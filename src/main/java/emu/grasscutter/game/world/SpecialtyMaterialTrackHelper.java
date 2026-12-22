@@ -11,6 +11,7 @@ import emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType;
 import emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType;
 import emu.grasscutter.server.packet.send.PacketMarkMapRsp;
 import emu.grasscutter.server.packet.send.PacketOneoffGatherPointDetectorDataNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -179,6 +180,7 @@ public final class SpecialtyMaterialTrackHelper {
         try {
             mgr.save();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         player.getSession().send(new PacketMarkMapRsp(marks));
         // Detector notify carries materialId - client may show material-icon style hints.
@@ -213,11 +215,13 @@ public final class SpecialtyMaterialTrackHelper {
         try {
             mgr.save();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         player.getSession().send(new PacketMarkMapRsp(marks));
         try {
             player.getSession().send(new PacketOneoffGatherPointDetectorDataNotify(0, List.of()));
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return removed;
     }

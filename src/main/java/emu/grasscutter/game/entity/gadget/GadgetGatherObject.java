@@ -24,6 +24,7 @@ import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.server.packet.send.PacketGadgetInteractRsp;
 import emu.grasscutter.server.packet.send.PacketSceneEntityDisappearNotify;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 /**
  * 7.0 gather + 6.6 GatherInteractHelper gating. Interact uses inventory; ore break uses onMined
@@ -102,8 +103,10 @@ public final class GadgetGatherObject extends GadgetContent implements CreditsOw
             try {
                 emu.grasscutter.game.world.NodKraiExploreSpawnHelper.markClaimed(this.getGadget());
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return true;
     }
@@ -164,6 +167,7 @@ public final class GadgetGatherObject extends GadgetContent implements CreditsOw
             try {
                 emu.grasscutter.game.world.NodKraiExploreSpawnHelper.markClaimed(this.getGadget());
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             this.forceClientDespawn();
             Grasscutter.getLogger()
@@ -193,6 +197,7 @@ public final class GadgetGatherObject extends GadgetContent implements CreditsOw
                 return;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         // Scarlet Quartz / Dulins Blood (Dragonspine)
         if (this.getGadget() != null && this.getGadget().getGadgetId() == 70590025) {
@@ -212,6 +217,7 @@ public final class GadgetGatherObject extends GadgetContent implements CreditsOw
                                     gadget,
                                     VisionTypeOuterClass.VisionType.VisionType_VISION_REMOVE));
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -254,6 +260,7 @@ public final class GadgetGatherObject extends GadgetContent implements CreditsOw
                 return gadget.getScene().getPlayers().get(0);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return null;
     }

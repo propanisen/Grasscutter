@@ -52,6 +52,7 @@ import emu.grasscutter.server.packet.send.PacketCanUseSkillNotify;
 import emu.grasscutter.server.packet.send.PacketCombatInvocationsNotify;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2IntArrayMap;
 import it.unimi.dsi.fastutil.ints.Int2IntMap;
 import it.unimi.dsi.fastutil.ints.IntSet;
@@ -391,6 +392,7 @@ public final class SkirkCunningHelper {
                         .put(PICKABLE_ENERGY_REVIVE_KEY, PICKABLE_ENERGY_REVIVE);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -409,6 +411,7 @@ public final class SkirkCunningHelper {
                     && data.abilityName != null
                     && data.abilityName.contains("Pickable");
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return false;
         }
     }
@@ -427,6 +430,7 @@ public final class SkirkCunningHelper {
                 return revive.floatValue();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return 0.0f;
     }
@@ -458,6 +462,7 @@ public final class SkirkCunningHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return null;
     }
@@ -566,6 +571,7 @@ public final class SkirkCunningHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return false;
     }

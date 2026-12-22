@@ -11,6 +11,7 @@ import emu.grasscutter.net.proto.PropChangeReasonOuterClass;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropChangeReasonNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.EnterSceneDoneReq)
 public class HandlerEnterSceneDoneReq extends PacketHandler {
@@ -38,6 +39,7 @@ public class HandlerEnterSceneDoneReq extends PacketHandler {
         try {
             emu.grasscutter.game.world.WorldBossSpawnHelper.markPlayerTeleportGrace(player);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Done
@@ -104,6 +106,7 @@ public class HandlerEnterSceneDoneReq extends PacketHandler {
             emu.grasscutter.game.player.DomainHandbookHelper.onEnterScene(
                     player, player.getSceneId());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Artifact Transmuter: re-send Offer after entering the scene. On a slow cold start the
@@ -138,6 +141,7 @@ public class HandlerEnterSceneDoneReq extends PacketHandler {
                     try {
                         d = me.computeDistance(pos);
                     } catch (Throwable ignored) {
+                        SilentErrors.note(ignored);
                     }
                 }
                 cands.add(new Object[] {pd.getId(), d});

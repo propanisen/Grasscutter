@@ -13,6 +13,7 @@ import emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMon
 import emu.grasscutter.scripts.data.SceneBossChest;
 import emu.grasscutter.scripts.data.SceneGroup;
 import emu.grasscutter.scripts.data.SceneMonster;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
@@ -58,6 +59,7 @@ public final class InvestigationTrackHelper {
                 if (sid > 0) return sid;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return 3;
     }
@@ -113,6 +115,7 @@ public final class InvestigationTrackHelper {
         try {
             return InvestigationSpawnHelper.isGroupOnKillCooldown(groupId);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return false;
         }
     }
@@ -149,6 +152,7 @@ public final class InvestigationTrackHelper {
                     break;
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         if (patched == null) {
@@ -163,6 +167,7 @@ public final class InvestigationTrackHelper {
                         break;
                     }
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                 }
             }
         }
@@ -180,6 +185,7 @@ public final class InvestigationTrackHelper {
                     t.nextRefreshUnix =
                             InvestigationSpawnHelper.getEarliestRespawnUnix(data.getId());
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                     t.nextRefreshUnix = 0;
                 }
             }
@@ -214,6 +220,7 @@ public final class InvestigationTrackHelper {
                             t.nextRefreshUnix =
                                     InvestigationSpawnHelper.getEarliestRespawnUnix(data.getId());
                         } catch (Throwable ignored) {
+                            SilentErrors.note(ignored);
                             t.nextRefreshUnix = 0;
                         }
                     }
@@ -278,6 +285,7 @@ public final class InvestigationTrackHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // 2) Nearest available script spawn among groups NOT on 12h cooldown
@@ -326,6 +334,7 @@ public final class InvestigationTrackHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         if (bestScript != null) {
@@ -379,6 +388,7 @@ public final class InvestigationTrackHelper {
                     break;
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
 
@@ -412,6 +422,7 @@ public final class InvestigationTrackHelper {
             try {
                 t.nextRefreshUnix = InvestigationSpawnHelper.getEarliestRespawnUnix(data.getId());
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 t.nextRefreshUnix = 0;
             }
         }
@@ -436,6 +447,7 @@ public final class InvestigationTrackHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return level;
     }
@@ -487,6 +499,7 @@ public final class InvestigationTrackHelper {
                     }
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             detail.setResin(resin).setMaxBossChestNum(maxChest);
         }

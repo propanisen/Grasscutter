@@ -5,6 +5,7 @@ import static emu.grasscutter.config.Configuration.DISPATCH_INFO;
 import com.google.gson.*;
 import emu.grasscutter.utils.Crypto;
 import emu.grasscutter.utils.JsonAdapters.ByteArrayAdapter;
+import emu.grasscutter.utils.logging.SilentErrors;
 import emu.grasscutter.utils.objects.JObject;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
@@ -80,6 +81,7 @@ public interface IDispatcher {
             // Try to return the value.
             return future.get(5L, TimeUnit.SECONDS);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             return null;
         }
     }

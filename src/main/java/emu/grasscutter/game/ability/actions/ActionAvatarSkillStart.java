@@ -15,6 +15,7 @@ import emu.grasscutter.game.managers.stamina.StaminaManager;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.concurrent.ConcurrentHashMap;
 
 @AbilityAction(AbilityModifierAction.Type.AvatarSkillStart)
@@ -96,6 +97,7 @@ public class ActionAvatarSkillStart extends AbilityActionHandler {
                         .getEnergyManager()
                         .confirmBurstCast(avatar.getAvatar(), action.skillID);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // Energy confirm must not cancel skill start.
             }
         } else {

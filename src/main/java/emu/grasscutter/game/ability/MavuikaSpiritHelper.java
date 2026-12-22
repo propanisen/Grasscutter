@@ -15,6 +15,7 @@ import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.server.packet.send.PacketAvatarFightPropNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -204,6 +205,7 @@ public final class MavuikaSpiritHelper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(task);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         // Def shred entries are per-monster; leave them until aura refresh clears.
@@ -252,6 +254,7 @@ public final class MavuikaSpiritHelper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(oldTask);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         int taskId =
@@ -278,6 +281,7 @@ public final class MavuikaSpiritHelper {
                                         recomputeCurAttack(av);
                                         syncAttackProps(mavuika);
                                     } catch (Throwable ignored) {
+                                        SilentErrors.note(ignored);
                                     }
                                 },
                                 timerSec);
@@ -432,6 +436,7 @@ public final class MavuikaSpiritHelper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(task);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }
@@ -474,6 +479,7 @@ public final class MavuikaSpiritHelper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(task);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }
@@ -500,6 +506,7 @@ public final class MavuikaSpiritHelper {
                                     new PacketEntityFightPropUpdateNotify(
                                             monster, FightProperty.FIGHT_PROP_DEFENSE_PERCENT));
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                 }
             }
         }
@@ -525,6 +532,7 @@ public final class MavuikaSpiritHelper {
                                     new PacketEntityFightPropUpdateNotify(
                                             entity, FightProperty.FIGHT_PROP_DEFENSE_PERCENT));
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                 }
             }
         }
@@ -544,6 +552,7 @@ public final class MavuikaSpiritHelper {
                                         new PacketEntityFightPropUpdateNotify(
                                                 entity, FightProperty.FIGHT_PROP_DEFENSE_PERCENT));
                     } catch (Throwable ignored) {
+                        SilentErrors.note(ignored);
                     }
                 }
             }
@@ -606,6 +615,7 @@ public final class MavuikaSpiritHelper {
                     }
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         return gameEntity;
@@ -704,6 +714,7 @@ public final class MavuikaSpiritHelper {
                 entity.getPlayer().sendPacket(new PacketAvatarFightPropNotify(avatar));
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

@@ -29,6 +29,7 @@ import emu.grasscutter.server.threading.ThreadPoolType;
 import emu.grasscutter.tools.Tools;
 import emu.grasscutter.utils.*;
 import emu.grasscutter.utils.lang.Language;
+import emu.grasscutter.utils.logging.SilentErrors;
 import io.netty.util.concurrent.FastThreadLocalThread;
 import java.io.*;
 import java.time.Duration;
@@ -104,6 +105,8 @@ public final class Grasscutter {
         Grasscutter.loadConfig();
         // Attempt to update configuration.
         ConfigContainer.updateConfig();
+        // Choose what goes to the log.
+        emu.grasscutter.utils.logging.LogControl.applyConfig(config.server.logging);
 
         Grasscutter.getLogger().info("Loading Grasscutter...");
 
@@ -214,6 +217,9 @@ public final class Grasscutter {
 
             // The same goes for the Battle Pass: its missions are known only now.
             if (gameServer != null) gameServer.getBattlePassSystem().loadTriggers();
+
+            // Players who finished the teapot quest on an older version get its features now.
+            emu.grasscutter.database.TeapotUnlockCheck.run();
 
             // Generate handbooks.
             Tools.createGmHandbooks(false);
@@ -373,6 +379,7 @@ public final class Grasscutter {
                     // Fallback to a dumb jline terminal.
                     terminal = TerminalBuilder.builder().dumb(true).build();
                 } catch (Exception ignored) {
+                    SilentErrors.note(ignored);
                     // When dumb is true, build() never throws.
                 }
             }

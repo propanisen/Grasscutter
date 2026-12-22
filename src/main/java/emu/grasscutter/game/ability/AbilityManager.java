@@ -34,6 +34,7 @@ import emu.grasscutter.net.proto.ModifierActionOuterClass.ModifierAction;
 import emu.grasscutter.server.event.player.PlayerUseSkillEvent;
 import emu.grasscutter.server.packet.send.PacketAbilityInvocationsNotify;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import io.netty.util.concurrent.FastThreadLocalThread;
 import java.util.*;
 import java.util.concurrent.*;
@@ -189,6 +190,7 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             if (BurstInvulnHelper.isArmed(this)) return true;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Compatibility hook must never interrupt ability processing.
         }
         return this.abilityInvulnerable;
@@ -233,6 +235,7 @@ public final class AbilityManager extends BasePlayerManager {
                             .confirmBurstCast(entityAvatar.getAvatar(), confirmedSkillId);
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // Energy confirm must not break invulnerability arming.
             }
         }
@@ -280,6 +283,7 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             if (ability != null && target != null) ClorindeBoLUtil.onAbilityAction(ability, target);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Character compatibility hooks are best-effort.
         }
         var handler = actionHandlers.get(action.type);
@@ -453,6 +457,7 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             SkirkInvokeLog.maybeLog(this.player, invoke, entity);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Logging must never affect the invoke path.
         }
         if (entity instanceof EntityAvatar avatarEntity
@@ -652,6 +657,7 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             LaumaC1HealHelper.onMoonBloom(this.player);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -792,16 +798,19 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             NyxSkillHook.handle(this, player, skillId, casterId);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Compatibility hook must not cancel the normal skill event.
         }
         try {
             ClorindeBoLUtil.onSkillStart(currentAvatar, skillId);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Compatibility hook must not cancel the normal skill event.
         }
         try {
             LaumaC1HealHelper.onSkillStart(player, currentAvatar, skillId);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Compatibility hook must not cancel the normal skill event.
         }
 
@@ -827,6 +836,7 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             BurstInvulnHelper.arm(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Compatibility hook must not cancel the normal skill event.
         }
     }
@@ -841,6 +851,7 @@ public final class AbilityManager extends BasePlayerManager {
             try {
                 BurstInvulnHelper.clear(this);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // Compatibility hook is best-effort.
             }
             return;
@@ -850,6 +861,7 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             BurstInvulnHelper.clear(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Compatibility hook is best-effort.
         }
     }
@@ -1296,6 +1308,7 @@ public final class AbilityManager extends BasePlayerManager {
                             this.player, instancedAbilityData.abilityName, modifierData);
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
 
             try {
@@ -1307,6 +1320,7 @@ public final class AbilityManager extends BasePlayerManager {
                             instancedAbility, head.getInstancedModifierId());
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
 
             // Max HP ratio props (Yelan C4 / Furina overflow / Columbina C2, etc.) arrive as
@@ -1340,6 +1354,7 @@ public final class AbilityManager extends BasePlayerManager {
                 entity.onAddAbilityModifier(modifierData, instancedAbility, resolvedModName);
                 emu.grasscutter.game.world.EffigyCombatHelper.onModifiersChanged(entity);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
 
             // Arlecchino 重击回收 (CA mark reclaim): the client only sends the modifier ADD for
@@ -1402,6 +1417,7 @@ public final class AbilityManager extends BasePlayerManager {
                 LohenExtraArtSkillLevelHelper.onModifierRemovedByInstance(
                         this.player, head.getInstancedModifierId());
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             try {
                 if (removed != null
@@ -1457,6 +1473,7 @@ public final class AbilityManager extends BasePlayerManager {
                 }
                 emu.grasscutter.game.world.EffigyCombatHelper.onModifiersChanged(entity);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         } else {
 
@@ -1465,6 +1482,7 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             ClorindeBoLUtil.onModifierChange(this.player, invoke);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Compatibility hook must not affect modifier state.
         }
     }
@@ -1538,6 +1556,7 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             SkirkCunningHelper.onPickableGlobalFloat(this.player, entity, key, previous, value);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Mavuika: the client drains Nightsoul through GLOBAL_FLOAT, not NyxSet/ChangeNyxValue.
@@ -1550,6 +1569,7 @@ public final class AbilityManager extends BasePlayerManager {
                 MavuikaSpiritHelper.beforeGlobalFloatPut(this.player, entity, key, value);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         if ("NyxValue".equals(key) && value < previous) {
@@ -1585,6 +1605,7 @@ public final class AbilityManager extends BasePlayerManager {
         try {
             emu.grasscutter.game.world.EffigyCombatHelper.onGlobalValue(entity, key, value);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         try {
@@ -1593,6 +1614,7 @@ public final class AbilityManager extends BasePlayerManager {
                 LaumaC1HealHelper.onMoonBloom(this.player);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

@@ -510,6 +510,9 @@
     "namecard": {
       "description": "Change the target player's profile namecard."
     },
+    "log": {
+      "description": "Choose what the server writes to its log, by mode or area, and list skipped errors."
+    },
     "proto": {
       "description": "Configure live packet logging or inspect an opcode's protobuf message structure."
     },

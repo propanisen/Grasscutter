@@ -34,6 +34,7 @@ import emu.grasscutter.server.packet.send.PacketGadgetAutoPickDropInfoNotify;
 import emu.grasscutter.server.packet.send.PacketGadgetInteractRsp;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import emu.grasscutter.server.packet.send.PacketWorldChestOpenNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.List;
 import java.util.Set;
 import java.util.UUID;
@@ -493,15 +494,18 @@ public class GadgetChest extends GadgetContent {
                     new PacketWorldChestOpenNotify(
                             entityGadget.getGroupId(), player.getSceneId(), configId));
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         scheduleDespawn(entityGadget);
         try {
             NodKraiExploreSpawnHelper.markClaimed(getGadget());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             emu.grasscutter.game.world.SnezhnayaExploreSpawnHelper.markClaimed(getGadget());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         if (credit) {
             if (!ChestTypeResolver.isNativeInteract(entityGadget)) {
@@ -520,6 +524,7 @@ public class GadgetChest extends GadgetContent {
                     gadgetId,
                     1);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             var gadget = getGadget();
@@ -529,6 +534,7 @@ public class GadgetChest extends GadgetContent {
             emu.grasscutter.game.achievement.AchievementStateSync.onChestOpened(
                     player, gadget.getGadgetId(), area);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -645,6 +651,7 @@ public class GadgetChest extends GadgetContent {
             try {
                 scriptManager.loadGroupFromScript(group);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             group = scriptManager.getGroupById(entityGadget.getGroupId());
             if (group == null || group.gadgets == null) {

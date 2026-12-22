@@ -9,6 +9,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.EntityType;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -260,6 +261,7 @@ public final class OfferingSpawnHelper {
             gadget.replaceContent(new GadgetOffering(gadget));
             gadget.setInteractEnabled(true);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 }

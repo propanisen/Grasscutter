@@ -7,6 +7,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult;
 import emu.grasscutter.net.proto.ChangeHpDebtsReason._ChangeHpDebtsReason;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
@@ -511,6 +512,7 @@ public final class ArlecchinoBurstBoL {
             }
             return ability.getData().abilityName;
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             return null;
         }
     }
@@ -532,6 +534,7 @@ public final class ArlecchinoBurstBoL {
                 }
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         return false;
     }

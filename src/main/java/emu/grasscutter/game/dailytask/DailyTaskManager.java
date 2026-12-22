@@ -27,6 +27,7 @@ import emu.grasscutter.server.packet.send.PacketWorldOwnerDailyTaskNotify;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.GameDay;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.nio.file.Files;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -155,6 +156,7 @@ public class DailyTaskManager {
             try {
                 this.save();
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // Offline unit tests may not have an active datastore.
             }
         }

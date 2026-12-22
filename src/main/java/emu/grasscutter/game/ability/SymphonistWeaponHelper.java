@@ -14,6 +14,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.server.packet.send.PacketAvatarFightPropNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import java.util.Collection;
 import java.util.HashSet;
@@ -55,6 +56,7 @@ public final class SymphonistWeaponHelper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(taskId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // The scheduler may already be stopping during logout.
             }
         }

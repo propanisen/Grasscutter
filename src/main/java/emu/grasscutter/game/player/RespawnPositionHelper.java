@@ -7,6 +7,7 @@ import emu.grasscutter.data.binout.ScenePointEntry;
 import emu.grasscutter.data.common.PointData;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.Set;
 
 /** Nearest unlocked teleport waypoint for open-world revive. */
@@ -43,6 +44,7 @@ public final class RespawnPositionHelper {
             try {
                 entry = GameData.getScenePointEntryById(sceneId, pointId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 continue;
             }
             if (entry == null || entry.getPointData() == null) continue;

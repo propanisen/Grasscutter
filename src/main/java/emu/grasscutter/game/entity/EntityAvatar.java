@@ -31,6 +31,7 @@ import emu.grasscutter.server.event.player.PlayerMoveEvent;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.Utils;
 import emu.grasscutter.utils.helpers.ProtoHelper;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2FloatMap;
 import lombok.*;
 
@@ -552,6 +553,7 @@ public class EntityAvatar extends GameEntity {
                     emu.grasscutter.game.ability.IceTravelerAbilityHelper.appendSkillUpgradeEmbryos(
                             this.getAvatar(), abilityControlBlock, embryoId);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         try {
@@ -559,6 +561,7 @@ public class EntityAvatar extends GameEntity {
                     emu.grasscutter.game.player.DiveAbilityHelper.appendDiveEmbryos(
                             this, abilityControlBlock, embryoId);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         embryoId =

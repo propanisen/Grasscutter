@@ -3,6 +3,7 @@ package emu.grasscutter.game.player;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.server.packet.send.PacketAvatarTeamUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketSetUpAvatarTeamRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.LinkedHashSet;
 import java.util.List;
 
@@ -52,6 +53,7 @@ public final class TeamSetupHelper {
         try {
             player.save();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 }

@@ -9,11 +9,11 @@ import "Vector.proto";
 
 message HomeSceneArrangementInfo {
   Vector born_rot = 10;
-  repeated HomeFurnitureData stair_list = 20000;
+  repeated HomeFurnitureData stair_list = 9; // 7.3: tested in game together with door_list = 5
   HomeFurnitureData main_house = 13;
   Vector MEEACPBAEJN = 20001;
   Vector IILKHACKPAI = 20002;
-  repeated HomeFurnitureData door_list = 20003;
+  repeated HomeFurnitureData door_list = 5; // 7.3: tested in game together with stair_list = 9
   Vector born_pos = 3;
   Vector djinn_pos = 11;
   repeated HomeBlockPlaceInfo block_place_pos_list = 624;
@@ -21,7 +21,7 @@ message HomeSceneArrangementInfo {
   uint32 scene_id = 4;
   uint32 bgm_id = 14;
   uint32 comfort_value = 2;
-  bool OADJEMPMKIF = 20005;
+  bool is_set_born_pos = 1; // 7.3: true in every layout a client saved; the other unnamed bool is field 6
   bool KGGKIAHPDGO = 20006;
   uint32 tmp_version = 12;
 }

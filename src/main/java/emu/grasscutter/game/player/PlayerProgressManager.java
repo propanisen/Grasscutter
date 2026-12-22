@@ -11,6 +11,7 @@ import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.server.packet.send.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.HashSet;
 import java.util.Set;
 import java.util.stream.Collectors;
@@ -82,6 +83,15 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                                 && state.getCond().stream()
                                         .anyMatch(c -> c.getCondType() != null)));
     }
+
+    /**
+     * HOME and HOME_AVATAR: the teapot itself and companions in it. HOME has no condition in the
+     * game data and was never opened. Both open together with building, after "A Teapot to Call
+     * Home: Part II".
+     */
+    public static final Set<Integer> TEAPOT_OPEN_STATES = Set.of(1500, 1503);
+
+    public static final int TEAPOT_QUEST = 71654;
 
     /** OPEN_STATE_BATTLE_PASS and OPEN_STATE_BATTLE_PASS_ENTRY. */
     static final Set<Integer> BATTLE_PASS_OPEN_STATES = Set.of(1300, 1301);
@@ -176,6 +186,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         try {
             emu.grasscutter.game.entity.gadget.OfferingHelper.onPlayerLogin(this.player);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Add statue quests if necessary.
@@ -191,6 +202,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                 sots.setCurrentVolume(sots.getMaxVolume());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Retry only activations that were explicitly persisted as unpaid.
@@ -256,6 +268,12 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                         || mainQuest.getTalks().containsKey(30904));
     }
 
+    private boolean isParentQuestFinished(int parentQuestId) {
+        var mainQuest = this.player.getQuestManager().getMainQuestById(parentQuestId);
+        return mainQuest != null
+                && mainQuest.getState() == ParentQuestState.PARENT_QUEST_STATE_FINISHED;
+    }
+
     private boolean areConditionsMet(OpenStateData openState) {
         // Check all conditions and test if at least one of them is violated.
         for (var condition : openState.getCond()) {
@@ -273,13 +291,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                 case OPEN_STATE_COND_PARENT_QUEST -> {
                     // check main quest id for quest finished met requirements
                     // TODO not sure if its having or finished quest
-                    var mainQuest =
-                            this.player.getQuestManager().getMainQuestById(condition.getParam());
-                    if (mainQuest == null
-                            || mainQuest.getState()
-                                    != ParentQuestState.PARENT_QUEST_STATE_FINISHED) {
-                        return false;
-                    }
+                    if (!this.isParentQuestFinished(condition.getParam())) return false;
                 }
                 // The Miliastra level is not kept: it counts as reached once the player has
                 // created a Miliastra character (the client shows the start tips until then).
@@ -341,8 +353,11 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         // Try unlocking all of them.
         for (var state : lockedStates) {
             // Client-owned, conditionless non-default and unsupported states stay locked.
-            if (isAutomaticOpenStateCandidate(state)
-                    && this.areConditionsMet(state)
+            boolean open =
+                    TEAPOT_OPEN_STATES.contains(state.getId())
+                            ? this.isParentQuestFinished(TEAPOT_QUEST)
+                            : isAutomaticOpenStateCandidate(state) && this.areConditionsMet(state);
+            if (open
                     && !BLACKLIST_OPEN_STATES.contains(state.getId())
                     && !IGNORED_OPEN_STATES.contains(state.getId())
                     && !isDisabledByConfig(state.getId())) {
@@ -1093,6 +1108,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                         .callEvent(new ScriptArgs(0, EVENT_UNLOCK_TRANS_POINT, sceneId, pointId));
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Once the native activation quest unlocks the point, expose the post-activation NPC.
@@ -1115,6 +1131,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                     0,
                     total);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         emu.grasscutter.game.achievement.AchievementStateSync.sync(this.player);
         this.player.save();
@@ -1342,6 +1359,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                     areaId,
                     1);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         if (changed) emu.grasscutter.game.achievement.AchievementStateSync.sync(this.player);
     }
@@ -1392,6 +1410,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                             1);
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         if (!newly.isEmpty()) notifyBlossom(sceneId);

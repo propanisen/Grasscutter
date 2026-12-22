@@ -10,6 +10,7 @@ import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.inventory.MaterialType;
 import emu.grasscutter.game.props.ItemUseOp;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -93,6 +94,7 @@ public final class BattlePassSelectChestHelper {
                     choices.add(v);
                 }
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
                 // skip malformed
             }
         }

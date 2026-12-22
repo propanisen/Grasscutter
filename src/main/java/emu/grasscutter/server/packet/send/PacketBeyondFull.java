@@ -5,6 +5,7 @@ import emu.grasscutter.game.player.BeyondProfilePictureTable;
 import emu.grasscutter.game.player.BeyondProfilePictureWire;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.io.ByteArrayOutputStream;
 import java.util.List;
 
@@ -23,6 +24,7 @@ public class PacketBeyondFull extends BasePacket {
                 l.add(a.getAvatarId());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         if (l.isEmpty()) {
             l.add(10000007);

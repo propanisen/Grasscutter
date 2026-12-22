@@ -5,6 +5,7 @@ import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.entity.EntityAvatar;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.FightProperty;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2LongMap;
 import it.unimi.dsi.fastutil.ints.Int2LongMaps;
 import it.unimi.dsi.fastutil.ints.Int2LongOpenHashMap;
@@ -209,6 +210,7 @@ public final class PartyReviveHelper {
                     player.getSatiationManager().removeSatiationDirectly(entity.getAvatar(), 15000);
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             Grasscutter.getLogger()
                     .info(
@@ -249,6 +251,7 @@ public final class PartyReviveHelper {
         try {
             if (avatar.getCoreProudSkillLevel() >= 6) return true;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         var talents = avatar.getTalentIdList();
         if (talents != null && talents.contains(talentId)) return true;

@@ -8,6 +8,7 @@ import emu.grasscutter.net.proto.SceneInitFinishReqOuterClass.SceneInitFinishReq
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.LuaShell;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.SceneInitFinishReq)
 public class HandlerSceneInitFinishReq extends PacketHandler {
@@ -26,6 +27,7 @@ public class HandlerSceneInitFinishReq extends PacketHandler {
             // Scrub dive leftovers before enter-scene ability blocks (login / teleport).
             emu.grasscutter.game.player.DiveAbilityHelper.onTeamOrSceneRebuild(player);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         session.send(new PacketServerTimeNotify());
@@ -41,11 +43,9 @@ public class HandlerSceneInitFinishReq extends PacketHandler {
         session.send(new PacketHostPlayerNotify(world));
         session.send(new PacketSceneDataNotify(player));
         if (world instanceof HomeWorld homeWorld) {
-            // Native 7.2 does not request the initial layout until edit mode if this is absent.
+            // The 7.3 client requests the layout itself. 7.2 did not, but sending it unasked as well
+            // delivered every companion once more than needed.
             session.send(new PacketHomeBasicInfoNotify(player, homeWorld.getHost().isInEditMode()));
-            session.send(
-                    new PacketHomeGetArrangementInfoRsp(
-                            player, java.util.List.of(player.getSceneId())));
         }
         emu.grasscutter.game.entity.gadget.OfferingHelper.sendSceneOwnerChainLevels(player, true);
 

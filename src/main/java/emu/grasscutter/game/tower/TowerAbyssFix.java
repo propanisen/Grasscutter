@@ -22,6 +22,7 @@ import emu.grasscutter.server.packet.send.PacketAvatarLifeStateChangeNotify;
 import emu.grasscutter.server.packet.send.PacketDungeonChallengeFinishNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketWorktopOptionNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.concurrent.ConcurrentHashMap;
 
 /** Runtime guards for the tower handoff, which is more stateful than a normal dungeon. */
@@ -48,6 +49,7 @@ public final class TowerAbyssFix {
                 player.getTowerManager().getTowerData().entryScene = sceneId;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Entry memory is best effort; it must never block team selection.
         }
     }
@@ -66,6 +68,7 @@ public final class TowerAbyssFix {
         try {
             return player.getTowerManager().getTowerData().currentLevel <= 0;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return true;
         }
     }
@@ -143,6 +146,7 @@ public final class TowerAbyssFix {
                     player.getScene().replaceEntity(current, lead);
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // Best effort.
             }
         }
@@ -182,12 +186,14 @@ public final class TowerAbyssFix {
             try {
                 player.sendPacket(new PacketDungeonChallengeFinishNotify(challenge));
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // Best effort.
             }
         }
         try {
             scene.setChallenge(null);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Best effort.
         }
     }
@@ -217,6 +223,7 @@ public final class TowerAbyssFix {
         try {
             current = entity.GetEnergyProp(avatar);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             var depot = avatar.getSkillDepot();
             ElementType element = depot == null ? null : depot.getElementType();
             if (element == null) return;
@@ -265,6 +272,7 @@ public final class TowerAbyssFix {
                 if (position == null) position = entry.getPointData().getPos();
                 if (position != null) return new Position(position);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // Fall through to the fixed Musk Reef door.
             }
         }
@@ -280,6 +288,7 @@ public final class TowerAbyssFix {
                 return new Position(entry.getPointData().getRot());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Use the compiled-in door facing.
         }
         return new Position(MUSK_REEF_ROT);
@@ -293,6 +302,7 @@ public final class TowerAbyssFix {
                 player.getTeamManager().cleanTemporaryTeam();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Best effort.
         }
         player.setSceneId(3);
@@ -309,6 +319,7 @@ public final class TowerAbyssFix {
                 player.getTowerManager().clearAbyssResume();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Best effort.
         }
     }

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "TakeFurnitureMakeInfo.proto";
+
+message TakeFurnitureMakeAllReq {
+  repeated TakeFurnitureMakeInfo take_info_list = 5;
+}

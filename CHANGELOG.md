@@ -4,6 +4,50 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
+## v7.3.0-9 (2026-12-22)
+
+> [!IMPORTANT]
+> **Update with the script:** run `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`) in the server
+> folder. It updates the jar, the start scripts, `data/` and a resource pack cloned with git.
+> Coming from v7.3.0-7 or older, or with a resource pack from a zip: see
+> [Updating](docs/setup.md#updating).
+
+### Added
+- `log` command: `log normal` for the short log, `log dev` for all development messages, and
+  `log <area> on|off` for one part of the server (for example `log quest on` or `log packets on`).
+  Info, warnings and errors are always written. The setting after a start is `server.logging` in
+  `config.json`. See [Log](docs/setup.md#log).
+- Errors the server used to skip without a word are now counted. Each place writes one short line
+  when it first happens; `log hidden` lists all places with their number and last error.
+
+### Fixed
+- Serenitea Pot, played in the game with 7.3:
+  - Tubby's overview shows the realm, the Adeptal Energy and the Realm Currency, and it can be closed
+    again. The coins can be collected.
+  - Buying in the Realm Depot works.
+  - The main house has its floors, walls and doors inside, and furniture placed there is saved.
+  - Making furnishings works: the queue no longer says it is full, and furnishings can be speeded up
+    and collected. They give Trust, and the Trust Rank rises.
+  - A companion no longer comes back with a "?" next to it.
+  - Leaving over the map no longer warns the owner as a co-op host when nobody is visiting.
+  - The companions show up at Tubby. The teapot and its companions are now unlocked for every player
+    who has finished *A Teapot to Call Home: Part II*; at the start the server adds what is missing
+    for saved players. The Companionship EXP can be collected there.
+  - A furnishing in the making can be cancelled and gives its materials back.
+- Every gathering object sent to a player caused a hidden error, because the server looked up a
+  method that does not exist before it read the right value. It reads the value directly now; found
+  with `log hidden`.
+- Quest camps no longer stay stuck until the next login. While the scene scripts were still loading,
+  the server filled the world from a fallback list, and those monsters then kept the quest from
+  placing its own. The fallback list is now used only for scenes without scripts. Checked on a
+  running server: the doubled monsters are gone after a restart. A quest camp itself was not played
+  with the fix yet.
+
+### Changed
+- `proto field` can swap two fields of a message while the server runs: move one to a free number
+  first.
+- The log starts a new file every day or at 100 MB, and old log files together stay below 1 GB.
+
 ## v7.3.0-8 (2026-12-21)
 
 > [!IMPORTANT]

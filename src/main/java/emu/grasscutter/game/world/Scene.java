@@ -47,6 +47,7 @@ import emu.grasscutter.server.event.player.PlayerTeleportEvent;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.server.scheduler.ServerTaskScheduler;
 import emu.grasscutter.utils.algorithms.KahnsSort;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
@@ -516,6 +517,7 @@ public class Scene {
                     emu.grasscutter.game.entity.gadget.OreMiningHelper.fixAttackResult(
                             this, result);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         GameEntity target = getEntityById(result.getDefenseId());
         ElementType attackType = ElementType.getTypeByValue(result.getElementType());
@@ -560,6 +562,7 @@ public class Scene {
                     return;
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
 
@@ -876,11 +879,12 @@ public class Scene {
             this.getScheduler().runTasks();
         }
 
-        if (this.getScriptManager().isInit()) {
-
+        // Read in this order: init() publishes isInit before initAttempted.
+        boolean scriptsSettled = this.getScriptManager().isInitAttempted();
+        boolean scriptsReady = this.getScriptManager().isInit();
+        if (scriptsReady) {
             this.checkGroups();
-        } else {
-
+        } else if (usesFallbackSpawns(scriptsSettled, scriptsReady)) {
             this.checkSpawns();
         }
 
@@ -1109,6 +1113,16 @@ public class Scene {
         }
 
         this.npcBornEntrySet = npcBornEntries;
+    }
+
+    /**
+     * Whether the spawn lists in data/ (Spawns.json, GadgetSpawns.json) fill this scene. They stand
+     * in for scenes without scripts only, not for scripts that are still loading: their entities
+     * carry the group and config ids of the script groups and nothing removes them later, so the
+     * script group finds its monsters "already spawned" and a quest camp never starts.
+     */
+    static boolean usesFallbackSpawns(boolean scriptsSettled, boolean scriptsReady) {
+        return scriptsSettled && !scriptsReady;
     }
 
     public void checkSpawns() {

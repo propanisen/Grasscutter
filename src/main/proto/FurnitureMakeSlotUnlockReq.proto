@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message FurnitureMakeSlotUnlockReq {
+  uint32 furniture_make_slot_num = 14;
+}

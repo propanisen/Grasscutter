@@ -11,6 +11,7 @@ import emu.grasscutter.game.ability.Ability;
 import emu.grasscutter.game.ability.AbilityManager;
 import emu.grasscutter.game.ability.LaumaC1HealHelper;
 import emu.grasscutter.game.entity.GameEntity;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @AbilityMixin(value = AbilityMixinData.Type.DoActionByElementReactionMixin)
 public class DoActionByElementReactionMixin extends AbilityMixinHandler {
@@ -39,6 +40,7 @@ public class DoActionByElementReactionMixin extends AbilityMixinHandler {
                     LaumaC1HealHelper.onMoonBloom(ability.getPlayerOwner());
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
 

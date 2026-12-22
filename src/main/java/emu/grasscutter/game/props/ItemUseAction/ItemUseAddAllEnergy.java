@@ -1,6 +1,7 @@
 package emu.grasscutter.game.props.ItemUseAction;
 
 import emu.grasscutter.game.props.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 public class ItemUseAddAllEnergy extends ItemUseAddEnergy {
     private float energy = 0f;
@@ -9,6 +10,7 @@ public class ItemUseAddAllEnergy extends ItemUseAddEnergy {
         try {
             this.energy = Float.parseFloat(useParam[0]);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

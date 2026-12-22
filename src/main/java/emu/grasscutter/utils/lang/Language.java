@@ -9,6 +9,7 @@ import emu.grasscutter.data.*;
 import emu.grasscutter.data.excels.achievement.AchievementData;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.utils.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.*;
 import it.unimi.dsi.fastutil.objects.*;
 import java.io.*;
@@ -369,6 +370,7 @@ public final class Language {
                                         try {
                                             return Files.getLastModifiedTime(path).toMillis();
                                         } catch (Exception ignored) {
+                                            SilentErrors.note(ignored);
                                             Grasscutter.getLogger()
                                                     .debug(
                                                             "Exception while checking modified time: ",

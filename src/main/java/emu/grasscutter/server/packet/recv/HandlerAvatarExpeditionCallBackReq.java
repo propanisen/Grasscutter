@@ -9,6 +9,7 @@ import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketAvatarExpeditionAllDataRsp;
 import emu.grasscutter.server.packet.send.PacketAvatarExpeditionCallBackRsp;
 import emu.grasscutter.server.packet.send.PacketAvatarExpeditionDataNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.AvatarExpeditionCallBackReq)
 public class HandlerAvatarExpeditionCallBackReq extends PacketHandler {
@@ -23,6 +24,7 @@ public class HandlerAvatarExpeditionCallBackReq extends PacketHandler {
                 clientSeq = PacketHead.parseFrom(header).getClientSequenceId();
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
 
         synchronized (player) {

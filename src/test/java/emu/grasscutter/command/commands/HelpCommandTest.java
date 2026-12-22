@@ -53,6 +53,7 @@ public final class HelpCommandTest {
                             "dailytask",
                             "dps",
                             "kill",
+                            "log",
                             "mail",
                             "namecard",
                             "proto",

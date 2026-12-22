@@ -11,6 +11,7 @@ import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.Locale;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
@@ -90,6 +91,7 @@ public final class seCommand implements CommandHandler {
                         .broadcastPacket(new PacketSceneEntityAppearNotify(targetPlayer));
                 CommandOutput.sendMessage(sender, "Switched to " + element.value().name());
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
                 CommandOutput.sendMessage(sender, "Failed to switch to " + element.value().name());
             }
         }

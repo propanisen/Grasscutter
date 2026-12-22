@@ -7,6 +7,7 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.GetOnlinePlayerListRspOuterClass.GetOnlinePlayerListRsp;
 import emu.grasscutter.net.proto.MpSettingTypeOuterClass.MpSettingType;
 import emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.List;
 
 /**
@@ -51,16 +52,19 @@ public class PacketGetOnlinePlayerListRsp extends BasePacket {
         try {
             nick = p.getNickname();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         b.setNickname(nick == null || nick.isEmpty() ? ("Player" + p.getUid()) : nick);
 
         try {
             b.setPlayerLevel(p.getLevel());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             b.setWorldLevel(p.getWorldLevel());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             MpSettingType ms = p.getMpSetting();
@@ -68,10 +72,12 @@ public class PacketGetOnlinePlayerListRsp extends BasePacket {
                 b.setMpSettingTypeValue(ms.getNumber());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             b.setNameCardId(p.getNameCardId());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             String sg = p.getSignature();
@@ -79,14 +85,17 @@ public class PacketGetOnlinePlayerListRsp extends BasePacket {
                 b.setSignature(sg);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             b.setProfilePicture(ProfilePictureHelper.toProto(p.getHeadImage()));
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             b.setCurPlayerNumInWorld(p.getWorld() != null ? p.getWorld().getPlayerCount() : 1);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             b.setCurPlayerNumInWorld(1);
         }
         return b.build();

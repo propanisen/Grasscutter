@@ -57,6 +57,7 @@ import emu.grasscutter.scripts.data.SceneMeta;
 import emu.grasscutter.scripts.data.SceneMonster;
 import emu.grasscutter.scripts.data.SceneSuite;
 import emu.grasscutter.utils.FileUtils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import java.io.BufferedReader;
@@ -639,6 +640,7 @@ public final class WorldBossSpawnHelper {
                 return;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         int n = var2.groupId;
         long var5 = WorldBossSpawnHelper.spawnAttemptKey(var0.getId(), var2.groupId);
@@ -689,6 +691,7 @@ public final class WorldBossSpawnHelper {
             try {
                 OpenWorldSpawnHelper.clearGroupDeathRecords(var0, var2.groupId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         if (awaitingFlowerKeys.contains(var5)) {
@@ -721,6 +724,7 @@ public final class WorldBossSpawnHelper {
             try {
                 BossFlowerGuard.despawnAliveBossMonsters(var0, var2.groupId, var2.monsterId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             WorldBossSpawnHelper.removeDeadBossMonsters(var0, var2);
             Grasscutter.getLogger()
@@ -802,6 +806,7 @@ public final class WorldBossSpawnHelper {
             try {
                 BossFlowerGuard.despawnAliveBossMonsters(scene, entry.groupId, entry.monsterId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             WorldBossSpawnHelper.removeDeadBossMonsters(scene, entry);
             try {
@@ -813,10 +818,12 @@ public final class WorldBossSpawnHelper {
                     }
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             try {
                 OpenWorldSpawnHelper.clearGroupDeathRecords(scene, entry.groupId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             WorldBossClaimHelper.suppressFlower(entry.groupId, 1500L);
 
@@ -888,6 +895,7 @@ public final class WorldBossSpawnHelper {
             try {
                 BossFlowerGuard.despawnAliveBossMonsters(scene, entry.groupId, entry.monsterId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             try {
                 if (sm != null) {
@@ -898,10 +906,12 @@ public final class WorldBossSpawnHelper {
                     }
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             try {
                 OpenWorldSpawnHelper.clearGroupDeathRecords(scene, entry.groupId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             // Do NOT spawn while far - that creates client-invisible bosses which block a later
             // respawn.
@@ -1548,6 +1558,7 @@ public final class WorldBossSpawnHelper {
                                 em.getId(),
                                 bossSpawnEntry.groupId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }
@@ -1648,6 +1659,7 @@ public final class WorldBossSpawnHelper {
                 try {
                     OpenWorldSpawnHelper.clearGroupDeathRecords(var0, var2.groupId);
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                 }
                 // fall through to spawn below
             } else {
@@ -1697,6 +1709,7 @@ public final class WorldBossSpawnHelper {
                 var3.dontUnload = true;
                 var3.dynamic_load = true;
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             return var3;
         }
@@ -1734,6 +1747,7 @@ public final class WorldBossSpawnHelper {
             var3.dontUnload = true;
             var3.dynamic_load = true;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         boolean var5 = var0.getLoadedGroups().stream().anyMatch(var1x -> var1x.id == var2.groupId);
         if (!var5) {

@@ -11,6 +11,7 @@ import emu.grasscutter.server.born.BornIntroGate;
 import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.packet.send.PacketDelTeamEntityNotify;
 import emu.grasscutter.server.packet.send.PacketPlayerChatNotify;
+import emu.grasscutter.server.packet.send.PacketWorldDataNotify;
 import emu.grasscutter.server.packet.send.PacketPlayerGameTimeNotify;
 import java.util.List;
 import java.util.function.Consumer;
@@ -145,6 +146,8 @@ public class HomeWorld extends World {
 
         if (this.getPlayers().size() > 1) {
             this.updatePlayerInfos(player);
+            // The home is a co-op world from now on.
+            this.broadcastPacket(new PacketWorldDataNotify(this));
         }
     }
 
@@ -170,6 +173,7 @@ public class HomeWorld extends World {
 
         if (!this.getPlayers().isEmpty()) {
             this.updatePlayerInfos(player);
+            this.broadcastPacket(new PacketWorldDataNotify(this));
         }
 
         this.broadcastPacket(
@@ -217,6 +221,11 @@ public class HomeWorld extends World {
     @Override
     public synchronized void setHost(Player host) {
         super.setHost(host);
+    }
+
+    /** Whether anyone except the owner is inside. */
+    public boolean hasGuests() {
+        return this.getPlayers().stream().anyMatch(player -> !player.equals(this.getHost()));
     }
 
     @Override

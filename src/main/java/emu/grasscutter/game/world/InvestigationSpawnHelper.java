@@ -14,6 +14,7 @@ import emu.grasscutter.scripts.data.SceneGroup;
 import emu.grasscutter.scripts.data.SceneMonster;
 import emu.grasscutter.server.packet.send.PacketGetInvestigationMonsterRsp;
 import emu.grasscutter.server.packet.send.PacketMonsterForceAlertNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.io.BufferedReader;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -109,6 +110,7 @@ public final class InvestigationSpawnHelper {
                             groupKilledAtMs.put(
                                     Integer.parseInt(e.getKey()), e.getValue().getAsLong());
                         } catch (Exception ignored) {
+                            SilentErrors.note(ignored);
                         }
                     }
                     Grasscutter.getLogger()
@@ -156,6 +158,7 @@ public final class InvestigationSpawnHelper {
         try {
             InvestigationTrackHelper.invalidateGroup(groupId);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         Grasscutter.getLogger()
                 .info(
@@ -439,6 +442,7 @@ public final class InvestigationSpawnHelper {
                                 Float.parseFloat(m.group(4))));
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         return null;
     }

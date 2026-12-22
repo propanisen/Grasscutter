@@ -41,9 +41,9 @@ public class HomeFurnitureItem implements HomeMarkPointProtoFactory {
             HomeworldDefaultSaveData.HomeFurniture homeFurniture) {
         return HomeFurnitureItem.of()
                 .furnitureId(homeFurniture.getId())
-                .parentFurnitureIndex(1)
+                .parentFurnitureIndex(homeFurniture.getParentFurnitureIndex())
                 .spawnPos(homeFurniture.getPos() == null ? new Position() : homeFurniture.getPos())
-                .spawnRot(new Position())
+                .spawnRot(homeFurniture.getRot() == null ? new Position() : homeFurniture.getRot())
                 .build();
     }
 

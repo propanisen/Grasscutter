@@ -24,6 +24,7 @@ import emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo;
 import emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketAvatarFightPropNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.*;
 import it.unimi.dsi.fastutil.objects.*;
 import java.util.*;
@@ -269,6 +270,7 @@ public class EnergyManager extends BasePlayerManager {
                 BurstInvulnHelper.arm(this.player.getAbilityManager());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Compatibility hook must not affect energy consumption.
         }
     }
@@ -355,6 +357,7 @@ public class EnergyManager extends BasePlayerManager {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // UI re-sync is best-effort.
         }
 
@@ -364,6 +367,7 @@ public class EnergyManager extends BasePlayerManager {
                 BurstInvulnHelper.clear(this.player.getAbilityManager());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Best-effort cleanup for a cast that never started.
         }
     }

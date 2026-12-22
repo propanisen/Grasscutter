@@ -771,7 +771,7 @@ public final class PacketOpcodes {
     public static final int _AddQuestContentProgressBatchReq = 27561; // 7.1: 22065
     // public static final int KBMBMAKEDNA = -261;
     public static final int HomeResourceTakeHomeCoinReq =
-            0; // 7.1 CmdId unknown (kitkat names this empty message, not trusted)
+            2613; // 7.3: empty message sent when the coins in the realm overview are clicked
     public static final int SceneInitFinishReq = 29835; // 7.1: 6623
     public static final int AbilityChangeNotify = 5539; // 7.1: 25853
     public static final int WorldPlayerInfoNotify = 2548; // 7.1: 2076
@@ -2756,7 +2756,7 @@ public final class PacketOpcodes {
     public static final int DungeonRestartInviteNotify = 4407; // 7.1: 8198
     // public static final int NDELMIPKPED = -964;
     public static final int HomeResourceTakeFetterExpReq =
-            0; // 7.1 CmdId unknown (kitkat names this empty message, not trusted)
+            5307; // 7.3: seen in game when the companion chest at the teapot spirit is clicked
     public static final int GetDailyDungeonEntryInfoReq = 23795; // 7.1: 20841
     // public static final int JIOHELNPINH = -965;
     public static final int HomePreviewBlueprintReq = 4937; // 7.1: 7639

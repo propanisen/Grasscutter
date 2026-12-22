@@ -8,6 +8,7 @@ import emu.grasscutter.server.packet.send.PacketSetNameCardRsp;
 import emu.grasscutter.server.packet.send.PacketUnlockNameCardNotify;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.JsonUtils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.nio.file.Files;
 import java.util.HashSet;
 import java.util.List;
@@ -127,6 +128,7 @@ public final class NameCardCommand implements CommandHandler {
                 }
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

@@ -31,6 +31,7 @@ import emu.grasscutter.scripts.constants.EventType;
 import emu.grasscutter.scripts.data.*;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.helpers.ProtoHelper;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
 import javax.annotation.Nullable;
@@ -224,12 +225,14 @@ public class EntityGadget extends EntityBaseGadget {
                 emu.grasscutter.game.entity.gadget.GatherInteractHelper.markGatherInteractEnabled(
                         this);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         } else {
             try {
                 emu.grasscutter.game.entity.gadget.GatherInteractHelper.markGatherInteractDisabled(
                         this);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         this.getScene()
@@ -346,6 +349,7 @@ public class EntityGadget extends EntityBaseGadget {
         try {
             emu.grasscutter.game.entity.gadget.OreMiningHelper.prepareOre(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         // Do not auto-enable ElementFlora / break-first gathers — they unlock after element/break.
         try {
@@ -358,6 +362,7 @@ public class EntityGadget extends EntityBaseGadget {
                         this);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -369,6 +374,7 @@ public class EntityGadget extends EntityBaseGadget {
                     emu.grasscutter.game.entity.gadget.GatherInteractHelper
                             .safeClientInteractEnabled(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         if (!interactOk) return;
 
@@ -383,6 +389,7 @@ public class EntityGadget extends EntityBaseGadget {
                 return;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // OfferingGadgets such as the Sacred Sakura must still open the offering page even when
@@ -393,6 +400,7 @@ public class EntityGadget extends EntityBaseGadget {
                 return;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         boolean shouldDelete =
@@ -412,10 +420,12 @@ public class EntityGadget extends EntityBaseGadget {
         try {
             emu.grasscutter.game.world.AndriusTrialStartHelper.onGadgetCreated(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             emu.grasscutter.game.world.OfferingSpawnHelper.onGadgetCreated(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         // Lua event
         getScene()
@@ -520,6 +530,7 @@ public class EntityGadget extends EntityBaseGadget {
                 return;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             if (this.content instanceof GadgetChest) {
                 return;
             }
@@ -528,6 +539,7 @@ public class EntityGadget extends EntityBaseGadget {
                     return;
                 }
             } catch (Throwable ignored2) {
+                SilentErrors.note(ignored2);
             }
         }
         try {
@@ -537,11 +549,13 @@ public class EntityGadget extends EntityBaseGadget {
                                 this, amount, killerId);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         super.damage(amount, killerId, attackType, propChangeReason, changeHpReason);
         try {
             emu.grasscutter.game.entity.gadget.OreMiningHelper.syncHpBar(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         // Client often despawns breakable visuals before HP hits 0 (esp. Scarlet Quartz).
         // Force-finish so onDeath → onMined can spawn the ground drop.
@@ -562,6 +576,7 @@ public class EntityGadget extends EntityBaseGadget {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

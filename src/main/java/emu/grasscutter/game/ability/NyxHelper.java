@@ -31,6 +31,7 @@ import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.objects.Object2FloatOpenHashMap;
 import java.util.Map;
 
@@ -152,6 +153,7 @@ public final class NyxHelper {
         try {
             MavuikaSpiritHelper.beforeGlobalFloatPut(hookPlayer, gameEntity, NYX_KEY, f2);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         gameEntity.getGlobalAbilityValues().put(NYX_KEY, Float.valueOf(f2));
         gameEntity.onAbilityValueUpdate();
@@ -210,6 +212,7 @@ public final class NyxHelper {
         try {
             MavuikaSpiritHelper.beforeGlobalFloatPut(hookPlayer, gameEntity, NYX_KEY, f2);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         gameEntity.getGlobalAbilityValues().put(NYX_KEY, Float.valueOf(f2));
         gameEntity.onAbilityValueUpdate();

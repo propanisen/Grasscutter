@@ -13,6 +13,7 @@ import emu.grasscutter.net.proto.ChangHpReasonOuterClass.ChangHpReason;
 import emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason;
 import emu.grasscutter.server.event.player.PlayerLevelStatueEvent;
 import emu.grasscutter.server.packet.send.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.*;
 
 // Statue of the Seven Manager
@@ -617,6 +618,7 @@ public class SotSManager extends BasePlayerManager {
                     cityId,
                     1);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Call PlayerLevelStatueEvent.

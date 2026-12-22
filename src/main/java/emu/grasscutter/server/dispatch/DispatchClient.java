@@ -9,6 +9,7 @@ import emu.grasscutter.server.event.dispatch.ServerMessageEvent;
 import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.http.handlers.GachaHandler;
 import emu.grasscutter.utils.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import emu.grasscutter.utils.objects.HandbookBody;
 import java.net.*;
 import java.nio.ByteBuffer;
@@ -202,6 +203,7 @@ public final class DispatchClient extends WebSocketClient implements IDispatcher
                                 // Wait 5 seconds before reconnecting.
                                 Thread.sleep(5000L);
                             } catch (Exception ignored) {
+                                SilentErrors.note(ignored);
                             }
 
                             // Attempt to reconnect.

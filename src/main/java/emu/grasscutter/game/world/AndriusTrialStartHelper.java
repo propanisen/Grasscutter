@@ -14,6 +14,7 @@ import emu.grasscutter.scripts.data.SceneGroup;
 import emu.grasscutter.scripts.data.SceneMonster;
 import emu.grasscutter.scripts.data.SceneSuite;
 import emu.grasscutter.server.packet.send.PacketWorktopOptionNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.ArrayList;
 import java.util.concurrent.ConcurrentHashMap;
 
@@ -156,6 +157,7 @@ public final class AndriusTrialStartHelper {
         try {
             WorldBossClaimHelper.clearFlowerSuppress(GROUP_ID);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         restoreIdleArena(scene);
         Grasscutter.getLogger()
@@ -191,6 +193,7 @@ public final class AndriusTrialStartHelper {
                 monster.setConfigId(MONSTER_CONFIG_ID);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             SceneScriptManager sm = scene.getScriptManager();
@@ -201,10 +204,12 @@ public final class AndriusTrialStartHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             WorldBossClaimHelper.clearFlowerSuppress(GROUP_ID);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             WorldBossSpawnHelper.onWorldBossKilled(monster);
@@ -255,10 +260,12 @@ public final class AndriusTrialStartHelper {
                                             stripStartOptions(scene);
                                         }
                                     } catch (Throwable ignored) {
+                                        SilentErrors.note(ignored);
                                     }
                                 },
                                 d);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }
@@ -281,10 +288,12 @@ public final class AndriusTrialStartHelper {
                                     try {
                                         clearArenaAftermath(scene);
                                     } catch (Throwable ignored) {
+                                        SilentErrors.note(ignored);
                                     }
                                 },
                                 d);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }
@@ -309,12 +318,14 @@ public final class AndriusTrialStartHelper {
                         try {
                             sm.removeGroupSuite(group, suite3);
                         } catch (Throwable ignored) {
+                            SilentErrors.note(ignored);
                         }
                     }
                     if (suite6 != null) {
                         try {
                             sm.removeGroupSuite(group, suite6);
                         } catch (Throwable ignored) {
+                            SilentErrors.note(ignored);
                         }
                     }
                     // Keep suite5 off while the flower or suppression is active - avoids "start
@@ -323,11 +334,13 @@ public final class AndriusTrialStartHelper {
                         try {
                             sm.removeGroupSuite(group, suite5);
                         } catch (Throwable ignored) {
+                            SilentErrors.note(ignored);
                         }
                     }
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         ArrayList<GameEntity> remove = new ArrayList<>();
@@ -356,9 +369,11 @@ public final class AndriusTrialStartHelper {
                     try {
                         scene.removeEntity(ge, VisionType.VisionType_VISION_REMOVE);
                     } catch (Throwable ignored) {
+                        SilentErrors.note(ignored);
                         try {
                             scene.removeEntity(ge);
                         } catch (Throwable ignored2) {
+                            SilentErrors.note(ignored2);
                         }
                     }
                 }
@@ -375,13 +390,16 @@ public final class AndriusTrialStartHelper {
                         p.setWeather(1, emu.grasscutter.game.props.ClimateType.CLIMATE_SUNNY);
                     }
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                     try {
                         p.setWeather(0);
                     } catch (Throwable ignored2) {
+                        SilentErrors.note(ignored2);
                     }
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -420,6 +438,7 @@ public final class AndriusTrialStartHelper {
                         try {
                             sm.removeGroupSuite(group, suite3);
                         } catch (Throwable ignored) {
+                            SilentErrors.note(ignored);
                         }
                         sm.addGroupSuite(inst, suite3);
                         suiteOk = true;
@@ -429,9 +448,11 @@ public final class AndriusTrialStartHelper {
                         try {
                             sm.killGroupSuite(group, suite5);
                         } catch (Throwable ignored) {
+                            SilentErrors.note(ignored);
                             try {
                                 sm.removeGroupSuite(group, suite5);
                             } catch (Throwable ignored2) {
+                                SilentErrors.note(ignored2);
                             }
                         }
                     }
@@ -439,6 +460,7 @@ public final class AndriusTrialStartHelper {
                         inst.getCachedVariables().put("boss_exist", 1);
                         inst.getCachedVariables().put("boss_killself", 0);
                     } catch (Throwable ignored) {
+                        SilentErrors.note(ignored);
                     }
                 }
             }
@@ -513,6 +535,7 @@ public final class AndriusTrialStartHelper {
                     try {
                         inst.getCachedVariables().put("boss_exist", 1);
                     } catch (Throwable ignored) {
+                        SilentErrors.note(ignored);
                     }
                 }
             }
@@ -537,10 +560,12 @@ public final class AndriusTrialStartHelper {
                                         }
                                     }
                                 } catch (Throwable ignored) {
+                                    SilentErrors.note(ignored);
                                 }
                             },
                             1);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             if (!shouldHideStartOptions(scene)) {
                 for (GameEntity ge : scene.getEntities().values()) {
                     if (ge instanceof EntityGadget eg && isAndriusStartGadget(eg)) {
@@ -571,6 +596,7 @@ public final class AndriusTrialStartHelper {
                 scene.broadcastPacket(new PacketWorktopOptionNotify(gadget));
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -596,6 +622,7 @@ public final class AndriusTrialStartHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -627,9 +654,11 @@ public final class AndriusTrialStartHelper {
             try {
                 scene.removeEntity(ge, VisionType.VisionType_VISION_REMOVE);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 try {
                     scene.removeEntity(ge);
                 } catch (Throwable ignored2) {
+                    SilentErrors.note(ignored2);
                 }
             }
         }
@@ -655,6 +684,7 @@ public final class AndriusTrialStartHelper {
             try {
                 scene.removeEntity(em);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }
@@ -678,6 +708,7 @@ public final class AndriusTrialStartHelper {
         try {
             entity.setLockHP(false);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             java.lang.reflect.Method m =
@@ -685,6 +716,7 @@ public final class AndriusTrialStartHelper {
             m.invoke(entity);
             return;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             Class<?> c = emu.grasscutter.game.entity.GameEntity.class;
@@ -695,6 +727,7 @@ public final class AndriusTrialStartHelper {
             thr.setAccessible(true);
             thr.setFloat(entity, 0f);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -710,6 +743,7 @@ public final class AndriusTrialStartHelper {
                     return true;
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         return false;
@@ -745,6 +779,7 @@ public final class AndriusTrialStartHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             Position pos = new Position(FLOWER_X, FLOWER_Y, FLOWER_Z);
@@ -828,6 +863,7 @@ public final class AndriusTrialStartHelper {
                 meta.rot = rot.clone();
                 monster.setMetaMonster(meta);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             scene.addEntity(monster);
             forceClearLimbo(monster);

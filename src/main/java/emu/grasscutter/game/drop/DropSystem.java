@@ -11,6 +11,7 @@ import emu.grasscutter.game.reward.RewardConfiguration;
 import emu.grasscutter.scripts.data.SceneMonster;
 import emu.grasscutter.server.game.*;
 import emu.grasscutter.server.packet.send.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import java.util.*;
 
@@ -40,6 +41,7 @@ public final class DropSystem extends BaseGameSystem {
                 chestReward.get(i.getIndex()).add(i);
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             Grasscutter.getLogger()
                     .error(
                             "Unable to load chest drop data. Please place ChestDrop.json in data folder.");
@@ -54,6 +56,7 @@ public final class DropSystem extends BaseGameSystem {
                 monsterDrop.get(i.getIndex()).add(i);
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             Grasscutter.getLogger()
                     .error(
                             "Unable to load monster drop data. Please place MonsterDrop.json in data folder.");
@@ -156,6 +159,7 @@ public final class DropSystem extends BaseGameSystem {
                 return true;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return false;
     }
@@ -191,6 +195,7 @@ public final class DropSystem extends BaseGameSystem {
                 killDropId = monster.getMonsterData().getKillDropId();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         int dropId;
@@ -207,6 +212,7 @@ public final class DropSystem extends BaseGameSystem {
                             && monster.getMonsterData().getType()
                                     == emu.grasscutter.game.props.MonsterType.MONSTER_ENV_ANIMAL;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         boolean killDropUsable =
                 killDropId != 0
@@ -241,6 +247,7 @@ public final class DropSystem extends BaseGameSystem {
                 try {
                     InvestigationMonsterDropHelper.tryDrop(monster);
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                 }
                 return gathered;
             }
@@ -257,6 +264,7 @@ public final class DropSystem extends BaseGameSystem {
         try {
             InvestigationMonsterDropHelper.tryDrop(monster);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return handled;
     }

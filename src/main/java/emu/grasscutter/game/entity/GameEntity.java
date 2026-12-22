@@ -28,6 +28,7 @@ import emu.grasscutter.server.event.entity.*;
 import emu.grasscutter.server.packet.send.PacketAvatarFightPropUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropChangeReasonNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.*;
 import java.io.ByteArrayOutputStream;
 import java.util.*;
@@ -369,6 +370,7 @@ public abstract class GameEntity {
                 this.setLockHP(true);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         if (data.state == AbilityModifier.State.Limbo) {
@@ -815,6 +817,7 @@ public abstract class GameEntity {
             try {
                 ClorindeBoLUtil.onDamaged(entityAvatar);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
 

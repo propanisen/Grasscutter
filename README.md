@@ -45,7 +45,7 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 | 🟡 | Spiral Abyss | Floor 1, chamber 1 played; the rest not yet tested. |
 | 🟡 | Battle Pass | Rewards and the daily login mission work; many missions do not count yet. |
 | ❌ | Announcements board | |
-| 🟡 | Serenitea Pot | It can be entered and left; furniture is not tested yet. |
+| ✅ | Serenitea Pot | Building, companions, crafting, Realm Currency, the depot and the Trust Rank work. Gardening is missing. |
 | ✅ | Ley Line Outcrops | |
 | ✅ | Co-op | Walking together, two-player puzzles, domains through matchmaking and inviting friends into a domain team work. |
 

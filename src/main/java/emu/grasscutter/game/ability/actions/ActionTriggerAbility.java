@@ -7,6 +7,7 @@ import emu.grasscutter.game.ability.Ability;
 import emu.grasscutter.game.ability.AbilityManager;
 import emu.grasscutter.game.ability.LaumaC1HealHelper;
 import emu.grasscutter.game.entity.GameEntity;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @AbilityAction(AbilityModifierAction.Type.TriggerAbility)
 public final class ActionTriggerAbility extends AbilityActionHandler {
@@ -49,6 +50,7 @@ public final class ActionTriggerAbility extends AbilityActionHandler {
             try {
                 LaumaC1HealHelper.onThreadOfLife(player);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
 

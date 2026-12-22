@@ -3,6 +3,7 @@ package emu.grasscutter.server.packet.recv;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.ExitTransPointRegionNotifyOuterClass.ExitTransPointRegionNotify;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.ExitTransPointRegionNotify)
 public class HandlerExitTransPointRegionNotify extends PacketHandler {
@@ -16,6 +17,7 @@ public class HandlerExitTransPointRegionNotify extends PacketHandler {
                         .clearStatueGoddessNotify(notify.getSceneId(), notify.getPointId());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         if (player != null) {
             player.getSotsManager().handleExitTransPointRegionNotify();

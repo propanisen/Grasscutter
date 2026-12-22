@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message TakeFurnitureMakeInfo {
+  bool is_fast_finish = 2;
+  uint32 make_id = 7;
+  uint32 index = 14;
+}

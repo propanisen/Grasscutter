@@ -11,6 +11,7 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo;
 import emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo;
 import emu.grasscutter.net.proto.GetDailyDungeonEntryInfoRspOuterClass.GetDailyDungeonEntryInfoRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -142,6 +143,7 @@ public class PacketGetDailyDungeonEntryInfoRsp extends BasePacket {
             }
             return pd.getDungeonRandomList();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return null;
         }
     }

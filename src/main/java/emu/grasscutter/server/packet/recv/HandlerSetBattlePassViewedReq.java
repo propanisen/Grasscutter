@@ -7,6 +7,7 @@ import emu.grasscutter.net.proto.SetBattlePassViewedReqOuterClass.SetBattlePassV
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketBattlePassCurScheduleUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketSetBattlePassViewedRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.SetBattlePassViewedReq)
 public class HandlerSetBattlePassViewedReq extends PacketHandler {
@@ -17,6 +18,7 @@ public class HandlerSetBattlePassViewedReq extends PacketHandler {
             var req = SetBattlePassViewedReq.parseFrom(payload);
             if (req.getScheduleId() > 0) scheduleId = req.getScheduleId();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         if (payload != null && payload.length > 0 && scheduleId == 6700) {
             try {

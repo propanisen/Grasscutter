@@ -19,6 +19,12 @@ public class PacketFurnitureMakeRsp extends BasePacket {
                                         .toList())
                         .build());
 
+        // Without the number of slots the client treats the crafting queue as full.
+        var levelData = home.getLevelData();
+        if (levelData != null) {
+            proto.setFurnitureMakeSlotNum(levelData.getFurnitureMakeSlotCount());
+        }
+
         this.setData(proto);
     }
 }

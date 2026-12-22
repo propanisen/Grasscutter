@@ -1,0 +1,12 @@
+// 7.3 CmdId 901
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BuyGoodsParam.proto";
+
+message BatchBuyGoodsReq {
+  repeated BuyGoodsParam buy_goods_list = 6;
+  uint32 shop_type = 11;
+  uint32 PPDPCLEBMLN = 13;
+}

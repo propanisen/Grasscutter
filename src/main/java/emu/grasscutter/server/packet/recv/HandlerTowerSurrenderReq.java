@@ -9,6 +9,7 @@ import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketTowerCurLevelRecordChangeNotify;
 import emu.grasscutter.server.packet.send.PacketTowerMiddleLevelChangeTeamNotify;
 import emu.grasscutter.server.packet.send.PacketTowerSurrenderRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.TowerSurrenderReq)
 public class HandlerTowerSurrenderReq extends PacketHandler {
@@ -22,6 +23,7 @@ public class HandlerTowerSurrenderReq extends PacketHandler {
             try {
                 clientSeq = PacketHead.parseFrom(header).getClientSequenceId();
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
                 // Best effort — still answer the dialog.
             }
         }

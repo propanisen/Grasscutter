@@ -3,6 +3,7 @@ package emu.grasscutter.server.packet.send;
 import com.google.protobuf.UnknownFieldSet;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.GetAuthkeyRspOuterClass.GetAuthkeyRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.nio.charset.StandardCharsets;
 import java.util.UUID;
 
@@ -49,6 +50,7 @@ public class PacketGetAuthkeyRsp extends BasePacket {
                 }
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             // An unreadable request still gets a key.
         }
         return "";

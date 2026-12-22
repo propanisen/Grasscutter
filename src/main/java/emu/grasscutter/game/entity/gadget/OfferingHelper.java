@@ -29,6 +29,7 @@ import emu.grasscutter.scripts.constants.EventType;
 import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.server.packet.send.PacketPlayerPropNotify;
 import emu.grasscutter.utils.ProtoWire;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.io.ByteArrayOutputStream;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -135,6 +136,7 @@ public final class OfferingHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return 0;
     }
@@ -204,6 +206,7 @@ public final class OfferingHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             ensureLevelsFile();
@@ -231,6 +234,7 @@ public final class OfferingHelper {
                 player.getQuestGlobalVariables().put(qgvKey(e.getKey()), e.getValue());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return map;
     }
@@ -417,6 +421,7 @@ public final class OfferingHelper {
                 player.getProgressManager().forceSetOpenState(OPEN_STATE_ORAIONOKAMI, 1);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         try {

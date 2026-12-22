@@ -16,6 +16,7 @@ import emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass;
 import emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass;
 import emu.grasscutter.net.proto.TakeBattlePassRewardReqOuterClass.TakeBattlePassRewardReq;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -99,6 +100,7 @@ public class HandlerTakeBattlePassRewardReq extends PacketHandler {
                 level = Math.max(1, tag.getLevel());
                 unlock = tag.getUnlockStatus().getNumber();
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 UnknownFieldSet tag = UnknownFieldSet.parseFrom(tagBytes);
                 rewardId = firstVarint(tag, 7, 1);
                 level = Math.max(1, firstVarint(tag, 15, 9));
@@ -125,6 +127,7 @@ public class HandlerTakeBattlePassRewardReq extends PacketHandler {
             if (optionIdx > 0) builder.setOptionIdx(optionIdx);
             return builder.build();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return null;
         }
     }

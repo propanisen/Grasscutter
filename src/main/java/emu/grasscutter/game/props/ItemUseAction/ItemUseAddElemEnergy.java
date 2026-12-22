@@ -1,6 +1,7 @@
 package emu.grasscutter.game.props.ItemUseAction;
 
 import emu.grasscutter.game.props.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 public class ItemUseAddElemEnergy extends ItemUseAddEnergy {
     private ElementType element = ElementType.None;
@@ -11,14 +12,18 @@ public class ItemUseAddElemEnergy extends ItemUseAddEnergy {
         try {
             this.element = ElementType.getTypeByValue(Integer.parseInt(useParam[0]));
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             this.elemEnergy = Float.parseFloat(useParam[1]);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         try {
-            this.otherEnergy = Float.parseFloat(useParam[2]);
+            // Empty for items that only give energy to their own element.
+            if (!useParam[2].isEmpty()) this.otherEnergy = Float.parseFloat(useParam[2]);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

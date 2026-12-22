@@ -19,6 +19,7 @@ import emu.grasscutter.server.event.player.*;
 import emu.grasscutter.server.game.*;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
 import lombok.val;
@@ -308,6 +309,7 @@ public class InventorySystem extends BaseGameSystem {
         try {
             emu.grasscutter.game.player.InvestigationHandbookHelper.refreshAndNotify(player);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -446,6 +448,7 @@ public class InventorySystem extends BaseGameSystem {
         try {
             emu.grasscutter.game.player.InvestigationHandbookHelper.refreshAndNotify(player);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -672,6 +675,7 @@ public class InventorySystem extends BaseGameSystem {
         try {
             emu.grasscutter.game.player.InvestigationHandbookHelper.refreshAndNotify(player);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

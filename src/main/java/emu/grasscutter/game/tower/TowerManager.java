@@ -17,6 +17,7 @@ import emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import emu.grasscutter.scripts.ScriptLoader;
 import emu.grasscutter.server.packet.send.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.*;
 import lombok.*;
 
@@ -177,6 +178,7 @@ public class TowerManager extends BasePlayerManager {
                 player.sendPacket(new PacketCanUseSkillNotify(true));
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Best effort — must not abort onBegin.
         }
 
@@ -242,6 +244,7 @@ public class TowerManager extends BasePlayerManager {
         try {
             player.getBuffManager().clearBuffs();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Best effort.
         }
     }
@@ -1067,6 +1070,7 @@ public class TowerManager extends BasePlayerManager {
             try {
                 player.getSession().send(PacketTowerCurLevelRecordChangeNotify.empty());
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // Best effort — must not abort settle.
             }
             Grasscutter.getLogger()
@@ -1526,6 +1530,7 @@ public class TowerManager extends BasePlayerManager {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Fall through.
         }
         return new Position(0f, -0.102f, 15.011f);
@@ -1541,6 +1546,7 @@ public class TowerManager extends BasePlayerManager {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Fall through.
         }
         return new Position(0f, 180f, 0f);

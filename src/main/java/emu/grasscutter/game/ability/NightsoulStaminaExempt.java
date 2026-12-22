@@ -4,6 +4,7 @@ import emu.grasscutter.data.binout.AbilityModifier;
 import emu.grasscutter.game.entity.EntityAvatar;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.lang.reflect.Field;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
@@ -120,6 +121,7 @@ public final class NightsoulStaminaExempt {
             Object v = method.invoke(df, ability, 0f);
             return v instanceof Float ? (Float) v : 0f;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return 0f;
         }
     }
@@ -130,6 +132,7 @@ public final class NightsoulStaminaExempt {
             f.setAccessible(true);
             return f;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return null;
         }
     }

@@ -10,6 +10,7 @@ import emu.grasscutter.game.entity.EntityAvatar;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.server.packet.send.PacketEvtBeingHealedNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2IntMap;
 import it.unimi.dsi.fastutil.ints.Int2IntMaps;
 import it.unimi.dsi.fastutil.ints.Int2IntOpenHashMap;
@@ -48,6 +49,7 @@ public final class QiqiEHealHelper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(taskId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }
@@ -232,6 +234,7 @@ public final class QiqiEHealHelper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(taskId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }

@@ -1,0 +1,15 @@
+// 7.3 CmdId 477
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BuyGoodsParam.proto";
+import "ShopGoods.proto";
+
+message BatchBuyGoodsRsp {
+  repeated ShopGoods goods_list = 10;
+  repeated BuyGoodsParam buy_goods_list = 6;
+  int32 retcode = 3;
+  uint32 PPDPCLEBMLN = 4;
+  uint32 shop_type = 12;
+}

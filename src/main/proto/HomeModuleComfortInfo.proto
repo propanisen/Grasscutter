@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 message HomeModuleComfortInfo {
   repeated uint32 world_scene_block_comfort_value_list = 7;
-  uint32 room_scene_comfort_value = 5; // 7.3: by struct offset (0x24); tested in game with module_id = 8
-  uint32 module_id = 8; // 7.3: by struct offset (0x20)
+  uint32 room_scene_comfort_value = 8; // 7.3: tested in game together with module_id = 5
+  uint32 module_id = 5; // 7.3: tested in game, the realm overview then shows the right comfort value
 }

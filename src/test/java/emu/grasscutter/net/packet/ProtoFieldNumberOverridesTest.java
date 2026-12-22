@@ -3,10 +3,13 @@ package emu.grasscutter.net.packet;
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import emu.grasscutter.net.proto.ForgeGetQueueDataRspOuterClass.ForgeGetQueueDataRsp;
 import emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData;
+import emu.grasscutter.net.proto.HomeResourceNotifyOuterClass.HomeResourceNotify;
+import emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource;
 import org.junit.jupiter.api.Test;
 
 final class ProtoFieldNumberOverridesTest {
@@ -39,6 +42,51 @@ final class ProtoFieldNumberOverridesTest {
                             PacketOpcodes.ForgeGetQueueDataRsp, null, onWire));
         } finally {
             ProtoFieldNumberOverrides.clearFieldNumber(descriptor, "unfinish_count");
+        }
+    }
+
+    @Test
+    void swapsTwoFieldsThroughAFreeNumber() throws Exception {
+        var message = ProtoFieldNumberOverrides.findMessageDescriptor("HomeResource");
+        int limit = message.findFieldByName("store_limit").getNumber();
+        int value = message.findFieldByName("store_value").getNumber();
+        try {
+            assertThrows(
+                    IllegalArgumentException.class,
+                    () -> ProtoFieldNumberOverrides.setFieldNumber(message, "store_value", limit));
+            ProtoFieldNumberOverrides.setFieldNumber(message, "store_limit", 900);
+            ProtoFieldNumberOverrides.setFieldNumber(message, "store_value", limit);
+            ProtoFieldNumberOverrides.setFieldNumber(message, "store_limit", value);
+
+            var coin = HomeResource.newBuilder().setStoreLimit(300).setStoreValue(96).build();
+            var notify = HomeResourceNotify.newBuilder().setHomeCoin(coin).build();
+            byte[] onWire =
+                    ProtoFieldNumberOverrides.rewriteOutgoing(
+                            PacketOpcodes.HomeResourceNotify, notify.toByteArray());
+            var clientView = HomeResourceNotify.parseFrom(onWire).getHomeCoin();
+            assertEquals(96, clientView.getStoreLimit());
+            assertEquals(300, clientView.getStoreValue());
+            assertEquals(
+                    coin,
+                    HomeResourceNotify.parseFrom(
+                                    ProtoFieldNumberOverrides.rewriteIncoming(
+                                            PacketOpcodes.HomeResourceNotify, null, onWire))
+                            .getHomeCoin());
+
+            // Its own number is taken by the other field until that one moves away.
+            assertThrows(
+                    IllegalArgumentException.class,
+                    () -> ProtoFieldNumberOverrides.clearFieldNumber(message, "store_limit"));
+            ProtoFieldNumberOverrides.setFieldNumber(message, "store_value", 900);
+            assertTrue(ProtoFieldNumberOverrides.clearFieldNumber(message, "store_limit"));
+            assertTrue(ProtoFieldNumberOverrides.clearFieldNumber(message, "store_value"));
+        } finally {
+            for (int number : new int[] {901, 902}) {
+                ProtoFieldNumberOverrides.setFieldNumber(
+                        message, number == 901 ? "store_limit" : "store_value", number);
+            }
+            ProtoFieldNumberOverrides.clearFieldNumber(message, "store_limit");
+            ProtoFieldNumberOverrides.clearFieldNumber(message, "store_value");
         }
     }
 

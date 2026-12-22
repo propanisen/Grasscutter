@@ -215,7 +215,20 @@ public final class ProtoCommand implements CommandHandler {
             }
 
             if (value.equalsIgnoreCase("reset")) {
-                boolean removed = ProtoFieldNumberOverrides.clearFieldNumber(descriptor, field);
+                final boolean removed;
+                try {
+                    removed = ProtoFieldNumberOverrides.clearFieldNumber(descriptor, field);
+                } catch (IllegalArgumentException exception) {
+                    report(
+                            sender,
+                            "Could not reset "
+                                    + message
+                                    + "."
+                                    + field
+                                    + ": "
+                                    + exception.getMessage());
+                    return;
+                }
                 report(
                         sender,
                         removed

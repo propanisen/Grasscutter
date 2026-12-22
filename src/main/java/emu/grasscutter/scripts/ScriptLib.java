@@ -30,6 +30,7 @@ import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityDisappearNotify;
 import emu.grasscutter.server.packet.send.PacketScenePlayerLocationNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import io.netty.util.concurrent.FastThreadLocal;
 import java.util.*;
 import java.util.function.BiFunction;
@@ -801,6 +802,7 @@ public class ScriptLib {
                 return 0;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         if (emu.grasscutter.game.quest.RazorWolfQuestSupport.scheduleStoryWolf(
@@ -1707,6 +1709,7 @@ public class ScriptLib {
             try {
                 emu.grasscutter.game.entity.gadget.GatherInteractHelper.onGatherReady(gadget);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             if (!gadget.isInteractEnabled()) {
                 gadget.setInteractEnabled(true);
@@ -1716,6 +1719,7 @@ public class ScriptLib {
                 emu.grasscutter.game.entity.gadget.GatherInteractHelper.markGatherInteractDisabled(
                         gadget);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             gadget.setInteractEnabled(false);
         }
@@ -2272,6 +2276,7 @@ public class ScriptLib {
                 var dm = scene.getDungeonManager();
                 soft = dm != null && dm.isFinishedSuccessfully();
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             softTeleport = soft;
         }

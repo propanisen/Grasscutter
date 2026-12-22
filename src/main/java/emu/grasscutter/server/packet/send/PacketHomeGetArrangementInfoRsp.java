@@ -15,6 +15,10 @@ public class PacketHomeGetArrangementInfoRsp extends BasePacket {
         var home = player.getCurHomeWorld().getHome();
         var homeScenes =
                 sceneIdList.stream()
+                        // The client sends 0 while it does not know its mansion scene, and a layout
+                        // sent twice doubles its companions and walls.
+                        .filter(sceneId -> sceneId > 2000)
+                        .distinct()
                         .map(home::getHomeSceneItem)
                         .map(HomeSceneItem::toProto)
                         .toList();

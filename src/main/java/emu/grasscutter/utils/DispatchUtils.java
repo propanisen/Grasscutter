@@ -10,6 +10,7 @@ import emu.grasscutter.game.*;
 import emu.grasscutter.server.dispatch.*;
 import emu.grasscutter.server.http.handlers.GachaHandler;
 import emu.grasscutter.server.http.objects.LoginTokenRequestJson;
+import emu.grasscutter.utils.logging.SilentErrors;
 import emu.grasscutter.utils.objects.*;
 import emu.grasscutter.utils.objects.HandbookBody.*;
 import java.util.concurrent.*;
@@ -227,6 +228,7 @@ public interface DispatchUtils {
                     // Wait for the response.
                     yield future.get(5L, TimeUnit.SECONDS);
                 } catch (Exception ignored) {
+                    SilentErrors.note(ignored);
                     yield null;
                 }
             }
@@ -279,6 +281,7 @@ public interface DispatchUtils {
                     // Wait for the response.
                     yield future.get(5L, TimeUnit.SECONDS);
                 } catch (Exception ignored) {
+                    SilentErrors.note(ignored);
                     yield Response.builder()
                             .status(400)
                             .message("No response received from any server.")

@@ -4,6 +4,7 @@ import com.google.protobuf.UnknownFieldSet;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.net.proto.GadgetInteractReqOuterClass.GadgetInteractReq;
 import emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.lang.reflect.Method;
 import java.util.List;
 
@@ -68,6 +69,7 @@ public final class DomainStatueClaimHelper {
                 return true;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return safeCostValue(req) == COST_NONE && !hasClaimHints(req);
     }
@@ -137,6 +139,7 @@ public final class DomainStatueClaimHelper {
             Object v = m.invoke(req);
             return v instanceof Boolean && (Boolean) v;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return false;
         }
     }
@@ -147,6 +150,7 @@ public final class DomainStatueClaimHelper {
             Object v = m.invoke(req);
             return v instanceof Integer ? (Integer) v : 0;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return 0;
         }
     }

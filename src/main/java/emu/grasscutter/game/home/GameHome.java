@@ -182,7 +182,8 @@ public class GameHome {
                                             this.ownerUid,
                                             roomSceneId);
                             return HomeSceneItem.parseFrom(defaultItem, roomSceneId);
-                        });
+                        })
+                .restoreRoomDefaults();
     }
 
     public void onMainHouseChanged() {

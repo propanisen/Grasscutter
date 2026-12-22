@@ -9,6 +9,7 @@ import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo;
 import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.server.event.entity.EntityDamageEvent;
+import emu.grasscutter.utils.logging.SilentErrors;
 import lombok.Getter;
 
 public abstract class EntityBaseGadget extends GameEntity {
@@ -72,6 +73,7 @@ public abstract class EntityBaseGadget extends GameEntity {
                 emu.grasscutter.game.entity.gadget.GatherInteractHelper.tryUnlockElementalFlora(
                         gadget, event.getAttackElementType());
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         getScene()

@@ -63,6 +63,7 @@ import emu.grasscutter.server.game.GameSession.SessionState;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.*;
 import emu.grasscutter.utils.helpers.DateHelper;
+import emu.grasscutter.utils.logging.SilentErrors;
 import emu.grasscutter.utils.objects.FieldFetch;
 import it.unimi.dsi.fastutil.ints.*;
 import java.time.*;
@@ -1744,6 +1745,7 @@ public class Player implements PlayerHook, FieldFetch {
         try {
             this.getEnergyManager().onTick();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Energy pending expiry must not break the player tick.
         }
 
@@ -2123,6 +2125,7 @@ public class Player implements PlayerHook, FieldFetch {
         try {
             emu.grasscutter.game.player.DomainHandbookHelper.onPlayerLogin(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         session.send(new PacketFinishedParentQuestNotify(this));

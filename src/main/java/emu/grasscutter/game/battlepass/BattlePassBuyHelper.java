@@ -4,6 +4,7 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.proto.BuyBattlePassLevelReqOuterClass.BuyBattlePassLevelReq;
 import emu.grasscutter.server.packet.send.PacketBuyBattlePassLevelRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 /**
  * Fallback when BuyBattlePassLevelReq opcode is still unmapped (-65). 7.0 client was observed
@@ -53,6 +54,7 @@ public final class BattlePassBuyHelper {
                 return req.getBuyLevel();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         int f8 = readFirstVarintField(payload, 8);
         if (f8 > 0) {

@@ -21,6 +21,7 @@ import emu.grasscutter.scripts.service.*;
 import emu.grasscutter.server.event.game.SceneMetaLoadEvent;
 import emu.grasscutter.server.packet.send.PacketGroupSuiteNotify;
 import emu.grasscutter.utils.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import io.netty.util.concurrent.FastThreadLocalThread;
 import it.unimi.dsi.fastutil.ints.*;
 import java.io.*;
@@ -1767,8 +1768,10 @@ public class SceneScriptManager {
         entity.setPoseId(monster.pose_id);
         entity.setMetaMonster(monster);
 
-        if (!this.isRestoringMonster()) {
-            this.getScriptMonsterSpawnService()
+        // The scene can be destroyed by a leaving player while its last tick still loads groups.
+        var spawnService = this.getScriptMonsterSpawnService();
+        if (spawnService != null && !this.isRestoringMonster()) {
+            spawnService
                     .onMonsterCreatedListener
                     .forEach(action -> action.onNotify(entity));
         }
@@ -2027,6 +2030,7 @@ public class SceneScriptManager {
                     try {
                         getScene().getScheduler().cancelTask(e.getSecond());
                     } catch (Throwable ignored) {
+                        SilentErrors.note(ignored);
                         // Server shutdown may already have disposed the scheduler.
                     }
                 }));
@@ -2040,6 +2044,7 @@ public class SceneScriptManager {
             try {
                 scriptMonsterTideService.unload();
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
                 // Listener cleanup should not prevent the remaining scene state from clearing.
             }
             scriptMonsterTideService = null;

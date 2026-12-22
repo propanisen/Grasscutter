@@ -10,8 +10,10 @@ import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.player.*;
 import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.game.props.ItemUseAction.ItemUseUnlockFurnitureFormula;
+import emu.grasscutter.net.proto.FurnitureMakeDataOuterClass;
 import emu.grasscutter.net.proto.ItemParamOuterClass;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
+import emu.grasscutter.net.proto.TakeFurnitureMakeInfoOuterClass.TakeFurnitureMakeInfo;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.Utils;
 import java.util.*;
@@ -157,6 +159,17 @@ public class FurnitureManager extends BasePlayerManager {
         return slots;
     }
 
+    /** The client asks for each new crafting slot after a trust rank allows it. */
+    public void unlockMakeSlot(int slotNum) {
+        var levelData = player.getHome().getLevelData();
+        int allowed = levelData == null ? 0 : levelData.getFurnitureMakeSlotCount();
+        boolean valid = slotNum > 0 && slotNum <= allowed;
+        player.sendPacket(
+                new PacketFurnitureMakeSlotUnlockRsp(
+                        valid ? Retcode.RET_SUCC_VALUE : Retcode.RET_FAIL_VALUE,
+                        Math.min(Math.max(slotNum, 0), allowed)));
+    }
+
     public synchronized void queryStatus() {
         var home = player.getHome();
         getMakeSlots(home);
@@ -164,22 +177,114 @@ public class FurnitureManager extends BasePlayerManager {
     }
 
     public synchronized void take(int index, int makeId, boolean isFastFinish) {
+        int retcode = takeOne(index, makeId, isFastFinish);
+        boolean taken = retcode == Retcode.RET_SUCC_VALUE;
+        player.getSession()
+                .send(
+                        new PacketTakeFurnitureMakeRsp(
+                                retcode,
+                                makeId,
+                                taken ? List.of(outputOf(makeId)) : null,
+                                taken ? slotProtos() : null));
+    }
+
+    /** The 7.3 client collects through this request, also for a single furnishing. */
+    public synchronized void takeAll(List<TakeFurnitureMakeInfo> requested) {
+        var makeIds = new ArrayList<Integer>();
+        var output = new ArrayList<ItemParamOuterClass.ItemParam>();
+        int failure = Retcode.RET_FURNITURE_MAKE_NO_MAKE_DATA_VALUE;
+        for (var info : requested) {
+            int retcode = takeOne(info.getIndex(), info.getMakeId(), info.getIsFastFinish());
+            if (retcode == Retcode.RET_SUCC_VALUE) {
+                makeIds.add(info.getMakeId());
+                output.add(outputOf(info.getMakeId()));
+            } else {
+                failure = retcode;
+            }
+        }
+        player.sendPacket(
+                new PacketTakeFurnitureMakeAllRsp(
+                        makeIds.isEmpty() ? failure : Retcode.RET_SUCC_VALUE,
+                        makeIds,
+                        output,
+                        slotProtos()));
+    }
+
+    /** Stops an unfinished order and gives the materials back. */
+    public synchronized void cancel(int index, int makeId) {
+        int retcode = cancelOne(index, makeId);
+        player.sendPacket(new PacketFurnitureMakeCancelRsp(retcode, makeId, slotProtos()));
+    }
+
+    private int cancelOne(int index, int makeId) {
+        var makeData = GameData.getFurnitureMakeConfigDataMap().get(makeId);
+        if (makeData == null) return Retcode.RET_FURNITURE_MAKE_CONFIG_ERROR_VALUE;
+        var home = player.getHome();
+        var slots = getMakeSlots(home);
+        var slot = findSlot(slots, index, makeId);
+        if (slot == null) return Retcode.RET_FURNITURE_MAKE_NO_MAKE_DATA_VALUE;
+        if (slot.isFinished()) return Retcode.RET_FURNITURE_MAKE_IS_FINISH_VALUE;
+
+        var refund = new ArrayList<GameItem>();
+        for (var material : makeData.getMaterialItems()) {
+            if (material.getId() <= 0 || material.getCount() <= 0) continue;
+            refund.addAll(
+                    InventoryGrantBuilder.create(
+                            GameData.getItemDataMap().get(material.getId()),
+                            material.getCount(),
+                            1));
+        }
+        var receipt =
+                player.getInventory()
+                        .addItems(
+                                refund,
+                                ActionReason.FurnitureMakeCancel,
+                                InventoryAddPolicy.ALL_OR_NOTHING,
+                                () -> true,
+                                () -> {});
+        if (!receipt.allAccepted()) return Retcode.RET_FURNITURE_MAKE_ADD_FURNITURE_FAIL_VALUE;
+        slots.remove(slot);
+        home.save();
+        return Retcode.RET_SUCC_VALUE;
+    }
+
+    private static FurnitureMakeSlotItem findSlot(
+            List<FurnitureMakeSlotItem> slots, int index, int makeId) {
+        return slots.stream()
+                .filter(x -> x.getIndex() == index && x.getMakeId() == makeId)
+                .findFirst()
+                .orElse(null);
+    }
+
+    private List<FurnitureMakeDataOuterClass.FurnitureMakeData> slotProtos() {
+        return getMakeSlots(player.getHome()).stream()
+                .map(FurnitureMakeSlotItem::toProto)
+                .toList();
+    }
+
+    private static ItemParamOuterClass.ItemParam outputOf(int makeId) {
+        var makeData = GameData.getFurnitureMakeConfigDataMap().get(makeId);
+        return ItemParamOuterClass.ItemParam.newBuilder()
+                .setItemId(makeData.getFurnitureItemID())
+                .setCount(makeData.getCount())
+                .build();
+    }
+
+    private int takeOne(int index, int makeId, boolean isFastFinish) {
         var makeData = GameData.getFurnitureMakeConfigDataMap().get(makeId);
         if (makeData == null) {
-            sendTakeFailure(makeId, Retcode.RET_FURNITURE_MAKE_CONFIG_ERROR_VALUE);
-            return;
+            return Retcode.RET_FURNITURE_MAKE_CONFIG_ERROR_VALUE;
         }
 
         var home = player.getHome();
         var slots = getMakeSlots(home);
-        var slotItem =
-                slots.stream()
-                        .filter(x -> x.getIndex() == index && x.getMakeId() == makeId)
-                        .findFirst();
+        var slotItem = findSlot(slots, index, makeId);
+        if (slotItem == null) {
+            return Retcode.RET_FURNITURE_MAKE_NO_MAKE_DATA_VALUE;
+        }
 
-        if (slotItem.isEmpty()) {
-            sendTakeFailure(makeId, Retcode.RET_FURNITURE_MAKE_NO_MAKE_DATA_VALUE);
-            return;
+        if (!isFastFinish && !slotItem.isFinished()) {
+            return Retcode.RET_FURNITURE_MAKE_UNFINISH_VALUE;
         }
 
         var rewards = new ArrayList<GameItem>();
@@ -196,8 +301,7 @@ public class FurnitureManager extends BasePlayerManager {
                                 GameData.getItemDataMap().get(TRUST_EXP), makeData.getExp(), 1));
             }
         } catch (IllegalArgumentException badRecipe) {
-            sendTakeFailure(makeId, Retcode.RET_FURNITURE_MAKE_CONFIG_ERROR_VALUE);
-            return;
+            return Retcode.RET_FURNITURE_MAKE_CONFIG_ERROR_VALUE;
         }
 
         var inventory = player.getInventory();
@@ -214,30 +318,13 @@ public class FurnitureManager extends BasePlayerManager {
                             .anyMatch(entry ->
                                     entry.status()
                                             == InventoryAddResult.Status.AUTHORIZATION_FAILED);
-            sendTakeFailure(
-                    makeId,
-                    vialUnavailable
-                            ? Retcode.RET_FURNITURE_MAKE_UNFINISH_VALUE
-                            : Retcode.RET_FURNITURE_MAKE_ADD_FURNITURE_FAIL_VALUE);
-            return;
+            return vialUnavailable
+                    ? Retcode.RET_FURNITURE_MAKE_UNFINISH_VALUE
+                    : Retcode.RET_FURNITURE_MAKE_ADD_FURNITURE_FAIL_VALUE;
         }
 
-        slots.remove(slotItem.get());
+        slots.remove(slotItem);
         home.save();
-        player.getSession()
-                .send(
-                        new PacketTakeFurnitureMakeRsp(
-                                Retcode.RET_SUCC_VALUE,
-                                makeId,
-                                List.of(
-                                        ItemParamOuterClass.ItemParam.newBuilder()
-                                                .setItemId(makeData.getFurnitureItemID())
-                                                .setCount(makeData.getCount())
-                                                .build()),
-                                slots.stream().map(FurnitureMakeSlotItem::toProto).toList()));
-    }
-
-    private void sendTakeFailure(int makeId, int retcode) {
-        player.getSession().send(new PacketTakeFurnitureMakeRsp(retcode, makeId, null, null));
+        return Retcode.RET_SUCC_VALUE;
     }
 }

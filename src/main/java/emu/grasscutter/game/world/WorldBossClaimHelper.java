@@ -6,6 +6,7 @@ import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import emu.grasscutter.scripts.SceneScriptManager;
 import emu.grasscutter.scripts.data.SceneGadget;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -162,6 +163,7 @@ public final class WorldBossClaimHelper {
                     try {
                         sm.refreshGroupMonster(groupId);
                     } catch (Throwable ignored) {
+                        SilentErrors.note(ignored);
                     }
                 }
             }
@@ -193,6 +195,7 @@ public final class WorldBossClaimHelper {
             try {
                 gid = eg.getGadgetId();
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             boolean idMatch = gid >= 70210106 && gid <= 70210112;
             SceneGadget meta = eg.getMetaGadget();
@@ -205,6 +208,7 @@ public final class WorldBossClaimHelper {
             try {
                 OpenWorldSpawnHelper.clearGroupEntityDeathRecord(scene, groupId, eg.getConfigId());
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             scene.removeEntity(eg, VisionType.VisionType_VISION_REMOVE);
         }
@@ -234,6 +238,7 @@ public final class WorldBossClaimHelper {
                             },
                             delaySec);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 }

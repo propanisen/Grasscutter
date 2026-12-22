@@ -11,6 +11,7 @@ import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.game.world.Scene;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 /**
  * Dulin's Blood combat effect: ServerBuff notify alone only drives VFX. Ice seals require
@@ -64,6 +65,7 @@ public final class ScarletQuartzCombatHelper {
                     || json.contains("IceSolidBulk")
                     || json.contains("AncientBloodTreeIce");
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return false;
         }
     }
@@ -119,6 +121,7 @@ public final class ScarletQuartzCombatHelper {
                 avatar.getGlobalAbilityValues().put(GV_MARK, 0.0f);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -183,6 +186,7 @@ public final class ScarletQuartzCombatHelper {
                 return scene.getWorld().getHost();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return null;
     }

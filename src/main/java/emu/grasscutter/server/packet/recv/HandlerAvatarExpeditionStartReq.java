@@ -12,6 +12,7 @@ import emu.grasscutter.server.packet.send.PacketAvatarExpeditionAllDataRsp;
 import emu.grasscutter.server.packet.send.PacketAvatarExpeditionDataNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarExpeditionStartRsp;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
@@ -33,6 +34,7 @@ public class HandlerAvatarExpeditionStartReq extends PacketHandler {
                 clientSeq = PacketHead.parseFrom(header).getClientSequenceId();
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
 
         var assignments = req.getBasicInfoListList();

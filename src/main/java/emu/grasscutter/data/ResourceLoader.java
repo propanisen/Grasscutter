@@ -20,6 +20,7 @@ import emu.grasscutter.game.world.*;
 import emu.grasscutter.game.world.SpawnDataEntry.*;
 import emu.grasscutter.scripts.*;
 import emu.grasscutter.utils.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.Pair;
 import it.unimi.dsi.fastutil.ints.*;
 import java.io.*;
@@ -347,11 +348,13 @@ public final class ResourceLoader {
     private static void loadAbilityEmbryos() {
         List<AbilityEmbryoEntry> embryoList = null;
 
+        // Optional file: without it the list is built from the ability files below.
+        var embryoPath = getDataPath("AbilityEmbryos.json");
         try {
-            embryoList =
-                    JsonUtils.loadToList(
-                            getDataPath("AbilityEmbryos.json"), AbilityEmbryoEntry.class);
+            if (Files.exists(embryoPath))
+                embryoList = JsonUtils.loadToList(embryoPath, AbilityEmbryoEntry.class);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
 
         if (embryoList == null) {
@@ -685,9 +688,13 @@ public final class ResourceLoader {
 
         List<OpenConfigEntry> list = null;
 
+        // Optional file: without it the list is built from the talent files below.
+        var openConfigPath = getDataPath("OpenConfig.json");
         try {
-            list = JsonUtils.loadToList(getDataPath("OpenConfig.json"), OpenConfigEntry.class);
+            if (Files.exists(openConfigPath))
+                list = JsonUtils.loadToList(openConfigPath, OpenConfigEntry.class);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
 
         if (list == null) {
@@ -826,6 +833,7 @@ public final class ResourceLoader {
                     val data = JsonUtils.loadToClass(path, HomeworldDefaultSaveData.class);
                     GameData.getHomeworldDefaultSaveData().put(sceneId, data);
                 } catch (Exception ignored) {
+                    SilentErrors.note(ignored);
                 }
             });
             Grasscutter.getLogger()

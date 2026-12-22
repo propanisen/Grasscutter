@@ -3,6 +3,7 @@ package emu.grasscutter.data.binout;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import emu.grasscutter.data.ResourceLoader.OpenConfigData;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.*;
 
 public class OpenConfigEntry {
@@ -83,6 +84,7 @@ public class OpenConfigEntry {
                 return Integer.parseInt(val.substring(1)) - 1;
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         return -1;
     }

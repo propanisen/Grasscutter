@@ -23,6 +23,7 @@ import emu.grasscutter.net.proto.PlayerDieTypeOuterClass;
 import emu.grasscutter.server.event.entity.EntityMoveEvent;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.CombatInvocationsNotify)
 public class HandlerCombatInvocationsNotify extends PacketHandler {
@@ -186,6 +187,7 @@ public class HandlerCombatInvocationsNotify extends PacketHandler {
                                                     new emu.grasscutter.server.packet.send
                                                             .PacketEvtBeingHitNotify(hitInfo));
                                 } catch (Throwable ignored) {
+                                    SilentErrors.note(ignored);
                                 }
                             }
                         }
@@ -201,6 +203,7 @@ public class HandlerCombatInvocationsNotify extends PacketHandler {
                         emu.grasscutter.game.achievement.AchievementTriggerHelper
                                 .onAttackResultFromAttacker(atkEnt, attackResult, defEnt);
                     } catch (Throwable ignored) {
+                        SilentErrors.note(ignored);
                     }
                 }
                 case CombatTypeArgument_ENTITY_MOVE -> {
@@ -231,6 +234,7 @@ public class HandlerCombatInvocationsNotify extends PacketHandler {
                             emu.grasscutter.game.player.DiveAbilityHelper.onMotionChange(
                                     session.getPlayer(), entity, motionState);
                         } catch (Throwable ignored) {
+                            SilentErrors.note(ignored);
                             // Dive attach/detach must not break movement.
                         }
 

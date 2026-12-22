@@ -5,6 +5,7 @@ import static emu.grasscutter.utils.Utils.nonRegexSplit;
 import com.google.gson.*;
 import com.google.gson.annotations.SerializedName;
 import emu.grasscutter.Grasscutter;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.Pair;
 import it.unimi.dsi.fastutil.ints.*;
 import it.unimi.dsi.fastutil.objects.Object2IntArrayMap;
@@ -98,6 +99,7 @@ public final class TsvUtils {
         try {
             return objClass.getDeclaredConstructor().newInstance();
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             return JsonUtils.decode("{}", objClass);
         }
     }

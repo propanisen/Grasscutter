@@ -356,8 +356,7 @@ public class HandlerGetPlayerTokenReq extends PacketHandler {
                                     keyId);
                     session.send(rsp);
                     switchWireKey(session);
-                } catch (Exception ignored) {
-
+                } catch (Exception error) {
                     Grasscutter.getLogger()
                             .error(
                                     "GetPlayerTokenReq RSA failed (key_id={}, clientRandKey len={}): {}",
@@ -365,9 +364,9 @@ public class HandlerGetPlayerTokenReq extends PacketHandler {
                                     clientRandKey.isEmpty()
                                             ? 0
                                             : Utils.base64Decode(clientRandKey).length,
-                                    ignored.getClass().getSimpleName()
+                                    error.getClass().getSimpleName()
                                             + ": "
-                                            + ignored.getMessage());
+                                            + error.getMessage());
                     var clientBytes = Utils.base64Decode(clientRandKey);
                     var seed = ByteHelper.longToBytes(encryptSeed);
                     Crypto.xor(clientBytes, seed);

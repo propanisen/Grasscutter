@@ -12,6 +12,7 @@ import emu.grasscutter.game.entity.*;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 /**
  * Writes an ability's global value.
@@ -49,6 +50,7 @@ public final class ActionSetGlobalValue extends AbilityActionHandler {
             try {
                 MavuikaSpiritHelper.beforeGlobalFloatPut(owner, target, valueKey, computedValue);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         if ("NyxValue".equals(valueKey) && target != null) {

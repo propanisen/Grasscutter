@@ -5,6 +5,7 @@ import emu.grasscutter.net.packet.Opcodes;
 import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 /**
  * 7.1：点“使用”时客户端发 6969 = MLHHHHIAGOF { uint32 NNMPJPNDJMP = 8 }（值 = 头像/头像框 id）。
@@ -35,6 +36,7 @@ public class HandlerMiao6969 extends PacketHandler {
                 seq = PacketHead.parseFrom(header).getClientSequenceId();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         int v = 0;

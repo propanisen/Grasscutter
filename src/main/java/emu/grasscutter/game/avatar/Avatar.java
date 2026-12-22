@@ -38,6 +38,7 @@ import emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGra
 import emu.grasscutter.net.proto.TrialAvatarInfoOuterClass.TrialAvatarInfo;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.helpers.ProtoHelper;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
@@ -634,6 +635,7 @@ public class Avatar {
                         try {
                             pending.sendFightPropNotifyNow();
                         } catch (Throwable ignored) {
+                            SilentErrors.note(ignored);
                             // The player may have gone offline between queue and flush.
                         }
                     },
@@ -1767,6 +1769,7 @@ public class Avatar {
                         this.getFightProperty(depot.getElementType().getCurEnergyProp());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Keep persistence of HP even when a partially loaded depot is present.
         }
         this.nyxValue = this.getFightProperty(FightProperty.FIGHT_PROP_CUR_NATLAN_HP);

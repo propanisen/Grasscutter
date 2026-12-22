@@ -5,6 +5,7 @@ import emu.grasscutter.net.packet.Opcodes;
 import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 /**
  * 7.1：点头像框“使用”时客户端发 21517 = IEAEDEPOEHM { uint32 DMHGLILCIKB = 9 }（值 = 头像框 id）。 实测日志：12:58:59 起连续 5
@@ -32,6 +33,7 @@ public class HandlerMiao21517 extends PacketHandler {
                 seq = PacketHead.parseFrom(header).getClientSequenceId();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         int v = 0;

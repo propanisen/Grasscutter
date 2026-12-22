@@ -14,6 +14,7 @@ import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import emu.grasscutter.server.packet.send.PacketMonsterForceAlertNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -298,6 +299,7 @@ public final class NodKraiExploreSpawnHelper {
                         try {
                             claimed.add(Integer.parseInt(e.getKey()));
                         } catch (Exception ignored) {
+                            SilentErrors.note(ignored);
                         }
                     }
                 }
@@ -341,6 +343,7 @@ public final class NodKraiExploreSpawnHelper {
                             guardKilledAtMs.put(
                                     Integer.parseInt(e.getKey()), e.getValue().getAsLong());
                         } catch (Exception ignored) {
+                            SilentErrors.note(ignored);
                         }
                     }
                 }
@@ -407,6 +410,7 @@ public final class NodKraiExploreSpawnHelper {
                     removeGroupChestsOnly(scene, gid);
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             saveClaimed();
             Grasscutter.getLogger()
@@ -501,6 +505,7 @@ public final class NodKraiExploreSpawnHelper {
                 guardHeld.remove(id);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -636,6 +641,7 @@ public final class NodKraiExploreSpawnHelper {
                     matched++;
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         return matched >= want.length;
@@ -671,6 +677,7 @@ public final class NodKraiExploreSpawnHelper {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return level;
     }

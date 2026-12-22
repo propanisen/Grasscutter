@@ -9,6 +9,7 @@ import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.server.packet.send.PacketAvatarFightPropNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2LongMap;
 import it.unimi.dsi.fastutil.ints.Int2LongMaps;
 import it.unimi.dsi.fastutil.ints.Int2LongOpenHashMap;
@@ -62,6 +63,7 @@ public final class HutaoC6Helper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(taskId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }
@@ -245,6 +247,7 @@ public final class HutaoC6Helper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(prev);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         int ticks = Math.max(1, Math.round(durationSec));
@@ -257,6 +260,7 @@ public final class HutaoC6Helper {
                                 if (entity.getScene() == null) return;
                                 clearBuff(entity, subHurt, crit);
                             } catch (Throwable ignored) {
+                                SilentErrors.note(ignored);
                             }
                         },
                         ticks);
@@ -276,6 +280,7 @@ public final class HutaoC6Helper {
             }
             entity.getPlayer().sendPacket(new PacketAvatarFightPropNotify(entity.getAvatar()));
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -285,6 +290,7 @@ public final class HutaoC6Helper {
         try {
             if (avatar.getCoreProudSkillLevel() >= 6) return true;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         var talents = avatar.getTalentIdList();
         if (talents != null && talents.contains(TALENT_C6)) return true;

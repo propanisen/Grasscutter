@@ -6,6 +6,7 @@ import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketGetPlayerSocialDetailRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.GetPlayerSocialDetailReq)
 public class HandlerGetPlayerSocialDetailReq extends PacketHandler {
@@ -19,6 +20,7 @@ public class HandlerGetPlayerSocialDetailReq extends PacketHandler {
                 seq = PacketHead.parseFrom(header).getClientSequenceId();
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         GetPlayerSocialDetailReq req = GetPlayerSocialDetailReq.parseFrom(payload);
 

@@ -9,6 +9,7 @@ import com.google.gson.stream.JsonWriter;
 import emu.grasscutter.data.common.DynamicFloat;
 import emu.grasscutter.game.props.ElementType;
 import emu.grasscutter.utils.JsonAdapters;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.io.IOException;
 import java.io.Serializable;
 import java.util.List;
@@ -637,6 +638,7 @@ public class AbilityModifier implements Serializable {
                 try {
                     return in.nextInt() != 0;
                 } catch (Exception ignored) {
+                    SilentErrors.note(ignored);
                     return null;
                 }
             }

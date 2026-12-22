@@ -8,6 +8,7 @@ import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.DungeonQuickOpenReq;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 /**
  * Handbook preparation "quick open" path. Read by hand so a malformed body still opens the
@@ -33,6 +34,7 @@ public class HandlerDungeonQuickOpenReq extends PacketHandler {
                     input.skipField(tag);
                 }
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
             }
         }
         DomainDungeonHelper.handleQuickOpen(session.getPlayer(), entryConfigId);

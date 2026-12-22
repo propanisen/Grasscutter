@@ -4,6 +4,7 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 /**
  * Columbina PermanentSkill_2, Mountain Moon Dew.
@@ -63,6 +64,7 @@ public final class ColumbinaMountainDew {
                         ability.getPlayerOwner());
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

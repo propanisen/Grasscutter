@@ -7,6 +7,7 @@ import com.google.gson.JsonObject;
 import com.google.gson.annotations.SerializedName;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.utils.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.*;
 import lombok.NoArgsConstructor;
 
@@ -37,9 +38,10 @@ public class ConfigContainer {
      * Version 16 - 'server.http.webConsole' was added for the password-protected web console.
      * Version 17 - 'gameOptions.unlockAllOpenStatesOnLogin' controls optional login feature unlock.
      * Version 18 - 'gameOptions.mapFogEnabled' controls exploration fog (enabled by default).
+     * Version 19 - 'server.logging' chooses the log mode and areas at startup.
      */
     private static int version() {
-        return 18;
+        return 19;
     }
 
     /**
@@ -69,6 +71,7 @@ public class ConfigContainer {
                 Grasscutter.saveConfig(null);
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
 
         var existing = config.version;
@@ -153,6 +156,16 @@ public class ConfigContainer {
 
         public Dispatch dispatch = new Dispatch();
         public DebugMode debugMode = new DebugMode();
+        public Logging logging = new Logging();
+    }
+
+    /** What the server writes to its log after a start. The 'log' command changes it at runtime. */
+    public static class Logging {
+        /* "normal": info, warnings and errors. "dev": development messages as well. */
+        public String mode = "normal";
+
+        /* Areas whose development messages are written in normal mode too, e.g. ["quest"]. */
+        public List<String> areas = List.of();
     }
 
     /** Automated maintenance checks. See ServerWatchdog. */

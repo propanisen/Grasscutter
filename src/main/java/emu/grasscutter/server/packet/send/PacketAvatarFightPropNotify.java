@@ -5,6 +5,7 @@ import emu.grasscutter.game.entity.EntityAvatar;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.AvatarFightPropNotifyOuterClass.AvatarFightPropNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.HashMap;
 
 public class PacketAvatarFightPropNotify extends BasePacket {
@@ -54,6 +55,7 @@ public class PacketAvatarFightPropNotify extends BasePacket {
                 }
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return null;
     }

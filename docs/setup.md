@@ -499,5 +499,30 @@ help teleport pos
 give 202 --amount 3 @10001
 ```
 
+### Log
+
+The server writes to the console and to `logs/latest.log`. Info, warnings and errors are always
+written; the `log` command switches the rest while the server runs:
+
+| Command | What it does |
+| --- | --- |
+| `log` | Shows the current mode and areas. |
+| `log normal` | Short log (default). Also turns packets and single areas off. |
+| `log dev` | All development messages, with details of skipped errors. |
+| `log <area> on\|off` | One area only: `quest`, `coop`, `teapot`, `combat`, `dungeon`, `world`, `scripts`, `items`, `battlepass`, `login`, `database` or `packets`. |
+| `log hidden` | Lists errors the server skipped to carry on, with place, number and last error. `log hidden clear` empties the list. |
+
+`log packets on` writes every network packet with its content, which can be hundreds of MB per hour;
+`proto` has the finer settings. When you report a bug, the output of `log hidden` helps.
+
+After a restart the values from `config.json` apply:
+
+```json
+"logging": { "mode": "normal", "areas": [] }
+```
+
+It is part of `server`. A new file starts every day or at 100 MB; old files are compressed and stay
+below 1 GB together.
+
 See the [CLI guide](dev/cli-picocli-migration.md) and the
 [command API v5 guide](dev/plugin-command-api-v5.md) for plugins.

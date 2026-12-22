@@ -13,6 +13,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.packet.send.PacketAllShareCDDataNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarSkillInfoNotify;
 import emu.grasscutter.utils.FileUtils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2IntArrayMap;
 import it.unimi.dsi.fastutil.ints.Int2IntMap;
 import it.unimi.dsi.fastutil.ints.Int2LongMap;
@@ -106,6 +107,7 @@ public final class ShareCDHelper {
                 return player.getScene().getSceneTime() & 0xffffffffL;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         return 0L;
     }

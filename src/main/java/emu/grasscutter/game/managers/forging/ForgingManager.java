@@ -16,6 +16,7 @@ import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.event.player.PlayerForgeItemEvent;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.*;
 
 public final class ForgingManager extends BasePlayerManager {
@@ -446,6 +447,7 @@ public final class ForgingManager extends BasePlayerManager {
         try {
             this.player.getCookingCompoundManager().onTick();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         int currentTime = Utils.getCurrentSeconds();

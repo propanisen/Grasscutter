@@ -3,6 +3,7 @@ package emu.grasscutter.server.packet.send;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.GetSceneAreaRspOuterClass.GetSceneAreaRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 public class PacketGetSceneAreaRsp extends BasePacket {
     public PacketGetSceneAreaRsp(Player player, int sceneId) {
@@ -21,6 +22,7 @@ public class PacketGetSceneAreaRsp extends BasePacket {
             try {
                 b.addCityInfoList(player.getSotsManager().getCityInfo(cityId).toProto());
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
 

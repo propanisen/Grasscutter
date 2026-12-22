@@ -31,6 +31,7 @@ import emu.grasscutter.scripts.constants.EventType;
 import emu.grasscutter.scripts.data.*;
 import emu.grasscutter.server.event.entity.EntityDamageEvent;
 import emu.grasscutter.utils.helpers.ProtoHelper;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2FloatOpenHashMap;
 import java.util.*;
 import java.util.ArrayList;
@@ -193,6 +194,7 @@ public class EntityMonster extends GameEntity {
                         continue;
                     }
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                 }
                 this.addConfigAbility(abilityName);
             }
@@ -201,6 +203,7 @@ public class EntityMonster extends GameEntity {
         try {
             emu.grasscutter.game.world.EffigyCombatHelper.onMonsterInit(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         if (optionalGroup.isPresent()) {
@@ -287,14 +290,17 @@ public class EntityMonster extends GameEntity {
         try {
             emu.grasscutter.game.world.SignoraCombatStartHelper.onMonsterTick(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             emu.grasscutter.game.world.AzhdahaCombatStartHelper.onMonsterTick(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             emu.grasscutter.game.world.EffigyCombatHelper.onMonsterTick(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Lua event
@@ -318,12 +324,14 @@ public class EntityMonster extends GameEntity {
                 return;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             if (emu.grasscutter.game.world.EffigyCombatHelper.tryInterceptDamage(this, amount)) {
                 return;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Apply damage.
@@ -487,19 +495,23 @@ public class EntityMonster extends GameEntity {
         try {
             OpenWorldSpawnHelper.onMonsterKilled(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // Open-world cooldown persistence must not interrupt death processing.
         }
         try {
             emu.grasscutter.game.world.AndriusTrialStartHelper.onBossKilled(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             emu.grasscutter.game.world.SignoraCombatStartHelper.onBossRemoved(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             InvestigationSpawnHelper.markKilled(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

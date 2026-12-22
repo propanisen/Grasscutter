@@ -5,6 +5,7 @@ import emu.grasscutter.net.packet.Opcodes;
 import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 /**
  * [v25] 客户端点“使用”后 1~2 秒会补发 25910（空包），原先服务端没有 handler、直接丢掉。 先按“请求”处理：带 seq 回 4162 资料页 + 6326 头像数据。
@@ -21,6 +22,7 @@ public class HandlerMiao25910 extends PacketHandler {
                 seq = PacketHead.parseFrom(header).getClientSequenceId();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         Grasscutter.getLogger()
                 .debug(

@@ -9,6 +9,7 @@ import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.server.packet.send.PacketAvatarFightPropNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2LongMap;
 import it.unimi.dsi.fastutil.ints.Int2LongMaps;
 import it.unimi.dsi.fastutil.ints.Int2LongOpenHashMap;
@@ -53,6 +54,7 @@ public final class ShinobuC6Helper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(taskId);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }
@@ -158,6 +160,7 @@ public final class ShinobuC6Helper {
             try {
                 Grasscutter.getGameServer().getScheduler().cancelTask(prev);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         int ticks = Math.max(1, Math.round(durationSec));
@@ -173,6 +176,7 @@ public final class ShinobuC6Helper {
                                                 FightProperty.FIGHT_PROP_ELEMENT_MASTERY, -em);
                                         syncEm(entity);
                                     } catch (Throwable ignored) {
+                                        SilentErrors.note(ignored);
                                     }
                                 },
                                 ticks);
@@ -187,6 +191,7 @@ public final class ShinobuC6Helper {
                                     (GameEntity) entity, FightProperty.FIGHT_PROP_ELEMENT_MASTERY));
             entity.getPlayer().sendPacket(new PacketAvatarFightPropNotify(entity.getAvatar()));
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

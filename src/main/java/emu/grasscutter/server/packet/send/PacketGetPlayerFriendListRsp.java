@@ -12,6 +12,7 @@ import emu.grasscutter.net.proto.*;
 import emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief;
 import emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState;
 import emu.grasscutter.net.proto.GetPlayerFriendListRspOuterClass.GetPlayerFriendListRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 public class PacketGetPlayerFriendListRsp extends BasePacket {
 
@@ -42,6 +43,7 @@ public class PacketGetPlayerFriendListRsp extends BasePacket {
                 return account;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         ConsoleAccount fallback = new ConsoleAccount();
         fallback.nickName = "DPS";

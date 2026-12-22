@@ -7,6 +7,7 @@ import emu.grasscutter.net.proto.SeeMonsterReqOuterClass.SeeMonsterReq;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketAddSeenMonsterNotify;
 import emu.grasscutter.server.packet.send.PacketSeeMonsterRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.SeeMonsterReq)
 public class HandlerSeeMonsterReq extends PacketHandler {
@@ -18,6 +19,7 @@ public class HandlerSeeMonsterReq extends PacketHandler {
                 monsterId = SeeMonsterReq.parseFrom(payload).getMonsterId();
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             monsterId = readVarintField(payload, 14);
         }
 

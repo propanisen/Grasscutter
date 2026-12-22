@@ -25,6 +25,7 @@ import emu.grasscutter.server.event.entity.EntityCreationEvent;
 import emu.grasscutter.server.event.player.*;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.*;
 import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
 import java.util.*;
@@ -473,6 +474,7 @@ public final class TeamManager extends BasePlayerDataManager {
             // ripples.
             emu.grasscutter.game.player.DiveAbilityHelper.onTeamOrSceneRebuild(this.getPlayer());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         var currentEntity = this.getCurrentAvatarEntity();
@@ -528,16 +530,19 @@ public final class TeamManager extends BasePlayerDataManager {
         try {
             emu.grasscutter.game.avatar.SkirkTeamBonusHelper.onTeamChanged(this.getPlayer());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             emu.grasscutter.game.avatar.TartagliaTeamBonusHelper.onTeamChanged(this.getPlayer());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         // Re-attach dive abilities after new avatar entities exist (underwater team swap).
         try {
             emu.grasscutter.game.player.DiveAbilityHelper.onTeamOrSceneRebuild(this.getPlayer());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         if (responsePacket != null) {
@@ -617,6 +622,7 @@ public final class TeamManager extends BasePlayerDataManager {
         try {
             this.getPlayer().save();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -1040,6 +1046,7 @@ public final class TeamManager extends BasePlayerDataManager {
                         next.getRotation().set(deadAvatar.getRotation());
                     }
                 } catch (Throwable ignored) {
+                    SilentErrors.note(ignored);
                 }
                 this.setCurrentCharacterIndex(replaceIndex);
                 Scene scene = this.getPlayer().getScene();
@@ -1094,6 +1101,7 @@ public final class TeamManager extends BasePlayerDataManager {
                 scene.broadcastPacket(new PacketMonsterForceAlertNotify(em.getId()));
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -1316,10 +1324,12 @@ public final class TeamManager extends BasePlayerDataManager {
         try {
             emu.grasscutter.game.avatar.SkirkTeamBonusHelper.onPlayerLogin(this.getPlayer());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         try {
             emu.grasscutter.game.avatar.TartagliaTeamBonusHelper.onPlayerLogin(this.getPlayer());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

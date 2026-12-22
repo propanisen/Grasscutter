@@ -17,6 +17,9 @@ import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.TakeFurnitureMakeReqOuterClass.TakeFurnitureMakeReq;
+import emu.grasscutter.net.proto.TakeFurnitureMakeAllReqOuterClass.TakeFurnitureMakeAllReq;
+import emu.grasscutter.net.proto.TakeFurnitureMakeAllRspOuterClass.TakeFurnitureMakeAllRsp;
+import emu.grasscutter.net.proto.TakeFurnitureMakeInfoOuterClass.TakeFurnitureMakeInfo;
 import emu.grasscutter.net.proto.TakeFurnitureMakeRspOuterClass.TakeFurnitureMakeRsp;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.recv.HandlerTakeFurnitureMakeReq;
@@ -126,6 +129,46 @@ class FurnitureMakeTakeTest {
         assertEquals(List.of(slot), player.home.getFurnitureMakeSlotItemList());
         assertTrue(player.inventory.received.isEmpty());
         assertEquals(0, player.home.saves);
+    }
+
+    @Test
+    void collectAllTakesASingleFurnishingWithAVial() throws Exception {
+        player.inventory.vials = 1;
+        packets.clear();
+        // Sent by the 7.3 client when one furnishing is collected early.
+        new emu.grasscutter.server.packet.recv.HandlerTakeFurnitureMakeAllReq()
+                .handle(
+                        session,
+                        new byte[0],
+                        TakeFurnitureMakeAllReq.newBuilder()
+                                .addTakeInfoList(
+                                        TakeFurnitureMakeInfo.newBuilder()
+                                                .setIndex(INDEX)
+                                                .setMakeId(MAKE)
+                                                .setIsFastFinish(true))
+                                .build()
+                                .toByteArray());
+        var reply =
+                TakeFurnitureMakeAllRsp.parseFrom(
+                        packets.stream()
+                                .filter(p -> p.getOpcode() == PacketOpcodes._TakeFurnitureMakeAllRsp)
+                                .findFirst()
+                                .orElseThrow()
+                                .getData());
+        assertEquals(0, reply.getRetcode());
+        assertEquals(List.of(MAKE), reply.getMakeIdListList());
+        assertEquals(FURNITURE, reply.getOutputItemList(0).getItemId());
+        assertEquals(0, player.inventory.vials);
+        assertTrue(player.home.getFurnitureMakeSlotItemList().isEmpty());
+        assertEquals(Map.of(FURNITURE, 2, TRUST_EXP, 30), player.inventory.received);
+    }
+
+    @Test
+    void unfinishedFurnishingIsNotHandedOutWithoutAVial() {
+        slot.setBeginTime(emu.grasscutter.utils.Utils.getCurrentSeconds());
+        player.getFurnitureManager().take(INDEX, MAKE, false);
+        assertEquals(List.of(slot), player.home.getFurnitureMakeSlotItemList());
+        assertTrue(player.inventory.received.isEmpty());
     }
 
     private TakeFurnitureMakeRsp take() throws Exception {

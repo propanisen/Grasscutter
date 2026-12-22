@@ -5,6 +5,7 @@ import static emu.grasscutter.utils.lang.Language.translate;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.server.event.*;
 import emu.grasscutter.utils.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.io.*;
 import java.lang.reflect.Method;
 import java.net.*;
@@ -210,6 +211,7 @@ public final class PluginManager {
             method.invoke(plugin, identifier, classLoader);
             method.setAccessible(false);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             Grasscutter.getLogger().warn(translate("plugin.failed_add_id", identifier.name));
         }
 

@@ -19,6 +19,7 @@ import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.server.event.player.PlayerFinishDungeonEvent;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
 import java.util.concurrent.CompletableFuture;
@@ -492,6 +493,7 @@ public final class DungeonManager {
                                     dungeonId,
                                     1);
                         } catch (Throwable ignored) {
+                            SilentErrors.note(ignored);
                         }
                     } else {
                         p.getQuestManager()
@@ -527,6 +529,7 @@ public final class DungeonManager {
             try {
                 WeeklyBossModelCleanup.sweepAfterSettle(scene);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }

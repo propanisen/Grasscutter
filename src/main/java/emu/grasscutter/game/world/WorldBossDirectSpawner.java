@@ -29,6 +29,7 @@ import emu.grasscutter.game.entity.EntityMonster;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.scripts.data.SceneMonster;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.io.Reader;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -74,12 +75,14 @@ public final class WorldBossDirectSpawner {
                     continue;
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             try {
                 if (WorldBossSpawnHelper.isBossRespawnBlocked(scene, bossDef.groupId)) {
                     continue;
                 }
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             if (WorldBossDirectSpawner.hasAliveBoss(
                     scene, bossDef.monsterId, bossDef.x, bossDef.y, bossDef.z)) {
@@ -111,6 +114,7 @@ public final class WorldBossDirectSpawner {
                 return;
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
         BossDef bossDef = null;
         for (BossDef b : BOSSES) {

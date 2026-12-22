@@ -194,6 +194,34 @@ final class PlayerProgressManagerOpenStateTest {
     }
 
     @Test
+    void teapotAndCompanionsOpenAfterTheSecondTeapotQuest() {
+        var previous = new ArrayList<>(GameData.getOpenStateList());
+        try {
+            GameData.getOpenStateList().clear();
+            state("{\"id\":1500,\"cond\":[{},{}]}").onLoad();
+            state(
+                            "{\"id\":1503,\"cond\":[{\"cond_type\":\"OPEN_STATE_COND_PARENT_QUEST\",\"param\":71655}]}")
+                    .onLoad();
+            var player = new Player();
+            var progress = player.getProgressManager();
+            var teapot = new SavedTalkQuest();
+            player.getQuestManager().getMainQuests().put(71654, teapot);
+
+            progress.tryUnlockOpenStates(false);
+            assertEquals(0, progress.getOpenState(1500));
+            assertEquals(0, progress.getOpenState(1503));
+
+            teapot.finished = true;
+            progress.tryUnlockOpenStates(false);
+            assertEquals(1, progress.getOpenState(1500));
+            assertEquals(1, progress.getOpenState(1503));
+        } finally {
+            GameData.getOpenStateList().clear();
+            GameData.getOpenStateList().addAll(previous);
+        }
+    }
+
+    @Test
     void otherTalksAndOtherParentsCannotUnlockTheStarterBoundary() {
         var previous = new ArrayList<>(GameData.getOpenStateList());
         try {
@@ -252,6 +280,14 @@ final class PlayerProgressManagerOpenStateTest {
         }
 
         private int saves;
+        private boolean finished;
+
+        @Override
+        public emu.grasscutter.game.quest.enums.ParentQuestState getState() {
+            return finished
+                    ? emu.grasscutter.game.quest.enums.ParentQuestState.PARENT_QUEST_STATE_FINISHED
+                    : super.getState();
+        }
 
         @Override
         public Map<Integer, TalkData> getTalks() {

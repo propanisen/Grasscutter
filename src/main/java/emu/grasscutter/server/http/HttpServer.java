@@ -6,6 +6,7 @@ import static emu.grasscutter.utils.lang.Language.translate;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.Grasscutter.ServerDebugMode;
 import emu.grasscutter.utils.FileUtils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import io.javalin.Javalin;
 import io.javalin.config.RoutesConfig;
 import io.javalin.http.ContentType;
@@ -122,6 +123,7 @@ public final class HttpServer {
             sslContextFactory.setKeyStorePath(keystoreFile.getPath());
             sslContextFactory.setKeyStorePassword(HTTP_ENCRYPTION.keystorePassword);
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             Grasscutter.getLogger().warn(translate("messages.dispatch.keystore.password_error"));
 
             try {

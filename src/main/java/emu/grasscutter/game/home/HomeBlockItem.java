@@ -54,6 +54,7 @@ public class HomeBlockItem {
                 .deployAnimalList(List.of())
                 .deployNPCList(List.of())
                 .suiteList(List.of())
+                .furnitureListRevision(1)
                 .build();
     }
 
@@ -115,6 +116,7 @@ public class HomeBlockItem {
 
         this.reassignIfNull();
 
+        // A companion is in the furniture list and in the character list; the client needs both.
         this.deployFurnitureList.forEach(f -> proto.addDeployFurniureList(f.toProto()));
         this.persistentFurnitureList.forEach(f -> proto.addPersistentFurnitureList(f.toProto()));
         this.deployAnimalList.forEach(f -> proto.addDeployAnimalList(f.toProto()));
@@ -127,6 +129,12 @@ public class HomeBlockItem {
     // TODO implement farm field.
     public List<? extends HomeMarkPointProtoFactory> getMarkPointProtoFactories() {
         this.reassignIfNull();
+        for (var npc : this.deployNPCList) {
+            this.deployFurnitureList.stream()
+                    .filter(f -> f.getFurnitureId() == npc.getFurnitureId())
+                    .findFirst()
+                    .ifPresent(f -> npc.setGuid(f.getGuid()));
+        }
 
         return Stream.of(
                         this.deployFurnitureList,
@@ -135,6 +143,17 @@ public class HomeBlockItem {
                         this.suiteList)
                 .flatMap(Collection::stream)
                 .toList();
+    }
+
+    /**
+     * Gives a room its default walls, floor and ceiling when the saved room has none. The client
+     * can replace these but never remove them, so an empty list means they were never loaded.
+     */
+    void restorePersistentFurniture(HomeworldDefaultSaveData.HomeBlock defaults) {
+        this.reassignIfNull();
+        if (this.persistentFurnitureList.isEmpty()) {
+            this.persistentFurnitureList = parseFrom(defaults).getPersistentFurnitureList();
+        }
     }
 
     public void reassignIfNull() {

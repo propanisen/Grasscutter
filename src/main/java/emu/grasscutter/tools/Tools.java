@@ -14,6 +14,7 @@ import emu.grasscutter.server.http.handlers.GachaHandler;
 import emu.grasscutter.utils.*;
 import emu.grasscutter.utils.lang.Language;
 import emu.grasscutter.utils.lang.Language.TextStrings;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.*;
 import java.io.*;
 import java.nio.charset.StandardCharsets;
@@ -485,6 +486,7 @@ public final class Tools {
 
             return resourceInfo.build();
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
             return new ResourceInfo(null, null, null, ScriptsType.UNKNOWN, false, false, false);
         }
     }

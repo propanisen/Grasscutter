@@ -10,6 +10,7 @@ import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.WatcherTriggerType;
 import emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -89,6 +90,7 @@ public final class AchievementTriggerHelper {
                         .triggerMission(WatcherTriggerType.TRIGGER_MAX_CRITICAL_DAMAGE, 0, dmgInt);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

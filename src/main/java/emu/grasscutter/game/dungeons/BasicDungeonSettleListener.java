@@ -2,6 +2,7 @@ package emu.grasscutter.game.dungeons;
 
 import emu.grasscutter.game.dungeons.dungeon_results.BaseDungeonResult;
 import emu.grasscutter.server.packet.send.PacketDungeonSettleNotify;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 public class BasicDungeonSettleListener implements DungeonSettleListener {
 
@@ -21,10 +22,12 @@ public class BasicDungeonSettleListener implements DungeonSettleListener {
             try {
                 WeeklyBossModelCleanup.sweepAfterSettle(scene);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
             try {
                 DvalinSettleTransitionHelper.onDungeonSettleSuccess(scene);
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
     }

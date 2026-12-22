@@ -89,8 +89,11 @@ public final class ProtoFieldNumberOverrides {
             return;
         }
 
+        String messageName = message.getFullName();
+        // A field that was moved away has freed its number, so two fields can be swapped.
         var conflictingField = message.findFieldByNumber(newNumber);
-        if (conflictingField != null) {
+        if (conflictingField != null
+                && !overrides.containsKey(new FieldKey(messageName, conflictingField.getName()))) {
             throw new IllegalArgumentException(
                     "Field number "
                             + newNumber
@@ -99,29 +102,39 @@ public final class ProtoFieldNumberOverrides {
                             + ".");
         }
 
-        String messageName = message.getFullName();
-        for (var entry : overrides.entrySet()) {
-            if (entry.getKey().messageName.equals(messageName)
-                    && entry.getValue().newNumber == newNumber
-                    && !entry.getKey().fieldName.equals(fieldName)) {
-                throw new IllegalArgumentException(
-                        "Field number "
-                                + newNumber
-                                + " is already assigned to "
-                                + entry.getKey().fieldName
-                                + ".");
-            }
-        }
+        requireUnassigned(messageName, fieldName, newNumber);
 
         var updated = new HashMap<>(overrides);
         updated.put(new FieldKey(messageName, fieldName), new FieldOverride(field, newNumber));
         overrides = Map.copyOf(updated);
     }
 
+    private static void requireUnassigned(String messageName, String fieldName, int number) {
+        for (var entry : overrides.entrySet()) {
+            if (entry.getKey().messageName.equals(messageName)
+                    && entry.getValue().newNumber == number
+                    && !entry.getKey().fieldName.equals(fieldName)) {
+                throw new IllegalArgumentException(
+                        "Field number "
+                                + number
+                                + " is already assigned to "
+                                + entry.getKey().fieldName
+                                + ".");
+            }
+        }
+    }
+
+    /**
+     * Gives a field its generated number back.
+     *
+     * @throws IllegalArgumentException if another field was moved to that number meanwhile.
+     */
     public static synchronized boolean clearFieldNumber(
             Descriptors.Descriptor message, String fieldName) {
         var key = new FieldKey(message.getFullName(), fieldName);
-        if (!overrides.containsKey(key)) return false;
+        var current = overrides.get(key);
+        if (current == null) return false;
+        requireUnassigned(key.messageName, fieldName, current.field.getNumber());
         var updated = new HashMap<>(overrides);
         updated.remove(key);
         overrides = Map.copyOf(updated);

@@ -81,6 +81,40 @@ final class HomeGameplayRegressionTest {
     }
 
     @Test
+    void clientLearnsTheNumberOfCraftingSlotsAndCanUnlockThem() throws Exception {
+        registerRecipe();
+        var furniture = player.getFurnitureManager();
+        furniture.queryStatus();
+        assertEquals(
+                4, FurnitureMakeRsp.parseFrom(player.session.lastData()).getFurnitureMakeSlotNum());
+
+        furniture.unlockMakeSlot(4);
+        var unlocked =
+                emu.grasscutter.net.proto.FurnitureMakeSlotUnlockRspOuterClass
+                        .FurnitureMakeSlotUnlockRsp.parseFrom(player.session.lastData());
+        assertEquals(0, unlocked.getRetcode());
+        assertEquals(4, unlocked.getFurnitureMakeSlotNum());
+
+        furniture.unlockMakeSlot(5);
+        assertEquals(
+                Retcode.RET_FAIL_VALUE,
+                emu.grasscutter.net.proto.FurnitureMakeSlotUnlockRspOuterClass
+                        .FurnitureMakeSlotUnlockRsp.parseFrom(player.session.lastData())
+                        .getRetcode());
+    }
+
+    @Test
+    void slotCountIsKnownWhenTheDataPackLeavesItOut() {
+        assertEquals(1, level("{\"level\":1}").getFurnitureMakeSlotCount());
+        assertEquals(15, level("{\"level\":10}").getFurnitureMakeSlotCount());
+        assertEquals(3, level("{\"level\":1,\"LBAHLBPKKCH\":3}").getFurnitureMakeSlotCount());
+    }
+
+    private static HomeWorldLevelData level(String json) {
+        return GSON.fromJson(json, HomeWorldLevelData.class);
+    }
+
+    @Test
     void craftingUsesTheBlueprintOutputIdAndRejectsUnlearnedRecipesBeforePayment()
             throws Exception {
         registerRecipe();

@@ -12,6 +12,7 @@ import emu.grasscutter.game.Account;
 import emu.grasscutter.server.dispatch.*;
 import emu.grasscutter.server.http.objects.*;
 import emu.grasscutter.utils.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 import io.javalin.http.ContentType;
 import java.nio.charset.StandardCharsets;
 import java.security.KeyFactory;
@@ -253,6 +254,7 @@ public final class DefaultAuthenticators {
                                         Utils.base64Decode(request.getPasswordRequest().password)),
                                 StandardCharsets.UTF_8);
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
                 decryptedPassword = request.getPasswordRequest().password;
             }
 
@@ -571,6 +573,7 @@ public final class DefaultAuthenticators {
             try {
                 return future.get(5, TimeUnit.SECONDS);
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
                 return null;
             }
         }
@@ -584,6 +587,7 @@ public final class DefaultAuthenticators {
             try {
                 this.authPage = new String(FileUtils.readResource("/html/handbook_auth.html"));
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
                 throw new RuntimeException("Failed to load handbook auth page.");
             }
         }

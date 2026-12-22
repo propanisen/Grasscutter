@@ -15,6 +15,7 @@ import emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType;
 import emu.grasscutter.net.proto.InteractTypeOuterClass.InteractType;
 import emu.grasscutter.net.proto.SceneGadgetInfoOuterClass.SceneGadgetInfo;
 import emu.grasscutter.server.packet.send.PacketGadgetInteractRsp;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 public final class GadgetRewardStatue extends GadgetContent {
 
@@ -38,12 +39,14 @@ public final class GadgetRewardStatue extends GadgetContent {
                         DungeonPassConditionType.DUNGEON_COND_FINISH_CHALLENGE,
                         new int[] {1, 0, 0});
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
             }
             try {
                 if (dm.isFinishedSuccessfully()) {
                     dm.finishDungeon();
                 }
             } catch (Exception ignored) {
+                SilentErrors.note(ignored);
             }
         }
 
@@ -94,6 +97,7 @@ public final class GadgetRewardStatue extends GadgetContent {
         try {
             DungeonDropLoader.ensureLoaded();
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
 
         boolean ok;

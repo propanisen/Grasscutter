@@ -19,6 +19,8 @@ import org.jetbrains.annotations.Nullable;
 @Builder(builderMethodName = "of")
 public class HomeNPCItem implements HomeMarkPointProtoFactory {
     transient int furnitureId;
+    // Id of the furniture item that the client saves together with this companion.
+    transient int guid;
     int avatarId;
     Position spawnPos;
     Position spawnRot;
@@ -56,6 +58,7 @@ public class HomeNPCItem implements HomeMarkPointProtoFactory {
     public HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData toMarkPointProto() {
         return HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.newBuilder()
                 .setFurnitureId(this.getFurnitureId())
+                .setGuid(this.guid)
                 .setFurnitureType(this.getType().getValue())
                 .setPos(this.spawnPos.toProto())
                 .setNpcData(

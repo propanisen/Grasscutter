@@ -6,6 +6,7 @@ import emu.grasscutter.data.binout.AbilityModifier;
 import emu.grasscutter.game.ability.AbilityModifierController;
 import emu.grasscutter.game.entity.EntityMonster;
 import emu.grasscutter.game.entity.GameEntity;
+import emu.grasscutter.utils.logging.SilentErrors;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
@@ -50,6 +51,7 @@ public final class EffigyCombatHelper {
                             monster.getMonsterData().getId(),
                             monster.getId());
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -212,6 +214,7 @@ public final class EffigyCombatHelper {
             float dz = a.getZ() - b.getZ();
             return dx * dx + dy * dy + dz * dz;
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             return Float.MAX_VALUE;
         }
     }
@@ -225,6 +228,7 @@ public final class EffigyCombatHelper {
                                     monster,
                                     emu.grasscutter.game.props.FightProperty.FIGHT_PROP_CUR_HP));
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -337,6 +341,7 @@ public final class EffigyCombatHelper {
                                 reason);
             }
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 }

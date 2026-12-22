@@ -6,6 +6,7 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.*;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.*;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.SetWidgetSlotReq)
 public class HandlerSetWidgetSlotReq extends PacketHandler {
@@ -80,6 +81,7 @@ public class HandlerSetWidgetSlotReq extends PacketHandler {
             helper.getMethod("onWidgetSlotChange", Player.class, int.class, int.class)
                     .invoke(null, player, previousMaterialId, widgetId);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
             // optional
         }
     }

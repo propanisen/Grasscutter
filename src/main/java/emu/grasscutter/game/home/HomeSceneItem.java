@@ -63,6 +63,7 @@ public class HomeSceneItem {
                         defaultItem.getMainhouse() == null
                                 ? null
                                 : HomeFurnitureItem.parseFrom(defaultItem.getMainhouse()))
+                .tmpVersion(defaultItem.getTmpVersion())
                 .build();
     }
 
@@ -143,6 +144,36 @@ public class HomeSceneItem {
                 .toList();
     }
 
+    /** Repairs mansion interiors that were stored without walls, floors and ceilings. */
+    HomeSceneItem restoreRoomDefaults() {
+        var defaults = GameData.getHomeworldDefaultSaveData().get(sceneId);
+        if (this.isRoom() && defaults != null && defaults.getHomeBlockLists() != null) {
+            for (var defaultBlock : defaults.getHomeBlockLists()) {
+                var block = this.blockItems.get(defaultBlock.getBlockId());
+                if (block == null) continue;
+                block.restorePersistentFurniture(defaultBlock);
+                // The default files only mark outdoor areas as open; no room is ever locked.
+                block.setUnlocked(true);
+            }
+            if (this.tmpVersion == 0) this.tmpVersion = defaults.getTmpVersion();
+        }
+        return this;
+    }
+
+    private void addDefaultDoorsAndStairs(HomeSceneArrangementInfo.Builder proto) {
+        var defaults = GameData.getHomeworldDefaultSaveData().get(sceneId);
+        if (!this.isRoom() || defaults == null) return;
+        if (proto.getDoorListCount() == 0 && defaults.getDoorLists() != null) {
+            defaults.getDoorLists()
+                    .forEach(door -> proto.addDoorList(HomeFurnitureItem.parseFrom(door).toProto()));
+        }
+        if (proto.getStairListCount() == 0 && defaults.getStairLists() != null) {
+            defaults.getStairLists()
+                    .forEach(stair ->
+                            proto.addStairList(HomeFurnitureItem.parseFrom(stair).toProto()));
+        }
+    }
+
     public int calComfort() {
         return this.blockItems.values().stream().mapToInt(HomeBlockItem::calComfort).sum();
     }
@@ -185,9 +216,14 @@ public class HomeSceneItem {
                 .setBgmId(homeBgmId)
                 .setTmpVersion(tmpVersion);
 
-        if (mainHouse != null) {
+        var defaults = GameData.getHomeworldDefaultSaveData().get(sceneId);
+        if (defaults != null && defaults.isSetBornPos()) proto.setIsSetBornPos(true);
+
+        // Rooms have an empty main house entry in the default files.
+        if (mainHouse != null && mainHouse.getFurnitureId() != 0) {
             proto.setMainHouse(mainHouse.toProto());
         }
+        this.addDefaultDoorsAndStairs(proto);
         return proto.build();
     }
 }

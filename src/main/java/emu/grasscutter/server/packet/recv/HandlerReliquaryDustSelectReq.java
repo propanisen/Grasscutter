@@ -5,6 +5,7 @@ import emu.grasscutter.net.packet.Opcodes;
 import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(ReliquaryDustSystem.OPCODE_DUST_SELECT_REQ)
 public class HandlerReliquaryDustSelectReq extends PacketHandler {
@@ -16,6 +17,7 @@ public class HandlerReliquaryDustSelectReq extends PacketHandler {
                 seq = PacketHead.parseFrom(header).getClientSequenceId();
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         // Pass raw header so SelectRsp can echo 7.0 PacketHead fields 7–10 intact.
         ReliquaryDustSystem.handleSelect(session.getPlayer(), payload, seq, header);

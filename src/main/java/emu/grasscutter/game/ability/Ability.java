@@ -11,6 +11,7 @@ import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString;
 import emu.grasscutter.utils.Utils;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.objects.*;
 import java.util.*;
 import lombok.Getter;
@@ -81,6 +82,7 @@ public class Ability {
         try {
             AbilityMaxHpRatioHelper.onAbilityCreated(this);
         } catch (Throwable ignored) {
+            SilentErrors.note(ignored);
         }
     }
 
@@ -188,6 +190,7 @@ public class Ability {
                             continue;
                         }
                     } catch (Throwable ignored) {
+                        SilentErrors.note(ignored);
                         continue;
                     }
                 }

@@ -16,6 +16,7 @@ import emu.grasscutter.server.packet.send.PacketReliquaryDustSelectRsp;
 import emu.grasscutter.server.packet.send.PacketReliquaryOfferCompanionNotify;
 import emu.grasscutter.server.packet.send.PacketStoreItemChangeNotify;
 import emu.grasscutter.utils.ProtoWire;
+import emu.grasscutter.utils.logging.SilentErrors;
 import emu.grasscutter.utils.objects.WeightedList;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -113,6 +114,7 @@ public final class ReliquaryDustSystem {
                 }
             }
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
         return 0;
     }
@@ -122,6 +124,7 @@ public final class ReliquaryDustSystem {
             java.nio.file.Files.writeString(
                     java.nio.file.Path.of("_dust_rsp_probe_idx.txt"), Integer.toString(idx));
         } catch (Exception ignored) {
+            SilentErrors.note(ignored);
         }
     }
 

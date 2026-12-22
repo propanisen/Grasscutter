@@ -12,6 +12,7 @@ import emu.grasscutter.game.entity.EntityItem;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.game.world.SpawnDataEntry;
+import emu.grasscutter.utils.logging.SilentErrors;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.ints.IntOpenHashSet;
@@ -230,25 +231,6 @@ public final class GatherInteractHelper {
         }
     }
 
-    /** Prefer getRawInteractEnabled(); fall back to field before EntityGadget patch. */
-    private static boolean rawInteractEnabled(EntityGadget gadget) {
-        try {
-            java.lang.reflect.Method m = gadget.getClass().getMethod("getRawInteractEnabled");
-            Object v = m.invoke(gadget);
-            return v instanceof Boolean && (Boolean) v;
-        } catch (Throwable ignored) {
-        }
-        try {
-            java.lang.reflect.Field f =
-                    emu.grasscutter.game.entity.EntityGadget.class.getDeclaredField(
-                            "interactEnabled");
-            f.setAccessible(true);
-            return f.getBoolean(gadget);
-        } catch (Throwable ignored) {
-            return true;
-        }
-    }
-
     public static boolean needsDisabledInteractUntilReady(EntityGadget var0) {
         if (var0 == null) {
             return false;
@@ -278,7 +260,7 @@ public final class GatherInteractHelper {
             if (isHardBreakFirstGather(var0, var1)) {
                 return explicitlyGatherEnabled.contains(var0.getId());
             } else if (!needsDisabledInteractUntilReady(var0)) {
-                return rawInteractEnabled(var0);
+                return var0.isInteractEnabled();
             } else if (explicitlyGatherEnabled.contains(var0.getId())) {
                 return true;
             } else {
@@ -433,6 +415,7 @@ public final class GatherInteractHelper {
             try {
                 gadget.updateState(901); // GadgetState.Action01
             } catch (Throwable ignored) {
+                SilentErrors.note(ignored);
             }
         }
         Grasscutter.getLogger()

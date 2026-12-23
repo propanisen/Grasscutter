@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "TribalChapterInfo.proto";
+
+message TribalChapterDataNotify {
+  repeated TribalChapterInfo chapter_list = 13;
+}

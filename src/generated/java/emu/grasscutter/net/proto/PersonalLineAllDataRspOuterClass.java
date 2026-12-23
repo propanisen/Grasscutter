@@ -72,17 +72,17 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         int index);
 
     /**
-     * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+     * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
      * @return A list containing the canBeUnlockedPersonalLineList.
      */
     java.util.List<java.lang.Integer> getCanBeUnlockedPersonalLineListList();
     /**
-     * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+     * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
      * @return The count of canBeUnlockedPersonalLineList.
      */
     int getCanBeUnlockedPersonalLineListCount();
     /**
-     * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+     * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
      * @param index The index of the element to return.
      * @return The canBeUnlockedPersonalLineList at the given index.
      */
@@ -240,12 +240,12 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       return lockedPersonalLineList_.get(index);
     }
 
-    public static final int CAN_BE_UNLOCKED_PERSONAL_LINE_LIST_FIELD_NUMBER = 20001;
+    public static final int CAN_BE_UNLOCKED_PERSONAL_LINE_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList canBeUnlockedPersonalLineList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+     * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
      * @return A list containing the canBeUnlockedPersonalLineList.
      */
     @java.lang.Override
@@ -254,14 +254,14 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       return canBeUnlockedPersonalLineList_;
     }
     /**
-     * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+     * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
      * @return The count of canBeUnlockedPersonalLineList.
      */
     public int getCanBeUnlockedPersonalLineListCount() {
       return canBeUnlockedPersonalLineList_.size();
     }
     /**
-     * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+     * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
      * @param index The index of the element to return.
      * @return The canBeUnlockedPersonalLineList at the given index.
      */
@@ -348,6 +348,13 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getCanBeUnlockedPersonalLineListList().size() > 0) {
+        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(canBeUnlockedPersonalLineListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < canBeUnlockedPersonalLineList_.size(); i++) {
+        output.writeUInt32NoTag(canBeUnlockedPersonalLineList_.getInt(i));
+      }
       for (int i = 0; i < lockedPersonalLineList_.size(); i++) {
         output.writeMessage(10, lockedPersonalLineList_.get(i));
       }
@@ -360,13 +367,6 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       }
       for (int i = 0; i < ongoingPersonalLineList_.size(); i++) {
         output.writeUInt32NoTag(ongoingPersonalLineList_.getInt(i));
-      }
-      if (getCanBeUnlockedPersonalLineListList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(canBeUnlockedPersonalLineListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < canBeUnlockedPersonalLineList_.size(); i++) {
-        output.writeUInt32NoTag(canBeUnlockedPersonalLineList_.getInt(i));
       }
       if (getNIPKCPGAMKFList().size() > 0) {
         output.writeUInt32NoTag(160018);
@@ -385,6 +385,20 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < canBeUnlockedPersonalLineList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(canBeUnlockedPersonalLineList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getCanBeUnlockedPersonalLineListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        canBeUnlockedPersonalLineListMemoizedSerializedSize = dataSize;
+      }
 
           {
             final int count = lockedPersonalLineList_.size();
@@ -411,20 +425,6 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
               .computeInt32SizeNoTag(dataSize);
         }
         ongoingPersonalLineListMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < canBeUnlockedPersonalLineList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(canBeUnlockedPersonalLineList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getCanBeUnlockedPersonalLineListList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        canBeUnlockedPersonalLineListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -836,6 +836,22 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
+              case 72: {
+                int v = input.readUInt32();
+                ensureCanBeUnlockedPersonalLineListIsMutable();
+                canBeUnlockedPersonalLineList_.addInt(v);
+                break;
+              } // case 72
+              case 74: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureCanBeUnlockedPersonalLineListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  canBeUnlockedPersonalLineList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 74
               case 82: {
                 emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData m =
                     input.readMessage(
@@ -870,22 +886,6 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
                 input.popLimit(limit);
                 break;
               } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureCanBeUnlockedPersonalLineListIsMutable();
-                canBeUnlockedPersonalLineList_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureCanBeUnlockedPersonalLineListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  canBeUnlockedPersonalLineList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
               case 160016: {
                 int v = input.readUInt32();
                 ensureNIPKCPGAMKFIsMutable();
@@ -1255,7 +1255,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+       * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
        * @return A list containing the canBeUnlockedPersonalLineList.
        */
       public java.util.List<java.lang.Integer>
@@ -1264,14 +1264,14 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return canBeUnlockedPersonalLineList_;
       }
       /**
-       * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+       * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
        * @return The count of canBeUnlockedPersonalLineList.
        */
       public int getCanBeUnlockedPersonalLineListCount() {
         return canBeUnlockedPersonalLineList_.size();
       }
       /**
-       * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+       * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
        * @param index The index of the element to return.
        * @return The canBeUnlockedPersonalLineList at the given index.
        */
@@ -1279,7 +1279,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return canBeUnlockedPersonalLineList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+       * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The canBeUnlockedPersonalLineList to set.
        * @return This builder for chaining.
@@ -1294,7 +1294,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+       * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
        * @param value The canBeUnlockedPersonalLineList to add.
        * @return This builder for chaining.
        */
@@ -1307,7 +1307,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+       * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
        * @param values The canBeUnlockedPersonalLineList to add.
        * @return This builder for chaining.
        */
@@ -1321,7 +1321,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 can_be_unlocked_personal_line_list = 20001;</code>
+       * <code>repeated uint32 can_be_unlocked_personal_line_list = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCanBeUnlockedPersonalLineList() {
@@ -1577,15 +1577,15 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034PersonalLineAllDataRsp.proto\032\034LockedPe" +
-      "rsonallineData.proto\"\230\002\n\026PersonalLineAll" +
+      "rsonallineData.proto\"\226\002\n\026PersonalLineAll" +
       "DataRsp\022$\n\032ongoing_personal_line_list\030\240\234" +
       "\001 \003(\r\022:\n\031locked_personal_line_list\030\n \003(\013" +
-      "2\027.LockedPersonallineData\022,\n\"can_be_unlo" +
-      "cked_personal_line_list\030\241\234\001 \003(\r\022\025\n\013NIPKC" +
-      "PGAMKF\030\242\234\001 \003(\r\022\'\n\035cur_finished_daily_tas" +
-      "k_count\030\243\234\001 \001(\r\022\035\n\023legendary_key_count\030\244" +
-      "\234\001 \001(\r\022\017\n\007retcode\030\r \001(\005B\033\n\031emu.grasscutt" +
-      "er.net.protob\006proto3"
+      "2\027.LockedPersonallineData\022*\n\"can_be_unlo" +
+      "cked_personal_line_list\030\t \003(\r\022\025\n\013NIPKCPG" +
+      "AMKF\030\242\234\001 \003(\r\022\'\n\035cur_finished_daily_task_" +
+      "count\030\243\234\001 \001(\r\022\035\n\023legendary_key_count\030\244\234\001" +
+      " \001(\r\022\017\n\007retcode\030\r \001(\005B\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum TribalChapterState {
+  TribalChapterState_NONE = 0;
+  TribalChapterState_NOT_OPEN = 1;
+  TribalChapterState_LOCK = 2;
+  TribalChapterState_UNLOCK = 3;
+  TribalChapterState_FINISH = 4;
+}

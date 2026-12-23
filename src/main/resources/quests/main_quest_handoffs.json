@@ -4,5 +4,59 @@
     "to": 6005,
     "name": "Flamelets to Smoldering (Song of the Welkin Moon Prelude \"Journey Home\")",
     "source": "Smoldering unlocks after Flamelets is finished; Searing follows (GameWith https://gamewith.net/genshin-impact/article/show/69284, Game8). 6005 already names 6006 as next quest, 6004 names none, and all three start with the \"quest 0\" placeholder."
+  },
+  {
+    "from": 16000,
+    "to": 16005,
+    "name": "A Mother's Last Wish to Interlude: A Moment's Rest",
+    "source": "The talks of the four \"A Moment's Rest\" interludes are stored with the act before them (Durin1_16000, 16001, 16003), which leaves 16007 for the third. The data links none of them."
+  },
+  {
+    "from": 16005,
+    "to": 16001,
+    "name": "Interlude: A Moment's Rest to A Prophecy From the Past",
+    "source": "The talks of the four \"A Moment's Rest\" interludes are stored with the act before them (Durin1_16000, 16001, 16003), which leaves 16007 for the third. The data links none of them."
+  },
+  {
+    "from": 16001,
+    "to": 16006,
+    "name": "A Prophecy From the Past to Interlude: A Moment's Rest",
+    "source": "The talks of the four \"A Moment's Rest\" interludes are stored with the act before them (Durin1_16000, 16001, 16003), which leaves 16007 for the third. The data links none of them."
+  },
+  {
+    "from": 16006,
+    "to": 16002,
+    "name": "Interlude: A Moment's Rest to Fate's Accursed Wiles",
+    "source": "The talks of the four \"A Moment's Rest\" interludes are stored with the act before them (Durin1_16000, 16001, 16003), which leaves 16007 for the third. The data links none of them."
+  },
+  {
+    "from": 16002,
+    "to": 16007,
+    "name": "Fate's Accursed Wiles to Interlude: A Moment's Rest",
+    "source": "The talks of the four \"A Moment's Rest\" interludes are stored with the act before them (Durin1_16000, 16001, 16003), which leaves 16007 for the third. The data links none of them."
+  },
+  {
+    "from": 16007,
+    "to": 16003,
+    "name": "Interlude: A Moment's Rest to Revelation Beneath the Stars",
+    "source": "The talks of the four \"A Moment's Rest\" interludes are stored with the act before them (Durin1_16000, 16001, 16003), which leaves 16007 for the third. The data links none of them."
+  },
+  {
+    "from": 16003,
+    "to": 16008,
+    "name": "Revelation Beneath the Stars to Interlude: A Moment's Rest",
+    "source": "The talks of the four \"A Moment's Rest\" interludes are stored with the act before them (Durin1_16000, 16001, 16003), which leaves 16007 for the third. The data links none of them."
+  },
+  {
+    "from": 16008,
+    "to": 16004,
+    "name": "Interlude: A Moment's Rest to The Solution of Fate",
+    "source": "The talks of the four \"A Moment's Rest\" interludes are stored with the act before them (Durin1_16000, 16001, 16003), which leaves 16007 for the third. The data links none of them."
+  },
+  {
+    "from": 10011,
+    "to": 10012,
+    "name": "A Knight's Merit to A Knight's Pursuit",
+    "source": "One Story Quest chapter (2088); 10012 already names 10013 as next quest, 10011 names none."
   }
 ]

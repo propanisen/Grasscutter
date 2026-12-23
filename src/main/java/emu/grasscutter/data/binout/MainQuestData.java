@@ -13,6 +13,8 @@ public class MainQuestData {
     private int id;
     private int ICLLDPJFIMA;
     private int series;
+    /** The chapter in the quest menu; {@code series} often names something else. */
+    @lombok.Getter private int chapterId;
     private QuestType type;
 
     private long titleTextMapHash;

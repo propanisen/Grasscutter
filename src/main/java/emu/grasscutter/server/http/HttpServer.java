@@ -230,6 +230,12 @@ public final class HttpServer {
                             ctx.result("");
                             return;
                         }
+                        // An unread body makes Jetty close the connection.
+                        if (ctx.method() == io.javalin.http.HandlerType.POST
+                                || ctx.method() == io.javalin.http.HandlerType.PUT
+                                || ctx.method() == io.javalin.http.HandlerType.PATCH) {
+                            emu.grasscutter.server.http.handlers.LogHandler.drainRequestBody(ctx);
+                        }
                         // Each unknown path once, so new client requests show up in the log.
                         if (UNKNOWN.size() < 500 && UNKNOWN.add(ctx.method() + " " + ctx.path())) {
                             Grasscutter.getLogger()

@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 message AiSyncInfo {
   uint32 entity_id = 1;
-  bool COFJBBPPANA = 20000;
-  bool MBNNMNHEDAB = 20001;
+  bool is_self_killing = 2;
+  bool has_path_to_target = 12;
 }

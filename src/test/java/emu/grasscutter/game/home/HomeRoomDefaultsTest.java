@@ -79,4 +79,28 @@ final class HomeRoomDefaultsTest {
         room.restoreRoomDefaults();
         assertEquals(1, block.getPersistentFurnitureList().size());
     }
+
+    @Test
+    void onlyAnUntouchedStartLayoutOfAnotherRealmIsRecognised() {
+        var first =
+                JsonUtils.decode(
+                        """
+                        {"homeBlockLists": [], "bornPos": {"x": 1.0}, "mainhouse": {"id": 375101}}
+                        """,
+                        HomeworldDefaultSaveData.class);
+        var own =
+                JsonUtils.decode(
+                        """
+                        {"homeBlockLists": [], "bornPos": {"x": 1.0}, "mainhouse": {"id": 375106}}
+                        """,
+                        HomeworldDefaultSaveData.class);
+        assertTrue(HomeSceneItem.parseFrom(first, 2007).isUntouchedCopyOf(first));
+        assertFalse(HomeSceneItem.parseFrom(own, 2007).isUntouchedCopyOf(first));
+        var edited = HomeSceneItem.parseFrom(first, 2007);
+        edited.setArrangementData(new byte[] {8, 1});
+        assertFalse(edited.isUntouchedCopyOf(first));
+        var moved = HomeSceneItem.parseFrom(first, 2007);
+        moved.setBornPos(new emu.grasscutter.game.world.Position(9, 0, 0));
+        assertFalse(moved.isUntouchedCopyOf(first));
+    }
 }

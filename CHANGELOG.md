@@ -4,6 +4,54 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
+## v7.3.0-10 (2026-12-23)
+
+> [!IMPORTANT]
+> **Update with the script:** run `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`) in the server
+> folder. It updates the jar, the start scripts, `data/` and a resource pack cloned with git.
+> Coming from v7.3.0-7 or older, or with a resource pack from a zip: see
+> [Updating](docs/setup.md#updating).
+> The new teapot realms need the current resource pack; the script updates it too.
+
+### Added
+- Hangout Events, all 19 chapters: opening a chapter with two Story Keys, the branching story with
+  its endings, starting again from any point seen before, gifts and pictures. A server-side test
+  plays every chapter and reaches all 102 endings. In the game only the start of Kaeya's chapter is
+  tested so far: opening it, the first talks and going on after a new login. Before this,
+  every chapter was shown as open and none could be played. For Kaeya, Layla, Faruzan, Kaveh and
+  Lynette the order of the steps is worked out from the story flow, not taken from game data.
+- Serenitea Pot: the Natlan and Nod-Krai realms get their own start layout and main house (needs the
+  matching resource pack). Saved realms that still have the borrowed layout of the first realm, and
+  were never edited, get the right one. Both realms and their houses were visited in the game;
+  saving furniture there is not tested yet.
+- Character Story Quests (the ones opened with a Story Key): the quest menu shows which can be
+  opened and what the others need, a rank or a quest. Before this, all of them were shown as locked
+  and 25 of 49 could not start even when opened. A server-side test opens every one and plays it to
+  its last step. In the game the list, the reason for a lock, opening
+  Klee's quest and its first part are tested.
+- Tribal Chronicles of Natlan: the tab is filled, and an act starts by itself at Adventure Rank 28
+  once Natlan's Archon Quest has begun and the act before is finished. Same server-side test for all
+  18 acts; not yet tested in the game.
+- Everyone always has at least 8 Story Keys; used ones come back at once. `gameOptions.storyKeys`
+  sets the number, `0` turns it off.
+- `/teapot unlockmodule` and `lockmodule` accept every realm the resource pack has a layout for
+  (1 to 8) instead of only 1 to 4.
+
+### Fixed
+- The welcome texts in `config.json` of a server first set up with an older release still named that
+  release. The server brings them up to date at the start; texts you changed yourself stay.
+- The older Story Quests (96 of their parts, up to about game 4.0) have the step order of older game data
+  again, where steps run side by side. Klee's first goal was hidden behind a step the game no longer
+  uses, and others stopped halfway. Newer ones have no such data; there a goal can be missing.
+- Two newer Story Quests (chapters 2068 and 2074) stopped halfway because their steps waited for
+  each other.
+- A step that fails when "another quest is not finished yet" and a second condition is met failed
+  at once and started again without end.
+- Log uploads of the game no longer make the server close the connection each time; in long fights
+  this could cause stutter and a disconnect (not yet confirmed in the game).
+- Combat updates sent together are passed on once instead of once per part, and an alerted monster
+  is reported with a path to its target.
+
 ## v7.3.0-9 (2026-12-22)
 
 > [!IMPORTANT]

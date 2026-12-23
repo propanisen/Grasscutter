@@ -1,57 +1,53 @@
 package emu.grasscutter.server.packet.send;
 
 import emu.grasscutter.data.GameData;
-import emu.grasscutter.game.quest.*;
+import emu.grasscutter.data.excels.PersonalLineData;
+import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.quest.StoryQuestLines;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData;
-import emu.grasscutter.net.proto.PersonalLineAllDataRspOuterClass;
-import java.util.*;
-import java.util.stream.Collectors;
+import emu.grasscutter.net.proto.PersonalLineAllDataRspOuterClass.PersonalLineAllDataRsp;
+import java.util.Comparator;
 
+/** The Story Quests in the quest menu: which can be opened, and what the others still need. */
 public class PacketPersonalLineAllDataRsp extends BasePacket {
 
-    public PacketPersonalLineAllDataRsp(
-            Collection<GameMainQuest> gameMainQuestList, Set<Integer> unlockedLines) {
+    public PacketPersonalLineAllDataRsp(Player player) {
         super(PacketOpcodes.PersonalLineAllDataRsp);
 
-        var proto = PersonalLineAllDataRspOuterClass.PersonalLineAllDataRsp.newBuilder();
-
-        var questList =
-                gameMainQuestList.stream()
-                        .map(GameMainQuest::getChildQuests)
-                        .map(Map::values)
-                        .flatMap(Collection::stream)
-                        .map(GameQuest::getSubQuestId)
-                        .collect(Collectors.toSet());
-
-        var miaoUnlocked = new ArrayList<Integer>();
-        var miaoLocked = new ArrayList<Integer>();
-
-        // 关键：不管玩家解不解锁，只要没在进行中的传说任务，统统填 locked
-        // （客户端靠 locked 列表画卡片 + 快速体验入口）
+        var proto = PersonalLineAllDataRsp.newBuilder();
         GameData.getPersonalLineDataMap().values().stream()
-                .filter(i -> !questList.contains(i.getStartQuestId()))
-                .forEach(i -> {
-                    proto.addLockedPersonalLineList(
-                            LockedPersonallineData.newBuilder()
-                                    .setPersonalLineId(i.getId())
-                                    .setLockReason(
-                                            LockedPersonallineData.LockReason.LockReason_QUEST)
-                                    .build());
-                    if (unlockedLines != null && unlockedLines.contains(i.getId())) {
-                        miaoUnlocked.add(i.getId());
-                    } else {
-                        miaoLocked.add(i.getId());
+                .sorted(Comparator.comparingInt(PersonalLineData::getId))
+                .forEach(line -> {
+                    switch (StoryQuestLines.stateOf(player, line)) {
+                        case CAN_UNLOCK -> proto.addCanBeUnlockedPersonalLineList(line.getId());
+                        case ONGOING -> proto.addOngoingPersonalLineList(line.getId());
+                        case LOCKED_LEVEL -> proto.addLockedPersonalLineList(
+                                LockedPersonallineData.newBuilder()
+                                        .setPersonalLineId(line.getId())
+                                        .setLockReason(
+                                                LockedPersonallineData.LockReason.LockReason_LEVEL)
+                                        .setLevel(StoryQuestLines.neededLevel(line)));
+                        case LOCKED_QUEST -> proto.addLockedPersonalLineList(
+                                LockedPersonallineData.newBuilder()
+                                        .setPersonalLineId(line.getId())
+                                        .setLockReason(
+                                                LockedPersonallineData.LockReason.LockReason_QUEST)
+                                        .setQuestParam(missing(player, line)));
+                        case FINISHED -> {}
                     }
                 });
 
-        // [锚点] 把发出去的列表打印出来
-        var miaoAll = new ArrayList<Integer>();
-        GameData.getPersonalLineDataMap().keySet().forEach(miaoAll::add);
-        Collections.sort(miaoAll);
-        Collections.sort(miaoUnlocked);
-        Collections.sort(miaoLocked);
-
         this.setData(proto);
+    }
+
+    private static LockedPersonallineData._QuestParam missing(
+            Player player, PersonalLineData line) {
+        int step = StoryQuestLines.missingQuest(player.getQuestManager(), line);
+        var param = LockedPersonallineData._QuestParam.newBuilder().setQuestId(step);
+        var data = GameData.getQuestDataMap().get(step);
+        var main = data == null ? null : GameData.getMainQuestDataMap().get(data.getMainId());
+        if (main != null) param.setChapterId(main.getChapterId());
+        return param.build();
     }
 }

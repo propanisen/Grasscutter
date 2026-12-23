@@ -284,6 +284,9 @@ public class GameMainQuest {
         this.tryGrantCompletionReward();
 
         this.tryStartFollowingQuests();
+        if (TribalChronicles.concerns(this.parentQuestId)) {
+            TribalChronicles.refresh(this.getOwner());
+        }
     }
 
     /**
@@ -300,6 +303,48 @@ public class GameMainQuest {
         this.isFinished = true;
         this.state = ParentQuestState.PARENT_QUEST_STATE_FINISHED;
         this.completionRewardGranted = true;
+    }
+
+    /**
+     * Puts the steps back to an earlier point of a Hangout Event: those in {@code finishedSteps}
+     * are finished, all others not started. No actions, rewards or quest events run for this.
+     */
+    public void restoreSteps(Set<Integer> finishedSteps, boolean finished) {
+        this.clearTrialAvatars();
+        var changed = new ArrayList<GameQuest>();
+        synchronized (this) {
+            this.isFinished = finished;
+            this.state =
+                    finished
+                            ? ParentQuestState.PARENT_QUEST_STATE_FINISHED
+                            : ParentQuestState.PARENT_QUEST_STATE_NONE;
+        }
+        for (var step : this.childQuests.values()) {
+            if (!finishedSteps.contains(step.getSubQuestId())) {
+                step.clearProgress(true);
+            } else if (step.getState() != QuestState.QUEST_STATE_FINISHED) {
+                step.setState(QuestState.QUEST_STATE_FINISHED);
+                step.setFinishTime(Utils.getCurrentSeconds());
+                changed.add(step);
+            }
+        }
+        if (this.childQuests.keySet().stream().noneMatch(finishedSteps::contains)) {
+            this.questVars = new int[] {0, 0, 0, 0, 0};
+            if (this.questGroupSuites != null) this.questGroupSuites.clear();
+        }
+        this.save();
+        this.getOwner().sendPacket(new PacketFinishedParentQuestUpdateNotify(this));
+        changed.forEach(this.getOwner().getQuestManager()::sendQuestUpdate);
+    }
+
+    /** Opens a finished quest again, because one more of its steps starts. */
+    public void reopen() {
+        synchronized (this) {
+            this.isFinished = false;
+            this.state = ParentQuestState.PARENT_QUEST_STATE_NONE;
+        }
+        this.save();
+        this.getOwner().sendPacket(new PacketFinishedParentQuestUpdateNotify(this));
     }
 
     public synchronized boolean updateRewardIndex(String... params) {
@@ -493,6 +538,7 @@ public class GameMainQuest {
 
     public List<Position> resumeOnLogin() {
         if (this.questManager == null) this.questManager = getOwner().getQuestManager();
+        if (getOwner().getHangoutManager().skipsLoginResume(this)) return null;
         if (QuestManager.isQuestingActive()) {
             var jadePosition = LiyueJadeChamberRecovery.resumeOnLogin(this);
             if (jadePosition != null) return jadePosition;

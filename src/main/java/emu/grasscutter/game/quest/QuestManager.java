@@ -10,6 +10,7 @@ import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.player.*;
 import emu.grasscutter.game.props.PlayerProperty;
+import emu.grasscutter.game.quest.conditions.ConditionMainCoopStart;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord;
@@ -457,8 +458,9 @@ public final class QuestManager extends BasePlayerManager {
      * null activity manager.
      */
     public void onActivitiesReady() {
-        if (isQuestingActive())
-            eventExecutor.submit(() -> LiyueActFourEntrySupport.resumeNextChapter(this));
+        if (!isQuestingActive()) return;
+        eventExecutor.submit(() -> LiyueActFourEntrySupport.resumeNextChapter(this));
+        eventExecutor.submit(() -> TribalChronicles.refresh(this.player));
     }
 
     public void onLogin() {
@@ -987,7 +989,8 @@ public final class QuestManager extends BasePlayerManager {
         var owner = getPlayer();
 
         potentialQuests.forEach(questData -> {
-            if (this.wasSubQuestStarted(questData)) {
+            if (this.wasSubQuestStarted(questData)
+                    || !owner.getHangoutManager().allowsQuest(questData.getMainId())) {
                 return;
             }
             val acceptCond = questData.getAcceptCond();
@@ -999,7 +1002,9 @@ public final class QuestManager extends BasePlayerManager {
                 // variables are read the same way: a variable that is never set keeps
                 // its default, so no event would ever report it (the Chasm step 7104430
                 // waits for 7104405 to still be 0).
-                boolean liveQuestState = isLiveAcceptCondition(condition.getType());
+                boolean liveQuestState =
+                        isLiveAcceptCondition(condition.getType())
+                                || ConditionMainCoopStart.continuesFromSavePoint(condition);
                 if (condition.getType() == condType || liveQuestState) {
                     boolean result =
                             questSystem.triggerCondition(
@@ -1061,7 +1066,8 @@ public final class QuestManager extends BasePlayerManager {
                 || type == QuestCond.QUEST_COND_QUEST_GLOBAL_VAR_LESS
                 // An event that ended long ago never reports it again; Interlude Act III
                 // (101907) waits for event 2013001 to be over.
-                || type == QuestCond.QUEST_COND_ACTIVITY_END;
+                || type == QuestCond.QUEST_COND_ACTIVITY_END
+                || type == QuestCond.QUEST_COND_MAIN_COOP_ENTER_SAVE_POINT;
     }
 
     public boolean wasSubQuestStarted(QuestData questData) {
@@ -1148,6 +1154,12 @@ public final class QuestManager extends BasePlayerManager {
                                 : player.getUnlockedSceneAreas();
                 var entries = unlocked.get(params[0]);
                 if (entries != null && entries.contains(params[1]))
+                    triggerEvent(type, "", params[0], params[1]);
+            }
+            case QUEST_CONTENT_MAIN_COOP_ENTER_SAVE_POINT -> {
+                if (params != null
+                        && params.length > 1
+                        && player.getHangoutManager().reachedSavePoint(params[0], params[1]))
                     triggerEvent(type, "", params[0], params[1]);
             }
             case QUEST_CONTENT_PLAYER_LEVEL_UP -> triggerEvent(type, "", player.getLevel());

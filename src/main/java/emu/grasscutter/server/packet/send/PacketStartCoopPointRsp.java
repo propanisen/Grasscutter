@@ -1,18 +1,26 @@
 package emu.grasscutter.server.packet.send;
 
-import emu.grasscutter.net.packet.*;
-import emu.grasscutter.net.proto.StartCoopPointRspOuterClass;
+import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.net.packet.PacketOpcodes;
+import emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop;
+import emu.grasscutter.net.proto.StartCoopPointRspOuterClass.StartCoopPointRsp;
 
 public class PacketStartCoopPointRsp extends BasePacket {
 
-    public PacketStartCoopPointRsp(int coopPoint) {
+    public PacketStartCoopPointRsp(int coopPoint, MainCoop mainCoop) {
         super(PacketOpcodes.StartCoopPointRsp);
 
-        StartCoopPointRspOuterClass.StartCoopPointRsp proto =
-                StartCoopPointRspOuterClass.StartCoopPointRsp.newBuilder()
+        this.setData(
+                StartCoopPointRsp.newBuilder()
                         .setCoopPoint(coopPoint)
-                        .build();
+                        .setIsStart(true)
+                        .setStartMainCoop(mainCoop));
+    }
 
-        this.setData(proto);
+    /** The point cannot be started. */
+    public PacketStartCoopPointRsp(int coopPoint, int retcode) {
+        super(PacketOpcodes.StartCoopPointRsp);
+
+        this.setData(StartCoopPointRsp.newBuilder().setCoopPoint(coopPoint).setRetcode(retcode));
     }
 }

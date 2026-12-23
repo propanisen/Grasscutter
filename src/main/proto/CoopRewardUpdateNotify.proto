@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CoopReward.proto";
+
+message CoopRewardUpdateNotify {
+  repeated CoopReward reward_list = 15;
+}

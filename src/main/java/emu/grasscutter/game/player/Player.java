@@ -22,6 +22,7 @@ import emu.grasscutter.game.expedition.ExpeditionHelper;
 import emu.grasscutter.game.expedition.ExpeditionInfo;
 import emu.grasscutter.game.friends.*;
 import emu.grasscutter.game.gacha.PlayerGachaInfo;
+import emu.grasscutter.game.hangout.*;
 import emu.grasscutter.game.home.*;
 import emu.grasscutter.game.inventory.*;
 import emu.grasscutter.game.mail.*;
@@ -154,6 +155,9 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter private Set<Integer> costumeList;
     @Getter private Set<Integer> weaponSkinList;
     @Getter private Set<Integer> personalLineList;
+
+    /** Hangout Event chapter -> progress. Replaced as a whole, see HangoutManager. */
+    private volatile Map<Integer, HangoutRecord> hangouts;
     @Getter @Setter private Set<Integer> rewardedLevels;
     @Getter @Setter private Set<Integer> homeRewardedLevels;
     @Getter @Setter private Set<Integer> realmList;
@@ -300,6 +304,7 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter private transient ActivityManager activityManager;
     @Getter private transient PlayerBuffManager buffManager;
     @Getter private transient PlayerProgressManager progressManager;
+    @Getter private final transient HangoutManager hangoutManager = new HangoutManager(this);
     @Getter private transient SatiationManager satiationManager;
     @Getter private transient TalkManager talkManager;
 
@@ -450,6 +455,16 @@ public class Player implements PlayerHook, FieldFetch {
         this.satiationManager = new SatiationManager(this);
         this.talkManager = new TalkManager(this);
         setPhlogistonValue(100);
+    }
+
+    /** Never null; saves from before Hangout Events worked have none. */
+    public Map<Integer, HangoutRecord> getHangouts() {
+        var saved = this.hangouts;
+        return saved != null ? saved : Map.of();
+    }
+
+    public void setHangouts(Map<Integer, HangoutRecord> hangouts) {
+        this.hangouts = hangouts;
     }
 
     public Player(GameSession session) {
@@ -2051,6 +2066,9 @@ public class Player implements PlayerHook, FieldFetch {
         // to build an entity from.
         this.getTeamManager().removeUnownedAvatarsFromTeams();
 
+        // The login data below carries the count.
+        this.refillLegendaryKeys(false);
+
         if (this.getSceneTags().isEmpty() || this.getSceneTags() == null) {
             this.applyStartingSceneTags();
         }
@@ -2315,6 +2333,15 @@ public class Player implements PlayerHook, FieldFetch {
 
     public synchronized void useLegendaryKey(int count) {
         this.setProperty(PlayerProperty.PROP_PLAYER_LEGENDARY_KEY, getLegendaryKey() - count);
+        this.refillLegendaryKeys(true);
+    }
+
+    /** Fills the Story Keys up to the number set in the config, so nobody runs out of them. */
+    public synchronized void refillLegendaryKeys(boolean sendPacket) {
+        int keys = GAME_OPTIONS.storyKeys;
+        if (getLegendaryKey() < keys) {
+            this.setProperty(PlayerProperty.PROP_PLAYER_LEGENDARY_KEY, keys, sendPacket);
+        }
     }
 
     public int getPropertyMin(PlayerProperty prop) {

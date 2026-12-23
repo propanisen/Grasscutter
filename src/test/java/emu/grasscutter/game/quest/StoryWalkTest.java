@@ -265,7 +265,7 @@ final class StoryWalkTest {
                                 + ") after "
                                 + finishedOrder.size()
                                 + " steps");
-                player.addPersonalLine(line.getId());
+                StoryQuestLines.open(player, line);
                 drain();
                 continue;
             }
@@ -384,7 +384,7 @@ final class StoryWalkTest {
     }
 
     /** Sets up the state that the player's action leaves behind before it is reported. */
-    private static void actLikeTheClient(GameQuest step, QuestData.QuestContentCondition cond) {
+    static void actLikeTheClient(GameQuest step, QuestData.QuestContentCondition cond) {
         var player = step.getOwner();
         int[] param = cond.getParam();
         switch ((QuestContent) cond.getType()) {
@@ -509,13 +509,7 @@ final class StoryWalkTest {
                 .filter(line -> !player.getPersonalLineList().contains(line.getId()))
                 .filter(line ->
                         line.getPreQuestId() != null
-                                && line.getPreQuestId().stream()
-                                        .allMatch(id -> {
-                                            var quest = quests.getQuestById(id);
-                                            return quest != null
-                                                    && quest.getState()
-                                                            == QuestState.QUEST_STATE_FINISHED;
-                                        }))
+                                && StoryQuestLines.missingQuest(quests, line) == 0)
                 .min(java.util.Comparator.comparingInt(PersonalLineData::getId))
                 .orElse(null);
     }
@@ -597,7 +591,7 @@ final class StoryWalkTest {
                         });
     }
 
-    private static String describe(GameQuest step) {
+    static String describe(GameQuest step) {
         var conds = new StringJoiner(", ");
         for (var cond : step.getQuestData().getFinishCond()) {
             var paramStr = cond.getParamStr();

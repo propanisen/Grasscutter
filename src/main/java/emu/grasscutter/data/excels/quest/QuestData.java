@@ -29,8 +29,8 @@ public class QuestData extends GameResource {
     @Getter private boolean isRewind;
 
     @Getter private LogicType acceptCondComb;
-    @Getter private LogicType finishCondComb;
-    @Getter private LogicType failCondComb;
+    @Getter @Setter private LogicType finishCondComb;
+    @Getter @Setter private LogicType failCondComb;
 
     @Getter private List<QuestAcceptCondition> acceptCond;
     @Getter private List<QuestContentCondition> finishCond;
@@ -124,6 +124,16 @@ public class QuestData extends GameResource {
         this.failCondComb =
                 effectiveConditionCombinator(
                         this.failCondComb, additionalData.getFailCondComb(), this.failCond);
+        // "Another quest is not finished" is true from the start. Next to a second condition it
+        // only says when that one counts: the talk of 1404410 fails it while 1404417 is not done.
+        // Read as "one is enough", such a step failed and started again without end.
+        if (this.failCondComb == LogicType.LOGIC_NONE
+                && this.failCond.size() > 1
+                && this.failCond.stream()
+                        .anyMatch(c ->
+                                c.getType() == QuestContent.QUEST_CONTENT_QUEST_STATE_NOT_EQUAL)) {
+            this.failCondComb = LogicType.LOGIC_AND;
+        }
 
         // Reviewed BinOutput prerequisites govern 35101 and the 36301 chapter gate.
         // A flattened quest-0 placeholder must not start the chapter before hilltop 35202.
@@ -261,6 +271,15 @@ public class QuestData extends GameResource {
         this.acceptCondComb = combination != null ? combination : LogicType.LOGIC_NONE;
         addToCache();
         return true;
+    }
+
+    /** Sets the start conditions, whatever they were before. */
+    public void replaceAcceptConditions(
+            List<QuestAcceptCondition> conditions, LogicType combination) {
+        removeFromAcceptCache();
+        this.acceptCond = List.copyOf(conditions);
+        this.acceptCondComb = combination != null ? combination : LogicType.LOGIC_NONE;
+        addToCache();
     }
 
     /** Whether the only start condition is "quest {@code questId} is finished". */

@@ -148,6 +148,12 @@ equipment are not multiplied, and neither are purchases, crafting, mail or `give
 Pass tracks can have their own factor: `rates.battlePassFree` and `rates.battlePassPaid`, for
 example `4` and `8`; `0` uses `rates.rewards`.
 
+### Story Keys
+
+Story Keys open character Story Quests and Hangout Events. Every player always has at least
+`server.game.gameOptions.storyKeys` of them (default `8`): used ones come back at once. `0` turns
+this off, then keys only come from rewards and `give`.
+
 ### Wish banners
 
 By default there is one permanent Chronicle banner on which every 5-star can be picked (see

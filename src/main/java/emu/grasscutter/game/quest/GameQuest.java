@@ -61,6 +61,7 @@ public class GameQuest {
 
     public void start() {
         if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getBeginExec())) return;
+        this.getOwner().getHangoutManager().beforeQuestStart(this);
         this.acceptTime = Utils.getCurrentSeconds();
         this.startTime = this.acceptTime;
         this.startGameDay = getOwner().getWorld().getTotalGameTimeDays();

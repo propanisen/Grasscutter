@@ -39,9 +39,10 @@ public class ConfigContainer {
      * Version 17 - 'gameOptions.unlockAllOpenStatesOnLogin' controls optional login feature unlock.
      * Version 18 - 'gameOptions.mapFogEnabled' controls exploration fog (enabled by default).
      * Version 19 - 'server.logging' chooses the log mode and areas at startup.
+     * Version 20 - 'gameOptions.storyKeys' keeps every player's Story Keys filled up.
      */
     private static int version() {
-        return 19;
+        return 20;
     }
 
     /**
@@ -61,6 +62,60 @@ public class ConfigContainer {
         return merged;
     }
 
+    /**
+     * Replaces the welcome texts of an older release by the current ones. config.json keeps every
+     * default it was created with, so a server updated since then still greets with the old game
+     * version. Texts the server owner changed stay.
+     */
+    static boolean refreshDefaultTexts(ConfigContainer config) {
+        var game = config.server.game;
+        var fresh = new JoinOptions();
+        boolean changed = false;
+        var join = game.joinOptions;
+        if (join != null) {
+            if (isOlder(join.welcomeMessage, fresh.welcomeMessage)) {
+                join.welcomeMessage = fresh.welcomeMessage;
+                changed = true;
+            }
+            var mail = join.welcomeMail;
+            if (mail != null && isOlder(mail.title, fresh.welcomeMail.title)) {
+                mail.title = fresh.welcomeMail.title;
+                changed = true;
+            }
+            if (mail != null && isOlderMail(mail.content, fresh.welcomeMail.content)) {
+                mail.content = fresh.welcomeMail.content;
+                changed = true;
+            }
+        }
+        var signature = new ConsoleAccount().signature;
+        if (game.serverAccount != null && isOlder(game.serverAccount.signature, signature)) {
+            game.serverAccount.signature = signature;
+            changed = true;
+        }
+        return changed;
+    }
+
+    /** The same text with another version number. */
+    private static boolean isOlder(String text, String fresh) {
+        return text != null
+                && !text.equals(fresh)
+                && withoutVersion(text).equals(withoutVersion(fresh));
+    }
+
+    /** The first paragraph of the mail changed between releases, the rest did not. */
+    private static boolean isOlderMail(String text, String fresh) {
+        if (text == null || text.equals(fresh)) return false;
+        String opening = "Hi Traveler!\n\nWelcome to Grasscutter ";
+        int rest = fresh.indexOf("Found something broken?");
+        return text.startsWith(opening)
+                && text.contains("a free and open-source server for ")
+                && text.endsWith(fresh.substring(rest));
+    }
+
+    private static String withoutVersion(String text) {
+        return text.replaceAll("Grasscutter \\d+\\.\\d+\\.\\d+", "Grasscutter");
+    }
+
     /** Attempts to update the server's existing configuration. */
     public static void updateConfig() {
         try { // Check if the server is using a legacy config.
@@ -74,10 +129,11 @@ public class ConfigContainer {
             SilentErrors.note(ignored);
         }
 
+        boolean oldTexts = refreshDefaultTexts(config);
         var existing = config.version;
         var latest = version();
 
-        if (existing == latest) return;
+        if (existing == latest && !oldTexts) return;
 
         // Create a new configuration instance.
         var updated = new ConfigContainer();
@@ -472,6 +528,12 @@ public class ConfigContainer {
          * the client hides the entry; the 7.2 Battle Pass window cannot be closed again.
          */
         public boolean battlePassEnabled = true;
+
+        /**
+         * Story Keys every player always has at least; used ones are refilled at once. They open
+         * Story Quests and Hangout Events. 0 leaves the count as it is.
+         */
+        public int storyKeys = 8;
 
         /** Sandbox-only: unlock all supported OpenStates on login. Disabled by default. */
         public boolean unlockAllOpenStatesOnLogin = false;

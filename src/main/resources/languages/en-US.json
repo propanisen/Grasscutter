@@ -430,12 +430,11 @@
       "description": "Modify your team manually."
     },
     "teapot": {
-      "description": "Manipulate serenitea pot functions.  \n\tValues for setLevel<1-10>  \n\tValues for unlockModule<1-4> \n\tValues for lockModule<1-4> \n\tValues for giveAllFurniture<count> \n\tValues for refreshLimitedShop<none>",
+      "description": "Manipulate serenitea pot functions.  \n\tValues for setLevel<1-10>  \n\tValues for unlockModule<1-8> \n\tValues for lockModule<1-8> \n\tValues for giveAllFurniture<count> \n\tValues for refreshLimitedShop<none>",
       "level_range_error": "Serenitea pot level must be between 1 and 10.",
       "level_success": "Serenitea pot level set to %s.",
       "invalid_param": "Invalid parameter.",
-      "module_sumeru_error": "Sumeru module unsupported at the moment.",
-      "module_range_error": "Module number must be between 1 - 4.",
+      "module_range_error": "Module number must be between 1 - %s.",
       "unlock_module_contain_error": "Module already unlocked.",
       "unlock_module_success": "Unlocked module %s.",
       "lock_module_in_scene_error": "Cannot lock active module.",

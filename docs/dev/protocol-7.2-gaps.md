@@ -83,7 +83,6 @@ Parked at field 20000 and up until verified. These are not current client field 
 - `AbilityMetaUpdateTpsWeaponAmmunition`: FENKFADBDID
 - `ActivityInfo`: JJFJONCHEIK, meet_cond_list, expire_cond_list, is_starting, OPPDJKGIKBJ, DIEFHMGFNIJ, is_common_content_closed, is_banner_cleared
 - `AddNoGachaAvatarCardNotify`: initial_level, initial_promote_level
-- `AiSyncInfo`: COFJBBPPANA, MBNNMNHEDAB
 - `AttackResult`: resolved_dir, DNMDKFFCNPJ, OHPEIAGBOIK, EFBFOAOJADK, PGPBACPJGNM, OOFNGENKHKG, FDEGAMMGNGI, CFKHDFPCHCL, EKDNPKHMJIE, MDBPICGKMLB, LNFCPOINHKK, IFHJIFEBKAO, EPLABAAGCKE, DMIEAHDCHFA, NJFMEBDIICN, IDENIGMCBJB, PKOFLCBFEOA, OMJGKPMPFBI, GGAMPLOEPMG, PLNPCMILPPD, NILAPFIGLLH, MHJDKCODNAA, MDECMKGHDAK, GMNALDFDANK, JCPDJCGGJCC, BJHAEPGOAKM
 - `AvatarEnterSceneInfo`: tps_weapon_list
 - `AvatarInfo`: tps_weapon_list

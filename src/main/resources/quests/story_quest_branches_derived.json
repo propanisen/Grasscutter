@@ -1,0 +1,8 @@
+[
+{"subId":1404410,"after":1404415,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[1404415,3],"param_str":""}],"finishCondComb":"LOGIC_AND"},
+{"subId":1404417,"after":1404410,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[1404415,3],"param_str":""}]},
+{"subId":1404418,"after":1404417,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[1404415,3],"param_str":""}]},
+{"subId":1404411,"after":1404418,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[1404410,3],"param_str":""}]},
+{"subId":1600217,"after":1600216,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[1600210,3],"param_str":""}]},
+{"subId":1600211,"after":1600217,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[1600210,3],"param_str":""}]}
+]

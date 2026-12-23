@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SaveMainCoopRsp {
+  int32 retcode = 1;
+  repeated uint32 save_point_id_list = 7;
+  uint32 id = 8;
+}

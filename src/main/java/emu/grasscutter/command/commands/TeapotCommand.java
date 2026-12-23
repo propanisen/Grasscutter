@@ -79,7 +79,7 @@ public final class TeapotCommand implements CommandHandler {
 
     @CommandLine.Command(name = "unlockmodule")
     private static final class UnlockModule extends PlayerCommand {
-        @Parameters(index = "0", paramLabel = "<1-4>")
+        @Parameters(index = "0", paramLabel = "<1-8>")
         private int module;
 
         private UnlockModule(Player sender, Player targetPlayer) {
@@ -106,7 +106,7 @@ public final class TeapotCommand implements CommandHandler {
 
     @CommandLine.Command(name = "lockmodule")
     private static final class LockModule extends PlayerCommand {
-        @Parameters(index = "0", paramLabel = "<1-4>")
+        @Parameters(index = "0", paramLabel = "<1-8>")
         private int module;
 
         private LockModule(Player sender, Player targetPlayer) {
@@ -165,17 +165,22 @@ public final class TeapotCommand implements CommandHandler {
         }
     }
 
+    /** Only realms the resource pack has a layout for; the others would show a borrowed one. */
     private static boolean validModule(Player sender, int module) {
-        if (module > 4) {
-            CommandOutput.sendMessage(
-                    sender, translate(sender, "commands.teapot.module_sumeru_error"));
-            return false;
-        }
-        if (module < 1) {
-            CommandOutput.sendMessage(
-                    sender, translate(sender, "commands.teapot.module_range_error"));
-            return false;
-        }
-        return true;
+        if (hasLayout(module)) return true;
+        int last =
+                GameData.getHomeWorldModuleDataMap().keySet().intStream()
+                        .filter(TeapotCommand::hasLayout)
+                        .max()
+                        .orElse(4);
+        CommandOutput.sendMessage(
+                sender, translate(sender, "commands.teapot.module_range_error", last));
+        return false;
+    }
+
+    private static boolean hasLayout(int module) {
+        var realm = GameData.getHomeWorldModuleDataMap().get(module);
+        return realm != null
+                && GameData.getHomeworldDefaultSaveData().containsKey(realm.getWorldSceneId());
     }
 }

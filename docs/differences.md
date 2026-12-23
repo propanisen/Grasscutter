@@ -10,6 +10,7 @@ because they do not work yet are listed in [status.md](status.md) instead.
 | --- | --- | --- | --- |
 | Reward amounts | 1× | Any factor, e.g. 8× (see below). The default is 1×. | `rates.rewards` |
 | Battle Pass rewards | 1× | Their own factor per track, e.g. 4× free and 8× paid. | `rates.battlePassFree`, `rates.battlePassPaid` |
+| Story Keys | one per 8 commissions, at most 3 kept | Always at least 8, used ones come back at once. | `storyKeys` |
 | Welcome mail | none | 1,000,000 Primogems and 10,000,000 Mora. | `joinOptions.welcomeMail` |
 | Genesis Crystals | bought with money | 100,000 in a second welcome mail, for outfits in the shop. | `joinOptions.extraWelcomeMails` |
 | Paid Battle Pass track | bought with money | Can be given to every player, or to one with `battlepass paid on`. | `battlePassPaidForAll` |

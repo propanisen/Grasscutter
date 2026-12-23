@@ -509,7 +509,6 @@ public final class PacketOpcodes {
     // public static final int IHBFDBMHMKM = -149;
     // public static final int FEDIDADMJMA = -150;
     public static final int ChannellerSlabSaveAssistInfoRsp = 0; // 7.2 CmdId unknown (7.1: 5558)
-    // public static final int AOIGGEPKFIO = 20092;
     public static final int _MonsterChessV2CardLevelChangeNotify = 20574; // 7.1: 9153
     public static final int ChatChannelDataNotify = 20409; // 7.1: 28272
     public static final int DungeonWayPointActivateReq = 28706; // 7.1: 5230
@@ -3169,6 +3168,19 @@ public final class PacketOpcodes {
     public static final int Opcode6231 = -1104; // no 7.1 CmdId known
     public static final int PlayerOfferingReq = 29960;
     public static final int PushTipsReadFinishReq = 5176; // 7.1: 22209
+    // Hangout Events; not yet verified in game.
+    public static final int FinishMainCoopReq = 26175;
+    public static final int FinishMainCoopRsp = 27827;
+    public static final int MainCoopUpdateNotify = 6055;
+    public static final int TribalChapterDataNotify = 2797;
+    public static final int TakeCoopRewardReq = 6220;
+    public static final int TakeCoopRewardRsp = 8028;
+    public static final int UnlockCoopChapterReq = 24378;
+    public static final int UnlockCoopChapterRsp = 20092;
+    public static final int SetCoopChapterViewedReq = 24733;
+    public static final int SaveCoopDialogReq = 24019;
+    public static final int SaveCoopDialogRsp = 23785;
+    public static final int CoopCgUpdateNotify = 28237;
     public static final int SetCoopChapterViewedRsp = 3293;
     public static final int SetReliquaryStarStateReq = 4331; // 7.1: 5672
     public static final int SetReliquaryStarStateRsp = 28155; // 7.1: 7536

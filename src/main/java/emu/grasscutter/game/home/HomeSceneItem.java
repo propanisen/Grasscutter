@@ -93,6 +93,18 @@ public class HomeSceneItem {
         this.arrangementDataVersion = GameConstants.VERSION;
     }
 
+    /** Whether this still is the start layout of another scene, never edited in the game. */
+    boolean isUntouchedCopyOf(HomeworldDefaultSaveData other) {
+        return arrangementData == null
+                && other != null
+                && other.getMainhouse() != null
+                && mainHouse != null
+                && mainHouse.getFurnitureId() == other.getMainhouse().getId()
+                && other.getBornPos() != null
+                && bornPos != null
+                && other.getBornPos().computeDistance(bornPos) < 0.5;
+    }
+
     public int getRoomSceneId() {
         if (this.isRoom()) {
             return 0;

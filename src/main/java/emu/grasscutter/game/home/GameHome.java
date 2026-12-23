@@ -139,6 +139,7 @@ public class GameHome {
             return this.getMainHouseItem(this.getPlayer().getCurrentRealmId() + 2000);
         }
 
+        this.dropBorrowedLayout(sceneId);
         return sceneMap.computeIfAbsent(
                 sceneId,
                 e -> {
@@ -157,6 +158,24 @@ public class GameHome {
 
                     return HomeSceneItem.parseFrom(defaultItem, sceneId);
                 });
+    }
+
+    /**
+     * A realm without a start layout of its own got the one of the first realm, with the house and
+     * the arrival point of another map. Once the realm has its own, that borrowed layout goes, as
+     * long as the player has not placed anything there.
+     */
+    private void dropBorrowedLayout(int sceneId) {
+        var saved = sceneMap.get(sceneId);
+        var defaults = GameData.getHomeworldDefaultSaveData();
+        if (saved == null
+                || sceneId == 2001
+                || !defaults.containsKey(sceneId)
+                || !saved.isUntouchedCopyOf(defaults.get(2001))) return;
+        sceneMap.remove(sceneId);
+        this.getMainHouseMap().remove(sceneId);
+        Grasscutter.getLogger()
+                .info("Realm scene {} of player {} gets its own start layout", sceneId, ownerUid);
     }
 
     public HomeSceneItem getMainHouseItem(int outdoorSceneId) {

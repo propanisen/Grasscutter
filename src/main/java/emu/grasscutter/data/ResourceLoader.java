@@ -95,6 +95,7 @@ public final class ResourceLoader {
         loadSpawnData();
         loadQuests();
         RestoredAcceptConditions.apply();
+        emu.grasscutter.game.hangout.HangoutData.reset();
         RestoredQuestExecs.apply();
         loadParentQuestVideoKeys();
         loadScriptSceneData();

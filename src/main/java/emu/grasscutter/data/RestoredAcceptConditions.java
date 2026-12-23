@@ -63,6 +63,9 @@ public final class RestoredAcceptConditions {
     static final String ORDER_CHAIN_3_7 = "/quests/order_chain_3_7.json";
     static final String SIDE_STEPS_DERIVED = "/quests/side_steps_derived.json";
     static final String ORDER_GAP_DERIVED = "/quests/order_gap_derived.json";
+    static final String STORY_QUEST_BRANCHES = "/quests/story_quest_branches_derived.json";
+    static final String STORY_QUESTS = "/quests/story_quest_accept_conditions.json";
+    static final String HANGOUTS = "/quests/hangout_accept_conditions.json";
 
     private RestoredAcceptConditions() {}
 
@@ -78,8 +81,11 @@ public final class RestoredAcceptConditions {
                 + applyBypass(read(ROLLBACK_BRANCH_DERIVED))
                 + applyBypass(read(ORDER_CHAIN_3_7))
                 + applyBypass(read(SIDE_STEPS_DERIVED))
+                + applyBypass(read(STORY_QUEST_BRANCHES))
                 + apply(read(ORDER_GAP_DERIVED))
-                + PlaceholderOrderChain.apply();
+                + PlaceholderOrderChain.apply()
+                + replace(read(STORY_QUESTS))
+                + replace(read(HANGOUTS));
     }
 
     /**
@@ -140,6 +146,11 @@ public final class RestoredAcceptConditions {
      * stopped at 602731. The visible steps now start in order from the quest's opening step, and
      * the hidden steps start together once 602703 runs. 602704 starts with 602703 too: the talk
      * that finishes 602703 is only offered while 602704 runs.
+     *
+     * <p>{@code /quests/story_quest_branches_derived.json} is derived for character Story Quests
+     * newer than any data with real conditions. The 7.3 data puts their parallel steps in a row
+     * that can never be walked, because a step ends when a later one ends (14044, 16002). An entry
+     * can also set how the finish conditions are combined.
      */
     static int applyBypass(List<Entry> entries) {
         int replaced = 0;
@@ -147,12 +158,42 @@ public final class RestoredAcceptConditions {
         for (var entry : entries) {
             if (!names(entry)) continue;
             QuestData quest = GameData.getQuestDataMap().get(entry.subId);
-            if (quest != null
-                    && entry.after > 0
-                    && quest.replaceOrderCondition(
-                            entry.after, entry.acceptCond, entry.acceptCondComb)) replaced++;
+            if (quest == null
+                    || entry.after <= 0
+                    || !quest.replaceOrderCondition(
+                            entry.after, entry.acceptCond, entry.acceptCondComb)) continue;
+            if (entry.finishCondComb != null) quest.setFinishCondComb(entry.finishCondComb);
+            replaced++;
         }
         Grasscutter.getLogger().debug("Bypassed unused steps for {} quest steps.", replaced);
+        return replaced;
+    }
+
+    /**
+     * Hangout Events ({@code tools/hangout-derive.py}): their steps branch, but the 7.x data chains
+     * them in list order or lost the condition. The table holds every changed step of the 19
+     * chapters and wins over everything applied before it. For 14 chapters the conditions come from
+     * older game data; for Kaeya, Layla, Faruzan, Kaveh and Lynette they are derived from the
+     * story flow.
+     *
+     * <p>{@code /quests/story_quest_accept_conditions.json} ({@code
+     * tools/story-quest-conditions.py}) does the same for the Story Quests opened with a Story Key,
+     * from the 5.0 and 3.7 data. Klee's first visible step waited for an unused hidden one, so the
+     * quest showed no goal and no marker.
+     */
+    static int replace(List<Entry> entries) {
+        int replaced = 0;
+        if (entries == null) return 0;
+        for (var entry : entries) {
+            if (!names(entry)) continue;
+            QuestData quest = GameData.getQuestDataMap().get(entry.subId);
+            if (quest == null) continue;
+            quest.replaceAcceptConditions(entry.acceptCond, entry.acceptCondComb);
+            if (entry.finishCondComb != null) quest.setFinishCondComb(entry.finishCondComb);
+            if (entry.failCondComb != null) quest.setFailCondComb(entry.failCondComb);
+            replaced++;
+        }
+        Grasscutter.getLogger().debug("Set the start conditions of {} hangout and Story Quest steps.", replaced);
         return replaced;
     }
 
@@ -205,6 +246,12 @@ public final class RestoredAcceptConditions {
         int after;
 
         LogicType acceptCondComb;
+
+        /** Story Quests only: how the finish and fail conditions are combined. */
+        LogicType finishCondComb;
+
+        LogicType failCondComb;
+
         List<QuestAcceptCondition> acceptCond;
     }
 }

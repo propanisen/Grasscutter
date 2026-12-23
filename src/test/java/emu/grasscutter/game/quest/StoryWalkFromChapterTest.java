@@ -322,7 +322,7 @@ final class StoryWalkFromChapterTest {
                                 + ") after "
                                 + finishedOrder.size()
                                 + " steps");
-                player.addPersonalLine(line.getId());
+                StoryQuestLines.open(player, line);
                 drain();
                 continue;
             }
@@ -667,13 +667,7 @@ final class StoryWalkFromChapterTest {
                 .filter(line -> !player.getPersonalLineList().contains(line.getId()))
                 .filter(line ->
                         line.getPreQuestId() != null
-                                && line.getPreQuestId().stream()
-                                        .allMatch(id -> {
-                                            var quest = quests.getQuestById(id);
-                                            return quest != null
-                                                    && quest.getState()
-                                                            == QuestState.QUEST_STATE_FINISHED;
-                                        }))
+                                && StoryQuestLines.missingQuest(quests, line) == 0)
                 .min(java.util.Comparator.comparingInt(PersonalLineData::getId))
                 .orElse(null);
     }

@@ -35,6 +35,7 @@ message AttackResult {
   float damage = 14;
   float NJFMEBDIICN = 20015;
   uint32 AFPBFDHCDNK = 20006;
+  float damage_shield = 1687; // the whole hit, before a shield took its part
   uint32 IDENIGMCBJB = 20017;
   uint32 defense_id = 9;
   bool PKOFLCBFEOA = 20018;

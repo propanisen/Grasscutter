@@ -15,6 +15,7 @@ import java.util.function.IntPredicate;
 
 @AbilityAction(AbilityModifierAction.Type.CreateGadget)
 public class ActionCreateGadget extends AbilityActionHandler {
+    private static final int LIGHT_GUIDE_FOLLOWER = 70950005;
 
     /**
      * Whether the client is already running - and populating - the chain this creation hangs off,
@@ -34,6 +35,22 @@ public class ActionCreateGadget extends AbilityActionHandler {
             if (entity instanceof EntityAvatar || entity instanceof EntityClientGadget) return true;
         }
         return false;
+    }
+
+    /**
+     * Whether this is an object a character's own skill puts out: Sayu's daruma, Layla's sphere,
+     * Fischl's raven. The client creates these itself and reports them with EvtCreateGadgetNotify,
+     * so a server copy is a second one that attacks too, and nothing here ever retires it.
+     *
+     * <p>"Avatar_Player_" abilities are not a character's kit but features every character can use,
+     * such as the gliding challenges, and stay with the server.
+     */
+    static boolean isCharacterSkillObject(String abilityName, int gadgetId) {
+        if (gadgetId / 1_000_000 == 41) return true;
+        return abilityName != null
+                && abilityName.startsWith("Avatar_")
+                && !abilityName.startsWith("Avatar_Player_")
+                && !abilityName.startsWith("Avatar_DiveSkill_");
     }
 
     /** Escoffier meks the client spawns via EvtCreateGadgetNotify. */
@@ -118,7 +135,7 @@ public class ActionCreateGadget extends AbilityActionHandler {
         // Light-guide effects need a server gadget at the current avatar. The existing
         // per-owner replacement below keeps repeated create invocations to one follower.
         final var entity =
-                action.gadgetID == 70950005 && "CurLocalAvatar".equals(action.target)
+                action.gadgetID == LIGHT_GUIDE_FOLLOWER && "CurLocalAvatar".equals(action.target)
                         ? resolveTarget(ability, target, action.target)
                         : ability.getOwner();
         if (entity == null) return false;
@@ -132,6 +149,14 @@ public class ActionCreateGadget extends AbilityActionHandler {
             purgeAvatarSkillObjShells(ability, id -> id == 41100001);
             return true;
         }
+        if (entity instanceof EntityAvatar
+                && action.gadgetID != LIGHT_GUIDE_FOLLOWER
+                && isCharacterSkillObject(
+                        ability.getData() == null ? null : ability.getData().abilityName,
+                        action.gadgetID)) {
+            return true;
+        }
+
         // The client owns these chains and spawns its own copies, so ours are only ever duplicates
         // -
         // and duplicates the owner can see, since addEntity below broadcasts to everyone while a

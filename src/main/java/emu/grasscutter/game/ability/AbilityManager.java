@@ -145,6 +145,7 @@ public final class AbilityManager extends BasePlayerManager {
     }
 
     private boolean abilityInvulnerable = false;
+    @Getter private final ShieldHealHelper shieldHeal = new ShieldHealHelper();
     private int burstCasterId;
     private int burstSkillId;
 
@@ -1347,6 +1348,9 @@ public final class AbilityManager extends BasePlayerManager {
                         .warn("[MaxHPRatio] modifierChange add failed: {}", t.toString());
             }
 
+            this.shieldHeal.onModifierAdded(
+                    invoke.getEntityId(), head.getInstancedModifierId(), resolvedModName);
+
             // Hypostasis LockHP / Invincible / ShieldBar arrive as client MODIFIER_CHANGE.
             try {
                 // Same resolved name the MaxHPRatio block above uses: the limbo bookkeeping keys on
@@ -1400,6 +1404,7 @@ public final class AbilityManager extends BasePlayerManager {
                 }
             }
         } else if (modChange.getAction() == ModifierAction.ModifierAction_REMOVED) {
+            this.shieldHeal.onModifierRemoved(invoke.getEntityId(), head.getInstancedModifierId());
             AbilityModifierController removed =
                     entity.getInstancedModifiers().remove(head.getInstancedModifierId());
             if (removed != null) {
@@ -2032,13 +2037,23 @@ public final class AbilityManager extends BasePlayerManager {
         }
     }
 
+    /**
+     * Whether this would kill an object the client made, the moment it appears. The condition on
+     * such a KillSelf ("unless her Burst is running" for Yaoyao's Yuegui) is not checked here, and
+     * the client runs the action itself and reports the object gone when it applies.
+     */
+    static boolean isClientsOwnDeath(AbilityModifierAction action, GameEntity entity) {
+        return action.type == AbilityModifierAction.Type.KillSelf
+                && entity instanceof EntityClientGadget;
+    }
+
     private void fireAbilityOnAdded(Ability ability, GameEntity entity) {
         var data = ability.getData();
         if (data == null) return;
 
         if (data.onAdded != null) {
             for (var action : data.onAdded) {
-                if (action.type == null) continue;
+                if (action.type == null || isClientsOwnDeath(action, entity)) continue;
                 executeAction(ability, action, com.google.protobuf.ByteString.EMPTY, entity);
             }
         }
@@ -2047,7 +2062,7 @@ public final class AbilityManager extends BasePlayerManager {
             var defaultMod = data.modifiers.get("Default");
             if (defaultMod != null && defaultMod.onAdded != null) {
                 for (var action : defaultMod.onAdded) {
-                    if (action.type == null) continue;
+                    if (action.type == null || isClientsOwnDeath(action, entity)) continue;
                     executeAction(ability, action, com.google.protobuf.ByteString.EMPTY, entity);
                 }
             }

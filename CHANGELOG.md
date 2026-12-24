@@ -4,6 +4,19 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
+## Unreleased
+
+### Fixed
+- Skill objects of characters appeared twice, because the server added its own copy to the one the
+  game makes. The copy attacked too, and Ororon's never went away. Tested in the game with Sayu,
+  Layla, Nahida (Charged Attack and Elemental Burst), Lynette, Ororon, Yaoyao, Fischl and Sandrone:
+  one object each. The rule covers the skills of all characters; the others are not tested one by
+  one ([#1](https://github.com/propanisen/Grasscutter/issues/1)).
+- Zhongli's sixth constellation heals: 40 % of the damage the Jade Shield takes comes back as HP, at
+  most 8 % of the character's Max HP per hit (tested in the game).
+- The Yuegui of Yaoyao's Elemental Burst stay until it ends and attack; the ring of the Wanderer's
+  Elemental Skill stays too. The server removed them the moment they appeared (tested in the game).
+
 ## v7.3.0-10 (2026-12-23)
 
 > [!IMPORTANT]

@@ -194,6 +194,7 @@ public class HandlerCombatInvocationsNotify extends PacketHandler {
                     }
 
                     player.getAttackResults().add(attackResult);
+                    player.getAbilityManager().getShieldHeal().onHit(player, attackResult);
                     player.getEnergyManager().handleAttackHit(hitInfo);
                     try {
                         GameEntity atkEnt =

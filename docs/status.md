@@ -13,7 +13,7 @@ quests, see [story.md](story.md). What changed when is in the [changelog](../CHA
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-22.
+Last updated: 2026-12-24.
 
 ## Account and menus
 
@@ -48,8 +48,8 @@ Last updated: 2026-12-22.
 | --- | --- | --- |
 | 🟡 | Archon Quests | The Mondstadt Prologue and Liyue Acts I to III are played to the end. On the server-side story walk, Nod-Krai Acts VI to X and Snezhnaya up to Act VIII (7.3) are complete; not yet tested in the game beyond the start of Nod-Krai Act VI. |
 | 🟡 | Story Quests | Several finished, see [story.md](story.md#played-in-the-game). All 49 with a Story Key can be opened from the quest menu once their rank and quests are met; a server-side test plays each to its last step. In the game the menu and the first part of Klee's are tested. Newer ones (from about game 4.0) may show no goal at some steps. |
-| ❔ | Tribal Chronicles | All 18 acts start and can be finished in a server-side test; not played in the game yet. |
-| 🟡 | World quests | Some finished; 345 broken ones are not offered. |
+| 🟡 | Tribal Chronicles | All 18 acts start and can be finished in a server-side test. In the game one act is played from start to finish, and the next one started by itself; the others are not played yet. |
+| 🟡 | World quests | Some finished; 149 broken ones are not offered. |
 | 🟡 | Quests without scene scripts | The broken steps are skipped, with a chat message. |
 | 🟡 | Challenges made of parts | Lua `CreateFatherChallenge`, `AttachChildChallenge` and `StartFatherChallenge` (134 scripts) work for parts that guard a gadget, survive, kill monsters or trigger in time. Tested in the game in *Turning Point* (Liyue Act III). Parts of other kinds, such as counting triggers, never decide: such a challenge fails when its time runs out. |
 | 🟡 | Stuck quests | `/quest skip` (operators) and `/gm quest skip` (players) finish the current step the regular way, as an emergency fallback only. Not yet tested in the game. |
@@ -114,7 +114,7 @@ the map follows is not tested yet.
 | 🟡 | Miliastra Wonderland | See below. |
 | ✅ | Ley Line Outcrops | Both kinds give their rewards. Resin is only taken with `resinUsage` on. |
 | ❔ | Stygian Onslaught | |
-| ✅ | Serenitea Pot | Played on 7.3: entering and leaving (over the map), building and saving outside and in the main house, companions with their Companionship EXP, Realm Currency, the Realm Depot, making and cancelling furnishings, Trust Rank up to 4 with its rewards, and changing the realm to Natlan and Nod-Krai with their main houses. Not tested yet: music, visits by friends, the travelling salesman. Not working yet: Paimon as a companion, gardening. |
+| ✅ | Serenitea Pot | Played on 7.3: entering and leaving (over the map), building and saving outside and in the main house, companions with their Companionship EXP, Realm Currency, the Realm Depot, making and cancelling furnishings, Trust Rank up to 4 with its rewards, and changing the realm to Natlan and Nod-Krai, with building and saving there too. Not tested yet: music, visits by friends, the travelling salesman. Not working yet: Paimon as a companion, gardening. |
 | 🟡 | Hangout Events | All 19 chapters are built in. A server-side test reaches all 102 endings; in the game only the start of Kaeya's chapter is tested. After giving up in the middle, story variables from earlier talks are not sent back to the game. |
 | ❔ | Imaginarium Theater | |
 | 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3; fishing not yet. |

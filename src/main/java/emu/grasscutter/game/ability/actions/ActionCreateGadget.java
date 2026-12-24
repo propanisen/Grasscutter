@@ -38,19 +38,21 @@ public class ActionCreateGadget extends AbilityActionHandler {
     }
 
     /**
-     * Whether this is an object a character's own skill puts out: Sayu's daruma, Layla's sphere,
-     * Fischl's raven. The client creates these itself and reports them with EvtCreateGadgetNotify,
-     * so a server copy is a second one that attacks too, and nothing here ever retires it.
+     * Whether this is an object a character's own skill or weapon puts out: Sayu's daruma, Fischl's
+     * raven, the leaf of Moonpiercer. The client creates these itself and reports them with
+     * EvtCreateGadgetNotify, so a server copy is a second one that attacks too, and nothing here ever
+     * retires it.
      *
      * <p>"Avatar_Player_" abilities are not a character's kit but features every character can use,
      * such as the gliding challenges, and stay with the server.
      */
     static boolean isCharacterSkillObject(String abilityName, int gadgetId) {
         if (gadgetId / 1_000_000 == 41) return true;
-        return abilityName != null
-                && abilityName.startsWith("Avatar_")
-                && !abilityName.startsWith("Avatar_Player_")
-                && !abilityName.startsWith("Avatar_DiveSkill_");
+        if (abilityName == null) return false;
+        return abilityName.startsWith("Weapon_")
+                || abilityName.startsWith("Avatar_")
+                        && !abilityName.startsWith("Avatar_Player_")
+                        && !abilityName.startsWith("Avatar_DiveSkill_");
     }
 
     /** Escoffier meks the client spawns via EvtCreateGadgetNotify. */

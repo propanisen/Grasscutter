@@ -36,11 +36,19 @@ public final class RestoredQuestExecs {
      */
     static final String MANUAL = "/quests/restored_execs_manual.json";
 
+    /**
+     * Steps whose enemies or objects sit in a group that nothing loads. No data set has their start
+     * actions, but the script of exactly one group reports the step as done, and the same quest
+     * drops that group later. Made by {@code tools/quest-group-derive.py}.
+     */
+    static final String FROM_SCRIPTS = "/quests/restored_execs_scripts.json";
+
     private RestoredQuestExecs() {}
 
     /** Applies the table to the loaded quest data; returns how many lists were restored. */
     public static int apply() {
-        int restored = apply(read(RESOURCE)) + apply(read(MANUAL));
+        int restored =
+                apply(read(RESOURCE)) + apply(read(MANUAL)) + apply(read(FROM_SCRIPTS));
         Grasscutter.getLogger().debug("Restored actions of {} quest step lists.", restored);
         return restored;
     }

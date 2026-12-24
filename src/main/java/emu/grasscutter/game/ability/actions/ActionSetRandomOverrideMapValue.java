@@ -6,15 +6,30 @@ import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.game.ability.Ability;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.net.proto.AbilityActionSetRandomOverrideMapValueOuterClass.AbilityActionSetRandomOverrideMapValue;
+import java.util.concurrent.ThreadLocalRandom;
 
 @AbilityAction(AbilityModifierAction.Type.SetRandomOverrideMapValue)
 public class ActionSetRandomOverrideMapValue extends AbilityActionHandler {
+    /** The client's float arithmetic sends 0.10000001 for a range of exactly 0.1. */
+    private static final float TOLERANCE = 1e-4f;
+
     @Override
     public boolean execute(
             Ability ability,
             AbilityModifierAction action,
             ByteString abilityData,
             GameEntity target) {
+        // Without a payload the action was started here, for example as an object appears: there is
+        // no roll of the client to take over, so the server rolls.
+        if (abilityData.isEmpty() && action.valueRangeMin != null && action.valueRangeMax != null) {
+            ability
+                    .getAbilitySpecials()
+                    .put(
+                            action.overrideMapKey,
+                            roll(action.valueRangeMin.get(ability), action.valueRangeMax.get(ability)));
+            return true;
+        }
+
         AbilityActionSetRandomOverrideMapValue valueProto;
         try {
             valueProto = AbilityActionSetRandomOverrideMapValue.parseFrom(abilityData);
@@ -38,6 +53,10 @@ public class ActionSetRandomOverrideMapValue extends AbilityActionHandler {
         return true;
     }
 
+    static float roll(float min, float max) {
+        return min + ThreadLocalRandom.current().nextFloat() * (max - min);
+    }
+
     /**
      * Checks the client's roll against the bounds the ability declares.
      *
@@ -51,9 +70,11 @@ public class ActionSetRandomOverrideMapValue extends AbilityActionHandler {
             return true;
         }
 
-        float valueRangeMin = action.valueRangeMin.get(ability);
-        float valueRangeMax = action.valueRangeMax.get(ability);
+        return isWithinRange(
+                value, action.valueRangeMin.get(ability), action.valueRangeMax.get(ability));
+    }
 
-        return value >= valueRangeMin && value <= valueRangeMax;
+    static boolean isWithinRange(float value, float min, float max) {
+        return value >= min - TOLERANCE && value <= max + TOLERANCE;
     }
 }

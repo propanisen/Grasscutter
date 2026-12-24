@@ -6,6 +6,14 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+## v7.3.0-11 (2026-12-24)
+
+> [!IMPORTANT]
+> **Update with the script:** run `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`) in the server
+> folder. It updates the jar, the start scripts, `data/` and a resource pack cloned with git.
+> Coming from v7.3.0-7 or older, or with a resource pack from a zip: see
+> [Updating](docs/setup.md#updating).
+
 ### Fixed
 - Skill objects of characters appeared twice, because the server added its own copy to the one the
   game makes. The copy attacked too, and Ororon's never went away. Tested in the game with Sayu,
@@ -16,6 +24,19 @@ are listed under **Unreleased**.
   most 8 % of the character's Max HP per hit (tested in the game).
 - The Yuegui of Yaoyao's Elemental Burst stay until it ends and attack; the ring of the Wanderer's
   Elemental Skill stays too. The server removed them the moment they appeared (tested in the game).
+- The leaf of the Sumeru weapons (Sapwood Blade, Forest Regalia, Moonpiercer) appeared twice, for the
+  same reason as the skill objects. Tested in the game with Moonpiercer; the other two use the same
+  rule.
+- Chests with a choice ("pick one") can be opened: the game sends the choice in a field the server
+  did not read. Tested in the game.
+- Four gift boxes were empty on the server and could not be opened; they give their items again.
+  Tested in the game.
+- Quest steps whose enemies or objects never appeared: the game data no longer says which group a
+  step loads, so the server now takes it from the group scripts, for 221 steps of all quest types.
+  A quest that was stuck at such a step goes on after the next login. Tested in the game with a
+  Tribal Chronicles act, played from start to finish; the other steps are not tested one by one.
+- Random values of abilities no longer fall back to nothing, with a warning in the log, when the
+  server starts the ability itself.
 
 ## v7.3.0-10 (2026-12-23)
 

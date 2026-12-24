@@ -78,6 +78,27 @@ class RestoredQuestExecsTest {
         assertArrayEquals(new String[] {"3", "1814"}, exec.getParam());
     }
 
+    @Test
+    void stepsLoadTheGroupWhoseScriptReportsThem() {
+        var ids = new HashSet<Integer>();
+        var other = new HashSet<Integer>();
+        for (var name : List.of(RestoredQuestExecs.RESOURCE, RestoredQuestExecs.MANUAL))
+            for (var entry : RestoredQuestExecs.read(name))
+                if (!nonNull(entry.beginExec).isEmpty()) other.add(entry.subId);
+        var entries = RestoredQuestExecs.read(RestoredQuestExecs.FROM_SCRIPTS);
+        assertFalse(entries.isEmpty());
+        for (var entry : entries) {
+            assertTrue(ids.add(entry.subId), "listed twice: " + entry.subId);
+            assertFalse(other.contains(entry.subId), "in two tables: " + entry.subId);
+            var exec = entry.beginExec.get(0);
+            assertEquals(QuestExec.QUEST_EXEC_REGISTER_DYNAMIC_GROUP, exec.getType());
+            assertEquals(2, exec.getParam().length);
+        }
+        // The Koholasaurs of the first act of the People of the Springs.
+        var fight = entries.stream().filter(e -> e.subId == 1500502).findFirst().orElseThrow();
+        assertArrayEquals(new String[] {"3", "133502195"}, fight.beginExec.get(0).getParam());
+    }
+
     private static List<QuestData.QuestExecParam> nonNull(List<QuestData.QuestExecParam> list) {
         return list == null ? List.of() : list;
     }

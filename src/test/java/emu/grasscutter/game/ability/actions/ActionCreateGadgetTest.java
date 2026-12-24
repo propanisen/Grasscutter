@@ -18,6 +18,8 @@ final class ActionCreateGadgetTest {
         "Avatar_MarionetteNew_P1, 41133006",
         "Avatar_SkirkNew_ElementalBurst, 42114003",
         "Avatar_Nefer_PermanentSkill_1_Mushroom_State, 70950229",
+        "Weapon_Pole_Arakalari, 40020010",
+        "Weapon_Bow_AttractField, 40020002",
     })
     void characterSkillsAreLeftToTheClient(String ability, int gadgetId) {
         assertTrue(ActionCreateGadget.isCharacterSkillObject(ability, gadgetId));
@@ -27,7 +29,6 @@ final class ActionCreateGadgetTest {
     @CsvSource({
         "Avatar_Player_GlidingChallenge_AirDash_Upward, 44000003",
         "Avatar_DiveSkill_Octopus_OnGround, 40034001",
-        "Weapon_Sword_Arakalari, 40020008",
         ", 70950005",
     })
     void otherObjectsStayWithTheServer(String ability, int gadgetId) {

@@ -47,7 +47,7 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 | ❌ | Announcements board | |
 | 🟡 | Character Story Quests | They open from the quest menu with a Story Key. Few are played to the end so far. |
 | 🟡 | Hangout Events | Built in; only the start of one is tested. |
-| ❔ | Tribal Chronicles | Built in, not tested in the game yet. |
+| 🟡 | Tribal Chronicles | Built in; one act is played to its end so far. |
 | ✅ | Serenitea Pot | Building, companions, crafting, Realm Currency, the depot and the Trust Rank work. Gardening is missing. |
 | ✅ | Ley Line Outcrops | |
 | ✅ | Co-op | Walking together, two-player puzzles, domains through matchmaking and inviting friends into a domain team work. |

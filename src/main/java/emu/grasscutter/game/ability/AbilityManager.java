@@ -455,12 +455,6 @@ public final class AbilityManager extends BasePlayerManager {
                                 + "): "
                                 + this.player.getScene().getEntityById(invoke.getEntityId()));
         var entity = this.player.getScene().getEntityById(invoke.getEntityId());
-        try {
-            SkirkInvokeLog.maybeLog(this.player, invoke, entity);
-        } catch (Throwable ignored) {
-            SilentErrors.note(ignored);
-            // Logging must never affect the invoke path.
-        }
         if (entity instanceof EntityAvatar avatarEntity
                 && avatarEntity.getInstancedAbilities().isEmpty()) {
             initializeEntityAbilities(avatarEntity);
@@ -670,35 +664,27 @@ public final class AbilityManager extends BasePlayerManager {
                         invoke.getAbilityData());
         var entity = this.player.getScene().getEntityById(invoke.getEntityId());
         if (entity == null) {
+            // Skirk's mode ends when she is swapped out, and its "-100" can arrive just after she
+            // left the scene.
+            entity =
+                    this.player.getTeamManager().getActiveTeam().stream()
+                            .filter(member -> member.getId() == invoke.getEntityId())
+                            .findFirst()
+                            .orElse(null);
+        }
+        if (entity == null) {
             Grasscutter.getLogger().trace("Entity not found: {}", invoke.getEntityId());
             return;
         }
         var target = this.player.getScene().getEntityById(head.getTargetId());
         if (target == null) target = entity;
         float specialEnergyAdd = abilityMetaSpecialEnergy.getValue();
-        if (NyxHelper.isSkirkEntity(target) && target instanceof EntityAvatar) {
-            // Client often sends 0: ability JSON has ratio=0.0 alongside
-            // value=Pickable_Energy_Revive,
-            // and Gson keeps only ratio. Recover from the Pickable_Handler ability when present.
-            if (Math.abs(specialEnergyAdd) < 0.01f) {
-                Ability ability = null;
-                if (head.getInstancedAbilityId() != 0
-                        && (head.getInstancedAbilityId() - 1)
-                                < entity.getInstancedAbilities().size()) {
-                    ability = entity.getInstancedAbilities().get(head.getInstancedAbilityId() - 1);
-                }
-                if (ability == null) {
-                    ability = SkirkCunningHelper.findPickableHandlerAbility(entity);
-                }
-                if (ability != null && SkirkCunningHelper.isPickableEnergyAbility(ability)) {
-                    SkirkCunningHelper.ensurePickableEnergyReviveSpecial(ability, target);
-                    float revive = SkirkCunningHelper.resolvePickableEnergyRevive(ability);
-                    if (revive >= 0.5f) {
-                        specialEnergyAdd = revive;
-                    }
-                }
-            }
-            NyxHelper.syncFromSpecialEnergyInvoke(this.player, target, specialEnergyAdd);
+        if (NyxHelper.isSkirkEntity(target) && target instanceof EntityAvatar skirk) {
+            SkirkCunningBridge.onClientEnergy(this.player, skirk, specialEnergyAdd);
+            return;
+        }
+        if (MavuikaSpiritHelper.isMavuika(target) && target instanceof EntityAvatar mavuika) {
+            MavuikaSpiritHelper.onClientSpirit(mavuika, specialEnergyAdd);
             return;
         }
         target.addSpecialEnergy(specialEnergyAdd);
@@ -1341,7 +1327,11 @@ public final class AbilityManager extends BasePlayerManager {
                 if (resolvedModName != null
                         && AbilityMaxHpRatioHelper.hasMaxHpRatio(modifierData)) {
                     AbilityMaxHpRatioHelper.onModifierAdded(
-                            instancedAbility, resolvedModName, modifierData, entity);
+                            instancedAbility,
+                            resolvedModName,
+                            modifierData,
+                            entity,
+                            head.getInstancedModifierId());
                 }
             } catch (Throwable t) {
                 Grasscutter.getLogger()
@@ -1440,7 +1430,10 @@ public final class AbilityManager extends BasePlayerManager {
                         modName = "instanced_" + head.getInstancedModifierId();
                     }
                     AbilityMaxHpRatioHelper.onModifierRemoved(
-                            removed.getAbility(), modName, entity);
+                            modName,
+                            removed.getModifierData(),
+                            entity,
+                            head.getInstancedModifierId());
                 }
             } catch (Throwable t) {
                 Grasscutter.getLogger()
@@ -1554,15 +1547,7 @@ public final class AbilityManager extends BasePlayerManager {
             applyClorindeBoL(clorinde);
         }
 
-        // Skirk void-rift absorb: AddSpecialEnergy is muteRemoteAction and never reaches the
-        // server.
-        // The client still syncs pickable count GVs - use those as the grant signal.
         float previous = entity.getGlobalAbilityValues().getOrDefault(key, 0f);
-        try {
-            SkirkCunningHelper.onPickableGlobalFloat(this.player, entity, key, previous, value);
-        } catch (Throwable ignored) {
-            SilentErrors.note(ignored);
-        }
 
         // Mavuika: the client drains Nightsoul through GLOBAL_FLOAT, not NyxSet/ChangeNyxValue.
         // The hook must run before the put, otherwise Fighting Spirit cannot convert from that
@@ -2042,7 +2027,7 @@ public final class AbilityManager extends BasePlayerManager {
      * such a KillSelf ("unless her Burst is running" for Yaoyao's Yuegui) is not checked here, and
      * the client runs the action itself and reports the object gone when it applies.
      */
-    static boolean isClientsOwnDeath(AbilityModifierAction action, GameEntity entity) {
+    public static boolean isClientsOwnDeath(AbilityModifierAction action, GameEntity entity) {
         return action.type == AbilityModifierAction.Type.KillSelf
                 && entity instanceof EntityClientGadget;
     }

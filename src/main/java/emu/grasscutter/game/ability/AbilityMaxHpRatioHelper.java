@@ -25,19 +25,29 @@ import java.util.concurrent.ConcurrentHashMap;
  * WaterResonanceHelper}, which multiplies MAX_HP after {@code recalcStats} rather than trying to
  * inject an extra HP% term into the stat pass itself.
  *
- * <p>Ratios stack additively: two live +0.2 modifiers give 1.4x, not 1.44x. Current HP is carried
+ * <p>Every bonus is a share of the base HP, like any other HP%: two live +0.2 modifiers add 40 % of
+ * the base. A modifier with a "Multiple" stacking is tracked once per stack. Current HP is carried
  * across at a constant fraction of max, so gaining or losing a ratio never heals or kills.
  */
 public final class AbilityMaxHpRatioHelper {
-    /** entityId -> (modifier name -> live entry). */
+    /** entityId -> (modifier name, with the client's id for a stack -> live entry). */
     private static final Map<Integer, Map<String, Entry>> ACTIVE = new ConcurrentHashMap<>();
+
+    /**
+     * The Hydro resonance. {@link WaterResonanceHelper} already gives its bonus to the whole team, so
+     * the client's report of the same bonus must not count a second time.
+     */
+    private static final String WATER_RESONANCE = "UNIQUE_TeamResonance_Water_Lv2";
+
+    /** entityId -> the summed ratio its max HP was last computed with. */
+    private static final Map<Integer, Float> APPLIED = new ConcurrentHashMap<>();
 
     private static final ThreadLocal<Boolean> IN_APPLY =
             ThreadLocal.withInitial(() -> Boolean.FALSE);
 
     private AbilityMaxHpRatioHelper() {}
 
-    private record Entry(AbilityModifier data, Ability ability) {
+    private record Entry(String name, AbilityModifier data, Ability ability) {
         float ratio() {
             if (data == null || data.properties == null) {
                 return 0f;
@@ -64,26 +74,55 @@ public final class AbilityMaxHpRatioHelper {
         return f.isDynamic() || f.getConstant() != 0f;
     }
 
+    /** For callers without the client's id: does nothing while the modifier is already tracked. */
     public static void onModifierAdded(
             Ability ability, String modifierName, AbilityModifier data, GameEntity entity) {
+        if (entity != null && modifierName != null) {
+            var live = ACTIVE.get(entity.getId());
+            if (live != null && live.values().stream().anyMatch(e -> e.data() == data)) {
+                return;
+            }
+        }
+        onModifierAdded(ability, modifierName, data, entity, 0);
+    }
+
+    public static void onModifierAdded(
+            Ability ability,
+            String modifierName,
+            AbilityModifier data,
+            GameEntity entity,
+            int instancedModifierId) {
         if (entity == null || modifierName == null || !hasMaxHpRatio(data)) {
             return;
         }
-        Entry entry = new Entry(data, ability);
+        if (WATER_RESONANCE.equals(modifierName)) {
+            return;
+        }
+        Entry entry = new Entry(modifierName, data, ability);
         if (entry.ratio() == 0f) {
             return;
         }
         ACTIVE.computeIfAbsent(entity.getId(), k -> new ConcurrentHashMap<>())
-                .put(modifierName, entry);
+                .put(keyOf(modifierName, data, instancedModifierId), entry);
         refresh(entity);
     }
 
-    public static void onModifierRemoved(Ability ability, String modifierName, GameEntity entity) {
+    private static String keyOf(String name, AbilityModifier data, int instancedModifierId) {
+        boolean stacks =
+                data != null && data.stacking != null && data.stacking.startsWith("Multiple");
+        return stacks && instancedModifierId != 0 ? name + "#" + instancedModifierId : name;
+    }
+
+    public static void onModifierRemoved(
+            String modifierName,
+            AbilityModifier data,
+            GameEntity entity,
+            int instancedModifierId) {
         if (entity == null || modifierName == null) {
             return;
         }
         Map<String, Entry> live = ACTIVE.get(entity.getId());
-        if (live == null || live.remove(modifierName) == null) {
+        if (live == null || live.remove(keyOf(modifierName, data, instancedModifierId)) == null) {
             return;
         }
         if (live.isEmpty()) {
@@ -105,11 +144,17 @@ public final class AbilityMaxHpRatioHelper {
         if (live == null || live.isEmpty()) {
             return;
         }
-        boolean changed = false;
+        // The client reports its stacks anew after a rebuild, under new ids.
+        boolean changed =
+                live.entrySet()
+                        .removeIf(e ->
+                                e.getKey().contains("#")
+                                        && ability.getData().modifiers.get(e.getValue().name())
+                                                == e.getValue().data());
         for (var e : live.entrySet()) {
-            AbilityModifier tracked = ability.getData().modifiers.get(e.getKey());
+            AbilityModifier tracked = ability.getData().modifiers.get(e.getValue().name());
             if (tracked != null && tracked == e.getValue().data()) {
-                live.put(e.getKey(), new Entry(tracked, ability));
+                live.put(e.getKey(), new Entry(e.getValue().name(), tracked, ability));
                 changed = true;
             }
         }
@@ -138,22 +183,44 @@ public final class AbilityMaxHpRatioHelper {
     public static void clear(GameEntity entity) {
         if (entity != null) {
             ACTIVE.remove(entity.getId());
+            APPLIED.remove(entity.getId());
         }
     }
 
+    /**
+     * True when the live ratios differ from what the max HP was last computed with. The client
+     * reports the same modifier again whenever it rebuilds its abilities, and each report arrives
+     * here twice, so a repeat must not cost another stat pass.
+     */
+    static boolean needsRefresh(GameEntity entity) {
+        return totalRatio(entity) != APPLIED.getOrDefault(entity.getId(), 0f);
+    }
+
     private static void refresh(GameEntity entity) {
-        if (Boolean.TRUE.equals(IN_APPLY.get())) {
+        if (Boolean.TRUE.equals(IN_APPLY.get()) || !needsRefresh(entity)) {
             return;
         }
         try {
             if (entity instanceof EntityAvatar avatarEntity && avatarEntity.getAvatar() != null) {
-                // recalcStats runs the whole stat pass and calls back into afterRecalc.
-                avatarEntity.getAvatar().recalcStats(true);
+                // recalcStats runs the whole stat pass and calls back into afterRecalc. It must not
+                // force an AbilityChangeNotify: that makes the client rebuild its abilities and
+                // report this very modifier again, which froze the game (Vodyanitsa C4).
+                avatarEntity.getAvatar().recalcStats();
             } else {
-                applyToEntity(entity, totalRatio(entity));
+                float ratio = totalRatio(entity);
+                markApplied(entity, ratio);
+                applyToEntity(entity, ratio);
             }
         } catch (Throwable t) {
             Grasscutter.getLogger().warn("[MaxHPRatio] refresh failed: {}", t.toString());
+        }
+    }
+
+    private static void markApplied(GameEntity entity, float ratio) {
+        if (ratio == 0f) {
+            APPLIED.remove(entity.getId());
+        } else {
+            APPLIED.put(entity.getId(), ratio);
         }
     }
 
@@ -167,6 +234,7 @@ public final class AbilityMaxHpRatioHelper {
             return;
         }
         float ratio = totalRatio(entity);
+        markApplied(entity, ratio);
         if (ratio == 0f) {
             return;
         }
@@ -177,7 +245,7 @@ public final class AbilityMaxHpRatioHelper {
                 return;
             }
             float curHp = avatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP);
-            float newMax = maxHp * (1f + ratio);
+            float newMax = maxHp + avatar.getFightProperty(FightProperty.FIGHT_PROP_BASE_HP) * ratio;
             if (newMax <= 1f || Float.isNaN(newMax)) {
                 return;
             }

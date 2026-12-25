@@ -86,6 +86,7 @@ public class HandlerPostEnterSceneReq extends PacketHandler {
                 && scene.getWorld().getHost() == player) {
             player.getQuestManager()
                     .queueEvent(QuestContent.QUEST_CONTENT_ENTER_MY_WORLD, scene.getId());
+            player.getQuestManager().queueDungeonReturn();
         }
     }
 

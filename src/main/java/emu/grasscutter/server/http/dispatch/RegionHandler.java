@@ -561,6 +561,10 @@ public final class RegionHandler implements Router {
                             + emu.grasscutter.server.http.handlers.FeedbackPageHandler.PATH;
         }
         if (!feedbackUrl.equals("official")) regionInfo.setFeedbackUrl(feedbackUrl);
+        // The announcements button opens the notes of the newest release.
+        regionInfo.setBulletinUrl(
+                getEffectiveDispatchDomain(ctx)
+                        + emu.grasscutter.server.http.handlers.NewsPageHandler.PATH);
         // The community button (HoYoLAB) opens a tab in the real browser.
         var dispatch = Grasscutter.getConfig().server.dispatch;
         String communityUrl = dispatch == null ? null : dispatch.communityUrl;

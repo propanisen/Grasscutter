@@ -6,7 +6,6 @@ import com.google.protobuf.ByteString;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.game.ability.Ability;
-import emu.grasscutter.game.ability.SkirkCunningHelper;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.entity.*;
 import emu.grasscutter.game.managers.stamina.Consumption;
@@ -16,29 +15,9 @@ import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.utils.logging.SilentErrors;
-import java.util.concurrent.ConcurrentHashMap;
 
 @AbilityAction(AbilityModifierAction.Type.AvatarSkillStart)
 public class ActionAvatarSkillStart extends AbilityActionHandler {
-    private static final ConcurrentHashMap<Integer, Long> lastSkirkBurstMs =
-            new ConcurrentHashMap<>();
-
-    public static void clearPlayerState(emu.grasscutter.game.player.Player player) {
-        if (player == null || player.getTeamManager() == null) {
-            return;
-        }
-        for (EntityAvatar entityAvatar :
-                new java.util.ArrayList<>(player.getTeamManager().getActiveTeam())) {
-            if (entityAvatar != null) {
-                lastSkirkBurstMs.remove(entityAvatar.getId());
-            }
-        }
-    }
-
-    public static void clearEntityState(int entityId) {
-        lastSkirkBurstMs.remove(entityId);
-    }
-
     @Override
     public boolean execute(
             Ability ability,
@@ -72,18 +51,6 @@ public class ActionAvatarSkillStart extends AbilityActionHandler {
 
                 avatar.addSpecialEnergy(
                         avatar.getFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY));
-            }
-        } else if (action.skillID == 11145 || action.skillID == 11147) {
-            int entityId = owner == null ? 0 : owner.getId();
-            long now = System.currentTimeMillis();
-            Long previous = lastSkirkBurstMs.get(entityId);
-            if (previous == null || now - previous >= 400L) {
-                lastSkirkBurstMs.put(entityId, now);
-                SkirkCunningHelper.onBurstSkillStart(
-                        ability.getPlayerOwner(), action.skillID, owner);
-            } else {
-                Grasscutter.getLogger()
-                        .debug("SkirkCunning: skip duplicate AvatarSkillStart {}", action.skillID);
             }
         }
         if (owner instanceof EntityAvatar avatar) {

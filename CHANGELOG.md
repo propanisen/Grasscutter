@@ -4,7 +4,76 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
-## Unreleased
+## v7.3.0-12 (2026-12-25)
+
+> [!IMPORTANT]
+> **Update with the script:** run `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`) in the server
+> folder. It updates the jar, the start scripts, `data/` and a resource pack cloned with git.
+> Coming from v7.3.0-7 or older, or with a resource pack from a zip: see
+> [Updating](docs/setup.md#updating).
+
+### Highlights
+- Fishing works, with the world quest "Exploding Population".
+- The announcements button in the Paimon menu opens and shows what changed in the last releases.
+- The Training Guide opens.
+- The game no longer freezes with Furina and Vodyanitsa in one party.
+- Fixed characters: Aino, Collei, Skirk, Mavuika, Vodyanitsa and the Cryo Traveler.
+- Enemies in quest domains have the level that the entrance shows.
+- Leaving a quest domain early no longer strands the quest.
+
+### Added
+- Fishing. The fishing spots of the open world hold fish by day and by night, a fish comes to the
+  bait it likes, and the pull decides the catch. The world quest "Exploding Population" can be played
+  to its end, and the ordinary spot at Cider Lake gives its fish (both tested in the game). The other
+  ordinary spots, the other baits and the fish that return after a while are not tested yet.
+- Fishing changes to the Traveler by itself and back to the character from before when it ends
+  (tested in the game). Only the Traveler can hold a rod; with anybody else nothing happened. If the
+  Traveler is not in the party, they join just for the fishing (not tested yet).
+- The announcements button in the Paimon menu shows the notes of the last five releases: the newest
+  stands open, the older ones unfold. It works with the mouse and with a controller (both tested in
+  the game): the left stick scrolls, the D-pad chooses a release and unfolds it, and a bar at the
+  bottom shows the buttons of an Xbox or PlayStation controller. The game does not tell the page
+  which buttons a player has changed, so Menu / Options sets the two for unfolding and closing.
+  A page of your own at `data/hk4e/announcement/index.html` takes its place.
+- The Training Guide in the Paimon menu gets an answer for the characters of the party, with their
+  talents, and opens (tested in the game).
+
+### Changed
+- The mail about a new release is short: only its highlights, and where to find the rest.
+
+### Fixed
+- The Elemental Bursts of Aino and Collei leave their object on the field. The server removed it the
+  moment it appeared (both tested in the game). The same rule covers Collei's Elemental Skill and
+  Liney, not tested yet ([#2](https://github.com/propanisen/Grasscutter/issues/2)).
+- The third and fifth constellation of the Cryo Traveler raise the talents by three levels, and the
+  Traveler keeps these levels after changing the element and logging in again (tested in the game,
+  [#2](https://github.com/propanisen/Grasscutter/issues/2)).
+- A bonus on maximum HP (for example Vodyanitsa's fourth constellation) no longer sends server and
+  client into an endless exchange that froze the game; tested in the game with
+  Skirk, Escoffier, Furina and Vodyanitsa
+  ([#2](https://github.com/propanisen/Grasscutter/issues/2)).
+- Skirk's Serpent's Subtlety no longer fills itself. During Seven-Phase Flash her client reports
+  "-1.4" five times a second; the server read the number from the wrong field and added 8 each time,
+  so the bar stayed full and her Burst kept lighting up. The bar now follows what the client reports
+  (tested in the game).
+- Mavuika's Fighting Spirit follows the client's reports as well, so it no longer grows outside of
+  combat; tested in the game.
+- Bonuses on maximum HP are now a share of the base HP, like every other HP%. The Hydro resonance
+  counted twice for one character and reached the others only later after a login, and of
+  Vodyanitsa's three stacks only one counted (tested in the game).
+- A place that a quest sets up now takes the place of the ordinary one. The game data names the
+  groups that a quest replaces, but the server lost that entry while reading it, so both stood on top
+  of each other. Found at the lake of the fishing quest, where "Fish" was offered twice.
+- Leaving a quest domain early no longer strands the quest. In up to 28 quests, Archon Quest
+  chapters among them, the first steps inside did not know the way back, so the quest stayed inside
+  without a marker for the entrance until the next login. It now goes back to entering the domain.
+  Found in Xiangling's Story Quest; going back at once is not tested in the game yet.
+- Quest steps that act on several places at once do so. The server read a single number there and
+  did nothing for a list: places were not cleared away (121 actions) or not told about the step (122
+  actions), and some map points and story variables were not set.
+- Enemies in quest domains have the level that the entrance shows. It follows the World Level; the
+  server used the lowest level of the domain instead (16 instead of 81 in Xiangling's Story Quest in
+  World Level 7; tested in the game).
 
 ## v7.3.0-11 (2026-12-24)
 

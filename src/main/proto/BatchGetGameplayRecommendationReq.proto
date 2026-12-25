@@ -1,0 +1,13 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+import "GetGameplayRecommendationReq.proto";
+
+// CmdId: 1182
+message BatchGetGameplayRecommendationReq {
+  repeated GetGameplayRecommendationReq req_list = 11;
+  uint32 reason = 13;
+  uint32 avatar_id = 5;
+  uint32 source_page = 12;
+  bool option_flag = 6;
+}

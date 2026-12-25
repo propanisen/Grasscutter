@@ -12,9 +12,20 @@ public class ExecRegisterDynamicGroup extends QuestExecHandler {
     @Override
     public boolean execute(
             GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
-        var sceneId = Integer.parseInt(paramStr[0]);
-        var groupId = Integer.parseInt(paramStr[1]);
+        if (paramStr == null || paramStr.length < 2) return false;
+        // Several groups come with one scene each.
+        int[] sceneIds = ExecTargets.parse(paramStr[0]);
+        int[] groupIds = ExecTargets.parse(paramStr[1]);
+        if (sceneIds.length == 0 || groupIds.length == 0) return false;
+        boolean registered = true;
+        for (int i = 0; i < groupIds.length; i++) {
+            int sceneId = sceneIds[Math.min(i, sceneIds.length - 1)];
+            registered &= register(quest, sceneId, groupIds[i]);
+        }
+        return registered;
+    }
 
+    private static boolean register(GameQuest quest, int sceneId, int groupId) {
         if (AmberFlightExamSupport.ownsGroup(quest, sceneId, groupId)) {
             AmberFlightExamSupport.ensure(quest);
             return true;

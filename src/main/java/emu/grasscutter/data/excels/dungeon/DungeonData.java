@@ -17,6 +17,15 @@ public class DungeonData extends GameResource {
 
     @Getter private int sceneId;
     @Getter private int showLevel;
+
+    /** Whether the enemies follow the World Level, as in most quest domains. */
+    @Getter
+    @SerializedName("isDynamicLevel")
+    private boolean dynamicLevel;
+
+    /** With a dynamic level, what is added to the enemy level of the World Level, plus 22. */
+    @Getter private int levelRevise;
+
     private DungeonType type;
     private DungeonSubType subType;
     private DungeonPlayType playType;

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum FishBattleResult {
+  FishBattleResult_FISH_BATTLE_RESULT_NONE = 0;
+  FishBattleResult_FISH_BATTLE_RESULT_SUCC = 1;
+  FishBattleResult_FISH_BATTLE_RESULT_FAIL = 2;
+  FishBattleResult_FISH_BATTLE_RESULT_TIMEOUT = 3;
+  FishBattleResult_FISH_BATTLE_RESULT_CANCEL = 4;
+  FishBattleResult_FISH_BATTLE_RESULT_EXIT = 5;
+}

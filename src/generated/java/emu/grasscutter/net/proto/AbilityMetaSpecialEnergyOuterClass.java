@@ -31,7 +31,7 @@ public final class AbilityMetaSpecialEnergyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float value = 20000;</code>
+     * <code>float value = 10;</code>
      * @return The value.
      */
     float getValue();
@@ -78,10 +78,10 @@ public final class AbilityMetaSpecialEnergyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.AbilityMetaSpecialEnergyOuterClass.AbilityMetaSpecialEnergy.class, emu.grasscutter.net.proto.AbilityMetaSpecialEnergyOuterClass.AbilityMetaSpecialEnergy.Builder.class);
     }
 
-    public static final int VALUE_FIELD_NUMBER = 20000;
+    public static final int VALUE_FIELD_NUMBER = 10;
     private float value_ = 0F;
     /**
-     * <code>float value = 20000;</code>
+     * <code>float value = 10;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class AbilityMetaSpecialEnergyOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (java.lang.Float.floatToRawIntBits(value_) != 0) {
-        output.writeFloat(20000, value_);
+        output.writeFloat(10, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class AbilityMetaSpecialEnergyOuterClass extends com.google.protobu
       int size = 0;
       if (java.lang.Float.floatToRawIntBits(value_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20000, value_);
+          .computeFloatSize(10, value_);
       }
       return size;
     }
@@ -364,11 +364,11 @@ public final class AbilityMetaSpecialEnergyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 160005: {
+              case 85: {
                 value_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160005
+              } // case 85
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -388,7 +388,7 @@ public final class AbilityMetaSpecialEnergyOuterClass extends com.google.protobu
 
       private float value_ ;
       /**
-       * <code>float value = 20000;</code>
+       * <code>float value = 10;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -396,7 +396,7 @@ public final class AbilityMetaSpecialEnergyOuterClass extends com.google.protobu
         return value_;
       }
       /**
-       * <code>float value = 20000;</code>
+       * <code>float value = 10;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -408,7 +408,7 @@ public final class AbilityMetaSpecialEnergyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>float value = 20000;</code>
+       * <code>float value = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -483,9 +483,9 @@ public final class AbilityMetaSpecialEnergyOuterClass extends com.google.protobu
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036AbilityMetaSpecialEnergy.proto\"+\n\030Abil" +
-      "ityMetaSpecialEnergy\022\017\n\005value\030\240\234\001 \001(\002B\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\036AbilityMetaSpecialEnergy.proto\")\n\030Abil" +
+      "ityMetaSpecialEnergy\022\r\n\005value\030\n \001(\002B\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

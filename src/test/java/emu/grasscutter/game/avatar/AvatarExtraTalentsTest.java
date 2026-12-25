@@ -16,6 +16,7 @@ import java.lang.reflect.Field;
 import java.util.*;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.api.parallel.ResourceLock;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -80,6 +81,43 @@ class AvatarExtraTalentsTest {
         avatar.recalcStats(true);
 
         assertEquals(Set.of("Avatar_Diluc_ExistingTalent"), avatar.getExtraAbilityEmbryos());
+    }
+
+    /** The Traveler is loaded with another element first and lost the +3 of C3 on the way back. */
+    @Test
+    void changingTheElementCountsTheConstellationsOfTheNewOne() throws Exception {
+        var avatar = avatar("Diluc", OwnerSource.CONSTELLATION);
+        var skill = new AvatarSkillData();
+        set(skill, "proudSkillGroupId", 839);
+        GameData.getAvatarSkillDataMap().put(10128, skill);
+        var talent = new AvatarTalentData();
+        set(talent, "openConfig", "Player_Ice_Constellation_3");
+        GameData.getAvatarTalentDataMap().put(83, talent);
+        var extraLevel = new OpenConfigData();
+        extraLevel.$type = "IPBKNFLKIEM";
+        extraLevel.talentIndex = 9;
+        GameData.getOpenConfigEntries()
+                .put(
+                        "Player_Ice_Constellation_3",
+                        new OpenConfigEntry(
+                                "Player_Ice_Constellation_3", new OpenConfigData[] {extraLevel}));
+        var ice = new AvatarSkillDepotData();
+        set(ice, "id", 705);
+        set(ice, "energySkill", 10128);
+        set(ice, "skills", List.of());
+        set(ice, "talents", List.of(83));
+        set(ice, "elementType", ElementType.Ice);
+        set(ice, "questProudSkillGroupIds", new IntArrayList());
+        set(ice, "inherentProudSkillOpens", List.of());
+        set(avatar, "talentIdList", new HashSet<>(List.of(83, 90003)));
+        var other = avatar.getSkillDepot();
+
+        avatar.setSkillDepotData(ice);
+        assertEquals(Map.of(839, 3), avatar.getProudSkillBonusMap());
+
+        avatar.setSkillDepotData(other);
+        avatar.setSkillDepotData(ice);
+        assertEquals(Map.of(839, 3), avatar.getProudSkillBonusMap());
     }
 
     private Avatar avatar(String owner, OwnerSource source) throws Exception {

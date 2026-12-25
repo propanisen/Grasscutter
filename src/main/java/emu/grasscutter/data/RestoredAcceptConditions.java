@@ -67,6 +67,13 @@ public final class RestoredAcceptConditions {
     static final String STORY_QUESTS = "/quests/story_quest_accept_conditions.json";
     static final String HANGOUTS = "/quests/hangout_accept_conditions.json";
 
+    /**
+     * "Exploding Population" with its 3.7 start conditions, the same as in the 5.0 data. An
+     * ornamental fish caught at the first spot leads straight to the end, and the 7.x data puts that
+     * branch into the main chain, where the quest cannot go on.
+     */
+    static final String FISHING_QUEST = "/quests/fishing_quest_accept_conditions.json";
+
     private RestoredAcceptConditions() {}
 
     /** Applies the table to the loaded quest data; returns how many steps were restored. */
@@ -85,7 +92,8 @@ public final class RestoredAcceptConditions {
                 + apply(read(ORDER_GAP_DERIVED))
                 + PlaceholderOrderChain.apply()
                 + replace(read(STORY_QUESTS))
-                + replace(read(HANGOUTS));
+                + replace(read(HANGOUTS))
+                + replace(read(FISHING_QUEST));
     }
 
     /**

@@ -8,6 +8,7 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.PlayerLevelData;
 import emu.grasscutter.data.excels.world.WeatherData;
 import emu.grasscutter.database.DatabaseHelper;
+import emu.grasscutter.game.ability.WaterResonanceHelper;
 import emu.grasscutter.game.*;
 import emu.grasscutter.game.ability.AbilityManager;
 import emu.grasscutter.game.ability.ArlecchinoBurstBoL;
@@ -22,6 +23,9 @@ import emu.grasscutter.game.expedition.ExpeditionHelper;
 import emu.grasscutter.game.expedition.ExpeditionInfo;
 import emu.grasscutter.game.friends.*;
 import emu.grasscutter.game.gacha.PlayerGachaInfo;
+import emu.grasscutter.game.fishing.*;
+import emu.grasscutter.net.packet.PacketOpcodes;
+import emu.grasscutter.net.proto.PlayerFishingDataNotifyOuterClass.PlayerFishingDataNotify;
 import emu.grasscutter.game.hangout.*;
 import emu.grasscutter.game.home.*;
 import emu.grasscutter.game.inventory.*;
@@ -158,6 +162,11 @@ public class Player implements PlayerHook, FieldFetch {
 
     /** Hangout Event chapter -> progress. Replaced as a whole, see HangoutManager. */
     private volatile Map<Integer, HangoutRecord> hangouts;
+
+    /** Fishing spot -> the fish caught there. */
+    private volatile Map<Integer, FishPoolRecord> fishPools;
+
+    @Getter @Setter private int lastFishRodId;
     @Getter @Setter private Set<Integer> rewardedLevels;
     @Getter @Setter private Set<Integer> homeRewardedLevels;
     @Getter @Setter private Set<Integer> realmList;
@@ -305,6 +314,7 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter private transient PlayerBuffManager buffManager;
     @Getter private transient PlayerProgressManager progressManager;
     @Getter private final transient HangoutManager hangoutManager = new HangoutManager(this);
+    @Getter private final transient FishingManager fishingManager = new FishingManager(this);
     @Getter private transient SatiationManager satiationManager;
     @Getter private transient TalkManager talkManager;
 
@@ -461,6 +471,16 @@ public class Player implements PlayerHook, FieldFetch {
     public Map<Integer, HangoutRecord> getHangouts() {
         var saved = this.hangouts;
         return saved != null ? saved : Map.of();
+    }
+
+    /** Never null; saves from before fishing worked have none. */
+    public Map<Integer, FishPoolRecord> getFishPools() {
+        var saved = this.fishPools;
+        return saved != null ? saved : Map.of();
+    }
+
+    public void setFishPools(Map<Integer, FishPoolRecord> fishPools) {
+        this.fishPools = fishPools;
     }
 
     public void setHangouts(Map<Integer, HangoutRecord> hangouts) {
@@ -2121,6 +2141,10 @@ public class Player implements PlayerHook, FieldFetch {
         getStaminaManager().onPlayerLogin();
         session.send(new PacketPlayerDataNotify(this));
         session.send(new PacketStoreWeightLimitNotify());
+        session.send(
+                FishingManager.packet(
+                        PacketOpcodes.PlayerFishingDataNotify,
+                        PlayerFishingDataNotify.newBuilder().setLastFishRodId(this.lastFishRodId)));
         session.send(new PacketPlayerStoreNotify(this));
         new ReliquarySystem(this, 0).sendFilter();
         session.send(new PacketAvatarDataNotify(this));
@@ -2212,6 +2236,10 @@ public class Player implements PlayerHook, FieldFetch {
         session.send(new PacketPlayerLevelRewardUpdateNotify(rewardedLevels));
 
         this.hasSentLoginPackets = true;
+        // The stats were computed before the team, and with it the Hydro resonance, was known.
+        if (WaterResonanceHelper.hasWaterResonance(this)) {
+            WaterResonanceHelper.refresh(this);
+        }
 
         session.setState(SessionState.ACTIVE);
 

@@ -14,7 +14,7 @@ because they do not work yet are listed in [status.md](status.md) instead.
 | Welcome mail | none | 1,000,000 Primogems and 10,000,000 Mora. | `joinOptions.welcomeMail` |
 | Genesis Crystals | bought with money | 100,000 in a second welcome mail, for outfits in the shop. | `joinOptions.extraWelcomeMails` |
 | Paid Battle Pass track | bought with money | Can be given to every player, or to one with `battlepass paid on`. | `battlePassPaidForAll` |
-| Release notes | announcements board | A mail with the notes of every new release. | |
+| Release notes | announcements board | The notes of the last five releases on the board, and a short mail for every new one. | |
 | Birthday letters | characters up to 3.4 write their own | For later characters Paimon writes the letter. | `birthdayMail.characterLetters` |
 
 **Reward amounts:**

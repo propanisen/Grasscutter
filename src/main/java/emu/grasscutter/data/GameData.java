@@ -6,6 +6,7 @@ import emu.grasscutter.data.binout.config.*;
 import emu.grasscutter.data.binout.routes.Route;
 import emu.grasscutter.data.custom.TrialAvatarActivityCustomData;
 import emu.grasscutter.data.custom.TrialAvatarCustomData;
+import emu.grasscutter.data.excels.fishing.*;
 import emu.grasscutter.data.excels.*;
 import emu.grasscutter.data.excels.achievement.AchievementData;
 import emu.grasscutter.data.excels.achievement.AchievementGoalData;
@@ -284,6 +285,18 @@ public final class GameData {
     @Getter
     private static final Int2ObjectMap<CoopRewardData> coopRewardDataMap =
             new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<FishData> fishDataMap = new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<FishBaitData> fishBaitDataMap = new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<FishStockData> fishStockDataMap = new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<FishPoolData> fishPoolDataMap = new Int2ObjectOpenHashMap<>();
 
     @Getter
     private static final Int2ObjectMap<CoopCgData> coopCgDataMap = new Int2ObjectOpenHashMap<>();

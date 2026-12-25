@@ -24,7 +24,6 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ElementType;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.net.packet.BasePacket;
-import emu.grasscutter.server.packet.send.PacketAvatarFightPropNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
 import it.unimi.dsi.fastutil.ints.IntSet;
 import java.util.Arrays;
@@ -45,6 +44,7 @@ public final class WaterResonanceHelper {
         return intSet != null && intSet.contains(ElementType.Water.getTeamResonanceId());
     }
 
+    /** Recomputes the active team, whose bonus depends on who else is in it. */
     public static void refresh(Player player) {
         if (player == null || player.getTeamManager() == null) {
             return;
@@ -52,7 +52,7 @@ public final class WaterResonanceHelper {
         try {
             for (EntityAvatar entityAvatar : player.getTeamManager().getActiveTeam()) {
                 if (entityAvatar == null || entityAvatar.getAvatar() == null) continue;
-                entityAvatar.getAvatar().recalcStats(true);
+                entityAvatar.getAvatar().recalcStats();
             }
         } catch (Throwable throwable) {
             Grasscutter.getLogger()
@@ -82,7 +82,9 @@ public final class WaterResonanceHelper {
             if (f2 <= 1.0f || Float.isNaN(f2)) {
                 return;
             }
-            float f4 = f2 * 1.25f;
+            // A share of the base HP, like any other HP%.
+            float f4 =
+                    f2 + avatar.getFightProperty(FightProperty.FIGHT_PROP_BASE_HP) * HP_BONUS;
             float f5 = f = f3 > 0.0f ? f3 / f2 : 1.0f;
             if (f > 1.0f) {
                 f = 1.0f;
@@ -95,22 +97,23 @@ public final class WaterResonanceHelper {
                 entityAvatar.setFightProperty(FightProperty.FIGHT_PROP_MAX_HP, f4);
                 entityAvatar.setFightProperty(FightProperty.FIGHT_PROP_CUR_HP, f6);
             }
-            player.sendPacket((BasePacket) new PacketAvatarFightPropNotify(avatar));
-            if (entityAvatar != null) {
+            if (!player.hasSentLoginPackets()) {
+                return;
+            }
+            // Coalesced with the send of recalcStats itself.
+            avatar.queueFightPropNotify();
+            if (entityAvatar != null && entityAvatar.getScene() != null) {
                 List<FightProperty> list =
                         Arrays.asList(
                                 FightProperty.FIGHT_PROP_MAX_HP, FightProperty.FIGHT_PROP_CUR_HP);
                 PacketEntityFightPropUpdateNotify packetEntityFightPropUpdateNotify =
                         new PacketEntityFightPropUpdateNotify((GameEntity) entityAvatar, list);
-                player.sendPacket((BasePacket) packetEntityFightPropUpdateNotify);
-                if (entityAvatar.getScene() != null) {
-                    entityAvatar
-                            .getScene()
-                            .broadcastPacket((BasePacket) packetEntityFightPropUpdateNotify);
-                }
+                entityAvatar
+                        .getScene()
+                        .broadcastPacket((BasePacket) packetEntityFightPropUpdateNotify);
             }
             Grasscutter.getLogger()
-                    .info(
+                    .debug(
                             "Water resonance HP +25% avatarId={} {} -> {} (uid={})",
                             new Object[] {
                                 avatar.getAvatarId(),

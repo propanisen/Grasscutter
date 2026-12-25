@@ -40,6 +40,12 @@ public final class WidgetPetHelper {
 
     private WidgetPetHelper() {}
 
+    /** The abilities of a group in BinOutput/AbilityGroup. */
+    public static List<String> abilitiesOf(String groupName) {
+        ensureLoaded();
+        return abilityGroupAbilities.getOrDefault(groupName, List.of());
+    }
+
     public static boolean hasAbilityGroup(int materialId) {
         ensureLoaded();
         return widgetAbilityGroupMap.containsKey(materialId);

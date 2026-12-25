@@ -55,4 +55,19 @@ public final class OpenConfigEntryObfuscatedTest {
         assertEquals("IceGun_Accessory_Magazine_FireIntervalRatio", setter.getVarName());
         assertEquals(0, setter.getParamIndex());
     }
+
+    @Test
+    public void obfuscatedExtraLevelsNameTheirTalent() {
+        // Excerpt of BinOutput/Talent/AvatarTalents/ConfigTalent_Player_Ice.json: C3 raises the
+        // Burst (9), C5 the Skill (2).
+        var template =
+                """
+                [{"$type": "IPBKNFLKIEM", "HFCLJFBEFGL": 3, "LCNJMPKIAPA": true, "MDODDACPADD": %d, "OCEMGEMBMDF": "AvatarSkill"}]
+                """;
+
+        assertEquals(
+                9, load("Player_Ice_Constellation_3", template.formatted(9)).getExtraTalentIndex());
+        assertEquals(
+                2, load("Player_Ice_Constellation_5", template.formatted(2)).getExtraTalentIndex());
+    }
 }

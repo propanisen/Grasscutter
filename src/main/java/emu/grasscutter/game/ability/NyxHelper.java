@@ -252,13 +252,9 @@ public final class NyxHelper {
         if (gameEntity == null || f == 0.0f) {
             return;
         }
-        if (NyxHelper.isSkirkEntity(gameEntity) && gameEntity instanceof EntityAvatar) {
-            Player player;
-            Player player2 = player = ability != null ? ability.getPlayerOwner() : null;
-            if (player == null && gameEntity.getScene() != null) {
-                player = gameEntity.getScene().getHost();
-            }
-            SkirkCunningBridge.onNyxAdd(player, (EntityAvatar) gameEntity, f);
+        if (NyxHelper.isSkirkEntity(gameEntity)) {
+            // Her Nyx value only mirrors the bar, and the client reports the bar itself.
+            SkirkCunningHelper.syncNyxFromSpecial(gameEntity);
             return;
         }
         NyxHelper.ensureSkirkNyxBounds(gameEntity);
@@ -270,29 +266,13 @@ public final class NyxHelper {
                 null);
     }
 
-    public static void syncFromSpecialEnergyInvoke(Player player, GameEntity gameEntity, float f) {
-        if (player == null
-                || gameEntity == null
-                || f == 0.0f
-                || !NyxHelper.isSkirkEntity(gameEntity)) {
-            return;
-        }
-        if (gameEntity instanceof EntityAvatar) {
-            SkirkCunningBridge.applyDelta(player, (EntityAvatar) gameEntity, f);
-        }
-    }
-
-    public static void initSkirkNyxDisplay(Player player, EntityAvatar entityAvatar) {
-        SkirkCunningBridge.onEnterScene(player, entityAvatar);
-    }
-
     public static void handleChangeNyxValue(
             Player player, AbilityInvokeEntryOuterClass.AbilityInvokeEntry abilityInvokeEntry) {
         if (player == null || abilityInvokeEntry == null || player.getScene() == null) {
             return;
         }
         GameEntity gameEntity = player.getScene().getEntityById(abilityInvokeEntry.getEntityId());
-        if (gameEntity == null) {
+        if (gameEntity == null || NyxHelper.isSkirkEntity(gameEntity)) {
             return;
         }
         float f = NyxHelper.getNyx(gameEntity);
@@ -322,11 +302,7 @@ public final class NyxHelper {
             return;
         }
         NyxHelper.ensureSkirkNyxBounds(gameEntity);
-        if (NyxHelper.isSkirkEntity(gameEntity) && gameEntity instanceof EntityAvatar) {
-            SkirkCunningBridge.syncFromClient(player, (EntityAvatar) gameEntity, f4);
-        } else {
-            NyxHelper.setNyxForInvoke(player, gameEntity, f4);
-        }
+        NyxHelper.setNyxForInvoke(player, gameEntity, f4);
         Grasscutter.getLogger()
                 .info(
                         "ChangeNyxValue entity="

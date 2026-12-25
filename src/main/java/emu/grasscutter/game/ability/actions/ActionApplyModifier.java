@@ -3,6 +3,7 @@ package emu.grasscutter.game.ability.actions;
 import com.google.protobuf.ByteString;
 import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.game.ability.Ability;
+import emu.grasscutter.game.ability.AbilityManager;
 import emu.grasscutter.game.ability.AbilityModifierController;
 import emu.grasscutter.game.ability.AbilityTargetSelector;
 import emu.grasscutter.game.ability.ColumbinaMountainDew;
@@ -69,6 +70,9 @@ public final class ActionApplyModifier extends AbilityActionHandler {
         if (modifierData.onAdded != null) {
             for (var a : modifierData.onAdded) {
                 if (a == null) continue;
+                // "Remove the old one, then make a new one" (Aino's and Collei's Burst): the client
+                // did both before we hear of it, so the object found here is already the new one.
+                if (AbilityManager.isClientsOwnDeath(a, target)) continue;
                 // Skip HealHP when the helper already settled it, to avoid double healing;
                 // GetFightProperty
                 // and the VFX still run.

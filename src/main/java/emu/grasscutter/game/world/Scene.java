@@ -911,6 +911,7 @@ public class Scene {
         // Remote Player may not carry this hook; settle delayed Q BoL clear from the scene tick.
         for (Player player : this.getPlayers()) {
             ArlecchinoBurstBoL.onTick(player);
+            player.getFishingManager().onTick();
         }
 
         if (!getPlayers().isEmpty()) {

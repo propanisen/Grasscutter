@@ -10,9 +10,12 @@ public class ExecSetQuestGlobalVar extends QuestExecHandler {
     @Override
     public boolean execute(
             GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
-        quest.getOwner()
-                .getQuestManager()
-                .setQuestGlobalVarValue(Integer.valueOf(paramStr[0]), Integer.valueOf(paramStr[1]));
+        if (paramStr == null || paramStr.length < 2) return false;
+        int[] variables = ExecTargets.parse(paramStr[0]);
+        int[] values = ExecTargets.parse(paramStr[1]);
+        if (variables.length == 0 || variables.length != values.length) return false;
+        for (int i = 0; i < variables.length; i++)
+            quest.getOwner().getQuestManager().setQuestGlobalVarValue(variables[i], values[i]);
         return true;
     }
 }

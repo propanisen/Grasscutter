@@ -531,6 +531,11 @@ public final class QuestManager extends BasePlayerManager {
         for (var quest : this.getMainQuests().values()) quest.tryGrantCompletionReward();
     }
 
+    /** After the events of arriving there, so a step that handles leaving itself comes first. */
+    public void queueDungeonReturn() {
+        if (isQuestingActive()) eventExecutor.submit(() -> QuestDungeonReturn.onOpenWorld(this));
+    }
+
     /** Scene.getPrevScene() is a dungeon return destination, not this player's origin. */
     public void onSceneReady(int sceneId) {
         if (sceneId <= 0) return;

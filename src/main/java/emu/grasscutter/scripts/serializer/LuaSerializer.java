@@ -215,9 +215,9 @@ public class LuaSerializer implements Serializer {
         var methodNameSet = new HashSet<>(Arrays.stream(methodAccess.getMethodNames()).toList());
 
         Arrays.stream(type.getDeclaredFields())
-                .filter(field -> methodNameSet.contains(getSetterName(field.getName())))
+                .filter(field -> methodNameSet.contains(getSetterName(field)))
                 .forEach(field -> {
-                    var setter = getSetterName(field.getName());
+                    var setter = getSetterName(field);
                     var index = methodAccess.getIndex(setter);
                     fieldMetaMap.put(
                             field.getName(),
@@ -226,9 +226,9 @@ public class LuaSerializer implements Serializer {
 
         Arrays.stream(type.getFields())
                 .filter(field -> !fieldMetaMap.containsKey(field.getName()))
-                .filter(field -> methodNameSet.contains(getSetterName(field.getName())))
+                .filter(field -> methodNameSet.contains(getSetterName(field)))
                 .forEach(field -> {
-                    var setter = getSetterName(field.getName());
+                    var setter = getSetterName(field);
                     var index = methodAccess.getIndex(setter);
                     fieldMetaMap.put(
                             field.getName(),
@@ -239,12 +239,11 @@ public class LuaSerializer implements Serializer {
         return fieldMetaMap;
     }
 
-    public String getSetterName(String fieldName) {
-        if (fieldName == null || fieldName.length() == 0) {
-            return null;
-        }
-        // Lombok treats boolean is_foo as a property named _foo.
-        if (fieldName.startsWith("is_")) {
+    /** The name of the setter that Lombok makes for a field. */
+    static String getSetterName(Field field) {
+        var fieldName = field.getName();
+        // Lombok treats boolean is_foo as a property named _foo, but only a primitive boolean.
+        if (field.getType() == boolean.class && fieldName.startsWith("is_")) {
             return "set" + fieldName.substring(2);
         }
         if (fieldName.length() == 1) {

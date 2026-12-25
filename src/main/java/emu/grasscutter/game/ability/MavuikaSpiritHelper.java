@@ -24,8 +24,8 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * Mavuika's Fighting Spirit (special energy) and constellation helper.
  *
- * <p>Fighting Spirit: Nightsoul spent by nearby characters converts 1:1 (+25% at C1), and nearby
- * normal attack hits add 1.5 at most every 0.1s.
+ * <p>Fighting Spirit: the client converts Nightsoul spent nearby (+25% at C1) and adds 1.5 per normal
+ * attack hit, in combat only, and reports each gain. The server must not work them out as well.
  *
  * <p>C2: +200 base ATK while Nightsoul Blessing is active, and -20% DEF on nearby enemies in the
  * Ring of Searing Radiance stance.
@@ -35,23 +35,17 @@ public final class MavuikaSpiritHelper {
     private static final int TALENT_C1 = 1061;
     private static final int TALENT_C2 = 1062;
 
-    private static final String NYX_KEY = "NyxValue";
     private static final String BURST_KEY = "_ABILITY_Mavuika_BurstEnergy";
     private static final String IS_NYX_STATE = "_ABILITY_Mavuika_IsNyxState";
     private static final String IS_SPECIAL_MOVE = "_ABILITY_Mavuika_IsSpecialMove";
-    private static final String EXTRA_CONVERT = "_ABILITY_Mavuika_ExtraNyxConvertRatio";
 
-    private static final float NA_GAIN = 1.5f;
-    private static final long NA_CD_MS = 100L;
     private static final float DEFAULT_C2_BASE_ATK = 200f;
     private static final float DEFAULT_C2_DEF_SHRED = 0.2f;
-    private static final float DEFAULT_C1_CONVERT = 0.25f;
     private static final float DEFAULT_C1_ATK_RATIO = 0.4f;
     private static final int DEFAULT_C1_TIMER_SEC = 8;
     private static final float DEF_AURA_RADIUS = 10f;
     private static final int DEF_REFRESH_SEC = 1;
 
-    private static final Map<Integer, Long> lastNaGainMs = new ConcurrentHashMap<>();
     private static final Map<Long, Float> c2BaseAtkApplied = new ConcurrentHashMap<>();
     private static final Map<Long, Boolean> c2BonusLive = new ConcurrentHashMap<>();
     private static final Map<Long, Float> c2LastSeenBase = new ConcurrentHashMap<>();
@@ -68,52 +62,27 @@ public final class MavuikaSpiritHelper {
     public static void onAttackHit(GameEntity gameEntity) {
         GameEntity attacker = resolveAttacker(gameEntity);
         XilonenC6HealHelper.onAttackHit(attacker);
-        if (!(attacker instanceof EntityAvatar entityAvatar)) {
-            return;
-        }
-        Player player = entityAvatar.getPlayer();
-        if (player == null) {
-            return;
-        }
-        EntityAvatar mavuika = findMavuikaEntity(player);
-        if (mavuika == null) {
-            return;
-        }
-        int uid = player.getUid();
-        long now = System.currentTimeMillis();
-        Long last = lastNaGainMs.get(uid);
-        if (last != null && now - last < NA_CD_MS) {
-            return;
-        }
-        lastNaGainMs.put(uid, now);
-        gainSpirit(mavuika, NA_GAIN);
     }
 
-    public static void onNyxValueChanged(
-            Player player, GameEntity gameEntity, float oldValue, float newValue) {
-        if (player == null || gameEntity == null) {
-            return;
+    /** Applies a gain the client reported. */
+    public static void onClientSpirit(EntityAvatar mavuika, float amount) {
+        if (amount > 0.01f) {
+            gainSpirit(mavuika, amount);
+        } else if (amount < 0f) {
+            mavuika.addSpecialEnergy(amount);
+            syncBurstEnergy(mavuika);
         }
-        float consumed = oldValue - newValue;
-        if (consumed <= 0.01f) {
-            return;
-        }
-        EntityAvatar mavuika = findMavuikaEntity(player);
-        if (mavuika == null) {
-            return;
-        }
-        float ratio = resolveConvertRatio(mavuika);
-        gainSpirit(mavuika, consumed * ratio);
+    }
+
+    public static boolean isMavuika(GameEntity entity) {
+        return entity instanceof EntityAvatar avatar
+                && avatar.getAvatar() != null
+                && avatar.getAvatar().getAvatarId() == MAVUIKA_ID;
     }
 
     public static void onGlobalFloatPut(
             Player player, GameEntity gameEntity, String key, float newValue) {
         if (player == null || gameEntity == null || key == null) {
-            return;
-        }
-        if (NYX_KEY.equals(key)) {
-            float oldValue = readGlobal(gameEntity, NYX_KEY);
-            onNyxValueChanged(player, gameEntity, oldValue, newValue);
             return;
         }
         if (IS_NYX_STATE.equals(key) || IS_SPECIAL_MOVE.equals(key)) {
@@ -199,7 +168,6 @@ public final class MavuikaSpiritHelper {
     }
 
     public static void clearPlayerState(int uid) {
-        lastNaGainMs.remove(uid);
         Integer task = defAuraTask.remove(uid);
         if (task != null) {
             try {
@@ -558,20 +526,6 @@ public final class MavuikaSpiritHelper {
             }
         }
         defShredApplied.clear();
-    }
-
-    private static float resolveConvertRatio(EntityAvatar mavuika) {
-        float extra = readGlobal(mavuika, EXTRA_CONVERT);
-        if (extra > 0.001f) {
-            return 1.0f + extra;
-        }
-        Avatar avatar = mavuika.getAvatar();
-        if (avatar != null && avatar.getCoreProudSkillLevel() >= 1) {
-            float[] params = readTalentParams(TALENT_C1);
-            float fromTalent = params != null && params.length > 1 ? params[1] : DEFAULT_C1_CONVERT;
-            return 1.0f + fromTalent;
-        }
-        return 1.0f;
     }
 
     private static float[] readTalentParams(int talentId) {

@@ -4,6 +4,7 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.dungeon.*;
+import emu.grasscutter.data.excels.world.WorldLevelData;
 import emu.grasscutter.game.activity.trialavatar.TrialAvatarActivityHandler;
 import emu.grasscutter.game.dungeons.dungeon_results.BaseDungeonResult;
 import emu.grasscutter.game.dungeons.enums.DungeonPassConditionType;
@@ -174,8 +175,20 @@ public final class DungeonManager {
             return scene.getPlayers().get(0).getTowerManager().getCurrentMonsterLevel();
         } else {
             // TODO should use levelConfigMap? and how?
-            return dungeonData.getShowLevel();
+            return levelForMonster(
+                    dungeonData,
+                    GameData.getWorldLevelDataMap().get(scene.getWorld().getWorldLevel()));
         }
+    }
+
+    /**
+     * The level that the client shows at the entrance. Checked in the game: domain 1010 with
+     * levelRevise 15 shows 81 in World Level 7, whose enemies are level 88.
+     */
+    static int levelForMonster(DungeonData dungeon, @Nullable WorldLevelData world) {
+        if (!dungeon.isDynamicLevel() || world == null) return dungeon.getShowLevel();
+        int level = world.getMonsterLevel() + dungeon.getLevelRevise() - 22;
+        return Math.max(1, Math.min(level, 100));
     }
 
     public synchronized boolean isWayPointActive(int pointId) {

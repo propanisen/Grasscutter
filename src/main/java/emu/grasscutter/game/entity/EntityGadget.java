@@ -343,6 +343,7 @@ public class EntityGadget extends EntityBaseGadget {
                     case OfferingGadget ->
                             new emu.grasscutter.game.entity.gadget.GadgetOffering(this);
                     case Gadget -> new GadgetObject(this);
+                    case FishPool -> new emu.grasscutter.game.entity.gadget.GadgetFishPool(this);
                     case ViewPoint -> new emu.grasscutter.game.entity.gadget.GadgetViewPoint(this);
                     default -> null;
                 };
@@ -438,8 +439,17 @@ public class EntityGadget extends EntityBaseGadget {
     }
 
     @Override
+    public void onTick(int sceneTime) {
+        super.onTick(sceneTime);
+        if (this.content instanceof emu.grasscutter.game.entity.gadget.GadgetFishPool pool)
+            pool.onTick();
+    }
+
+    @Override
     public void onRemoved() {
         super.onRemoved();
+        if (this.content instanceof emu.grasscutter.game.entity.gadget.GadgetFishPool pool)
+            pool.onRemoved();
         if (!children.isEmpty()) {
             getScene()
                     .removeEntities(

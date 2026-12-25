@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message FishCastRodReq {
+  Vector pos = 14;
+  uint32 rod_entity_id = 8;
+  uint32 rod_item_id = 11;
+  uint32 bait_item_id = 12;
+}

@@ -8,6 +8,7 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.config.ConfigLevelEntity;
 import emu.grasscutter.data.binout.config.fields.ConfigAbilityData;
 import emu.grasscutter.data.excels.avatar.AvatarSkillDepotData;
+import emu.grasscutter.game.ability.WaterResonanceHelper;
 import emu.grasscutter.game.ability.PartyReviveHelper;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.entity.*;
@@ -509,6 +510,7 @@ public final class TeamManager extends BasePlayerDataManager {
             if (entity != null) this.getActiveTeam().add(entity);
         }
 
+        boolean hadWaterResonance = WaterResonanceHelper.hasWaterResonance(this.getPlayer());
         for (var entity : existingAvatars.values()) {
             if (entity == currentEntity) {
                 entity.getAvatar().save();
@@ -526,6 +528,10 @@ public final class TeamManager extends BasePlayerDataManager {
         this.currentCharacterIndex = prevSelectedAvatarIndex;
 
         this.updateTeamProperties();
+        if (hadWaterResonance || WaterResonanceHelper.hasWaterResonance(this.getPlayer())) {
+            WaterResonanceHelper.refresh(this.getPlayer());
+            existingAvatars.values().forEach(entity -> entity.getAvatar().recalcStats());
+        }
 
         try {
             emu.grasscutter.game.avatar.SkirkTeamBonusHelper.onTeamChanged(this.getPlayer());

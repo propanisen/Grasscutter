@@ -13,19 +13,19 @@ quests, see [story.md](story.md). What changed when is in the [changelog](../CHA
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-24.
+Last updated: 2026-12-25.
 
 ## Account and menus
 
 | | Part | Notes |
 | --- | --- | --- |
 | ✅ | Login, logging in again | |
-| ✅ | Mail, welcome mails | Every release sends its notes as a mail. |
+| ✅ | Mail, welcome mails | Every release sends a short mail with its highlights. |
 | ✅ | Paimon menu icons | [Icons can be hidden.](setup.md#hiding-paimon-menu-icons) |
 | ✅ | Feedback and community buttons | Open this server's own pages. |
 | ✅ | Reviving after death | |
 | 🟡 | Account page `/account` | See below. |
-| ❌ | Announcements board | Does not load. Release notes come by mail. |
+| ✅ | Announcements board | Shows the notes of the last releases (tested in the game with mouse and controller). |
 | ❔ | Birthday letters | |
 
 **Account page:**
@@ -117,7 +117,7 @@ the map follows is not tested yet.
 | ✅ | Serenitea Pot | Played on 7.3: entering and leaving (over the map), building and saving outside and in the main house, companions with their Companionship EXP, Realm Currency, the Realm Depot, making and cancelling furnishings, Trust Rank up to 4 with its rewards, and changing the realm to Natlan and Nod-Krai, with building and saving there too. Not tested yet: music, visits by friends, the travelling salesman. Not working yet: Paimon as a companion, gardening. |
 | 🟡 | Hangout Events | All 19 chapters are built in. A server-side test reaches all 102 endings; in the game only the start of Kaeya's chapter is tested. After giving up in the middle, story variables from earlier talks are not sent back to the game. |
 | ❔ | Imaginarium Theater | |
-| 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3; fishing not yet. |
+| 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3. Fishing works: the world quest "Exploding Population" is played to its end on 7.3, with casting, the bite, the pull and the catch at both of its spots. The ordinary spot at Cider Lake works too, up to the catch. Not tested yet: the other ordinary spots, other baits, the fish that return after a while. |
 
 **Miliastra Wonderland (7.3):**
 - Works in the game: making the Wonderland figure (it stays after a new login), the hall with

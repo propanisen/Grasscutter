@@ -136,14 +136,20 @@ public class Account {
         this.sessionKey = sessionKey;
     }
 
+    /**
+     * 160 random bits, 40 characters like the official token. The client encrypts its tokens with
+     * an RSA key that takes 117 bytes; with 64 characters the announcements board failed to open.
+     */
+    private static final int TOKEN_BYTES = 20;
+
     public String generateSessionKey() {
-        this.sessionKey = Utils.bytesToHex(Crypto.createSessionKey(32));
+        this.sessionKey = Utils.bytesToHex(Crypto.createSessionKey(TOKEN_BYTES));
         this.saveSync();
         return this.sessionKey;
     }
 
     public String generateV2SessionKey() {
-        this.sessionKey = "v2_" + Utils.bytesToHex(Crypto.createSessionKey(32));
+        this.sessionKey = "v2_" + Utils.bytesToHex(Crypto.createSessionKey(TOKEN_BYTES));
         this.saveSync();
         return this.sessionKey;
     }
@@ -307,7 +313,7 @@ public class Account {
 
     // TODO make unique
     public String generateLoginToken() {
-        this.token = Utils.bytesToHex(Crypto.createSessionKey(32));
+        this.token = Utils.bytesToHex(Crypto.createSessionKey(TOKEN_BYTES));
         this.saveSync();
         return this.token;
     }

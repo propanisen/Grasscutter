@@ -26,13 +26,14 @@ public class OpenConfigEntry {
             if (entry.$type == null) continue;
             // 7.x talents (Cryo Traveler, the TPS weapons) use obfuscated type names:
             // PHNIGFHBFMD = AddAbility, GMOELNAHCOH = ModifyAbility, CMGFNDNMFFO =
-            // UnlockTalentParam.
+            // UnlockTalentParam, IPBKNFLKIEM = AddTalentExtraLevel.
             if (entry.$type.contains("AddAbility")
                     || entry.$type.equals("CLMGJOKFOOB")
                     || entry.$type.equals("PHNIGFHBFMD")) {
                 if (entry.abilityName != null) abilityList.add(entry.abilityName);
             } else if (entry.$type.contains("AddTalentExtraLevel")
-                    || entry.$type.equals("DPACHKADLMK")) {
+                    || entry.$type.equals("DPACHKADLMK")
+                    || entry.$type.equals("IPBKNFLKIEM")) {
                 if (entry.talentIndex > 0) this.extraTalentIndex = entry.talentIndex;
             } else if (entry.talentIndex > 0) {
                 this.extraTalentIndex = entry.talentIndex;

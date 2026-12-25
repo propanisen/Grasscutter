@@ -591,9 +591,21 @@ final class StoryWalkFromChapterTest {
         return null;
     }
 
+    /** A copy of the main quests; a quest action may still add one while they are read. */
+    private static List<GameMainQuest> mainQuests(QuestManager quests) {
+        for (int attempt = 0; ; attempt++) {
+            try {
+                return new ArrayList<>(quests.getMainQuests().values());
+            } catch (RuntimeException e) {
+                if (attempt == 100) throw e;
+                Thread.onSpinWait();
+            }
+        }
+    }
+
     private static List<GameQuest> waitingSteps(QuestManager quests) {
         var waiting = new ArrayList<GameQuest>();
-        for (var main : new ArrayList<>(quests.getMainQuests().values())) {
+        for (var main : mainQuests(quests)) {
             // Optional branches of a finished main quest are left open in the game too.
             if (main.isFinished()) continue;
             for (var quest : new ArrayList<>(main.getChildQuests().values())) {

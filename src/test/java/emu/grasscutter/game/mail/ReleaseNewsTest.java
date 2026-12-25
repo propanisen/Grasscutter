@@ -4,7 +4,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.Test;
 
-/** The announcements board does not load in 7.2, so release notes are mailed instead. */
+/** Each release is mailed in short; the announcements board holds the full notes. */
 class ReleaseNewsTest {
     private static final String CHANGELOG =
             """
@@ -36,7 +36,7 @@ class ReleaseNewsTest {
 
     @Test
     void newestReleaseSkipsUnreleasedAndStopsAtTheNextRelease() {
-        var release = ReleaseNews.newestRelease(CHANGELOG);
+        var release = ReleaseNews.parse(CHANGELOG).get(0);
 
         assertEquals("v7.2.0-3", release.tag());
         assertFalse(release.notes().contains("Not released yet"));
@@ -45,7 +45,7 @@ class ReleaseNewsTest {
 
     @Test
     void notesBecomePlainMailText() {
-        var text = ReleaseNews.toMailText(ReleaseNews.newestRelease(CHANGELOG).notes());
+        var text = ReleaseNews.toMailText(ReleaseNews.parse(CHANGELOG).get(0).notes());
 
         assertEquals(
                 """
@@ -61,13 +61,53 @@ class ReleaseNewsTest {
 
     @Test
     void mailLinksToTheReleaseAndStaysLong() {
-        var mail = ReleaseNews.toMail(ReleaseNews.newestRelease(CHANGELOG));
+        var mail = ReleaseNews.toMail(ReleaseNews.parse(CHANGELOG).get(0));
 
         assertEquals("What's new in Grasscutter v7.2.0-3", mail.mailContent.title);
         assertTrue(
                 mail.mailContent.content.contains(
                         "href=\"https://github.com/propanisen/Grasscutter/releases/tag/v7.2.0-3\""));
         assertTrue(mail.expireTime > java.time.Instant.now().getEpochSecond() + 100L * 86400);
+    }
+
+    @Test
+    void mailShowsOnlyTheHighlights() {
+        var release =
+                ReleaseNews.parse(
+                                """
+                                ## v7.3.0-12 (2026-12-25)
+
+                                > [!IMPORTANT]
+                                > For server owners.
+
+                                ### Highlights
+                                - Fishing works.
+
+                                ### Added
+                                - Fishing, in every detail.
+                                """)
+                        .get(0);
+        var content = ReleaseNews.toMail(release).mailContent.content;
+
+        assertTrue(content.startsWith("• Fishing works.\n\nAll changes: Paimon menu"), content);
+        assertFalse(content.contains("every detail"));
+        assertFalse(content.contains("server owners"));
+    }
+
+    @Test
+    void keepsTheLastFiveReleasesWithTheirDates() {
+        var changelog = new StringBuilder("# Changelog\n\n## Unreleased\n- Later.\n");
+        for (int i = 9; i > 0; i--) changelog.append("## v1.0-" + i + " (2026-01-0" + i + ")\n- N" + i + "\n");
+        var releases = ReleaseNews.parse(changelog.toString());
+
+        assertEquals(5, releases.size());
+        assertEquals(new ReleaseNews.Release("v1.0-9", "2026-01-09", "- N9"), releases.get(0));
+        assertEquals(new ReleaseNews.Release("v1.0-5", "2026-01-05", "- N5"), releases.get(4));
+    }
+
+    @Test
+    void emphasisBecomesPlainText() {
+        assertEquals("One Quest: Part II, 2 * 3", ReleaseNews.plain("**One** *Quest: Part II*, 2 * 3"));
     }
 
     @Test

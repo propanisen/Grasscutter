@@ -80,6 +80,11 @@ public final class AnnouncementsHandler implements Router {
                     fromExtension != null ? fromExtension : ContentType.APPLICATION_OCTET_STREAM);
             ctx.result(filestream.readAllBytes());
         } catch (Exception e) {
+            // A page of the server owner in data/ comes first, the release notes are the default.
+            if (NewsPageHandler.GAME_PATH.equals(ctx.path())) {
+                NewsPageHandler.page(ctx);
+                return;
+            }
             Grasscutter.getLogger().warn("File does not exist: " + ctx.path());
             ctx.status(404);
         }

@@ -290,6 +290,8 @@ public class Avatar {
         // Set id and depot
         this.skillDepotId = skillDepot.getId();
         this.skillDepot = skillDepot;
+        // The bonus levels and charges belong to the constellations of the new depot
+        this.recalcConstellations();
         // Add any missing skills
         this.skillDepot
                 .getSkillsAndEnergySkill()

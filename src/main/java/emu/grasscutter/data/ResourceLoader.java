@@ -1277,7 +1277,7 @@ public final class ResourceLoader {
 
         @SerializedName(
                 value = "talentIndex",
-                alternate = {"OJOFFKLNAHN", "LPHIOIIJJOD"})
+                alternate = {"OJOFFKLNAHN", "LPHIOIIJJOD", "MDODDACPADD"})
         public int talentIndex;
 
         @SerializedName(

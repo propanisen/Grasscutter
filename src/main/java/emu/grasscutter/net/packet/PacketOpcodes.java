@@ -193,7 +193,7 @@ public final class PacketOpcodes {
     public static final int ProudSkillUpgradeRsp = 5392; // 7.1: 976
     public static final int MistTrialSettleNotify = 7395; // 7.1: 4637
     // public static final int UgcDungeonDataNotify = -41;
-    public static final int FishBattleBeginReq = 25746; // 7.3 from AstaPS (not yet verified in game)
+    public static final int FishBattleBeginReq = 25746; // 7.3
     public static final int SelectWorktopOptionRsp = 25683; // 7.1: 7515
     // public static final int NALEHDDJJKA = -42;
     // public static final int GCAHPDOBHLD = -43;
@@ -1403,7 +1403,7 @@ public final class PacketOpcodes {
     public static final int CalcWeaponUpgradeReturnItemsRsp = 593; // 7.1: 5849
     // public static final int MLCMHMNLLDN = -485;
     // public static final int NHFJOIPDBFH = -486;
-    public static final int FishBiteReq = 0; // 7.1 CmdId unknown (7.0: 8985)
+    public static final int FishBiteReq = 20821; // 7.3, seen in game; empty message
     public static final int VintageMarketDeliverItemReq = 0; // 7.2 CmdId unknown (7.1: 28269)
     public static final int _SetReliquaryStarStateReq = 4331; // 7.1: 5672
     // public static final int DEHOEIGHPKF = -487;
@@ -2054,7 +2054,7 @@ public final class PacketOpcodes {
     public static final int ProjectorOptionRsp = 5879; // 7.1: 26410
     public static final int OneoffGatherPointDetectorDataNotify = 3437; // 7.1: 25175
     // public static final int MDHHPFOHJLG = -725;
-    public static final int FishBiteRsp = 28085; // 7.3 from AstaPS (not yet verified in game)
+    public static final int FishBiteRsp = 28085; // 7.3
     public static final int DelBackupAvatarTeamReq = 994; // 7.1: 24481
     // public static final int BILPEKCIFLC = -726;
     // public static final int JAIOKOPLKKK = -727;
@@ -2648,6 +2648,8 @@ public final class PacketOpcodes {
     // public static final int HCONJAHFJPO = 29815;
     // public static final int PNHPNOEGAND = -939;
     public static final int _GetWidgetQuickSlotListRsp = 24528; // 7.1: 5047
+    public static final int BatchGetGameplayRecommendationReq = 1182;
+    public static final int BatchGetGameplayRecommendationRsp = 9093;
     public static final int GetGameplayRecommendationReq = 20404; // 7.1: 79
     public static final int _AnecdoteFinishNotify = 9453; // 7.1: 406
     public static final int EvtLocalGadgetOwnerLeaveSceneNotify = 4009; // 7.1: 3095

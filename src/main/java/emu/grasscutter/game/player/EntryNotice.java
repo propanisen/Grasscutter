@@ -43,7 +43,7 @@ public final class EntryNotice {
 
         player.setLastSeenBuildHash(BuildConfig.GIT_HASH);
 
-        // One mail per release with its notes; the announcements board does not load in 7.2.
+        // One short mail per release; the full notes are on the announcements board.
         ReleaseNews.sendIfNew(player);
 
         // The welcome banner is for new players only: on every login it just gets in the way.

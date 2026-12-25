@@ -1,5 +1,6 @@
 package emu.grasscutter.scripts.data;
 
+import java.util.List;
 import lombok.*;
 
 @ToString
@@ -53,6 +54,11 @@ public class SceneGadget extends SceneObject {
     public int mark_flag;
     public Explore explore;
     public int trigger_count;
+
+    /** Fishing spots: the pool and the water areas its fish swim in. */
+    public int fishing_id;
+
+    public List<Integer> fishing_areas;
 
     public void setIsOneoff(boolean isOneoff) {
         this.isOneoff = isOneoff;

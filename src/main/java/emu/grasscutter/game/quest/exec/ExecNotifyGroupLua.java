@@ -20,14 +20,21 @@ public class ExecNotifyGroupLua extends QuestExecHandler {
 
     public boolean executeForState(GameQuest quest, QuestState actionState, String... params) {
         if (params == null || params.length < 2) return false;
-        final int sceneId, groupId;
+        final int sceneId;
         try {
             sceneId = Integer.parseInt(params[0]);
-            groupId = Integer.parseInt(params[1]);
         } catch (NumberFormatException e) {
             return false;
         }
-        if (sceneId <= 0 || groupId <= 0) return false;
+        int[] groupIds = ExecTargets.parse(params[1]);
+        if (sceneId <= 0 || groupIds.length == 0) return false;
+        boolean notified = true;
+        for (int groupId : groupIds) notified &= notify(quest, actionState, sceneId, groupId);
+        return notified;
+    }
+
+    private boolean notify(GameQuest quest, QuestState actionState, int sceneId, int groupId) {
+        if (groupId <= 0) return false;
 
         var player = quest.getOwner();
         var world = player.getWorld();

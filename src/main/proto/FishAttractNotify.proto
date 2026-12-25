@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message FishAttractNotify {
+  repeated uint32 fish_id_list = 5;
+  Vector pos = 7;
+  uint32 uid = 15;
+}

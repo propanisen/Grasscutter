@@ -6,15 +6,16 @@ import emu.grasscutter.utils.FileUtils;
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.ArrayList;
+import java.util.List;
 import java.util.Objects;
 import java.util.regex.Pattern;
 
 /**
- * Sends each player one mail per release with what changed in it.
+ * Sends each player one short mail per release and holds the notes for the news page.
  *
- * <p>The in-game announcements board does not load with 7.2 clients, so the release notes go to the
- * mailbox instead. They come from CHANGELOG.md, which the build copies into the jar: the newest
- * section with a release tag ({@code ## v7.2.0-N (date)}) becomes the mail. Changes still under
+ * <p>The notes come from CHANGELOG.md, which the build copies into the jar. The mail shows the
+ * "Highlights" of the newest section with a release tag ({@code ## v7.3.0-N (date)}); the full
+ * notes of the last releases stand behind the announcements button. Changes still under
  * "Unreleased" wait for their release, so a player gets one mail per release and not one per
  * restart.
  */
@@ -29,16 +30,21 @@ public final class ReleaseNews {
     /** Release notes stay in the mailbox for half a year. */
     static final long EXPIRY_SECONDS = 180L * 24 * 60 * 60;
 
-    private static final Pattern RELEASE_HEADING = Pattern.compile("^## (v\\S+)(.*)$");
+    /** Releases on the news page. */
+    static final int KEPT_RELEASES = 5;
+
+    private static final String HIGHLIGHTS = "### Highlights";
+    private static final Pattern RELEASE_HEADING =
+            Pattern.compile("^## (v\\S+)(?:\\s+\\(([^)]*)\\))?.*$");
+    private static final Pattern ITALIC = Pattern.compile("\\*(\\S(?:[^*]*\\S)?)\\*");
     private static final Pattern LINK = Pattern.compile("\\[([^]]+)]\\([^)]+\\)");
 
-    private static volatile Release latest;
-    private static volatile boolean loaded;
+    private static volatile List<Release> releases;
 
     private ReleaseNews() {}
 
     /** A release section of the changelog. */
-    record Release(String tag, String notes) {}
+    public record Release(String tag, String date, String notes) {}
 
     /** Mails the newest release notes to the player, unless they already got them. */
     public static void sendIfNew(Player player) {
@@ -55,7 +61,8 @@ public final class ReleaseNews {
         mail.mailContent.title = "What's new in Grasscutter " + release.tag();
         mail.mailContent.sender = SENDER;
         mail.mailContent.content =
-                toMailText(release.notes())
+                toMailText(highlights(release.notes()))
+                        + "\n\nAll changes: Paimon menu → Announcements."
                         + "\n\n<type=\"browser\" text=\"Full notes on GitHub\" href=\""
                         + REPOSITORY
                         + "/releases/tag/"
@@ -66,43 +73,62 @@ public final class ReleaseNews {
         return mail;
     }
 
-    static Release latest() {
-        if (!loaded) {
-            synchronized (ReleaseNews.class) {
-                if (!loaded) {
-                    latest = readBundled();
-                    loaded = true;
-                }
-            }
-        }
-        return latest;
+    /** The newest release, or null without a changelog. */
+    public static Release latest() {
+        var all = releases();
+        return all.isEmpty() ? null : all.get(0);
     }
 
-    private static Release readBundled() {
+    /** The last releases, newest first. */
+    public static List<Release> releases() {
+        if (releases == null) {
+            synchronized (ReleaseNews.class) {
+                if (releases == null) releases = readBundled();
+            }
+        }
+        return releases;
+    }
+
+    private static List<Release> readBundled() {
         try {
             var bytes = FileUtils.readResource(RESOURCE);
-            if (bytes == null || bytes.length == 0) return null;
-            return newestRelease(new String(bytes, StandardCharsets.UTF_8));
+            if (bytes == null || bytes.length == 0) return List.of();
+            return parse(new String(bytes, StandardCharsets.UTF_8));
         } catch (Exception e) {
             Grasscutter.getLogger().warn("Could not read the bundled release notes.", e);
-            return null;
+            return List.of();
         }
     }
 
-    /** The first section headed by a release tag; "Unreleased" and the intro are skipped. */
-    static Release newestRelease(String changelog) {
+    /** The first sections headed by a release tag; "Unreleased" and the intro are skipped. */
+    static List<Release> parse(String changelog) {
+        var found = new ArrayList<Release>();
         String tag = null;
+        String date = "";
         var notes = new StringBuilder();
         for (var line : changelog.split("\\R", -1)) {
-            if (line.startsWith("## ")) {
-                if (tag != null) break;
-                var heading = RELEASE_HEADING.matcher(line);
-                if (heading.matches()) tag = heading.group(1);
+            if (!line.startsWith("## ")) {
+                if (tag != null) notes.append(line).append('\n');
                 continue;
             }
-            if (tag != null) notes.append(line).append('\n');
+            if (tag != null) found.add(new Release(tag, date, notes.toString().strip()));
+            if (found.size() == KEPT_RELEASES) return List.copyOf(found);
+            notes.setLength(0);
+            var heading = RELEASE_HEADING.matcher(line);
+            tag = heading.matches() ? heading.group(1) : null;
+            date = tag == null || heading.group(2) == null ? "" : heading.group(2);
         }
-        return tag == null ? null : new Release(tag, notes.toString().strip());
+        if (tag != null) found.add(new Release(tag, date, notes.toString().strip()));
+        return List.copyOf(found);
+    }
+
+    /** The "Highlights" list of a section; without one, all of its notes. */
+    static String highlights(String notes) {
+        int start = notes.indexOf(HIGHLIGHTS);
+        if (start < 0) return notes;
+        start += HIGHLIGHTS.length();
+        int end = notes.indexOf("\n### ", start);
+        return (end < 0 ? notes.substring(start) : notes.substring(start, end)).strip();
     }
 
     /**
@@ -138,7 +164,9 @@ public final class ReleaseNews {
         return text.toString();
     }
 
-    private static String plain(String text) {
-        return LINK.matcher(text).replaceAll("$1").replace("**", "").replace("`", "");
+    /** Without Markdown emphasis, code marks and links. */
+    public static String plain(String text) {
+        var unlinked = LINK.matcher(text).replaceAll("$1").replace("**", "").replace("`", "");
+        return ITALIC.matcher(unlinked).replaceAll("$1");
     }
 }

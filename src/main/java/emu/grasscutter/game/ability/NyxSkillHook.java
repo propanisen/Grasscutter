@@ -9,8 +9,6 @@ import emu.grasscutter.game.player.Player;
 
 public final class NyxSkillHook {
     private static final int SKIRK_AVATAR_ID = 10000114;
-    private static final int SKIRK_E_SKILL_ID = 11142;
-    private static final int SKIRK_HOVER_SKILL_ID = 11147;
     private static final int SKIRK_Q_SKILL_ID = 11145;
 
     private NyxSkillHook() {}
@@ -56,10 +54,7 @@ public final class NyxSkillHook {
             }
             if (n3 == 10000114 && n == 11145) {
                 SkirkCunningBridge.onBurstSkill(player, entityAvatar);
-            } else if (n3 == 10000114 && (n == 11142 || n == 11147)) {
-                SkirkCunningBridge.onESkillUiSync(player, entityAvatar, n);
             }
-            SkirkCunningBridge.tickModeDrain(player, entityAvatar);
         } catch (Throwable throwable) {
             Grasscutter.getLogger().warn("NyxSkillHook failed: {}", (Object) throwable.toString());
         }

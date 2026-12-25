@@ -31,35 +31,19 @@ to help? Pull requests and help with testing are very welcome. Thank you!
 
 ## What works
 
-| | Part | In short |
-| --- | --- | --- |
-| ✅ | Login, mail, Paimon menu, reviving | |
-| ✅ | Exploring: waypoints, chests, viewpoints, gliding challenges | |
-| ✅ | Wishes, shops | |
-| ✅ | Adventure Rank, World Level, reward multiplier | |
-| ✅ | Android 7.3 | Played with the 7.3.0 app, including the game download from the server. |
-| 🟡 | Story | Story walk (server-side) complete from Mondstadt to Snezhnaya, every chapter up to Snezhnaya Act VIII, with skipped steps from Fontaine on; in the game up to *The Fond Farewell* (end of Liyue Act III). [Story](docs/story.md) |
-| 🟡 | Achievements | Only some kinds are granted. |
-| 🟡 | Domains | Many newer ones are not playable, among them 124 of the 300 Artifact, Talent and Weapon levels. Dvalin works. |
-| 🟡 | Miliastra Wonderland | Figure, hall and merchant work; the Look-Kombi screen and levels do not yet. [Details](docs/status.md#activities) |
-| 🟡 | Spiral Abyss | Floor 1, chamber 1 played; the rest not yet tested. |
-| 🟡 | Battle Pass | Rewards and the daily login mission work; many missions do not count yet. |
-| ❌ | Announcements board | |
-| 🟡 | Character Story Quests | They open from the quest menu with a Story Key. Few are played to the end so far. |
-| 🟡 | Hangout Events | Built in; only the start of one is tested. |
-| 🟡 | Tribal Chronicles | Built in; one act is played to its end so far. |
-| ✅ | Serenitea Pot | Building, companions, crafting, Realm Currency, the depot and the Trust Rank work. Gardening is missing. |
-| ✅ | Ley Line Outcrops | |
-| ✅ | Co-op | Walking together, two-player puzzles, domains through matchmaking and inviting friends into a domain team work. |
+Exploring, wishes, shops, domains, Ley Lines, fishing, the Serenitea Pot and co-op can be played,
+on PC and on Android. These parts are not complete yet:
 
-✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
-Why, since when and what exactly: [docs/status.md](docs/status.md).
+| Part | State |
+| --- | --- |
+| Story | Played up to the end of Liyue Act III. A server-side test gets through every chapter up to Snezhnaya Act VIII, with skipped steps from Fontaine on. [Story](docs/story.md) |
+| Story Quests, Hangout Events, Tribal Chronicles | All can be opened; only a few are played in the game so far. |
+| Domains | Many newer ones are not playable, among them 124 of the 300 Artifact, Talent and Weapon levels. |
+| Spiral Abyss | Only the first chamber is tested. |
+| Battle Pass, achievements | Many missions and achievements do not count yet. |
+| Miliastra Wonderland | Figure, hall and merchant work; levels do not. |
 
-The table comes from playing with 7.2.0. With 7.3.0 so far tested in the game, on PC and on Android: login, mail,
-reviving, achievements, the map, cooking, forging, crafting, weapon and character level-ups, the
-friend list and domains. The story walk (server-side) finishes 711 main quests, now including
-Snezhnaya Acts V to VIII from 7.2 and 7.3 (not yet tested in the game). The rest is still to be
-checked with 7.3.0.
+Everything in detail, with what is tested and what is not: [docs/status.md](docs/status.md).
 
 ## Different from the official game
 
@@ -74,7 +58,7 @@ On purpose, and mostly adjustable in `config.json`:
   extra tab.
 - **`/gm` for players**: `/gm help` lists what you can do, `/gm oculus collect <region|all>`
   collects all oculi of a region.
-- **Release notes** come by mail; feedback and community buttons lead to this project.
+- **Release notes** are on the announcements board, with a short mail for each release; feedback and community buttons lead to this project.
 
 All of it, with the settings: [docs/differences.md](docs/differences.md).
 
@@ -87,9 +71,8 @@ button: through Proton on Linux, directly on Windows.
 
 On Windows there are two ways:
 
-- **GCLauncher** (installer `GCLauncher-Setup-x64.exe` or the portable exe, new in 0.8.0, tested on a real
-  Windows PC with a server on another machine). If the game is in a folder like `C:\Program Files`, it offers to copy the game to a folder
-  of your own, or asks for admin rights at every game start.
+- **GCLauncher** (installer or portable exe). If the game is in a folder like `C:\Program Files`,
+  it offers to copy the game to a folder of your own, or asks for admin rights at every game start.
 - **The client patch alone:** put
   [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal) into the game
   yourself, as its README describes. Take the release made for your game version: v0.3.0 is

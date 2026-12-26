@@ -13,13 +13,15 @@ are listed under **Unreleased**.
 - "Witch's Revelation" opens after "Revelations by Chance" (tested in the game). The seven
   character quests in it start once the character is level 70. (Diona's and Qiqi's are played to
   their end in the game, the other five are not tested)
-- "Witch's Homework" opens with "Unexpected Commission". Four of its twelve character quests can
-  start: Venti's, Mona's, Albedo's and "A Proposition Beyond Refutation". The other eight have a
-  step no script reports and are not offered. (Mona's is played to its end, the other three are
-  not tested)
+- "Witch's Homework" opens with "Unexpected Commission". Ten of its twelve character quests can
+  start: those of Venti, Mona, Albedo, Fischl, Razor, Sucrose and Klee, and three more. The other
+  two take place in areas the resource pack has no data for, and are not offered. (Mona's is played
+  to its end, the others are not tested)
 - Gadgets move along the numbered points the scripts give them, such as the Electroseelies of
   Inazuma and the beam emitters of the Sumeru desert. Before, they stayed where they were or
   disappeared. (an Electroseelie is followed to its chest in the game, the emitters are not tested)
+- Places and quests can turn the camera to what matters, such as a door that opens or a chest that
+  appears. (tested in the game at one place)
 
 ## v7.3.0-13 (2026-12-26)
 

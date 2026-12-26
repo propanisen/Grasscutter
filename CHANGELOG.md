@@ -6,6 +6,21 @@ are listed under **Unreleased**.
 
 ## Unreleased
 
+### Added
+- 174 more world quests can start. Their data only says that they wait for something, not for
+  what; the start now follows the quest they belong to. A player who finished that quest long ago
+  gets them at the next login. (two are played to their end, the others are not tested)
+- "Witch's Revelation" opens after "Revelations by Chance" (tested in the game). The seven
+  character quests in it start once the character is level 70. (Diona's and Qiqi's are played to
+  their end in the game, the other five are not tested)
+- "Witch's Homework" opens with "Unexpected Commission". Four of its twelve character quests can
+  start: Venti's, Mona's, Albedo's and "A Proposition Beyond Refutation". The other eight have a
+  step no script reports and are not offered. (Mona's is played to its end, the other three are
+  not tested)
+- Gadgets move along the numbered points the scripts give them, such as the Electroseelies of
+  Inazuma and the beam emitters of the Sumeru desert. Before, they stayed where they were or
+  disappeared. (an Electroseelie is followed to its chest in the game, the emitters are not tested)
+
 ## v7.3.0-13 (2026-12-26)
 
 > [!IMPORTANT]
@@ -74,7 +89,7 @@ are listed under **Unreleased**.
 - Dragonspine has its Sheer Cold: the gauge fills in about 100 seconds, a full one costs health, and
   fire empties it (tested in the game). Dishes against the cold slow it down (tested with one of them).
   The same goes for the domains with a cold area (tested in Peak of Vindagnyr). Swimming speeds it up
-  (not tested); snowstorms and being wet do not yet.
+  (tested in the game); snowstorms and being wet do not yet.
 - The floor of Peak of Vindagnyr changes during the fight: warm platforms empty the gauge, icy ones
   fill it three times as fast (tested in the game).
 - The first login after a server start took up to 40 seconds longer, because reading the map of the

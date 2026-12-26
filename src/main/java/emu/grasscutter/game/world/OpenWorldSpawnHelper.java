@@ -15,7 +15,6 @@
  *  emu.grasscutter.game.entity.EntityMonster
  *  emu.grasscutter.game.player.Player
  *  emu.grasscutter.game.world.NodKraiExploreSpawnHelper
- *  emu.grasscutter.game.world.SnezhnayaExploreSpawnHelper
  *  emu.grasscutter.game.world.Scene
  *  emu.grasscutter.game.world.SceneGroupInstance
  *  emu.grasscutter.game.world.SpawnDataEntry
@@ -373,11 +372,6 @@ public final class OpenWorldSpawnHelper {
         try {
             if (entityGadget != null) {
                 NodKraiExploreSpawnHelper.markClaimed((EntityGadget) entityGadget);
-                try {
-                    SnezhnayaExploreSpawnHelper.markClaimed((EntityGadget) entityGadget);
-                } catch (Throwable ignored) {
-                    SilentErrors.note(ignored);
-                }
             }
         } catch (Throwable throwable) {
             // empty catch block

@@ -29,7 +29,7 @@ public class SceneBlock {
 
     public RTree<SceneGroup, Geometry> sceneGroupIndex;
 
-    private transient boolean loaded; // Not an actual variable in the scripts either
+    private transient volatile boolean loaded; // Not an actual variable in the scripts either
 
     public boolean isLoaded() {
         return this.loaded;
@@ -48,6 +48,17 @@ public class SceneBlock {
     }
 
     public SceneBlock load(int sceneId, Bindings bindings) {
+        if (this.loaded) {
+            return this;
+        }
+        // All blocks of a scene share these bindings, and more than one world, or the preparation
+        // at the start of the server, can load blocks at the same time.
+        synchronized (bindings) {
+            return this.loadLocked(sceneId, bindings);
+        }
+    }
+
+    private SceneBlock loadLocked(int sceneId, Bindings bindings) {
         if (this.loaded) {
             return this;
         }

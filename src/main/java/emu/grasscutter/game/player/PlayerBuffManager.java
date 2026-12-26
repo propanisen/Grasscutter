@@ -45,6 +45,12 @@ public final class PlayerBuffManager extends BasePlayerManager {
         return this.buffs.containsKey(groupId);
     }
 
+    /** The id of the buff in this group, or 0. */
+    public synchronized int getBuffId(int groupId) {
+        var buff = this.buffs.get(groupId);
+        return buff == null ? 0 : buff.getBuffData().getId();
+    }
+
     /** Clears all player buffs */
     public synchronized void clearBuffs() {
         // Remove from player
@@ -248,7 +254,9 @@ public final class PlayerBuffManager extends BasePlayerManager {
                     .setServerBuffUid(this.getUid())
                     .setServerBuffId(this.getBuffData().getId())
                     .setServerBuffType(this.getBuffData().getServerBuffType().getValue())
-                    .setInstancedModifierId(1)
+                    // One id for all made the client drop every buff but the first. The ability
+                    // code takes ids up to 2000; the client numbers its own from 1.
+                    .setInstancedModifierId(1000 + this.getUid() % 1000)
                     .build();
         }
     }

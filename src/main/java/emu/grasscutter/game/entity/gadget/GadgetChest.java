@@ -351,7 +351,7 @@ public class GadgetChest extends GadgetContent {
             }
         }
         boolean permanent =
-                ChestTypeResolver.resolve(gadget) != null || (meta != null && meta.isOneoff);
+                ChestTypeResolver.isUsedUp(gadget) || (meta != null && meta.isOneoff);
         String identity =
                 permanent && gadget.getGroupId() > 0 && gadget.getConfigId() > 0
                         ? gadget.getScene().getId()
@@ -471,7 +471,7 @@ public class GadgetChest extends GadgetContent {
         // are consumed independently of the Lua oneoff/persistent flag combination.
         if (entityGadget.getScene().getSceneType() == SceneType.SCENE_WORLD
                 && (sceneGadget == null || sceneGadget.boss_chest == null)
-                && (ChestTypeResolver.resolve(entityGadget) != null
+                && (ChestTypeResolver.isUsedUp(entityGadget)
                         || (sceneGadget != null && sceneGadget.isOneoff))
                 && entityGadget.getGroupId() > 0
                 && entityGadget.getConfigId() > 0) {
@@ -499,11 +499,6 @@ public class GadgetChest extends GadgetContent {
         scheduleDespawn(entityGadget);
         try {
             NodKraiExploreSpawnHelper.markClaimed(getGadget());
-        } catch (Throwable ignored) {
-            SilentErrors.note(ignored);
-        }
-        try {
-            emu.grasscutter.game.world.SnezhnayaExploreSpawnHelper.markClaimed(getGadget());
         } catch (Throwable ignored) {
             SilentErrors.note(ignored);
         }

@@ -10,7 +10,7 @@ import emu.grasscutter.game.world.Scene;
  * helpers, and {@code SelectWorktopOptionReq} already gates its private-server entry path on {@link
  * #isEntranceGadget} plus {@link #ENTER_OPTION_ID}, but the group / gadget / option ids that
  * identify the entrance were never committed with those call sites. {@code OfferingSpawnHelper} and
- * {@code SnezhnayaExploreSpawnHelper} in {@code game.world} show the shape a real loader takes.
+ * {@code NodKraiExploreSpawnHelper} in {@code game.world} show the shape a real loader takes.
  *
  * <p>Neutral on purpose: nothing spawns and no gadget is recognised as the entrance, which is the
  * behaviour before these hooks existed.

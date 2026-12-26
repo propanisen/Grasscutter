@@ -158,6 +158,19 @@ public final class TeamManager extends BasePlayerDataManager {
         return abilityControlBlock.build();
     }
 
+    /**
+     * The team ability an invoke means: it names it by its position in the control block we sent.
+     * The team entity's own list is in another order.
+     */
+    public String getTeamAbilityName(int instancedAbilityId) {
+        for (var embryo : this.getAbilityControlBlock().getAbilityEmbryoListList()) {
+            if (embryo.getAbilityId() == instancedAbilityId) {
+                return GameData.getAbilityHashes().get(embryo.getAbilityNameHash());
+            }
+        }
+        return null;
+    }
+
     public World getWorld() {
         return this.getPlayer().getWorld();
     }

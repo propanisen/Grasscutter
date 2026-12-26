@@ -266,13 +266,34 @@ Inventory, Adventurer License, Settings and the two Miliastra entries cannot be 
 hide the Battle Pass and the community, highlights, feedback and survey buttons, use
 `[3, 7, 8, 9, 38, 40, 41, 42]`.
 
-### Android download mirror
+### Game data for the clients
 
-The Android client downloads about 80 GB of game files after the first login. With
-`server.http.mirrorPath` set to a folder (for example `"/opt/gc-mirror"`), the server serves that
-folder at `/mirror`, and the Android region file sends the client there instead of to the
-official download server. Left empty, the client downloads from the official server. The app
-itself is built with [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android).
+**Recommended for PC and Android.** The game downloads extra data after the first login. The server
+can hand it out itself, so players need no official account for it. You get the data once with the
+official game and your own account; a script then copies it into a folder on the server.
+
+| | PC (Windows client) | Android |
+|---|---|---|
+| Size | about 750 MB | about 1.3 GB game data, about 80 GB with graphics, audio and videos |
+| Script | `tools/windows-hotfix-mirror.py` | `mirror.py` from Grasscutter-Android |
+| Guide | [Windows hotfix data](#windows-hotfix-data) | [Android download mirror](#android-download-mirror) |
+| Without it | Works: the client keeps the data it was installed with | Not tested. Graphics, audio and videos can come from the official server; the script knows no download address for the game data |
+
+Both use the same folder: set `server.http.mirrorPath` to it (for example `"/opt/gc-mirror"`), and
+the server serves it at `/mirror`.
+
+The PC installation already holds the complete game data, and the download only updates it. The
+Android app is small and loads almost everything after the login. The server names fixed data
+versions to it, so without the mirror the download probably stops there; this is not tested.
+
+**For players:** this download is normal. It comes from the server you play on and happens once,
+until the server gets newer data.
+
+#### Android download mirror
+
+With the mirror set up, the Android region file sends the client to your server instead of to the
+official download server. The app itself is built with
+[Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android).
 
 To fill the folder, use `mirror.py` from Grasscutter-Android's
 [server-mirror](https://github.com/propanisen/Grasscutter-Android/tree/main/server-mirror) folder
@@ -292,10 +313,7 @@ python3 mirror.py --to /opt/gc-mirror
   "Full Resources"** in its download menu. No root is needed.
 - Details and all options: [server-mirror/README.md](https://github.com/propanisen/Grasscutter-Android/blob/main/server-mirror/README.md).
 
-### Windows hotfix data
-
-Optional. Without it, Windows clients start and play as before: the server then sends no hotfix
-data, and the client keeps what it has installed. Do this only if you want to hand the hotfix out.
+#### Windows hotfix data
 
 Tested with 7.3.0: a client without the hotfix downloads it from the mirror and passes its file
 check. It does not fix the Miliastra outfit screen ("No clothes available").
@@ -384,6 +402,10 @@ It asks GitHub for the newest release and does the rest:
 - updates `data/`: a file you have not changed is replaced. A file you changed is kept, and the
   release version is put next to it as `<name>.new` to compare;
 - runs `git -C resources pull` when `resources/` is a git clone.
+
+**Server and resource pack belong together.** Since v7.3.0-13 the spawns, chests and drops come from
+the pack (`resources/Server/`). With an older pack they are missing, so replace a pack from a zip by
+hand at every update. The old copies in `data/` can be deleted; the server names them at the start.
 
 `config.json`, the database, `plugins/` and keys are never touched. `./ServerUpdate.sh --check`
 (Windows: `ServerUpdate.cmd -Check`) only says whether a newer release exists; `--yes` (`-Yes`)

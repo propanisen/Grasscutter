@@ -191,7 +191,9 @@ public class ItemData extends GameResource {
                         .anyMatch(a ->
                                 a.getItemUseOp() == ItemUseOp.ITEM_USE_ADD_ELEM_ENERGY
                                         || a.getItemUseOp() == ItemUseOp.ITEM_USE_ADD_ALL_ENERGY
-                                        || a.getItemUseOp() == ItemUseOp.ITEM_USE_ADD_PHLOGISTON)) {
+                                        || a.getItemUseOp() == ItemUseOp.ITEM_USE_ADD_PHLOGISTON
+                                        || a.getItemUseOp()
+                                                == ItemUseOp.ITEM_USE_ADD_SNEZHNAYA_ENERGY)) {
             this.useOnGain = true;
         }
     }

@@ -102,7 +102,7 @@ public final class DungeonDropLoader {
     }
 
     private static Path resolveDropPath() {
-        return Path.of("").toAbsolutePath().resolve("data").resolve("DungeonDrop.json");
+        return emu.grasscutter.utils.FileUtils.getDataPath("DungeonDrop.json");
     }
 
     private static long readFileTime(Path path) {

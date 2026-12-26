@@ -538,6 +538,7 @@ public class GameMainQuest {
 
     public List<Position> resumeOnLogin() {
         if (this.questManager == null) this.questManager = getOwner().getQuestManager();
+        if (QuestManager.isQuestingActive()) QuestRecipes.giveMissing(this);
         if (getOwner().getHangoutManager().skipsLoginResume(this)) return null;
         if (QuestManager.isQuestingActive()) {
             var jadePosition = LiyueJadeChamberRecovery.resumeOnLogin(this);

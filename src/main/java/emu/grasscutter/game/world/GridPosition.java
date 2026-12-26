@@ -103,10 +103,10 @@ public final class GridPosition implements Serializable {
 
     @Override
     public int hashCode() {
-        int result = x ^ (x >>> 32);
-        result = 31 * result + (z ^ (z >>> 32));
-        result = 31 * result + (width ^ (width >>> 32));
-        return result;
+        // Folding with ">>> 32" is for longs. On an int it shifts by zero, which made every hash 0
+        // and turned reading the grid of a large scene into a 40 second search.
+        int result = 31 * (31 * x + z) + width;
+        return result ^ (result >>> 16);
     }
 
     @Override

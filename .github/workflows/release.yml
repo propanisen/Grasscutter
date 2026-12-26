@@ -75,7 +75,7 @@ jobs:
 
           You also need Java 21, MongoDB and the resource pack from
           [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource) in \`resources/\`.
-          See the [README](https://github.com/propanisen/Grasscutter#install) for setup.
+          See the [README](https://github.com/propanisen/Grasscutter#quick-start) for setup.
           EOF
           cat notes.md
 

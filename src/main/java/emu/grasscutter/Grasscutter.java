@@ -243,6 +243,10 @@ public final class Grasscutter {
             System.exit(1);
         }
 
+        if (runMode != ServerRunMode.DISPATCH_ONLY) {
+            emu.grasscutter.game.world.WorldPreparation.start();
+        }
+
         // Stamp the game version into the built-in login Lua shell.
         emu.grasscutter.utils.LuaShell.addLoginLuaShell();
 

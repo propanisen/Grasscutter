@@ -68,11 +68,11 @@ public final class ActionGenerateElemBall extends AbilityActionHandler {
             case ITEM_USE_ADD_ELEM_ENERGY:
                 requiredEnergy = Integer.parseInt(itemUse.getUseParam()[1]);
                 break;
-            case ITEM_USE_ADD_ALL_ENERGY:
+            case ITEM_USE_ADD_ALL_ENERGY, ITEM_USE_ADD_SNEZHNAYA_ENERGY:
                 requiredEnergy = Integer.parseInt(itemUse.getUseParam()[0]);
                 break;
             default:
-                Grasscutter.getLogger().warn("UseOp not implemented", itemUse.getUseOp());
+                Grasscutter.getLogger().warn("UseOp {} not implemented", itemUse.getUseOp());
                 return false;
         }
 

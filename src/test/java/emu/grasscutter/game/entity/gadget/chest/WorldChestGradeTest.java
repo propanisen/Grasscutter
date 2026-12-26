@@ -47,4 +47,13 @@ class WorldChestGradeTest {
                 IllegalStateException.class,
                 () -> WorldChestLootHelper.resolveTier(12345678, "UnknownChest"));
     }
+
+    @Test
+    void aChestWithoutALevelUsesALevelTheLootTablesHave() {
+        var meta = new emu.grasscutter.scripts.data.SceneGadget();
+        assertEquals(26, WorldChestLootHelper.chestLevel(meta));
+        assertEquals(26, WorldChestLootHelper.chestLevel(null));
+        meta.level = 11;
+        assertEquals(11, WorldChestLootHelper.chestLevel(meta));
+    }
 }

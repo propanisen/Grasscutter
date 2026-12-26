@@ -13,7 +13,7 @@ quests, see [story.md](story.md). What changed when is in the [changelog](../CHA
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-25.
+Last updated: 2026-12-26.
 
 ## Account and menus
 
@@ -47,7 +47,7 @@ Last updated: 2026-12-25.
 | | Part | Notes |
 | --- | --- | --- |
 | 🟡 | Archon Quests | The Mondstadt Prologue and Liyue Acts I to III are played to the end. On the server-side story walk, Nod-Krai Acts VI to X and Snezhnaya up to Act VIII (7.3) are complete; not yet tested in the game beyond the start of Nod-Krai Act VI. |
-| 🟡 | Story Quests | Several finished, see [story.md](story.md#played-in-the-game). All 49 with a Story Key can be opened from the quest menu once their rank and quests are met; a server-side test plays each to its last step. In the game the menu and the first part of Klee's are tested. Newer ones (from about game 4.0) may show no goal at some steps. |
+| 🟡 | Story Quests | Several finished, see [story.md](story.md#played-in-the-game). All 49 with a Story Key can be opened from the quest menu once their rank and quests are met; a server-side test plays each to its last step. In the game the menu, the first part of Klee's and Xiangling's are tested. Newer ones (from about game 4.0) may show no goal at some steps. |
 | 🟡 | Tribal Chronicles | All 18 acts start and can be finished in a server-side test. In the game one act is played from start to finish, and the next one started by itself; the others are not played yet. |
 | 🟡 | World quests | Some finished; 149 broken ones are not offered. |
 | 🟡 | Quests without scene scripts | The broken steps are skipped, with a chat message. |
@@ -61,7 +61,8 @@ Last updated: 2026-12-25.
 | | Part | Notes |
 | --- | --- | --- |
 | ✅ | Teleport Waypoints, Statues of The Seven | |
-| ✅ | Chests | |
+| ✅ | Chests | Also under water and in the newer regions. |
+| 🟡 | Cold and weather | Warmth and frost in Snezhnaya, Sheer Cold on Dragonspine and in its domain work. The weather follows the place from Mondstadt to Sumeru; the data has no outlines for the later regions. Snowstorms and being wet do not speed the cold up yet. |
 | ✅ | Viewpoints | |
 | ✅ | Gliding challenges with rings | |
 | ✅ | Knights of Favonius headquarters | Can be entered; maybe not yet early in the story. |

@@ -1,0 +1,15 @@
+[
+  {
+    "subQuestId": 1100516,
+    "itemId": 109404,
+    "withIngredients": true,
+    "name": "Make Delicious Jade Parcels",
+    "source": "https://genshinimpact.wiki.fextralife.com/Jade+Parcels"
+  },
+  {
+    "subQuestId": 1050104,
+    "itemId": 109415,
+    "name": "Golden Crab",
+    "source": "https://genshinimpact.wiki.fextralife.com/Golden+Crab"
+  }
+]

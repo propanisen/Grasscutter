@@ -690,6 +690,19 @@ public final class AbilityManager extends BasePlayerManager {
         target.addSpecialEnergy(specialEnergyAdd);
     }
 
+    /** The team's ability of this id, or null for any other entity. */
+    private Ability teamAbility(GameEntity entity, int instancedAbilityId) {
+        var team = this.player.getTeamManager();
+        if (instancedAbilityId == 0 || entity != team.getEntity()) return null;
+        String name = team.getTeamAbilityName(instancedAbilityId);
+        if (name == null) return null;
+        return entity.getInstancedAbilities().stream()
+                .filter(a -> a != null && a.getData() != null)
+                .filter(a -> name.equals(a.getData().abilityName))
+                .findFirst()
+                .orElse(null);
+    }
+
     public void handleServerInvoke(AbilityInvokeEntry invoke) {
         var head = invoke.getHead();
 
@@ -707,9 +720,10 @@ public final class AbilityManager extends BasePlayerManager {
         var target = this.player.getScene().getEntityById(head.getTargetId());
         if (target == null) target = entity;
 
-        Ability ability = null;
+        Ability ability = teamAbility(entity, head.getInstancedAbilityId());
 
-        if (head.getInstancedModifierId() != 0
+        if (ability == null
+                && head.getInstancedModifierId() != 0
                 && entity.getInstancedModifiers().containsKey(head.getInstancedModifierId())) {
             ability =
                     entity.getInstancedModifiers().get(head.getInstancedModifierId()).getAbility();
@@ -747,7 +761,11 @@ public final class AbilityManager extends BasePlayerManager {
             target.setDetailAbilityInfo(detailAbility);
         }
 
-        var action = ability.getData().localIdToAction.get(head.getLocalId());
+        // First: the pack has another action under the id the client uses for this one.
+        var action =
+                emu.grasscutter.game.player.SnezhnayaFrigid.loseHpAction(
+                        ability.getData(), head.getLocalId());
+        if (action == null) action = ability.getData().localIdToAction.get(head.getLocalId());
         if (action != null) {
             this.executeAction(ability, action, invoke.getAbilityData(), target);
             return;

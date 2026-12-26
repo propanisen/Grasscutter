@@ -104,15 +104,7 @@ public class PacketPlayerEnterSceneInfoNotify extends BasePacket {
             var frigidState = emu.grasscutter.game.player.SnezhnayaFrigid.stateOf(player);
             String energy = emu.grasscutter.game.player.SnezhnayaFrigid.ENERGY_GV;
             String frigid = emu.grasscutter.game.player.SnezhnayaFrigid.FRIGID_GV;
-            teamInfo.addSgvDynamicValueMap(
-                    AbilityScalarValueEntry.newBuilder()
-                            .setKey(
-                                    AbilityString.newBuilder()
-                                            .setHash(Utils.abilityHash(energy))
-                                            .setStr(energy)
-                                            .build())
-                            .setFloatValue(frigidState.getEnergy())
-                            .build());
+            // The gauge shows whichever comes last.
             teamInfo.addSgvDynamicValueMap(
                     AbilityScalarValueEntry.newBuilder()
                             .setKey(
@@ -121,6 +113,15 @@ public class PacketPlayerEnterSceneInfoNotify extends BasePacket {
                                             .setStr(frigid)
                                             .build())
                             .setFloatValue(frigidState.getFrigid())
+                            .build());
+            teamInfo.addSgvDynamicValueMap(
+                    AbilityScalarValueEntry.newBuilder()
+                            .setKey(
+                                    AbilityString.newBuilder()
+                                            .setHash(Utils.abilityHash(energy))
+                                            .setStr(energy)
+                                            .build())
+                            .setFloatValue(frigidState.getEnergy())
                             .build());
             String material = emu.grasscutter.game.player.SnezhnayaFrigid.BUILD_MATERIAL_GV;
             teamInfo.addSgvDynamicValueMap(

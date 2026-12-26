@@ -2132,7 +2132,7 @@ public final class WorldBossSpawnHelper {
      * Enabled force condition propagation
      * Lifted jumps to return sites
      */
-    private static void ensureIndexBuilt() {
+    static void ensureIndexBuilt() {
         if (bossByGroupId != null) return;
         Class<WorldBossSpawnHelper> clazz = WorldBossSpawnHelper.class;
         synchronized (WorldBossSpawnHelper.class) {

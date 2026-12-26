@@ -20,6 +20,11 @@ import java.util.ArrayList;
 import java.util.List;
 
 public final class WorldChestLootHelper {
+    private static final int MORA = 202;
+
+    /** What the Mora boxes of the open world hold. */
+    private static final int SPARE_RECORD_MORA = 15000;
+
     private WorldChestLootHelper() {}
 
     public static boolean grant(
@@ -34,48 +39,59 @@ public final class WorldChestLootHelper {
         }
         var props = new java.util.HashMap<String, Object>();
         String chestType = ChestTypeResolver.resolve(entityGadget);
-        // Search points and spincrystals share the Chest entity type, but their rewards
-        // come from native Lua drop IDs/tags rather than ordinary chest grades.
-        boolean nativeInteract =
-                chestType == null && ChestTypeResolver.isNativeInteract(entityGadget);
-        if (chestType == null && !nativeInteract) {
-            throw new IllegalStateException(
-                    "Unrecognized world chest type: gadgetId="
-                            + entityGadget.getGadgetId()
-                            + " jsonName="
-                            + (entityGadget.getGadgetData() == null
-                                    ? null
-                                    : entityGadget.getGadgetData().getJsonName())
-                            + " group="
-                            + entityGadget.getGroupId()
-                            + " config="
-                            + entityGadget.getConfigId());
-        }
-        if (nativeInteract) chestType = "native-interact";
-        props.put("type", chestType);
+        // Search points, spincrystals and the plain boxes of each region share the Chest entity
+        // type, but their rewards come from native drop IDs/tags rather than chest grades.
+        boolean nativeInteract = chestType == null || "mora".equals(chestType);
+        String jsonName =
+                entityGadget.getGadgetData() == null
+                        ? null
+                        : entityGadget.getGadgetData().getJsonName();
+        // The native reward of a Remarkable Chest is a furnishing the data does not name.
+        boolean remarkable = "remarkable".equals(chestType);
+        if (remarkable) chestType = "normal";
+        props.put("type", nativeInteract ? "native-interact" : chestType);
         // Special chest types have no implicit common/luxurious grade.
         if ("normal".equals(chestType)) {
-            props.put("grade", resolveTier(entityGadget).name().toLowerCase(java.util.Locale.ROOT));
+            var tier = remarkable ? Tier.LUXURIOUS : resolveTier(entityGadget);
+            props.put("grade", tier.name().toLowerCase(java.util.Locale.ROOT));
         }
         props.put("scene", entityGadget.getScene().getId());
         props.put("gadget", entityGadget.getGadgetId());
         props.put("group", entityGadget.getGroupId());
         props.put("config", entityGadget.getConfigId());
         SceneGadget meta = entityGadget.getMetaGadget();
-        if (meta != null) {
-            props.put("level", meta.level);
-        }
+        props.put("level", chestLevel(meta));
         var context =
                 new emu.grasscutter.game.reward.RewardContext(
                         entityGadget.getScene().getId(),
                         meta != null ? meta.area_id : 0,
-                        meta != null ? meta.rewardRegion : null);
-        emu.grasscutter.game.reward.RewardAreaResolver.resolve(context).addAttributes(props);
+                        meta != null && meta.rewardRegion != null
+                                ? meta.rewardRegion
+                                : DefaultInteractDrops.regionOfGroup(
+                                        entityGadget.getScene().getId(),
+                                        entityGadget.getGroupId()));
+        var area = emu.grasscutter.game.reward.RewardAreaResolver.resolve(context);
+        area.addAttributes(props);
 
         java.util.Map<Integer, Integer> items;
         boolean nativeAutoCollect = false;
-        if (nativeInteract) {
-            var nativeDrop = player.getServer().getDropSystem().rollNativeInteractDrop(meta);
+        if (MusicRecords.isRecord(jsonName)
+                && (meta == null || !MusicRecords.isRecordDrop(meta.chest_drop_id))) {
+            int record = MusicRecords.next(player, area.cityId());
+            nativeAutoCollect = true;
+            // With every record of the region found, the place gives Mora instead of nothing.
+            items =
+                    record > 0
+                            ? java.util.Map.of(record, 1)
+                            : java.util.Map.of(MORA, SPARE_RECORD_MORA);
+        } else if (nativeInteract) {
+            var drops = player.getServer().getDropSystem();
+            var nativeDrop =
+                    "mora".equals(chestType)
+                            ? drops.rollNativeInteractDrop(
+                                    null, DefaultInteractDrops.moraBoxTag(area.cityId()))
+                            : drops.rollNativeInteractDrop(
+                                    meta, DefaultInteractDrops.tag(jsonName, area.cityId()));
             nativeAutoCollect = !nativeDrop.fallToGround();
             items = new java.util.LinkedHashMap<>();
             for (var item : nativeDrop.items()) {
@@ -169,6 +185,14 @@ public final class WorldChestLootHelper {
                         props.get("type"),
                         items.size());
         return true;
+    }
+
+    /**
+     * The map points and about 600 script chests name no level, and no loot table is for level 0.
+     * Inazuma and Sumeru use 26 for nearly every chest.
+     */
+    static int chestLevel(SceneGadget meta) {
+        return meta != null && meta.level > 0 ? meta.level : 26;
     }
 
     static boolean shouldAutoCollect(ItemType type, int gadgetId, boolean autoPick) {

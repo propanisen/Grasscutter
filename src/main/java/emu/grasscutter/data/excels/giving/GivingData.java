@@ -38,6 +38,8 @@ public final class GivingData extends GameResource {
         GIVING_METHOD_GROUP,
         /** One in the group is required to succeed. */
         GIVING_METHOD_VAGUE_GROUP,
+        /** The exact items, handed over without choosing them. */
+        GIVING_METHOD_FAST,
         GIVING_METHOD_ANY_NO_FINISH
     }
 

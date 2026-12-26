@@ -368,16 +368,41 @@ public final class DropSystem extends BaseGameSystem {
 
     public NativeInteractDrop rollNativeInteractDrop(
             emu.grasscutter.scripts.data.SceneGadget meta) {
-        if (meta == null) throw new IllegalArgumentException("Missing native interact metadata");
-        int dropId =
-                meta.chest_drop_id > 0
-                        ? meta.chest_drop_id
-                        : queryDropData(meta.drop_tag, Math.max(1, meta.level), chestReward);
+        return rollNativeInteractDrop(meta, null);
+    }
+
+    /** The items a drop names itself, without those of the drops it refers to. */
+    public Set<Integer> itemsOf(int dropId) {
+        var items = new HashSet<Integer>();
         var table = dropTable.get(dropId);
+        if (table == null) return items;
+        for (var entry : table.getDropVec()) if (entry.getId() != 0) items.add(entry.getId());
+        return items;
+    }
+
+    /**
+     * @param fallbackTag The drop when the script names none, or one the tables do not have.
+     */
+    public NativeInteractDrop rollNativeInteractDrop(
+            emu.grasscutter.scripts.data.SceneGadget meta, String fallbackTag) {
+        if (meta == null && fallbackTag == null)
+            throw new IllegalArgumentException("Missing native interact metadata");
+        int level = meta == null ? 1 : Math.max(1, meta.level);
+        int dropId = 0;
+        if (meta != null) {
+            dropId =
+                    meta.chest_drop_id > 0
+                            ? meta.chest_drop_id
+                            : queryDropData(meta.drop_tag, level, chestReward);
+        }
+        var table = dropTable.get(dropId);
+        if (table == null && fallbackTag != null) {
+            table = dropTable.get(queryDropData(fallbackTag, level, chestReward));
+        }
         if (table == null)
             throw new IllegalStateException("Missing native interact drop: " + dropId);
         var items = new ArrayList<GameItem>();
-        processDrop(table, Math.max(1, meta.drop_count), items);
+        processDrop(table, meta == null ? 1 : Math.max(1, meta.drop_count), items);
         return new NativeInteractDrop(List.copyOf(items), table.isFallToGround());
     }
 

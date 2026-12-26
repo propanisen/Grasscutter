@@ -48,7 +48,9 @@ public enum ItemUseOp {
     ITEM_USE_ADD_REGIONAL_PLAY_VAR(46),
     ITEM_USE_UNLOCK_AVATAR_TRACE(56),
     ITEM_USE_UNLOCK_PROFILE_PICTURE(57),
-    ITEM_USE_ADD_PHLOGISTON(60);
+    ITEM_USE_ADD_PHLOGISTON(60),
+    /** Read from the item data by name; its real number is not known, so this one is made up. */
+    ITEM_USE_ADD_SNEZHNAYA_ENERGY(-100);
 
     private static final Int2ObjectMap<ItemUseOp> map = new Int2ObjectOpenHashMap<>();
 

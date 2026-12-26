@@ -355,7 +355,7 @@ public final class InvestigationSpawnHelper {
         return true;
     }
 
-    private static void ensureIndex() {
+    static void ensureIndex() {
         if (index != null) return;
         synchronized (InvestigationSpawnHelper.class) {
             if (index != null) return;

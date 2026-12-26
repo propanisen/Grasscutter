@@ -12,6 +12,7 @@ import emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType;
 import emu.grasscutter.server.packet.send.PacketMarkMapRsp;
 import emu.grasscutter.server.packet.send.PacketOneoffGatherPointDetectorDataNotify;
 import emu.grasscutter.utils.logging.SilentErrors;
+import emu.grasscutter.utils.FileUtils;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -29,7 +30,8 @@ import java.util.Map;
  * specialty_materials_points.json.
  */
 public final class SpecialtyMaterialTrackHelper {
-    private static final Path MATERIALS_FILE = Path.of("data", "specialty_materials_points.json");
+    private static final Path MATERIALS_FILE =
+            FileUtils.getDataPath("specialty_materials_points.json");
     private static final String MARK_PREFIX = "Specialty:";
     private static final String LEGACY_PREFIX = "mat:";
     private static volatile Map<Integer, List<Position>> byItemId;

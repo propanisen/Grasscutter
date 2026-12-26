@@ -17,20 +17,25 @@ file if a supported loader allows overrides.
 
 The main datasets currently maintained as local files include:
 
-- **Drops:** `ChestDrop.json`, `DungeonDrop.json`; monster drops use the
-  packaged `MonsterDrop.json` unless an operator supplies a local override.
-- **Spawns and exploration:** `Spawns.json`, `GadgetSpawns.json`,
-  `*_explore_points.json`, `region_explore_points.json`, and
-  `specialty_materials_points.json`.
+- **Drops:** monster drops use the packaged `MonsterDrop.json` unless an operator
+  supplies a local override.
 - **Gacha and shop data:** `GachaEpitomized*.json` and `Shop.json`.
   Extra shop examples and the historical banner-name reference are archived at
   `docs/dev/reference/data/`, not loaded at runtime.
-- **Other server data:** `AvatarBaseStats.json`, `boss-drop-tags.json`,
-  and client dispatch/version configuration under `version/`.
+- **Other server data:** `AvatarBaseStats.json` and client dispatch/version
+  configuration under `version/`.
 
 This is an inventory of existing datasets, not an endorsement of the format or
 the runtime authority of every file. A later reward/drop refactor must audit
 and remove its old read path explicitly.
+
+## In the resource pack
+
+`Spawns.json`, `GadgetSpawns.json`, `ChestDrop.json`, `DungeonDrop.json`,
+`boss-drop-tags.json`, `*_explore_points.json` and `specialty_materials_points.json`
+live in the resource pack under `Server/`. To change one, copy it here and edit the
+copy: it is used instead of the one in the pack. Unchanged files of releases up to
+v7.3.0-12 are ignored.
 
 ## Runtime state is not source data
 
@@ -38,10 +43,9 @@ These files are written while the server is running and are **gitignored**:
 
 - `artifact_transmuter_state.json`
 - `investigation_elite_respawn.json`
-- `nodkrai_explore_claimed.json`
-- `nodkrai_guard_respawn.json`
-- `snezhnaya_explore_claimed.json`
-- `snezhnaya_guard_respawn.json`
+- `explore_claimed.json`
+- `nodkrai_explore_claimed.json` (older versions; only read)
+- `snezhnaya_explore_claimed.json` (older versions; only read)
 
 They remain in `data/` for now so their current readers/writers need no path
 migration. They are intentionally absent from the repository; a missing file

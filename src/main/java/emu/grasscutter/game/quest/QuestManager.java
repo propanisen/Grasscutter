@@ -22,7 +22,9 @@ import java.util.*;
 import java.util.concurrent.*;
 import java.util.function.BooleanSupplier;
 import java.util.function.Consumer;
+import java.util.function.IntPredicate;
 import java.util.function.IntSupplier;
+import java.util.function.ToIntFunction;
 import java.util.stream.Collectors;
 import javax.annotation.Nonnull;
 import lombok.*;
@@ -193,35 +195,73 @@ public final class QuestManager extends BasePlayerManager {
      * group is passed on, because quests branch on it.
      */
     public synchronized boolean tryCompleteGroupItemGiving(int givingId, IntSupplier submitItems) {
+        return tryCompleteGroupItemGiving(givingId, accepted -> submitItems.getAsInt());
+    }
+
+    /**
+     * Most quests never activate their hand-in with an exec; the step that waits for it is the only
+     * sign that it is open.
+     *
+     * @param submitItems Takes the items. It is told which groups count and returns the group the
+     *     items belong to, or 0 when it took nothing.
+     */
+    public synchronized boolean tryCompleteGroupItemGiving(
+            int givingId, ToIntFunction<IntPredicate> submitItems) {
         var givings = player.getPlayerProgress().getItemGivings();
         var record = givings == null ? null : givings.get(givingId);
-        if (record == null || record.isFinished()) return false;
-        int groupId = submitItems.getAsInt();
+        if (record != null && record.isFinished()) return false;
+
+        List<GameQuest> pending = List.of();
+        IntPredicate accepted = group -> true;
+        if (record == null) {
+            pending =
+                    getActiveMainQuests().stream()
+                            .flatMap(main -> main.getActiveQuests().stream())
+                            .filter(QuestManager::isQuestVisible)
+                            .filter(quest -> !pendingGivingGroups(quest, givingId).isEmpty())
+                            .toList();
+            if (pending.isEmpty()) return false;
+            var groups = new HashSet<Integer>();
+            pending.forEach(quest -> groups.addAll(pendingGivingGroups(quest, givingId)));
+            // Without an activated hand-in, items no step waits for would be lost.
+            if (!groups.contains(0)) accepted = groups::contains;
+        }
+
+        int groupId = submitItems.applyAsInt(accepted);
         if (groupId <= 0) return false;
 
-        removeGivingItemAction(givingId);
+        if (record != null) removeGivingItemAction(givingId);
         triggerEvent(QuestContent.QUEST_CONTENT_FINISH_ITEM_GIVING, "", givingId, groupId);
+        pending.stream()
+                .filter(quest -> quest.getState() == QuestState.QUEST_STATE_UNFINISHED)
+                .forEach(GameQuest::save);
         triggerEvent(QuestCond.QUEST_COND_ITEM_GIVING_FINISHED, "", givingId, groupId);
         return true;
     }
 
     private static boolean hasPendingExactGiving(GameQuest quest, int givingId) {
+        return pendingGivingGroups(quest, givingId).contains(0);
+    }
+
+    /** The groups an open step still waits for in this hand-in; 0 stands for any group. */
+    private static Set<Integer> pendingGivingGroups(GameQuest quest, int givingId) {
         var data = quest.getQuestData();
-        if (data == null || data.getFinishCond() == null) return false;
+        if (data == null || data.getFinishCond() == null) return Set.of();
         var conditions = data.getFinishCond();
         var progress = quest.getFinishProgressList();
-        if (progress == null || progress.length != conditions.size()) return false;
+        if (progress == null || progress.length != conditions.size()) return Set.of();
+        var groups = new HashSet<Integer>();
         for (int i = 0; i < conditions.size(); i++) {
             var condition = conditions.get(i);
             if (condition == null
                     || condition.getType() != QuestContent.QUEST_CONTENT_FINISH_ITEM_GIVING
                     || progress[i] != 0) continue;
             var params = condition.getParam();
-            if (params != null && params.length >= 2 && params[0] == givingId && params[1] == 0) {
-                return true;
+            if (params != null && params.length >= 2 && params[0] == givingId) {
+                groups.add(params[1]);
             }
         }
-        return false;
+        return groups;
     }
 
     /**

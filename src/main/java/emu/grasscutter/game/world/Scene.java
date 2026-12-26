@@ -1343,12 +1343,6 @@ public class Scene {
                     .error("NodKraiExploreSpawnHelper nearby check failed", __t);
         }
         try {
-            emu.grasscutter.game.world.SnezhnayaExploreSpawnHelper.ensureNearby(this);
-        } catch (Throwable __t) {
-            emu.grasscutter.Grasscutter.getLogger()
-                    .error("SnezhnayaExploreSpawnHelper nearby check failed", __t);
-        }
-        try {
             emu.grasscutter.game.activity.leylinechallenge.LeyLineChallengeGroupLoader.ensureNearby(
                     this);
         } catch (Throwable __t) {
@@ -1702,7 +1696,7 @@ public class Scene {
         if (split) {
             float range = 1.5f + (.05f * amount);
             for (int i = 0; i < amount; i++) {
-                Position pos = bornFrom.getPosition().nearby2d(range).addZ(.9f);
+                Position pos = bornFrom.getPosition().nearby2d(range).addY(.9f);
                 items.add(new EntityItem(this, null, itemData, pos, 1));
             }
         } else {
@@ -1711,7 +1705,7 @@ public class Scene {
                             this,
                             null,
                             itemData,
-                            bornFrom.getPosition().clone().addZ(.9f),
+                            bornFrom.getPosition().clone().addY(.9f),
                             amount));
         }
         // Force serialization before admission, so malformed pickup metadata fails before payouts.

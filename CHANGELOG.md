@@ -4,6 +4,93 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
+## Unreleased
+
+## v7.3.0-13 (2026-12-26)
+
+> [!IMPORTANT]
+> **This release needs the current resource pack.** Spawns, chests and drops moved into it.
+> Run `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`) in the server folder: it updates the jar,
+> the start scripts, `data/` and a resource pack cloned with git. **A resource pack from a zip has
+> to be replaced by hand.** Coming from v7.3.0-7 or older: see
+> [Updating](docs/setup.md#updating).
+
+### Highlights
+- The cold works: warmth and frost in Snezhnaya, Sheer Cold on Dragonspine.
+- Peak of Vindagnyr has its warm and icy floor platforms.
+- The weather follows the place from Mondstadt to Sumeru.
+- Chests and search points that refused to open give their reward, and chests no longer stand
+  there twice.
+- Xiangling's story quest "Cooking Showdown" can be finished.
+- The first login after a server start is faster.
+
+### Fixed
+- Quest hand-ins where the player picks what to give failed with "Internal server error" when the
+  quest data calls them a group (15 quests; Xiangling's story quest is tested in the game), and when
+  the quest never activates the hand-in by itself (77 hand-ins). Hand-ins that need no picking are
+  accepted as well.
+- The story quests of Xiangling and Mona ask for a dish whose recipe they never gave. The recipe now
+  comes with the step, or at the next login for players who are already there. Xiangling also hands
+  over the ingredients, as she says (tested in the game; Mona's quest is not).
+- Chests and search points that refused to open give their reward: chests of the newer regions
+  (under water, crude and Mora chests, Remarkable Chests), chests without a level, and search points
+  whose script names no reward. They use the table of the same kind in the same region. An ordinary
+  chest, Mora chests, chests under water, a Remarkable Chest and a search point are tested in the
+  game.
+- Chests and oculi of Nod-Krai, Fontaine, Natlan and northern Sumeru no longer stand there twice when
+  the scene scripts have them as well (tested with chests in Natlan; not with oculi).
+- Snezhnaya uses the 656 chests and 205 oculi of its scene scripts. The map list put its own next to
+  them, twice, at made-up heights up to 150 metres off the ground, and its oculi were another item
+  than the one the statues take. That list is gone. An oculus and a chest of the scripts are
+  tested in the game.
+- The server no longer adds level-88 guards of its own to the chests of the newer regions. They stood
+  in towns, attacked from far away and are not in the original data. The enemies of the scene scripts
+  stay.
+- The chests from the map list in Fontaine, Natlan and northern Sumeru floated almost a metre above
+  the ground. They are lowered by the average difference to the chests of the scene scripts.
+- What a chest drops appears above it. It was moved 90 centimetres to the side instead of up, and fell
+  through the ground where a chest stands low or on a slope. Not tested in the game yet.
+- Music records in the open world give a record. In the newer regions, whose scripts do not say which
+  one, it is the next record of the region that the player is missing (tested in Fontaine).
+  A record that was taken stays gone; 80 places used to bring it back (tested in Fontaine).
+- About 140 chests of the map list in Fontaine, Natlan and Nod-Krai were in it twice, a step or two
+  apart, one of them often stuck in the ground. Each is there once now (needs the current resource pack).
+- The chests of the map list that only hold Mora look like the plain boxes of their region, as in the
+  scripts, instead of like Common Chests.
+- The cold hurts. In Snezhnaya the warmth now runs out, the frost builds up and a full gauge costs
+  health; waypoints take the frost away, and new warmth clears it at once. The server did not
+  recognise the messages of the 7.3 client. The gauge is also there after a login in Snezhnaya (all
+  tested in the game).
+- The weather follows the place in Mondstadt, Liyue, Inazuma and Sumeru, such as the storm at
+  Stormterror's Lair, the fog on Tsurumi Island and the desert. The rain on Yashiori Island stays
+  off, because the data does not say when it ends. The later regions have no outlines in the data,
+  so their weather does not change (tested in the game at Stormterror's Lair, on Tsurumi Island and in
+  the desert).
+- `/tp` to a far place goes through the loading screen. It moved the character at once, before the
+  ground was there, and they fell out of the world (tested in the game).
+- Broken Kresnik crystals and the floating energy balls in Snezhnaya give their warmth: each ball
+  fills a fifth of the gauge. The server did not know this kind of ball (crystals tested in the
+  game).
+- Dragonspine has its Sheer Cold: the gauge fills in about 100 seconds, a full one costs health, and
+  fire empties it (tested in the game). Dishes against the cold slow it down (tested with one of them).
+  The same goes for the domains with a cold area (tested in Peak of Vindagnyr). Swimming speeds it up
+  (not tested); snowstorms and being wet do not yet.
+- The floor of Peak of Vindagnyr changes during the fight: warm platforms empty the gauge, icy ones
+  fill it three times as fast (tested in the game).
+- The first login after a server start took up to 40 seconds longer, because reading the map of the
+  open world was slow. The server now loads it when it starts, and builds its map cache again when
+  the scripts of the resource pack are newer (tested in the game).
+- When several effects of the server were on the team at once, the client only showed the first.
+- A chest from the map list that one player opened was gone for everybody on the server. Each player
+  now has their own.
+
+### Changed
+- Spawns, chest, dungeon and boss drops and the point lists for chests, oculi and local specialties
+  moved from `data/` to the resource pack (`resources/Server/`). **Update the resource pack together
+  with the server.** Files of older releases in `data/` are no longer read and can be deleted. A file
+  you have changed there is still used instead of the one in the pack; the server names both at the
+  start. Shop, banners and the other settings stay in `data/`.
+
 ## v7.3.0-12 (2026-12-25)
 
 > [!IMPORTANT]

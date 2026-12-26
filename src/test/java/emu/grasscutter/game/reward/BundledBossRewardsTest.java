@@ -224,7 +224,7 @@ final class BundledBossRewardsTest {
         var source =
                 com.google.gson.JsonParser.parseString(
                                 java.nio.file.Files.readString(
-                                        java.nio.file.Path.of("data/ChestDrop.json")))
+                                        java.nio.file.Path.of("src/main/resources/defaults/data/ChestDrop.json")))
                         .getAsJsonArray();
         for (var row : source) {
             var entry = row.getAsJsonObject();
@@ -304,7 +304,7 @@ final class BundledBossRewardsTest {
      * payouts are exact and must never drift.
      */
     private static void verifyHistoricalWorldBossFixedRewards(CssRewards css) throws Exception {
-        var chestSource = java.nio.file.Path.of("data/ChestDrop.json");
+        var chestSource = java.nio.file.Path.of("src/main/resources/defaults/data/ChestDrop.json");
         var tableSource =
                 java.nio.file.Path.of(
                         "src/test/resources/native-snapshots/DropTableExcelConfigData.json");

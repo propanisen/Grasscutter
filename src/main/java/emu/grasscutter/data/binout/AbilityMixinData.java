@@ -14,6 +14,8 @@ public class AbilityMixinData implements Serializable {
     private static final long serialVersionUID = -2001232313615923575L;
 
     public enum Type {
+        /** Snezhnaya's change-Frigid mixin, see SnezhnayaFrigid. */
+        KOANNHKDPII,
         AttachToGadgetStateMixin,
         AttachToStateIDMixin,
         SetGadgetStateV2,

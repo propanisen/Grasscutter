@@ -34,7 +34,11 @@ class ChestTypeResolverTest {
                     "SceneObj_Chest_Bramble_Lv3",
                     "SceneObj_Chest_Frozen_Lv4",
                     "SceneObj_Chest_Rock_Lv1",
-                    "SceneObj_EssenceChest_Default_Lv1"
+                    "SceneObj_EssenceChest_Default_Lv1",
+                    "SceneObj_Chest_Locked_Lv2_UnderWater",
+                    "SceneObj_Chest_Default_Lv4_V70",
+                    "SceneObj_Chest_DefaultFollowMove_Lv1",
+                    "SceneObj_Chest_Locked_Lv1_FollowMove"
                 }) {
             assertEquals("normal", ChestTypeResolver.fromNativeJsonName(name), name);
         }
@@ -45,5 +49,15 @@ class ChestTypeResolverTest {
         assertNull(
                 ChestTypeResolver.fromNativeJsonName(
                         "SceneObj_Area_Common_Property_Ani_Prop_MoonlitBox_01"));
+    }
+
+    @Test
+    void chestsAndMusicRecordsAreUsedUpButSearchPointsAreNot() {
+        assertTrue(ChestTypeResolver.isUsedUp("SceneObj_Chest_Default_Lv1"));
+        assertTrue(
+                ChestTypeResolver.isUsedUp("SceneObj_Area_Common_Property_Ani_Prop_BGM_01"));
+        assertFalse(
+                ChestTypeResolver.isUsedUp("SceneObj_Area_Common_Property_Prop_SearchPoint_01"));
+        assertFalse(ChestTypeResolver.isUsedUp((String) null));
     }
 }

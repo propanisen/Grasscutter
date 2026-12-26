@@ -240,6 +240,67 @@ final class ItemGivingRequestTest {
         assertCounts(first, 3, second, 2);
     }
 
+    @Test
+    void aGroupHandInOpensWithTheStepThatWaitsForItWithoutBeingActivated() throws Exception {
+        for (var method : List.of("GIVING_METHOD_GROUP", "GIVING_METHOD_VAGUE_GROUP")) {
+            GameData.getGivingDataMap()
+                    .get(GROUP_GIVING)
+                    .setGivingMethod(GivingData.GiveMethod.valueOf(method));
+            var quest = activeQuest(false);
+            quest.getQuestData().getFinishCond().get(0).setParam(new int[] {GROUP_GIVING, 0});
+            var second = player.inventory.stock(SECOND_ITEM, 3);
+            var request =
+                    ItemGivingReq.newBuilder()
+                            .setGivingId(GROUP_GIVING)
+                            .addItemParamList(item(SECOND_ITEM, 1));
+
+            var reply = give(request);
+            assertEquals(0, reply.getRetcode(), method);
+            assertEquals(SECOND_GROUP, reply.getGivingGroupId());
+            assertEquals(QuestState.QUEST_STATE_FINISHED, quest.getState());
+            assertEquals(2, second.getCount());
+
+            assertNotEquals(0, give(request).getRetcode());
+            assertEquals(2, second.getCount());
+        }
+    }
+
+    @Test
+    void aGroupTheStepDoesNotWaitForIsNotTaken() throws Exception {
+        var quest = activeQuest(false);
+        quest.getQuestData()
+                .getFinishCond()
+                .get(0)
+                .setParam(new int[] {GROUP_GIVING, FIRST_GROUP});
+        var first = player.inventory.stock(FIRST_ITEM, 3);
+        var second = player.inventory.stock(SECOND_ITEM, 3);
+        var request = ItemGivingReq.newBuilder().setGivingId(GROUP_GIVING);
+
+        assertNotEquals(
+                0, give(request.clone().addItemParamList(item(SECOND_ITEM, 1))).getRetcode());
+        assertCounts(first, 3, second, 3);
+        assertEquals(
+                0, give(request.clone().addItemParamList(item(FIRST_ITEM, 1))).getRetcode());
+        assertCounts(first, 2, second, 3);
+        assertEquals(QuestState.QUEST_STATE_FINISHED, quest.getState());
+    }
+
+    @Test
+    void aFastHandInWorksWithAndWithoutNamedItems() throws Exception {
+        GameData.getGivingDataMap()
+                .get(GIVING)
+                .setGivingMethod(GivingData.GiveMethod.GIVING_METHOD_FAST);
+        for (var request :
+                List.of(exactRequest(), ItemGivingReq.newBuilder().setGivingId(GIVING))) {
+            var quest = activeQuest(false);
+            var first = player.inventory.stock(FIRST_ITEM, 3);
+            var second = player.inventory.stock(SECOND_ITEM, 3);
+            assertEquals(0, give(request).getRetcode());
+            assertEquals(QuestState.QUEST_STATE_FINISHED, quest.getState());
+            assertCounts(first, 2, second, 2);
+        }
+    }
+
     private static GivingGroupData group(int id, int itemId) {
         return GSON.fromJson(
                 "{\"Id\": %d, \"ItemIds\": [%d]}".formatted(id, itemId), GivingGroupData.class);

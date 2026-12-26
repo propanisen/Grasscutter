@@ -71,6 +71,21 @@ class NativeInteractDropTest {
             assertThrows(
                     IllegalStateException.class,
                     () -> drops.rollNativeInteractDrop(new SceneGadget()));
+
+            // A script without a drop, or with one the tables lack, uses the default of its kind.
+            var fallback = search.drop_tag;
+            assertFalse(
+                    drops.rollNativeInteractDrop(new SceneGadget(), fallback).items().isEmpty());
+            assertFalse(drops.rollNativeInteractDrop(null, fallback).items().isEmpty());
+            var unknown = new SceneGadget();
+            unknown.chest_drop_id = 1050256; // Sumeru treasure boxes
+            assertFalse(drops.rollNativeInteractDrop(unknown, fallback).items().isEmpty());
+            assertEquals(
+                    141004,
+                    drops.rollNativeInteractDrop(crystal, fallback)
+                            .items()
+                            .getFirst()
+                            .getItemId());
         } finally {
             tables.clear();
             tables.putAll(oldTables);

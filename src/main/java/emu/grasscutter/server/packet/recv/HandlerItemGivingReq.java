@@ -16,6 +16,7 @@ import emu.grasscutter.server.packet.send.PacketItemGivingRsp.Mode;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.function.IntPredicate;
 
 @Opcodes(PacketOpcodes.ItemGivingReq)
 public final class HandlerItemGivingReq extends PacketHandler {
@@ -33,12 +34,13 @@ public final class HandlerItemGivingReq extends PacketHandler {
             var data = GameData.getGivingDataMap().get(givingId);
             var quests = player.getQuestManager();
             var inventory = player.getInventory();
-            if (givingId <= 0 || data == null || data.getGiveType() != GiveType.QUEST) {
+            if (givingId <= 0 || data == null || data.getGiveType() != GiveType.QUEST
+                    || data.getGivingMethod() == null) {
                 session.send(new PacketItemGivingRsp());
                 return;
             }
             switch (data.getGivingMethod()) {
-                case GIVING_METHOD_EXACT -> {
+                case GIVING_METHOD_EXACT, GIVING_METHOD_FAST -> {
                     boolean success =
                             quests.tryCompleteExactItemGiving(
                                     givingId, () -> submitExactItems(inventory, data, req));
@@ -47,12 +49,15 @@ public final class HandlerItemGivingReq extends PacketHandler {
                                     ? new PacketItemGivingRsp(givingId, Mode.EXACT_SUCCESS)
                                     : new PacketItemGivingRsp());
                 }
-                case GIVING_METHOD_VAGUE_GROUP -> {
+                case GIVING_METHOD_GROUP, GIVING_METHOD_VAGUE_GROUP -> {
                     int[] group = {0};
                     boolean success =
                             quests.tryCompleteGroupItemGiving(
                                     givingId,
-                                    () -> group[0] = submitGroupItems(inventory, data, req));
+                                    accepted ->
+                                            group[0] =
+                                                    submitGroupItems(
+                                                            inventory, data, req, accepted));
                     session.send(
                             success
                                     ? new PacketItemGivingRsp(givingId, group[0])
@@ -77,7 +82,12 @@ public final class HandlerItemGivingReq extends PacketHandler {
         if (expected.isEmpty()) return false;
 
         synchronized (inventory) {
-            if (!expected.equals(requestedItems(inventory, req))) return false;
+            boolean namesNothing =
+                    req.getItemParamListCount() == 0 && req.getItemGuidCountMapCount() == 0;
+            boolean fast = data.getGivingMethod() == GivingData.GiveMethod.GIVING_METHOD_FAST;
+            if (!(fast && namesNothing) && !expected.equals(requestedItems(inventory, req))) {
+                return false;
+            }
             return data.isRemoveItem()
                     ? inventory.payItems(costs, 1, ActionReason.ItemGiving)
                     : inventory.canPayItems(costs, 1);
@@ -91,6 +101,11 @@ public final class HandlerItemGivingReq extends PacketHandler {
      * @return The group the items belong to, or 0 when they do not fit or cannot be paid.
      */
     public static int submitGroupItems(Inventory inventory, GivingData data, ItemGivingReq req) {
+        return submitGroupItems(inventory, data, req, group -> true);
+    }
+
+    private static int submitGroupItems(
+            Inventory inventory, GivingData data, ItemGivingReq req, IntPredicate accepted) {
         var groupIds = data.getGivingGroupIds();
         if (groupIds == null) return 0;
         synchronized (inventory) {
@@ -102,7 +117,8 @@ public final class HandlerItemGivingReq extends PacketHandler {
             int groupId = 0;
             for (var id : groupIds) {
                 var group = GameData.getGivingGroupDataMap().get((int) id);
-                if (group != null
+                if (accepted.test(id)
+                        && group != null
                         && group.getItemIds() != null
                         && group.getItemIds().containsAll(given.keySet())) {
                     groupId = id;

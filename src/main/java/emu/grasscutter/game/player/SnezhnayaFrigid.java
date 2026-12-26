@@ -4,6 +4,7 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.AbilityData;
 import emu.grasscutter.data.binout.AbilityMixinData;
+import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.WorldAreaIndex;
 import emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry;
@@ -82,6 +83,15 @@ public final class SnezhnayaFrigid {
                     "SceneObj_Area_Zd_SnezhnayaFrigid_TeamAbility_HighPriority_TPS",
                     "SceneObj_Area_Zd_SnezhnayaFrigid_TeamAbility_WarmArea");
 
+    /** AbilityLocalIdGenerator's container type for a mixin inside a modifier. */
+    private static final int MODIFIER_MIXIN = 4;
+
+    /** How many modifiers the client's Frigid ability has more than the pack's, once seen. */
+    private static volatile int modifierShift = 0;
+
+    /** How long after a loading screen the warmth is repeated. */
+    private static final long SHOW_AGAIN_MS = 10_000;
+
     private static final int OVERWORLD_SCENE = 3;
     private static final String ICE_CREATURE_GROUP = "DynamicAbility_IceCreature_V7_0_Team";
 
@@ -122,8 +132,15 @@ public final class SnezhnayaFrigid {
 
     public static boolean isIn(Player player) {
         if (player.getScene() == null || player.getScene().getId() != OVERWORLD_SCENE) return false;
+        // A login reports areas that have no outline while the player stands in one that has: the
+        // outline at the position decides, the report only where there is none.
+        var pos = player.getPosition();
+        var index = WorldAreaIndex.forScene(OVERWORLD_SCENE);
+        if (pos != null && index.level1AreaAt(pos.getX(), pos.getZ()) != 0) {
+            return contains(OVERWORLD_SCENE, pos);
+        }
         var reported = REPORTED_AREAS.get(player.getUid());
-        if (reported != null && !WorldAreaIndex.forScene(OVERWORLD_SCENE).hasArea(reported)) {
+        if (reported != null && !index.hasArea(reported)) {
             return isSnezhnayaArea(OVERWORLD_SCENE, reported);
         }
         return contains(OVERWORLD_SCENE, player.getPosition());
@@ -158,15 +175,22 @@ public final class SnezhnayaFrigid {
     public static boolean setEnergy(Player player, float energy) {
         if (!Float.isFinite(energy) || energy < 0f || energy > MAX_ENERGY) return false;
         var state = stateOf(player);
+        float frigid;
         synchronized (state) {
-            state.energy = energy;
+            frigid = state.frigid;
+            state.setEnergy(energy);
         }
-        var team = player.getTeamManager() == null ? null : player.getTeamManager().getEntity();
-        if (team != null) {
-            player.sendPacket(
-                    new PacketServerGlobalValueChangeNotify(team.getId(), ENERGY_GV, energy));
-        }
+        sendValues(player, state, state.frigid != frigid, true);
         return true;
+    }
+
+    /** Warmth from a Kresnik crystal's energy ball. It is collected at full warmth, too. */
+    public static boolean addEnergy(Player player, float amount) {
+        if (!(amount > 0f) || !isIn(player)) return false;
+        var state = stateOf(player);
+        synchronized (state) {
+            return setEnergy(player, Math.min(MAX_ENERGY, state.energy + amount));
+        }
     }
 
     /**
@@ -201,7 +225,34 @@ public final class SnezhnayaFrigid {
         logChange(player, in, "crossing");
         TeamAbilityToggle.set(player, TEAM_ABILITIES, in, true);
         emu.grasscutter.game.icecreature.IceCreatureAbilities.sync(player, in, true);
-        if (in) sendValues(player, stateOf(player));
+        if (in) {
+            sendValues(player, stateOf(player), true, true);
+            stateOf(player).showUntil = System.currentTimeMillis() + SHOW_AGAIN_MS;
+            sendBuildMaterial(player);
+        }
+    }
+
+    /**
+     * The client builds the gauge only after the loading screen on the first visit, at 0 %, and
+     * takes over changes from then on. A warm place changes nothing, so it would stay there.
+     */
+    public static void onEnterSceneDone(Player player) {
+        if (isGranted(player)) {
+            stateOf(player).showUntil = System.currentTimeMillis() + SHOW_AGAIN_MS;
+        }
+    }
+
+    /** Runs with the player's tick: repeats the warmth, a hair off so that it counts as a change. */
+    static void onTick(Player player) {
+        var state = STATES.get(player.getUid());
+        if (state == null || state.showUntil == 0) return;
+        if (System.currentTimeMillis() > state.showUntil) state.showUntil = 0;
+        var team = player.getTeamManager() == null ? null : player.getTeamManager().getEntity();
+        if (team == null || !isGranted(player) || state.energy <= 1f) return;
+        player.sendPacket(
+                new PacketServerGlobalValueChangeNotify(
+                        team.getId(), ENERGY_GV, state.energy - 0.01f));
+        sendValues(player, state, false, true);
     }
 
     /** Handles an ABILITY_MIXIN_CHANGE_SNEZHNAYA_FRIGID_VAR invoke: one tick of the meter. */
@@ -219,34 +270,31 @@ public final class SnezhnayaFrigid {
         }
 
         var state = stateOf(player);
-        boolean changed;
+        float energy, frigid;
         synchronized (state) {
-            changed =
-                    state.apply(
-                            mixin.speed.get(),
-                            mixin.costType,
-                            mixin.priority,
-                            mixin.frigidOnly,
-                            System.currentTimeMillis());
+            energy = state.energy;
+            frigid = state.frigid;
+            state.apply(
+                    mixin.speed.get(),
+                    mixin.costType,
+                    mixin.priority,
+                    mixin.frigidOnly,
+                    System.currentTimeMillis());
         }
-        if (changed) sendValues(player, state);
+        // Only what moved: the gauge shows whichever of the two arrived last, so a Frigid of 0 sent
+        // along with every spent warmth kept it at 0 %.
+        sendValues(player, state, state.frigid != frigid, state.energy != energy);
     }
 
     private static AbilityMixinData resolveMixin(
             Player player, int instancedAbilityId, int localId) {
-        // The invoke names the ability by its position in the team control block we sent.
-        String name = null;
-        if (player.getTeamManager() != null) {
-            for (var embryo :
-                    player.getTeamManager().getAbilityControlBlock().getAbilityEmbryoListList()) {
-                if (embryo.getAbilityId() == instancedAbilityId) {
-                    name = GameData.getAbilityHashes().get(embryo.getAbilityNameHash());
-                    break;
-                }
-            }
-        }
+        String name =
+                player.getTeamManager() == null
+                        ? null
+                        : player.getTeamManager().getTeamAbilityName(instancedAbilityId);
         var mixin = mixinIn(name, localId);
-        if (mixin != null) return mixin;
+        // A known ability settles it; the other abilities' ids mean something else.
+        if (mixin != null || (name != null && FRIGID_ABILITIES.contains(name))) return mixin;
         for (String candidate : FRIGID_ABILITIES) {
             mixin = mixinIn(candidate, localId);
             if (mixin != null) return mixin;
@@ -259,10 +307,49 @@ public final class SnezhnayaFrigid {
         AbilityData data = GameData.getAbilityData(abilityName);
         if (data == null) return null;
         data.initialize();
-        return data.localIdToMixin.get(localId);
+        return mixinFor(data.localIdToMixin, localId);
     }
 
-    private static void sendValues(Player player, State state) {
+    /**
+     * The change-Frigid mixin an invoke names. The client's newer ability file has modifiers the
+     * resource pack's lacks, which shifts the modifier part of the id (bits 3-8). They carry no
+     * mixins, so the running mixin number (bits 9-14) still names the right one: 7.3 reports
+     * FrigidDoTick_Lv1 as 16060 where the pack's file gives 16044.
+     */
+    static AbilityMixinData mixinFor(Map<Integer, AbilityMixinData> mixins, int localId) {
+        var exact = mixins.get(localId);
+        if (exact != null && exact.type == AbilityMixinData.Type.KOANNHKDPII) return exact;
+        if ((localId & 7) != MODIFIER_MIXIN) return null;
+        for (var entry : mixins.entrySet()) {
+            int id = entry.getKey();
+            if ((id & 7) == MODIFIER_MIXIN
+                    && id >> 9 == localId >> 9
+                    && entry.getValue().type == AbilityMixinData.Type.KOANNHKDPII) {
+                modifierShift = (localId - id) >> 3;
+                return entry.getValue();
+            }
+        }
+        return null;
+    }
+
+    /**
+     * The LoseHP of a full Frigid gauge, by the same shift as {@link #mixinFor}. Null for anything
+     * else: only this one action is known to be what the shifted id means.
+     */
+    public static AbilityModifierAction loseHpAction(AbilityData data, int localId) {
+        if (modifierShift == 0 || !TEAM_ABILITIES.get(0).equals(data.abilityName)) return null;
+        return loseHpAction(data.localIdToAction, localId, modifierShift);
+    }
+
+    static AbilityModifierAction loseHpAction(
+            Map<Integer, AbilityModifierAction> actions, int localId, int shift) {
+        var action = actions.get(localId - (shift << 3));
+        return action != null && action.type == AbilityModifierAction.Type.LoseHP ? action : null;
+    }
+
+    /** The warmth goes last, see {@link #onInvoke}. */
+    private static void sendValues(
+            Player player, State state, boolean sendFrigid, boolean sendEnergy) {
         var team = player.getTeamManager() == null ? null : player.getTeamManager().getEntity();
         if (team == null) return;
         float energy, frigid;
@@ -270,9 +357,14 @@ public final class SnezhnayaFrigid {
             energy = state.energy;
             frigid = state.frigid;
         }
-        player.sendPacket(new PacketServerGlobalValueChangeNotify(team.getId(), ENERGY_GV, energy));
-        player.sendPacket(new PacketServerGlobalValueChangeNotify(team.getId(), FRIGID_GV, frigid));
-        sendBuildMaterial(player);
+        if (sendFrigid) {
+            player.sendPacket(
+                    new PacketServerGlobalValueChangeNotify(team.getId(), FRIGID_GV, frigid));
+        }
+        if (sendEnergy) {
+            player.sendPacket(
+                    new PacketServerGlobalValueChangeNotify(team.getId(), ENERGY_GV, energy));
+        }
     }
 
     /** Resends the Ice Creature build material after a build or removal changed it. */
@@ -323,6 +415,7 @@ public final class SnezhnayaFrigid {
         float frigid = 0f;
         private int heldPriority = -1;
         private long heldUntil = 0;
+        private volatile long showUntil = 0;
 
         public float getEnergy() {
             return energy;
@@ -357,9 +450,9 @@ public final class SnezhnayaFrigid {
             float oldEnergy = this.energy, oldFrigid = this.frigid;
             if ("Set".equals(costType)) {
                 if (frigidOnly) this.frigid = clamp(speed, MAX_FRIGID);
-                else this.energy = clamp(speed, MAX_ENERGY);
+                else setEnergy(speed);
             } else if ("Add".equals(costType)) {
-                this.energy = clamp(this.energy + speed, MAX_ENERGY);
+                setEnergy(this.energy + speed);
             } else if (frigidOnly || speed < 0) {
                 this.frigid = clamp(this.frigid + speed, MAX_FRIGID);
             } else {
@@ -368,6 +461,12 @@ public final class SnezhnayaFrigid {
                 this.frigid = clamp(this.frigid + (speed - spent), MAX_FRIGID);
             }
             return this.energy != oldEnergy || this.frigid != oldFrigid;
+        }
+
+        /** Frigid only stands while there is no warmth (SnezhnayaFrigid_HasEnergy clears it). */
+        void setEnergy(float value) {
+            this.energy = clamp(value, MAX_ENERGY);
+            if (this.energy > 0) this.frigid = 0;
         }
 
         private static float clamp(float value, float max) {

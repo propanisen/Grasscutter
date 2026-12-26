@@ -471,6 +471,17 @@ public class World implements Iterable<Player> {
         return transferPlayerToScene(player, teleportProps.build());
     }
 
+    /** Farther than this the client may not have the ground yet, and the player falls through. */
+    private static final double DIRECT_MOVE_RANGE = 150;
+
+    /** Whether a teleport within the open world has to go through the loading screen. */
+    static boolean needsLoading(SceneType type, Position from, Position to) {
+        return type == SceneType.SCENE_WORLD
+                && from != null
+                && to != null
+                && from.computeDistance(to) > DIRECT_MOVE_RANGE;
+    }
+
     public boolean transferPlayerToScene(Player player, TeleportProperties teleportProperties) {
         // Check if the teleport properties are valid.
         if (teleportProperties.getTeleportTo() == null)
@@ -526,6 +537,10 @@ public class World implements Iterable<Player> {
         // Move directly in the same scene.
         if (newScene == oldScene
                 && teleportProperties.getTeleportType() == TeleportType.COMMAND
+                && !needsLoading(
+                        newScene.getSceneType(),
+                        player.getPosition(),
+                        teleportProperties.getTeleportTo())
                 && PhlogistonRegion.contains(newScene.getId(), teleportProperties.getTeleportTo())
                         == player.isInNatlan()
                 && emu.grasscutter.game.player.SnezhnayaFrigid.contains(

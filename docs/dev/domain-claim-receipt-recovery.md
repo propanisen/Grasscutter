@@ -84,7 +84,7 @@ dungeon `4471` requests native root `83152600`, absent from the pinned
 `Server/DropTableExcelConfigData`, and has no prior `DungeonDrop.json` pool.
 The service correctly denied the claim before charging resin.
 
-To make these dungeons playable, `data/DungeonDrop.json` now includes
+To make these dungeons playable, `DungeonDrop.json` (resource pack, `Server/`) includes
 **explicit static compatibility pools** for the twelve IDs. Their reward
 **item identities** are checked against the 7.1 Fontaine weapon entry
 `DungeonEntryExcelConfigData.id=25`:

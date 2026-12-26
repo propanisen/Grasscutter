@@ -7,7 +7,7 @@
 
 How far the story gets on this server. Everything else is in [status.md](status.md).
 
-Last updated: 2026-12-21.
+Last updated: 2026-12-26.
 
 <!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
 Main story works up to: **The Fond Farewell**, Chapter I, Act III (Liyue).
@@ -22,7 +22,7 @@ Played from a new account, now at Adventure Rank 55:
 | Chapter I, Act I (Liyue) | ✅ Finished. |
 | Chapter I, Act II (Liyue) | ✅ Finished. |
 | Chapter I, Act III (Liyue) | ✅ Finished, from *The Floating Palace* to *The Fond Farewell*, including the fight with the three Guizhong Ballistas in *Turning Point*. |
-| Story Quests and side quests | ✅ Sixteen finished, see the list below. |
+| Story Quests and side quests | ✅ Eighteen finished, see the list below. |
 | *Caribert* (after Sumeru) | 🟡 Runs on a test account, with skipped steps. |
 | Snezhnaya Act I | 🟡 The start was tried on a test account. |
 | Nod-Krai Act VI | 🟡 On a test account up to *The Night the Moon Returns Home*, steps 602703/602704 (Columbina): entering the night version of Nasha Town works. |
@@ -31,7 +31,8 @@ Finished Story Quests and side quests: *Kaeya's Troubles*, *Kaeya's Gain*,
 *Mystery of the Arcadian Ruins*, *License to Glide*, *Glide With the Wind*, *Outrider Style*,
 *Mondstadt Glider*, *They Call Him Raptor*, *Collector of Anemo Sigils*, *In the Aftermath*,
 *Ministry Missions*, *The Secret of Nantianmen*, *An Ode to Yonder City*,
-*A Teapot to Call Home: Part I*, *A Teapot to Call Home: Part II* and *Idle Teapot Talk*.
+*A Teapot to Call Home: Part I*, *A Teapot to Call Home: Part II*, *Idle Teapot Talk*,
+*Exploding Population* and *Cooking Showdown* (Xiangling).
 
 Problems found on the way and fixed are in the [changelog](../CHANGELOG.md). The technical
 details are in [dev/story-playtest.md](dev/story-playtest.md).

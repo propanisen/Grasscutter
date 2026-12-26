@@ -163,6 +163,14 @@ public final class FileUtils {
     }
 
     public static Path getDataPath(String path) {
+        if (PackData.has(path)) {
+            Path file =
+                    PackData.choose(
+                            path,
+                            RESOURCES_PATH.resolve("Server").resolve(path),
+                            DATA_USER_PATH.resolve(path));
+            if (file != null) return file;
+        }
         Path userPath = DATA_USER_PATH.resolve(path);
         if (Files.exists(userPath)) return userPath;
         Path defaultPath = DATA_DEFAULT_PATH.resolve(path);

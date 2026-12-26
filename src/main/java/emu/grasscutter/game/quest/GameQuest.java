@@ -114,6 +114,7 @@ public class GameQuest {
         QuestTraceLog.started(this);
         RequiredStoryChapterSupport.onQuestStarted(this);
         UnplayableQuests.onQuestStarted(this);
+        QuestRecipes.giveMissing(this);
         if (this.mainQuestId == 1012 && this.subQuestId == 101210)
             LiyuePerfumeQuestSupport.sendFormulas(getOwner());
 

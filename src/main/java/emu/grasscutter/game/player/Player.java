@@ -1770,6 +1770,9 @@ public class Player implements PlayerHook, FieldFetch {
         this.getEnterHomeRequests().values().removeIf(this::expireEnterHomeRequest);
 
         this.getBuffManager().onTick();
+        SheerCold.onTick(this);
+        SnezhnayaFrigid.onTick(this);
+        AreaWeather.onTick(this);
 
         // Settles an Arlecchino burst whose damage frame never arrived - a cast that hit
         // nothing sends no AttackResult, so nothing else would ever clear the debt.

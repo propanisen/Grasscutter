@@ -96,7 +96,7 @@ final class DomainDropSafetyTest {
 
     @Test
     void fontaineWeaponDomainsHaveValidatedPayableCompatibilityPools() throws IOException {
-        var source = Files.readString(Path.of("data", "DungeonDrop.json"));
+        var source = Files.readString(Path.of("src/main/resources/defaults/data", "DungeonDrop.json"));
         DungeonDrop[] drops = new Gson().fromJson(source, DungeonDrop[].class);
         var pools = new HashMap<Integer, List<DungeonDropEntry>>();
         for (var drop : drops) {
@@ -168,7 +168,7 @@ final class DomainDropSafetyTest {
 
     @Test
     void actual4706CompatibilityPoolUsesOnlyExpectedArtifactFamilies() throws IOException {
-        var source = Files.readString(Path.of("data", "DungeonDrop.json"));
+        var source = Files.readString(Path.of("src/main/resources/defaults/data", "DungeonDrop.json"));
         DungeonDrop[] drops = new Gson().fromJson(source, DungeonDrop[].class);
         var pool =
                 Arrays.stream(drops)
@@ -246,7 +246,7 @@ final class DomainDropSafetyTest {
     @ValueSource(ints = {5000, 5001, 5002, 5008, 5050, 5100, 5101})
     void nativeRootIsPreferredOverExistingServerProxy(int dungeonId) throws IOException {
         // Upstream still includes these proxies; do not require deleting them.
-        var source = Files.readString(Path.of("data", "DungeonDrop.json"));
+        var source = Files.readString(Path.of("src/main/resources/defaults/data", "DungeonDrop.json"));
         DungeonDrop[] drops = new Gson().fromJson(source, DungeonDrop[].class);
         assertTrue(Arrays.stream(drops).anyMatch(drop -> drop.getDungeonId() == dungeonId));
         assertEquals(
@@ -257,7 +257,7 @@ final class DomainDropSafetyTest {
     @ParameterizedTest
     @ValueSource(ints = {4480, 4484, 4665, 4683, 4687, 5018, 5022, 5060, 5064})
     void weaponMaterialsInReliquaryProxyAreRejected(int dungeonId) throws IOException {
-        var source = Files.readString(Path.of("data", "DungeonDrop.json"));
+        var source = Files.readString(Path.of("src/main/resources/defaults/data", "DungeonDrop.json"));
         DungeonDrop[] drops = new Gson().fromJson(source, DungeonDrop[].class);
         Map<Integer, List<DungeonDropEntry>> byId = new HashMap<>();
         for (DungeonDrop drop : drops) {
@@ -275,7 +275,7 @@ final class DomainDropSafetyTest {
 
     @Test
     void rejectNewMalformedProxiesWithoutRequiringAnUnrelatedDataCleanup() throws IOException {
-        var source = Files.readString(Path.of("data", "DungeonDrop.json"));
+        var source = Files.readString(Path.of("src/main/resources/defaults/data", "DungeonDrop.json"));
         DungeonDrop[] drops = new Gson().fromJson(source, DungeonDrop[].class);
         // The upstream drop table still has six known entries with invalid item pools.
         // This PR does not rewrite the data. Any *new* invalid pool must fail CI.

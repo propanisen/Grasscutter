@@ -209,5 +209,5 @@ The first commit of this repository names the authors whose work it carries.
 
 ---
 
-Unofficial fan project, not affiliated with HoYoverse. Never use the login of your official account
-on a private server.
+Unofficial fan-made project for private servers you run yourself. Never use the login of your official
+account on a private server.

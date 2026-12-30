@@ -6,6 +6,7 @@ import static emu.grasscutter.scripts.constants.EventType.EVENT_UNLOCK_TRANS_POI
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.ScenePointEntry;
 import emu.grasscutter.data.excels.OpenStateData;
+import emu.grasscutter.game.gcg.GcgSystem;
 import emu.grasscutter.game.city.CityReputationManager;
 import emu.grasscutter.game.city.TribalReputationManager;
 import emu.grasscutter.game.props.ActionReason;
@@ -291,6 +292,9 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                 // created a Miliastra character (the client shows the start tips until then).
                 case OPEN_STATE_COND_PLAYER_BEYOND_LEVEL -> {
                     if (this.player.getBeyondAvatarId() == 0) return false;
+                }
+                case OPEN_STATE_COND_GCG_LEVEL -> {
+                    if (GcgSystem.levelOf(this.player) < condition.getParam()) return false;
                 }
                 case OPEN_STATE_CITY_REPUTATION_LEVEL -> {
                     int level = new CityReputationManager(this.player).level(condition.getParam());

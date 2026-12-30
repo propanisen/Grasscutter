@@ -202,11 +202,26 @@ Some entries of the events page do not come from this list, and this option does
 
 ### Miliastra Wonderland
 
-Every account gets the Wonderland currencies once, at its next login:
-`server.game.gameOptions.miliastraStartCurrency` (default `1000000` of each; `0` turns it off).
-The game does not show this balance yet, and the Miliastra merchant takes Primogems for now. To go
-into the Wonderland hall after the figure is made, players use `/gm wonderland`, see
-[status.md](status.md#activities).
+Every account gets one mail from Paimon with the currencies of the Wonderland:
+`server.game.gameOptions.miliastraStartCurrency` is the amount of each (default `1000000`; `0`
+sends no mail). Sender, title and text are in `server.game.joinOptions.wonderlandMail`. `/give` also
+takes the currencies: 231, 232 (for the event wishes) and 233 (for the standard wish).
+
+To go into the Wonderland hall, players use `/gm wonderland`. "Return to Teyvat" in the hall leads
+back.
+
+**The level editor.** "My Miliastra Wonderland" needs an official extra program on the PC of every
+player who wants to try a level there, the Miliastra Sandbox (about 550 MB). GCLauncher 0.11.7 and
+newer installs it by itself. The package comes from your server only, so type
+once in the server console:
+
+```
+editor download
+```
+
+This puts the package into `data/editor/`. **Do it soon:** the official address can stop offering
+7.3.0 when the next game version is out. Everything else, also for your players:
+[The level editor](level-editor.md).
 
 ### Battle Pass
 
@@ -503,7 +518,9 @@ In-game commands start with `/`; in the server console the `/` is left out. `hel
 `help <command> [subcommand...]` shows syntax and aliases. The console supports Tab completion and
 shows the matching syntax for invalid arguments.
 
-`cards auto on` lets the server play your cards in the card game, `cards auto off` gives them back.
+`cards auto on` lets the server play your cards in the card game until you log out, `cards auto off`
+gives them back. With the permission `player.cards.give`, `cards give all` (or the number of a
+card) adds cards to a collection and `cards exp <amount>` adds experience.
 
 Player selectors: `@UID`, `username@`, or `username@UID`. Account management is console-only.
 
@@ -516,6 +533,7 @@ Players without permissions can use `/gm`. The server's chat message at every lo
 | `/gm oculus status` | Oculi collected and left, per region. |
 | `/gm oculus offer` | Offers your oculi to the statue of this region, if its menu shows no offering. |
 | `/gm oculus collect <region\|all>` | Collects every oculus of a region into the bag (regions below). |
+| `editor download` | Loads the package for the level editor from the official address, so that the players get it from your server. `editor` shows whether it is there. Permission `server.editor`. |
 | `/gm wonderland` | Goes into the Miliastra Wonderland hall, or back to Teyvat from a hall (also `/gm hall`). Needs a Wonderland figure. |
 
 Regions: `mondstadt`, `liyue`, `dragonspine`, `inazuma`, `chasm`, `sumeru`, `fontaine`, `natlan`,

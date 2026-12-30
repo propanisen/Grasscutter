@@ -651,8 +651,8 @@ public class ConfigContainer {
         public int[] disabledActivities = {};
 
         /**
-         * Miliastra currency every player gets once (new and existing accounts), so the Miliastra
-         * merchant can be used. 0 turns it off.
+         * How much of each Miliastra currency every player gets once by mail (new and existing
+         * accounts), for the wishes and the merchant. 0 turns it off.
          */
         public int miliastraStartCurrency = 1_000_000;
 
@@ -894,6 +894,33 @@ public class ConfigContainer {
 
         /** More mails a new player gets after the welcome mail, each on its own. */
         public JoinOptions.Mail[] extraWelcomeMails = {genesisCrystalMail()};
+
+        /**
+         * The mail with the Miliastra currencies, once for every account. Its attachments come from
+         * {@link GameOptions#miliastraStartCurrency}, not from here.
+         */
+        public JoinOptions.Mail wonderlandMail = wonderlandMail();
+
+        static JoinOptions.Mail wonderlandMail() {
+            var mail = new JoinOptions.Mail();
+            mail.title = "The Wonderland is open!";
+            mail.sender = "Paimon";
+            mail.content =
+                    """
+                    Hey Traveler!
+
+                    Paimon has news worth celebrating: Miliastra Wonderland is open! Make your own \
+                    figure, dress it up and make a wish for new outfits.
+
+                    To mark the day, Paimon wants to give you a little something. It is attached to \
+                    this mail, and no, Paimon did not eat any of it!
+
+                    See you in the Wonderland!
+                    Paimon\
+                    """;
+            mail.items = new emu.grasscutter.game.mail.Mail.MailItem[0];
+            return mail;
+        }
 
         /** Genesis Crystals buy outfits in the shop, which has no way to pay for them here. */
         static JoinOptions.Mail genesisCrystalMail() {

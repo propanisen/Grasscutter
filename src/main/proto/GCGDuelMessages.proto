@@ -886,6 +886,8 @@ message GCGBossChallengeUpdateNotify {
 }
 
 message GCGTavernNpcInfoNotify {
+  repeated GCGTavernNpcInfo week_npc_list = 13; // name not yet verified in game
+  repeated GCGTavernNpcInfo const_npc_list = 10; // name not yet verified in game
   GCGTavernNpcInfo character_npc = 4;
 }
 
@@ -896,7 +898,9 @@ message GCGTavernNpcInfo {
 }
 
 message GCGWeekChallengeInfoNotify {
+  repeated ItemParam taken_reward_list = 3; // name not yet verified in game
   repeated GCGWeekChallengeInfo challenge_info_list = 9;
+  uint32 reward_level = 13;
   bool is_notify_npc_change = 12;
   uint32 next_refresh_time = 8;
 }
@@ -915,15 +919,15 @@ message GCGChallengeUpdateNotify {
 message GCGDSDataNotify {
   repeated GCGDSCardData card_list = 13;
   repeated GCGDSDeckData deck_list = 11;
-  repeated uint32 unlock_card_back_id_list = 4; // name not yet verified in game
-  repeated uint32 unlock_field_id_list = 10; // name not yet verified in game
-  repeated uint32 unlock_card_face_id_list = 5; // name not yet verified in game
+  repeated uint32 unlock_card_back_id_list = 4;
+  repeated uint32 unlock_field_id_list = 10;
+  repeated uint32 unlock_deck_id_list = 5;
   uint32 cur_deck_id = 2;
 }
 
 message GCGDSCardData {
-  repeated uint32 face_type_list = 12; // name not yet verified in game
-  repeated uint32 proficiency_reward_taken_list = 8; // name not yet verified in game
+  repeated uint32 face_type_list = 8;
+  repeated uint32 proficiency_reward_taken_list = 12;
   uint32 face_type = 1;
   uint32 card_id = 10;
   uint32 num = 2;
@@ -949,6 +953,36 @@ message GCGDSCardNumChangeNotify {
 message GCGDSCardProficiencyNotify {
   uint32 card_id = 15;
   uint32 proficiency = 5;
+}
+
+// Card -> which of its rewards, counted from 1.
+message GCGDSTakeCardProficiencyRewardReq {
+  repeated Uint32Pair reward_list = 4;
+}
+
+message GCGDSTakeCardProficiencyRewardRsp {
+  repeated Uint32Pair taken_list = 9;
+  repeated Uint32Pair failed_list = 3;
+  int32 retcode = 6;
+}
+
+// The client writes and reads the codes itself; the server only says whether it may.
+message GCGDSDeckCodeReq {
+  string deck_code = 15;
+}
+
+message GCGDSDeckCodeRsp {
+  string deck_code = 4;
+  int32 retcode = 1;
+}
+
+message GCGDSImportDeckCodeReq {
+  string deck_code = 1;
+}
+
+message GCGDSImportDeckCodeRsp {
+  string deck_code = 5;
+  int32 retcode = 2;
 }
 
 message GCGDSDeckSaveReq {
@@ -993,6 +1027,7 @@ message GCGDSChangeDeckNameRsp {
 
 message GCGDSChangeCardBackReq {
   uint32 card_back_id = 9;
+  bool is_all_decks = 5;
   uint32 deck_id = 4;
 }
 
@@ -1008,8 +1043,46 @@ message GCGDSChangeCardFaceRsp {
 }
 
 message GCGDSChangeFieldReq {
+  bool is_all_decks = 12;
   uint32 deck_id = 2;
   uint32 field_id = 7;
+}
+
+message GCGDSCurDeckChangeNotify {
+  uint32 deck_id = 1;
+}
+
+message GCGDSCardFaceUnlockNotify {
+  uint32 card_id = 2;
+  uint32 face_type = 8;
+}
+
+message GCGDSDeckUnlockNotify {
+  uint32 deck_id = 4;
+}
+
+message GCGDSChangeCurDeckRsp {
+  uint32 deck_id = 14;
+  int32 retcode = 9;
+}
+
+message GCGDSDeleteDeckRsp {
+  uint32 deck_id = 5;
+  int32 retcode = 14;
+}
+
+message GCGDSChangeCardBackRsp {
+  bool is_all_decks = 11; // name not yet verified in game
+  uint32 deck_id = 6;
+  uint32 card_back_id = 1;
+  int32 retcode = 3;
+}
+
+message GCGDSChangeFieldRsp {
+  bool is_all_decks = 11; // name not yet verified in game
+  uint32 deck_id = 10;
+  uint32 field_id = 12;
+  int32 retcode = 3;
 }
 
 message GCGDSCardBackUnlockNotify {
@@ -1232,4 +1305,36 @@ enum GCGSkillHpChangeType {
   GCG_SKILL_HP_CHANGE_TYPE_NONE = 0;
   GCG_SKILL_HP_CHANGE_TYPE_DAMAGE = 1;
   GCG_SKILL_HP_CHANGE_TYPE_HEAL = 2;
+}
+
+message GCGTCInviteReq {
+  uint32 character_id = 8;
+  uint32 level_id = 11;
+}
+
+message GCGTCInviteRsp {
+  uint32 character_id = 9;
+  int32 retcode = 10;
+}
+
+message GCGTCTavernChallengeDataNotify {
+  repeated GCGTCTavernChallengeData tavern_challenge_list = 4;
+}
+
+message GCGTCTavernChallengeUpdateNotify {
+  GCGTCTavernChallengeData tavern_challenge = 15;
+}
+
+message GCGTCTavernChallengeData {
+  repeated uint32 unlock_level_id_list = 3;
+  uint32 character_id = 5;
+}
+
+message GCGTCTavernInfoNotify {
+  bool is_last_duel_win = 13;
+  uint32 character_id = 4;
+  uint32 avatar_id = 5;
+  uint32 level_id = 12;
+  uint32 element_type = 2;
+  uint32 point_id = 9;
 }

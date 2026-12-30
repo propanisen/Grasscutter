@@ -64,7 +64,16 @@ public final class InvestigationHandbookHelper {
     private InvestigationHandbookHelper() {}
 
     private static boolean isHandbookChapterId(int id) {
-        return (id >= 10000 && id < 20000) || (id >= 30000 && id < 40000);
+        return (id >= 10000 && id < 20000) || (id >= 30000 && id < 40000) || isCardGame(id);
+    }
+
+    /** The parts of the card game's handbook; each opens after the reward of the one before. */
+    private static boolean isCardGame(int chapterId) {
+        return chapterId > 40000 && chapterId < 50000;
+    }
+
+    private static int rewardMultiplier(int chapterId) {
+        return isCardGame(chapterId) ? 1 : REWARD_MULTIPLIER;
     }
 
     public static void onPlayerLogin(Player player) {
@@ -270,6 +279,7 @@ public final class InvestigationHandbookHelper {
                 if (!grantReward(
                         player,
                         target.rewardId,
+                        rewardMultiplier(target.investigationId),
                         emu.grasscutter.game.props.ActionReason.InvestigationTargetReward)) {
                     return 1;
                 }
@@ -303,7 +313,7 @@ public final class InvestigationHandbookHelper {
                             questId,
                             target.id,
                             target.rewardId,
-                            REWARD_MULTIPLIER);
+                            rewardMultiplier(target.investigationId));
             return 0;
         } catch (Throwable t) {
             Grasscutter.getLogger().warn("Investigation claimTarget failed: {}", t.toString());
@@ -343,6 +353,7 @@ public final class InvestigationHandbookHelper {
                 if (!grantReward(
                         player,
                         chapter.rewardId,
+                        rewardMultiplier(chapterId),
                         emu.grasscutter.game.props.ActionReason.InvestigationReward)) {
                     return 1;
                 }
@@ -369,7 +380,9 @@ public final class InvestigationHandbookHelper {
                             player.getUid(),
                             chapterId,
                             chapter.rewardId,
-                            REWARD_MULTIPLIER);
+                            rewardMultiplier(chapterId));
+            // The next part of the card game's handbook is open now.
+            if (isCardGame(chapterId)) onPlayerLogin(player);
             return 0;
         } catch (Throwable t) {
             Grasscutter.getLogger().warn("Investigation claimChapter failed: {}", t.toString());
@@ -392,7 +405,10 @@ public final class InvestigationHandbookHelper {
     }
 
     private static boolean grantReward(
-            Player player, int rewardId, emu.grasscutter.game.props.ActionReason reason) {
+            Player player,
+            int rewardId,
+            int multiplier,
+            emu.grasscutter.game.props.ActionReason reason) {
         if (rewardId <= 0) {
             return true;
         }
@@ -406,7 +422,7 @@ public final class InvestigationHandbookHelper {
             items.addAll(
                     InventoryGrantBuilder.create(
                             GameData.getItemDataMap().get(item.getId()),
-                            Math.multiplyExact(item.getCount(), REWARD_MULTIPLIER),
+                            Math.multiplyExact(item.getCount(), multiplier),
                             1));
         }
         return !items.isEmpty() && player.getInventory().addItems(items, reason).allAccepted();
@@ -505,6 +521,10 @@ public final class InvestigationHandbookHelper {
     }
 
     private static int computeSnapshotProgress(Player player, TargetDef target) {
+        if (isCardGame(target.investigationId)) {
+            return emu.grasscutter.game.gcg.GcgHandbook.progress(
+                    player, target.trigger, target.params);
+        }
         WatcherTriggerType type = target.triggerType;
         if (type == null || type == WatcherTriggerType.TRIGGER_NONE) {
             return 0;
@@ -850,6 +870,12 @@ public final class InvestigationHandbookHelper {
         if (chapter == null) {
             return false;
         }
+        if (isCardGame(chapter.id)
+                && chapter.previous != 0
+                && player.getPlayerProgress().getInvestigationChapterState(chapter.previous)
+                        != STATE_REWARD_TAKEN) {
+            return false;
+        }
         if (chapter.unlockLevel > 0 && level < chapter.unlockLevel) {
             return false;
         }
@@ -897,6 +923,7 @@ public final class InvestigationHandbookHelper {
                     def.rewardId = obj.has("rewardId") ? obj.get("rewardId").getAsInt() : 0;
                     CHAPTERS.add(def);
                     CHAPTERS_BY_ID.put(def.id, def);
+                    if (isCardGame(id) && CHAPTERS_BY_ID.containsKey(id - 1)) def.previous = id - 1;
                 }
             }
             var targetPath =
@@ -923,7 +950,11 @@ public final class InvestigationHandbookHelper {
                         JsonObject tc = obj.getAsJsonObject("triggerConfig");
                         String typeName =
                                 tc.has("triggerType") ? tc.get("triggerType").getAsString() : "";
-                        def.triggerType = WatcherTriggerType.getTypeByName(typeName);
+                        def.trigger = typeName;
+                        def.triggerType =
+                                isCardGame(investigationId)
+                                        ? WatcherTriggerType.TRIGGER_NONE
+                                        : WatcherTriggerType.getTypeByName(typeName);
                         def.params = new ArrayList<>();
                         if (tc.has("paramList") && tc.get("paramList").isJsonArray()) {
                             for (JsonElement pe : tc.getAsJsonArray("paramList")) {
@@ -1036,6 +1067,7 @@ public final class InvestigationHandbookHelper {
         int id;
         int unlockLevel;
         int openStateId;
+        int previous;
         int rewardId;
     }
 
@@ -1045,6 +1077,7 @@ public final class InvestigationHandbookHelper {
         int progress;
         int rewardId;
         int questId;
+        String trigger = "";
         WatcherTriggerType triggerType;
         List<String> params = List.of();
         Set<Integer> gadgetIdSet = new HashSet<>();

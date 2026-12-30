@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// The outfit catalogue a player has chosen as the next one of the standard wish.
+message _BeyondGachaWishInfo {
+  uint32 wish_item_id = 1;
+  // The game shows that the next choice costs nothing.
+  bool is_free = 14;
+}

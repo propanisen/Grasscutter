@@ -43,6 +43,17 @@ public final class LuaShellTest {
     }
 
     @Test
+    @DisplayName("the pattern leaves the level number of a Wonderland alone")
+    public void patternOnlyTakesTheWordUid() throws Exception {
+        byte[] b = shell();
+        String pattern = "%f[%w]UID:";
+        int start = asText(b).indexOf(pattern);
+        assertTrue(start > 0, "no pattern in the shell");
+        assertEquals(4, b[start - 2] & 0xFF, "string type tag");
+        assertEquals(pattern.length() + 1, b[start - 1] & 0xFF, "length byte");
+    }
+
+    @Test
     @DisplayName("keeps the UID prefix and the version placeholder, drops the build hash")
     public void contentIsAsExpected() throws Exception {
         String text = asText(shell());

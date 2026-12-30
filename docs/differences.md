@@ -13,6 +13,7 @@ because they do not work yet are listed in [status.md](status.md) instead.
 | Story Keys | one per 8 commissions, at most 3 kept | Always at least 8, used ones come back at once. | `storyKeys` |
 | Welcome mail | none | 1,000,000 Primogems and 10,000,000 Mora. | `joinOptions.welcomeMail` |
 | Genesis Crystals | bought with money | 100,000 in a second welcome mail, for outfits in the shop. | `joinOptions.extraWelcomeMails` |
+| Wonderland currencies | earned or bought | 1,000,000 of each once by mail. | `miliastraStartCurrency` |
 | Paid Battle Pass track | bought with money | Can be given to every player, or to one with `battlepass paid on`. | `battlePassPaidForAll` |
 | Release notes | announcements board | The notes of the last five releases on the board, and a short mail for every new one. | |
 | Birthday letters | characters up to 3.4 write their own | For later characters Paimon writes the letter. | `birthdayMail.characterLetters` |
@@ -63,8 +64,17 @@ be bought right in the wish screen with Primogems or Genesis Crystals.
 
 | What | Official game | Here | Setting |
 | --- | --- | --- | --- |
-| Autoplay | Not available. | On PC a button on the table (T, or L3 on a controller), on Android `/cards auto on` in the chat, lets the server play your cards. Not in Diona's lessons and the first duel against Sucrose. | |
+| Autoplay | Not available. | On PC a button on the table (T, or L3 on a controller), on Android `/cards auto on` in the chat, lets the server play your cards until you log out. Not in Diona's lessons and the first duel against Sucrose. | |
 | Strength of the opponents | Set per opponent. | Chosen by this server: weakest in the quest, strongest in the boss duels. | |
+
+## Miliastra Wonderland
+
+| What | Official game | Here | Setting |
+| --- | --- | --- | --- |
+| Event wishes | One or two at a time. | All 20 at once; each figure sees those with its own outfits. | |
+| Next outfit catalogue in the standard wish | Costs a currency. | Free. | |
+| Levels from the editor | Reviewed before others can play them. | There for everyone at once, nobody reviews them. | |
+| Miliastra Sandbox for the editor | Installed by the official launcher. | The server owner loads it once, GCLauncher gets it from this server. | `data/editor/` |
 
 ## Imaginarium Theater
 

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondExpressionInfo.proto";
+
+// 7.3 number 2800 (quick bar of emotes and poses).
+message BeyondSetExpressionReq {
+  uint64 avatar_guid = 3;
+  repeated _BeyondExpressionInfo expression_list = 5;
+}

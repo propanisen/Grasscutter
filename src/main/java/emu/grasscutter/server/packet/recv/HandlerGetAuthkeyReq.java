@@ -9,6 +9,6 @@ public class HandlerGetAuthkeyReq extends PacketHandler {
 
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
-        session.send(new PacketGetAuthkeyRsp(payload));
+        session.send(new PacketGetAuthkeyRsp(payload, session.getPlayer().getUid()));
     }
 }

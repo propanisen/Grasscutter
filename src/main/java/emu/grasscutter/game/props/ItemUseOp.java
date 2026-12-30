@@ -52,7 +52,12 @@ public enum ItemUseOp {
     /** Read from the item data by name; its real number is not known, so this one is made up. */
     ITEM_USE_ADD_SNEZHNAYA_ENERGY(-100),
     /** Made up as well. */
-    ITEM_USE_UNLOCK_PHOTOGRAPH_POSE(-101);
+    ITEM_USE_UNLOCK_PHOTOGRAPH_POSE(-101),
+    /** These four too. */
+    ITEM_USE_GAIN_GCG_CARD(-102),
+    ITEM_USE_GAIN_GCG_CARD_FACE(-103),
+    ITEM_USE_GAIN_GCG_CARD_BACK(-104),
+    ITEM_USE_GAIN_GCG_CARD_FIELD(-105);
 
     private static final Int2ObjectMap<ItemUseOp> map = new Int2ObjectOpenHashMap<>();
 

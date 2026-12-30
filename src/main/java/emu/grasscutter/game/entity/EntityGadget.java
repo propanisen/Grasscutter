@@ -1032,6 +1032,10 @@ public class EntityGadget extends EntityBaseGadget {
         return info;
     }
 
+    /** What this is in a Wonderland from the editor. */
+    @Setter
+    private java.util.function.Supplier<BeyondGraph._GraphEntityInfo> wonderlandEntity;
+
     @Override
     public SceneEntityInfo toProto() {
         EntityAuthorityInfo authority =
@@ -1117,6 +1121,8 @@ public class EntityGadget extends EntityBaseGadget {
         }
 
         entityInfo.setGadget(gadgetInfo);
+        if (this.wonderlandEntity != null)
+            entityInfo.setBeyondEntity(this.wonderlandEntity.get());
 
         return entityInfo.build();
     }

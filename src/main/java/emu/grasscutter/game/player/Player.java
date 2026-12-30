@@ -113,6 +113,14 @@ public class Player implements PlayerHook, FieldFetch {
         return beyondInventory;
     }
 
+    @Getter @Setter private emu.grasscutter.game.beyond.PrivateHall privateHall;
+    /** The Wonderland level this player is in or on the way to. */
+    @Transient @Getter @Setter private emu.grasscutter.game.beyond.WonderlandRun beyondLevel;
+
+    /** Where the player was before the Wonderland editor, null outside of it. */
+    @Transient @Getter @Setter private emu.grasscutter.game.beyond.WonderlandRun.Origin beyondEditorOrigin;
+    /** The Wonderland this player is building right now. */
+    @Transient @Getter @Setter private emu.grasscutter.game.beyond.WonderlandDraft beyondDraft;
     @Transient @Getter @Setter private boolean beyondPartyActive;
     @Transient @Getter @Setter private int beyondPartyPreviousIndex;
     @Getter private int profileFrameId = 100011;
@@ -171,6 +179,9 @@ public class Player implements PlayerHook, FieldFetch {
 
     /** Hangout Event chapter -> progress. Replaced as a whole, see HangoutManager. */
     private volatile Map<Integer, HangoutRecord> hangouts;
+
+    /** Cards, decks and level in the card game. Replaced as a whole, see GcgCollection. */
+    @Getter @Setter private volatile emu.grasscutter.game.gcg.GcgRecord gcgRecord;
 
     /** Fishing spot -> the fish caught there. */
     private volatile Map<Integer, FishPoolRecord> fishPools;
@@ -1586,6 +1597,8 @@ public class Player implements PlayerHook, FieldFetch {
                         .setSignature(this.getSignature())
                         .setBeyondProfilePicture(
                                 emu.grasscutter.game.beyond.BeyondPlayerProfiles.picture(this))
+                        .setBeyondPlayerLevel(
+                                emu.grasscutter.game.beyond.BeyondPlayerProfiles.LEVEL)
                         .setProfilePicture(
                                 ProfilePictureHelper.toProto(this.getHeadImage()).toBuilder()
                                         .setProfileFrameId(this.getProfileFrameId())
@@ -2159,7 +2172,9 @@ public class Player implements PlayerHook, FieldFetch {
         // the world is what fires ENTER_MY_WORLD and lets the quest's own fail/rollback execs
         // restart the segment, so send the player back to where they walked in from.
         savedScene = GameData.getSceneDataMap().get(this.getSceneId());
-        if (savedScene != null && savedScene.getSceneType() == SceneType.SCENE_DUNGEON) {
+        if (savedScene != null
+                && (savedScene.getSceneType() == SceneType.SCENE_DUNGEON
+                        || savedScene.getSceneType() == SceneType.SCENE_BEYOND_EDIT)) {
             var originScene = this.prevSceneForDungeon > 0 ? this.prevSceneForDungeon : 3;
             var originPos = this.getPrevPosForDungeon();
             this.setSceneId(originScene);
@@ -2197,9 +2212,13 @@ public class Player implements PlayerHook, FieldFetch {
         session.send(new PacketCraftingAvatarDataNotify());
         session.send(new PacketAvatarWeaponSkinDataNotify(this));
         emu.grasscutter.game.beyond.BeyondAvatarSystem.restoreAvatarGuid(this);
-        emu.grasscutter.game.beyond.BeyondInventorySystem.grantStartCurrency(this);
         session.send(new PacketBeyondAvatarCostumeDataNotify(this));
+        if (this.beyondAvatarGuid != 0)
+            session.send(new PacketBeyondCurAvatarNotify(this.beyondAvatarGuid));
         session.send(new PacketBeyondInventoryDataNotify(this));
+        session.send(new PacketBeyondWalletNotify(this));
+        session.send(new PacketBeyondUploadSlotsNotify());
+        session.send(new PacketBeyondArchiveListNotify(this));
         session.send(new PacketBeyondGachaBriefInfoNotify());
         // 登录时下发头像/头像框数据：否则重登后个人主页的头像框会显示成"?"，要重新应用一次才恢复。
         // (HandlerMiao21517 修复头像框时发的也是这一组：25989+6326+4162。)
@@ -2308,6 +2327,8 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public void onLogout() {
+        emu.grasscutter.game.beyond.BeyondEditorFiles.close(this.getUid());
+        emu.grasscutter.game.beyond.BeyondWebKeys.close(this.getUid());
         try {
             // Tests and tooling can tear a player down without ever attaching a session. There is
             // no server-side state to clean up then, but the saves below must still run.

@@ -3,6 +3,7 @@ package emu.grasscutter.server.packet.recv;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.ItemData;
+import emu.grasscutter.game.gcg.*;
 import emu.grasscutter.game.inventory.*;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
@@ -50,12 +51,16 @@ public class HandlerBuyGoodsReq extends PacketHandler {
         if (ShopSystem.isMiliastraShop(shopType)) {
             return buyMiliastra(player, goods, shopType, buyCount);
         }
+        if (ShopSystem.isCardShop(shopType) && !GcgCollection.canBuy(player, goods.getPrecondition())) {
+            return new PacketBuyGoodsRsp(Retcode.RET_SHOP_CONTENT_NOT_MATCH);
+        }
         PacketBuyGoodsRsp response;
         synchronized (player.getInventory()) {
             response =
                     purchase(
                             player, shop.getArtifactShop(), goods, shopType, buyCount);
         }
+        if (ShopSystem.isCardShop(shopType)) GcgHandbook.check(player);
         return response;
     }
 

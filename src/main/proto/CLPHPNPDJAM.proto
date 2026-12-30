@@ -5,6 +5,6 @@ import "OPIACMKDFKA.proto";
 // Pinned 7.2 reference; unresolved field names retained.
 message CLPHPNPDJAM {
   uint32 bgm_id = 4;
-  repeated OPIACMKDFKA MPBCKJPMHAJ = 20000;
-  repeated HFLHAECFNGC MNIOABLBNJB = 20001;
+  repeated OPIACMKDFKA MPBCKJPMHAJ = 8;
+  repeated HFLHAECFNGC MNIOABLBNJB = 15;
 }

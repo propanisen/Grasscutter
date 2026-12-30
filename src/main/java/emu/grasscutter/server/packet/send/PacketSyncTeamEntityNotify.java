@@ -41,12 +41,13 @@ public class PacketSyncTeamEntityNotify extends BasePacket {
                 }
 
                 // Set info
-                TeamEntityInfo info =
+                var info =
                         TeamEntityInfo.newBuilder()
                                 .setTeamEntityId(p.getTeamManager().getEntity().getId())
                                 .setAuthorityPeerId(p.getPeerId())
-                                .setTeamAbilityInfo(phlogiston)
-                                .build();
+                                .setTeamAbilityInfo(phlogiston);
+                emu.grasscutter.game.beyond.WonderlandLogic.describePlayer(p)
+                        .ifPresent(info::setBeyondEntity);
 
                 proto.addTeamEntityInfoList(info);
             }

@@ -478,6 +478,8 @@ public class EntityAvatar extends GameEntity {
         entityInfo.addPropList(pair);
 
         entityInfo.setAvatar(this.getSceneAvatarInfo());
+        emu.grasscutter.game.beyond.WonderlandLogic.describeCharacter(this.getPlayer())
+                .ifPresent(entityInfo::setBeyondEntity);
 
         return entityInfo.build();
     }
@@ -585,6 +587,7 @@ public class EntityAvatar extends GameEntity {
         super.move(event.getDestination(), rotation);
         this.getPlayer().refreshPhlogistonRegion();
         emu.grasscutter.game.player.SnezhnayaFrigid.refresh(this.getPlayer());
+        emu.grasscutter.game.beyond.BeyondLevelSystem.onMove(this.getPlayer());
     }
 
     @Override

@@ -130,6 +130,14 @@ public class PacketPlayerEnterSceneNotify extends BasePacket {
             proto.setPrevPos(teleportProperties.getPrevPos().toProto());
         }
 
+        emu.grasscutter.game.beyond.BeyondLevelSystem.sceneInfo(target, teleportProperties.getSceneId())
+                .ifPresent(proto::setBeyondLevelScene);
+        if (emu.grasscutter.game.beyond.BeyondEditorSystem.isEditorScene(teleportProperties.getSceneId())) {
+            // Without it the game shows the empty scene and never opens the editor.
+            proto.setBeyondEditorScene(
+                    emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.newBuilder().setIsEdit(true));
+        }
+
         if (teleportProperties.getDungeonId() != 0) {
             proto.setDungeonId((teleportProperties.getDungeonId() ^ 27544) - 17829);
         }

@@ -17,6 +17,7 @@ import "SceneGadgetInfo.proto";
 import "SceneMonsterInfo.proto";
 import "SceneNpcInfo.proto";
 import "ServerBuff.proto";
+import "_BeyondGraph.proto";
 import "_InterpolateMoveInfo.proto";
 
 message SceneEntityInfo {
@@ -39,6 +40,7 @@ message SceneEntityInfo {
   uint32 entity_id = 2;
   ProtEntityType entity_type = 1;
   uint32 LDAODDFLPGB = 26;
+  _GraphEntityInfo _beyond_entity = 24;
   oneof entity {
     SceneAvatarInfo avatar = 10;
     SceneMonsterInfo monster = 11;

@@ -1,6 +1,7 @@
 package emu.grasscutter.server.packet.send;
 
 import com.google.protobuf.UnknownFieldSet;
+import emu.grasscutter.game.beyond.BeyondWebKeys;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.GetAuthkeyRspOuterClass.GetAuthkeyRsp;
 import emu.grasscutter.utils.logging.SilentErrors;
@@ -9,8 +10,8 @@ import java.util.UUID;
 
 /**
  * Answers the client's request for a web page key. The client asks for one before it opens a web
- * page such as the feedback page, and shows "internal server error" if the answer is an error. This
- * server's pages need no key, so any key will do.
+ * page such as the feedback page, and shows "internal server error" if the answer is an error. Only
+ * the pages of the level editor need to know the player, for the others any key will do.
  */
 public class PacketGetAuthkeyRsp extends BasePacket {
 
@@ -19,13 +20,21 @@ public class PacketGetAuthkeyRsp extends BasePacket {
     }
 
     public PacketGetAuthkeyRsp(byte[] request) {
+        this(request, 0);
+    }
+
+    public PacketGetAuthkeyRsp(byte[] request, int uid) {
         super(PacketOpcodes.GetAuthkeyRsp);
+        var app = authAppid(request);
 
         GetAuthkeyRsp proto =
                 GetAuthkeyRsp.newBuilder()
                         .setRetcode(0)
-                        .setAuthkey(UUID.randomUUID().toString().replace("-", ""))
-                        .setAuthAppid(authAppid(request))
+                        .setAuthkey(
+                                app.equals(BeyondWebKeys.APP) && uid != 0
+                                        ? BeyondWebKeys.of(uid)
+                                        : UUID.randomUUID().toString().replace("-", ""))
+                        .setAuthAppid(app)
                         .setAuthkeyVer(1)
                         .setSignType(2)
                         .setGameBiz("hk4e_global")

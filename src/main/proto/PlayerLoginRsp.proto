@@ -10,9 +10,11 @@ import "NGKOPBGLDJM.proto";
 import "ResVersionConfig.proto";
 import "ShortAbilityHashPair.proto";
 import "StopServerInfo.proto";
+import "_BeyondLevel.proto";
 
 message PlayerLoginRsp {
   string next_resource_url = 1215;
+  _BeyondSandboxVersion _beyond_sandbox_version = 1291;
   StopServerInfo stop_server_info = 20000;
   string msg = 1817;
   bytes player_data = 5;

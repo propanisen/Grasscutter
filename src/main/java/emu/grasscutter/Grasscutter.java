@@ -170,6 +170,8 @@ public final class Grasscutter {
             httpServer.addRouter(AnnouncementsHandler.class);
             httpServer.addRouter(FeedbackPageHandler.class);
             httpServer.addRouter(NewsPageHandler.class);
+            httpServer.addRouter(emu.grasscutter.server.http.handlers.MiliastraWebHandler.class);
+            httpServer.addRouter(emu.grasscutter.server.http.handlers.EditorPackageHandler.class);
             httpServer.addRouter(AccountPageHandler.class);
             httpServer.addRouter(AuthenticationHandler.class);
             httpServer.addRouter(GachaHandler.class);

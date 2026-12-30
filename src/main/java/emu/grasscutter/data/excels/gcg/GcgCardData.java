@@ -18,6 +18,7 @@ public class GcgCardData extends GameResource {
     String tokenToShow;
 
     List<Integer> skillList;
+    List<String> tagList;
 
     @Override
     public int getId() {

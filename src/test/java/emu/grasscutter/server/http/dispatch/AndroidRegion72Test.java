@@ -1,6 +1,7 @@
 package emu.grasscutter.server.http.dispatch;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -35,5 +36,12 @@ class AndroidRegion72Test {
                 "7.2_live",
                 RegionHandler.withMirror("7.2_live", "http://192.168.178.30:8088/mirror"));
         assertNull(RegionHandler.withMirror(null, "http://192.168.178.30:8088/mirror"));
+    }
+
+    @Test
+    void onlyTheWindowsHotfixIsDroppedWithoutAMirror() {
+        assertTrue(RegionHandler.needsMirror("OSRELWin7.3.0", "{mirror}/client_design_data/x"));
+        assertFalse(RegionHandler.needsMirror("OSRELWin7.3.0", "https://example.org/x"));
+        assertFalse(RegionHandler.needsMirror("OSRELAndroid7.3.0", "{mirror}/x"));
     }
 }

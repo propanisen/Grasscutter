@@ -233,8 +233,7 @@ public final class RegionHandler implements Router {
         String versionName = ctx.queryParam("version");
         String regionName = ctx.pathParam("region");
         var region = regions.get(regionName);
-        var loadedHotfix = RegionVersionConfigLoader.load(versionName).orElse(null);
-
+        var loadedHotfix = usableHotfix(versionName);
         if (loadedHotfix != null) {
             Grasscutter.getLogger()
                     .debug(
@@ -552,6 +551,14 @@ public final class RegionHandler implements Router {
         regionInfo.setDataUrl(withMirror(regionInfo.getDataUrl(), mirrorBase));
         regionInfo.setResourceUrlBak(withMirror(regionInfo.getResourceUrlBak(), mirrorBase));
         regionInfo.setDataUrlBak(withMirror(regionInfo.getDataUrlBak(), mirrorBase));
+        // Fields 37-47: addresses of the Miliastra web services. Each one gets its number in the path.
+        for (int number = 37; number <= 47; number++)
+            regionInfo.setField(
+                    RegionInfo.getDescriptor().findFieldByNumber(number),
+                    getEffectiveDispatchDomain(ctx)
+                            + emu.grasscutter.server.http.handlers.MiliastraWebHandler.PATH
+                            + "/"
+                            + number);
         // Point feedback at this server's project instead of the official support page.
         // Feedback opens this server's own page in the game's browser.
         String feedbackUrl = feedbackUrl();
@@ -590,6 +597,13 @@ public final class RegionHandler implements Router {
         return getEffectiveDispatchDomain(ctx) + emu.grasscutter.server.http.HttpServer.MIRROR_PATH;
     }
 
+    /** The PC game stops with error -9107 when its hotfix data is not there; phones need the file. */
+    static boolean needsMirror(String versionName, String dataUrl) {
+        return versionName != null
+                && versionName.contains("Win")
+                && dataUrl.startsWith(MIRROR_PLACEHOLDER);
+    }
+
     static String withMirror(String url, String mirrorBase) {
         return url == null ? null : url.replace(MIRROR_PLACEHOLDER, mirrorBase);
     }
@@ -625,6 +639,32 @@ public final class RegionHandler implements Router {
         public String getBase64() {
             return this.base64;
         }
+    }
+
+    /** The region file for this client version, or null when there is none or it cannot be used. */
+    private static RegionVersionConfigLoader.LoadedRegion usableHotfix(String versionName) {
+        var hotfix = RegionVersionConfigLoader.load(versionName).orElse(null);
+        if (hotfix != null
+                && needsMirror(versionName, hotfix.regionInfo().getDataUrl())
+                && emu.grasscutter.server.http.HttpServer.mirrorDirectory() == null) {
+            Grasscutter.getLogger()
+                    .warn(
+                            "[Dispatch] {} is ignored: its data comes from the download mirror, but"
+                                    + " server.http.mirrorPath names no folder",
+                            hotfix.source());
+            return null;
+        }
+        return hotfix;
+    }
+
+    /**
+     * The region data a client of this version was started with. The login answer has to repeat its
+     * version numbers: a client that sees others there leaves the login half done.
+     */
+    public static RegionInfo regionInfoOf(String versionName) {
+        var hotfix = usableHotfix(versionName);
+        if (hotfix != null) return hotfix.regionInfo();
+        return java.util.Objects.requireNonNull(getCurrentRegion()).getRegionInfo();
     }
 
     /**

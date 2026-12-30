@@ -1,0 +1,137 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "_BeyondHallAuthMode.proto";
+import "_BeyondPlayerSocialInfo.proto";
+import "OnlinePlayerInfo.proto";
+// The private halls of other players. The game only has made-up names for these messages.
+message _BeyondHallAuth {
+  _BeyondHallAuthMode.Value auth_mode = 2;
+  repeated uint32 invited_uid_list = 13;
+}
+message _BeyondHallText {
+  repeated uint32 tag_list = 2;
+  string description = 6;
+}
+message _BeyondHallListState {
+  repeated uint32 player_uid_list = 3;
+  uint32 player_count = 6;
+  uint32 max_player_count = 7;
+  uint32 hall_id = 11;
+  _BeyondHallAuth auth = 954;
+  _BeyondHallText text = 1720;
+}
+message _BeyondHallListStateHolder {
+  _BeyondHallListState state = 10;
+}
+message _BeyondHallListName {
+  string name = 10;
+}
+message _BeyondHallListEntry {
+  uint32 end_time = 1;
+  uint64 hall_guid = 2;
+  uint32 owner_uid = 6;
+  _BeyondHallListStateHolder holder = 9;
+  _BeyondHallListName name = 13;
+  uint32 create_time = 14;
+}
+// 28989
+message _BeyondHallListReq {
+  bool is_refresh = 11;
+}
+// 4992
+message _BeyondHallListRsp {
+  repeated _BeyondPlayerSocialInfo owner_list = 4;
+  repeated _BeyondHallListEntry hall_list = 5;
+  int32 retcode = 15;
+}
+// 29793: the halls of the open list, every few seconds.
+message _BeyondHallDetailReq {
+  repeated uint64 hall_guid_list = 11;
+}
+// 6892
+message _BeyondHallDetailRsp {
+  repeated _BeyondPlayerSocialInfo owner_list = 10;
+  repeated uint64 hall_guid_list = 11;
+  repeated _BeyondHallListEntry hall_list = 13;
+  int32 retcode = 15;
+}
+// 20387
+message _BeyondJoinHallReq {
+  uint64 hall_guid = 2;
+  uint32 BLGJBENBHEK = 9;
+}
+// 5003
+message _BeyondJoinHallRsp {
+  uint64 hall_guid = 3;
+  uint32 BLGJBENBHEK = 9;
+  int32 retcode = 12;
+}
+// 28665: the owner asks somebody to come over.
+message _BeyondHallInviteReq {
+  uint32 target_uid = 11;
+}
+// 22844
+message _BeyondHallInviteRsp {
+  uint32 target_uid = 9;
+  int32 retcode = 14;
+}
+// 2823: shows the invitation to the other player.
+message _BeyondHallInviteNotify {
+  OnlinePlayerInfo source = 6;
+  uint64 hall_guid = 13;
+  _BeyondHallListEntry hall = 15;
+}
+// 9689: the answer of the invited player.
+message _BeyondHallInviteReplyReq {
+  bool is_agree = 2;
+  uint32 source_uid = 5;
+}
+// 25295 (1423 looks the same to the game)
+message _BeyondHallInviteReplyRsp {
+  int32 retcode = 4;
+  bool is_agree = 7;
+}
+// 925: which hall is this player in?
+message _BeyondHallOfPlayerReq {
+  uint32 target_uid = 2;
+  uint64 hall_guid = 7;
+}
+// 20336: the game then asks for the hall and shows it with a button to enter.
+message _BeyondHallOfPlayerRsp {
+  int32 retcode = 5;
+  uint32 source_uid = 6;
+  uint64 hall_guid = 10;
+  uint32 target_uid = 12;
+}
+// 24678
+message _BeyondHallInfoReq {
+  uint64 hall_guid = 5;
+}
+// 25249
+message _BeyondHallInfoRsp {
+  _BeyondPlayerSocialInfo owner = 5;
+  _BeyondHallListEntry hall = 13;
+  int32 retcode = 15;
+}
+// 9785: without it the owner's window "Manage" stops at the description. The other fields
+// (2, 3 and 6) are about the official review of the text, which does not exist here.
+message _BeyondHallDescriptionStateNotify {
+  uint64 hall_guid = 8;
+  string description = 10;
+}
+// 9531: the hall somebody wants to join has a password, so the game shows the number pad.
+message _BeyondHallPasscodeNotify {
+  uint64 token = 1;
+  uint64 hall_guid = 8;
+}
+// 8394: sent with the sixth digit.
+message _BeyondHallPasscodeReq {
+  uint64 hall_guid = 3;
+  uint64 passcode = 10;
+  uint64 token = 14;
+}
+// 4401: after an error the number pad stays open for another try.
+message _BeyondHallPasscodeRsp {
+  uint64 hall_guid = 6;
+  int32 retcode = 12;
+}

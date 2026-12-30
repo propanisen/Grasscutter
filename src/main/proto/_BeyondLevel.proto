@@ -1,0 +1,335 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// Player-made Wonderlands: loading the level and going into it.
+
+// 2607: the game needs the file of a level.
+message _BeyondLevelFileReq {
+  uint64 guid = 11;
+}
+// 5221
+message _BeyondLevelFileRsp {
+  uint64 guid = 2;
+  uint32 version = 4;
+  int32 retcode = 6;
+  string url = 8; // only the end of the address
+  uint32 size = 10;
+}
+// 689: the file is there, the player wants to go in.
+message _BeyondLevelEnterReq {
+  uint32 version = 1;
+  uint64 guid = 8;
+}
+// 28867
+message _BeyondLevelEnterRsp {
+  uint32 version = 1;
+  int32 retcode = 3;
+  uint64 guid = 13;
+}
+
+message _BeyondLevelInfo {
+  uint64 guid = 1;
+  uint32 version = 2;
+}
+message _BeyondLevelPlayer {
+  uint32 uid = 1;
+  uint32 index = 2;
+}
+// 20643: the game prepares the level. In a trial it asks for the file with 21120.
+message _BeyondLevelStartNotify {
+  repeated uint32 missing_uid_list = 1; // who is still to come: the game warns about them on leaving
+  bool is_trial = 2; // the game does not load the level when this is set
+  _BeyondLevelInfo level = 7;
+  repeated _BeyondLevelPlayer player_list = 11;
+}
+// 21120: the game asks for the file to play with. The message is empty.
+// 29047: the game loads that file. The url is only the end of the address, the game puts the
+// address of the web service (region answer, field 38) in front of it.
+message _BeyondLevelPlayFileRsp {
+  int32 retcode = 7;
+  string url = 10;
+  uint32 size = 13;
+  uint32 version = 14;
+}
+// 23190: the level could not be loaded. The message is empty.
+// The file to play with.
+message _BeyondLevelPlayFile {
+  uint64 guid = 1;
+  uint32 version = 2;
+  bytes client_level = 8;
+}
+// Part of PlayerEnterSceneNotify: the level the scene is built from.
+message _BeyondLevelScene {
+  bool is_trial = 7;
+  _BeyondLevelInfo level = 10;
+}
+
+// Part of PlayerEnterSceneNotify: whether the scene is entered to build in it.
+message _BeyondEditorScene {
+  bool is_edit = 3;
+}
+
+// Part of PlayerLoginRsp: the version of the "Miliastra Sandbox" program a test play is allowed with,
+// and the lowest versions of the client's own level format.
+message _BeyondSandboxVersion {
+  string version = 1;
+  uint32 min_level_format = 2;
+  uint32 min_asset_format = 3;
+}
+
+// 20324: somebody opened the page of a level.
+message _BeyondLevelPageReq {
+  uint32 player_uid = 2;
+  uint64 guid = 12;
+  uint32 type = 14;
+}
+// 2586: what the page shows from the game server.
+message _BeyondLevelPageRsp {
+  int32 retcode = 3;
+  uint32 player_uid = 4;
+  _BeyondLevelPagePart unknown_5 = 5;
+  uint64 guid = 6;
+  uint32 status = 7; // 3: published
+  uint32 type = 9; // as in the request
+  _BeyondLevelPagePart unknown_11 = 11;
+  fixed32 publish_time = 12;
+  _BeyondLevelPagePart unknown_13 = 13;
+  _BeyondLevelInfo level = 14;
+  _BeyondLevelRules rules = 15;
+}
+// 9573
+message _BeyondLevelBriefReq {
+  uint64 guid = 7;
+  uint32 reason = 12; // 4: the end of the game
+}
+// 26580
+message _BeyondLevelBriefRsp {
+  int32 retcode = 2;
+  _BeyondLevelPagePart unknown_3 = 3;
+  uint32 status = 4; // 3: published
+  uint32 reason = 6; // as in the request
+  _BeyondLevelPagePart unknown_7 = 7;
+  fixed32 publish_time = 8;
+  uint64 guid = 12;
+  _BeyondLevelRules rules = 15;
+}
+message _BeyondLevelRules {
+  uint32 max_players = 2;
+  uint32 shown_version = 3; // 100: 1.00
+  fixed32 upload_time = 4;
+  bool allow_copy = 5;
+  uint32 min_players = 6;
+  uint32 unknown_8 = 8;
+  uint32 unknown_9 = 9;
+  _BeyondLevelTeams teams = 10;
+  _BeyondLevelPagePart unknown_11 = 11;
+  _BeyondLevelPagePart unknown_12 = 12;
+  _BeyondLevelPagePart unknown_14 = 14;
+}
+// Parts of the page nobody needs here. The page stays empty when one of them is missing.
+message _BeyondLevelPagePart {
+  optional bytes part_1 = 1;
+  optional bytes part_2 = 2;
+  optional bytes part_3 = 3;
+  optional bytes part_4 = 4;
+  optional bytes part_5 = 5;
+}
+message _BeyondLevelTeams {
+  repeated _BeyondLevelTeam team_list = 1;
+}
+message _BeyondLevelTeam {
+  uint32 id = 1;
+  uint32 min_players = 3;
+  repeated uint32 player_index_list = 4;
+}
+
+// 20933: "Edit" in "My Miliastra Wonderland". The message is empty: the level is a file of the game.
+// 23026: afterwards the game waits for the scene of the editor.
+message _BeyondEditorEnterRsp {
+  int32 retcode = 12;
+}
+
+// 24105: how many levels the player may upload. Without it the editor says that the storage is full.
+message _BeyondUploadSlotsNotify {
+  uint32 slots = 8;
+}
+
+// 25557: the editor wants to upload a level. The guid is 0 for a new one.
+message _BeyondLevelUploadReq {
+  uint32 level_size = 3;
+  // Own objects, 0 without any.
+  uint32 asset_pack_size = 4;
+  string sandbox_version = 6;
+  uint32 local_id = 8;
+  uint64 guid = 9;
+  // What the editor needs to go on with the level, on this or another computer.
+  uint32 project_size = 10;
+}
+// 20136: the first url is only the end of the address, the others are complete.
+message _BeyondLevelUploadRsp {
+  string level_url = 1;
+  uint32 local_id = 2;
+  string asset_pack_url = 5;
+  string project_url = 6;
+  uint32 version = 12;
+  uint64 guid = 13;
+  int32 retcode = 15;
+}
+
+// 29518: all files have been sent.
+message _BeyondLevelUploadedReq {
+  uint32 local_id = 11;
+  uint64 guid = 14;
+}
+// 930
+message _BeyondLevelUploadedRsp {
+  int32 retcode = 7;
+  uint64 guid = 10;
+  uint32 local_id = 11;
+  _BeyondArchive archive = 14;
+}
+
+// A level in the list "uploaded" of the editor.
+message _BeyondArchive {
+  _BeyondArchiveUpload upload = 2;
+  _BeyondArchivePublished published = 6;
+  uint64 guid = 7;
+  uint32 state = 8; // 2: ready to be published, 3: published, 4: taken back
+  _BeyondArchiveReady ready = 11;
+  uint32 version = 12;
+}
+// The part under review. Here nothing is reviewed.
+message _BeyondArchiveUpload {
+  _BeyondLevelPagePart audit = 14;
+  _BeyondLevelRules rules = 15;
+}
+message _BeyondArchiveReady {
+  _BeyondLevelPagePart audit = 5;
+  _BeyondLevelRules rules = 13;
+}
+message _BeyondArchivePublished {
+  _BeyondLevelRules rules = 4;
+  uint32 version = 7;
+  fixed32 publish_time = 9;
+}
+// 9562: the whole list, at the login.
+message _BeyondArchiveListNotify {
+  repeated _BeyondArchive archive_list = 7;
+}
+// 4263: one of them has changed.
+message _BeyondArchiveNotify {
+  _BeyondArchive archive = 13;
+}
+// 20769: "Publish".
+message _BeyondLevelPublishReq {
+  uint32 mode = 5; // 1: classic
+  uint64 guid = 14;
+}
+// 23593
+message _BeyondLevelPublishRsp {
+  int32 retcode = 2;
+  uint32 mode = 14;
+  uint64 guid = 15;
+}
+// 22470: "Take back".
+message _BeyondLevelWithdrawReq {
+  uint64 guid = 11;
+  uint32 mode = 15;
+}
+// 7288
+message _BeyondLevelWithdrawRsp {
+  uint32 mode = 5;
+  uint64 guid = 6;
+  int32 retcode = 10;
+}
+// 27223: whether others may copy the level.
+message _BeyondLevelAllowCopyReq {
+  uint32 mode = 1;
+  bool allow_copy = 3;
+  uint64 guid = 7;
+}
+// 26421
+message _BeyondLevelAllowCopyRsp {
+  int32 retcode = 4;
+  uint64 guid = 9;
+}
+// 22708
+message _BeyondLevelDeleteReq {
+  uint64 guid = 2;
+}
+// 24060
+message _BeyondLevelDeleteRsp {
+  int32 retcode = 10;
+  uint64 guid = 11;
+}
+
+// 8878: saves an uploaded level as a file on the computer.
+message _BeyondLevelDownloadReq {
+  uint64 guid = 11;
+  bool uploaded = 12;
+}
+// 26752
+message _BeyondLevelDownloadRsp {
+  uint64 guid = 1;
+  uint32 version = 11;
+  string url = 13; // the full address
+  int32 retcode = 14;
+}
+
+// 25531, empty: the way out in the editor's menu. 28642:
+message _BeyondEditorLeaveRsp {
+  int32 retcode = 12;
+}
+
+// 20203: a test play in the editor, the game wants to upload its level.
+message _BeyondTrialUploadReq {
+  uint32 level_format = 4;
+  uint32 asset_format = 5;
+  string sandbox_version = 14;
+}
+// 2034: where to. Like in 29047 the url is only the end of the address.
+message _BeyondTrialUploadRsp {
+  int32 retcode = 2;
+  string url = 3;
+  // Only when the version is wrong.
+  _BeyondSandboxVersion sandbox = 4;
+}
+// 28958: the level of the editor (its number in the player's own list) has been uploaded.
+message _BeyondTrialStartReq {
+  uint32 local_id = 6;
+}
+// 4637
+message _BeyondTrialStartRsp {
+  int32 retcode = 7;
+}
+
+// 1267: how the game has ended. The headline comes from the player's own status.
+message _BeyondLevelSettleNotify {
+  repeated _BeyondLevelSettlePlayer player_list = 12;
+  repeated _BeyondLevelSettleProfile profile_list = 15;
+}
+message _BeyondLevelSettlePlayer {
+  uint32 faction = 2;
+  uint32 uid = 9;
+  _BeyondLevelSettleResult result = 11; // the page does not open without it
+  uint32 status = 12; // 4101 won, 4102 lost
+  uint32 rank = 13;
+  repeated _BeyondLevelSettleLine line_list = 15;
+}
+message _BeyondLevelSettleLine {
+  string name = 8;
+  string value = 12;
+}
+message _BeyondLevelSettleResult {
+  uint32 status = 9;
+  uint32 rank = 11;
+}
+message _BeyondLevelSettleProfile {
+  uint32 uid = 1;
+  _BeyondLevelSettlePicture picture = 3;
+  string nickname = 4;
+}
+message _BeyondLevelSettlePicture {
+  uint32 id = 1;
+}

@@ -76,10 +76,10 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
     emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getAvatarCostumeSetOrBuilder();
 
     /**
-     * <code>uint32 MDNEAOKALNF = 12;</code>
-     * @return The mDNEAOKALNF.
+     * <code>uint32 voice_id = 12;</code>
+     * @return The voiceId.
      */
-    int getMDNEAOKALNF();
+    int getVoiceId();
 
     /**
      * <code>uint32 DLGGMDAHIBD = 13;</code>
@@ -233,15 +233,15 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
       return avatarCostumeSet_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : avatarCostumeSet_;
     }
 
-    public static final int MDNEAOKALNF_FIELD_NUMBER = 12;
-    private int mDNEAOKALNF_ = 0;
+    public static final int VOICE_ID_FIELD_NUMBER = 12;
+    private int voiceId_ = 0;
     /**
-     * <code>uint32 MDNEAOKALNF = 12;</code>
-     * @return The mDNEAOKALNF.
+     * <code>uint32 voice_id = 12;</code>
+     * @return The voiceId.
      */
     @java.lang.Override
-    public int getMDNEAOKALNF() {
-      return mDNEAOKALNF_;
+    public int getVoiceId() {
+      return voiceId_;
     }
 
     public static final int DLGGMDAHIBD_FIELD_NUMBER = 13;
@@ -284,8 +284,8 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(11, getAvatarCostumeSet());
       }
-      if (mDNEAOKALNF_ != 0) {
-        output.writeUInt32(12, mDNEAOKALNF_);
+      if (voiceId_ != 0) {
+        output.writeUInt32(12, voiceId_);
       }
       if (dLGGMDAHIBD_ != 0) {
         output.writeUInt32(13, dLGGMDAHIBD_);
@@ -313,9 +313,9 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(11, getAvatarCostumeSet());
       }
-      if (mDNEAOKALNF_ != 0) {
+      if (voiceId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, mDNEAOKALNF_);
+          .computeUInt32Size(12, voiceId_);
       }
       if (dLGGMDAHIBD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -358,8 +358,8 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
         if (!getAvatarCostumeSet()
             .equals(other.getAvatarCostumeSet())) return false;
       }
-      if (getMDNEAOKALNF()
-          != other.getMDNEAOKALNF()) return false;
+      if (getVoiceId()
+          != other.getVoiceId()) return false;
       if (getDLGGMDAHIBD()
           != other.getDLGGMDAHIBD()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -385,8 +385,8 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
         hash = (37 * hash) + AVATAR_COSTUME_SET_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarCostumeSet().hashCode();
       }
-      hash = (37 * hash) + MDNEAOKALNF_FIELD_NUMBER;
-      hash = (53 * hash) + getMDNEAOKALNF();
+      hash = (37 * hash) + VOICE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getVoiceId();
       hash = (37 * hash) + DLGGMDAHIBD_FIELD_NUMBER;
       hash = (53 * hash) + getDLGGMDAHIBD();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -539,7 +539,7 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
           avatarCostumeSetBuilder_.dispose();
           avatarCostumeSetBuilder_ = null;
         }
-        mDNEAOKALNF_ = 0;
+        voiceId_ = 0;
         dLGGMDAHIBD_ = 0;
         return this;
       }
@@ -594,7 +594,7 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.mDNEAOKALNF_ = mDNEAOKALNF_;
+          result.voiceId_ = voiceId_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.dLGGMDAHIBD_ = dLGGMDAHIBD_;
@@ -631,8 +631,8 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
         if (other.hasAvatarCostumeSet()) {
           mergeAvatarCostumeSet(other.getAvatarCostumeSet());
         }
-        if (other.getMDNEAOKALNF() != 0) {
-          setMDNEAOKALNF(other.getMDNEAOKALNF());
+        if (other.getVoiceId() != 0) {
+          setVoiceId(other.getVoiceId());
         }
         if (other.getDLGGMDAHIBD() != 0) {
           setDLGGMDAHIBD(other.getDLGGMDAHIBD());
@@ -689,7 +689,7 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
                 break;
               } // case 90
               case 96: {
-                mDNEAOKALNF_ = input.readUInt32();
+                voiceId_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 96
@@ -1002,34 +1002,34 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
         return avatarCostumeSetBuilder_;
       }
 
-      private int mDNEAOKALNF_ ;
+      private int voiceId_ ;
       /**
-       * <code>uint32 MDNEAOKALNF = 12;</code>
-       * @return The mDNEAOKALNF.
+       * <code>uint32 voice_id = 12;</code>
+       * @return The voiceId.
        */
       @java.lang.Override
-      public int getMDNEAOKALNF() {
-        return mDNEAOKALNF_;
+      public int getVoiceId() {
+        return voiceId_;
       }
       /**
-       * <code>uint32 MDNEAOKALNF = 12;</code>
-       * @param value The mDNEAOKALNF to set.
+       * <code>uint32 voice_id = 12;</code>
+       * @param value The voiceId to set.
        * @return This builder for chaining.
        */
-      public Builder setMDNEAOKALNF(int value) {
+      public Builder setVoiceId(int value) {
 
-        mDNEAOKALNF_ = value;
+        voiceId_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MDNEAOKALNF = 12;</code>
+       * <code>uint32 voice_id = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMDNEAOKALNF() {
+      public Builder clearVoiceId() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        mDNEAOKALNF_ = 0;
+        voiceId_ = 0;
         onChanged();
         return this;
       }
@@ -1132,13 +1132,13 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033BeyondCreateAvatarReq.proto\032\033_BeyondCo" +
-      "stumeSetInfo.proto\"\307\001\n\025BeyondCreateAvata" +
+      "stumeSetInfo.proto\"\304\001\n\025BeyondCreateAvata" +
       "rReq\022\023\n\013HHOOPCFFAJO\030\001 \001(\r\022\023\n\013avatar_name" +
       "\030\002 \001(\t\022\023\n\013DDHOENECDCP\030\005 \001(\r\022\021\n\tavatar_id" +
       "\030\006 \001(\r\0222\n\022avatar_costume_set\030\013 \001(\0132\026._Be" +
-      "yondCostumeSetInfo\022\023\n\013MDNEAOKALNF\030\014 \001(\r\022" +
-      "\023\n\013DLGGMDAHIBD\030\r \001(\rB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "yondCostumeSetInfo\022\020\n\010voice_id\030\014 \001(\r\022\023\n\013" +
+      "DLGGMDAHIBD\030\r \001(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1150,7 +1150,7 @@ public final class BeyondCreateAvatarReqOuterClass extends com.google.protobuf.G
     internal_static_BeyondCreateAvatarReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BeyondCreateAvatarReq_descriptor,
-        new java.lang.String[] { "HHOOPCFFAJO", "AvatarName", "DDHOENECDCP", "AvatarId", "AvatarCostumeSet", "MDNEAOKALNF", "DLGGMDAHIBD", });
+        new java.lang.String[] { "HHOOPCFFAJO", "AvatarName", "DDHOENECDCP", "AvatarId", "AvatarCostumeSet", "VoiceId", "DLGGMDAHIBD", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BeyondCostumeSetInfo.getDescriptor();
   }

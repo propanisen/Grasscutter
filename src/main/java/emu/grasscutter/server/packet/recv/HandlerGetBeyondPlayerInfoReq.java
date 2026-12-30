@@ -1,5 +1,6 @@
 package emu.grasscutter.server.packet.recv;
 
+import emu.grasscutter.GameConstants;
 import emu.grasscutter.game.beyond.BeyondPlayerProfiles;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.GetBeyondPlayerInfoReq._GetBeyondPlayerInfoReq;
@@ -15,6 +16,12 @@ public final class HandlerGetBeyondPlayerInfoReq extends PacketHandler {
         int sequence = header == null ? 0 : PacketHead.parseFrom(header).getClientSequenceId();
         var result = _GetBeyondPlayerInfoRsp.newBuilder().setReason(request.getReason());
         for (int uid : request.getPlayerUidListList().stream().distinct().toList()) {
+            // Without an answer for the server's own contacts the list of friends keeps loading. As
+            // offline ones they stay out of it.
+            if (GameConstants.isServerBotUid(uid)) {
+                result.addBeyondPlayerInfo(BeyondPlayerProfiles.serverPresence(uid));
+                continue;
+            }
             var player = BeyondPlayerProfiles.resolve(session, uid);
             if (player != null) result.addBeyondPlayerInfo(BeyondPlayerProfiles.presence(player));
         }

@@ -161,11 +161,14 @@ public class PacketPlayerEnterSceneInfoNotify extends BasePacket {
                                 player.getTeamManager().getCurrentAvatarEntity().getId())
                         .setEnterSceneToken(player.getEnterSceneToken());
 
-        proto.setTeamEnterInfo(
+        var team =
                 TeamEnterSceneInfo.newBuilder()
                         .setTeamEntityId(player.getTeamManager().getEntity().getId())
                         .setTeamAbilityInfo(phlogiston)
-                        .setAbilityControlBlock(player.getTeamManager().getAbilityControlBlock()));
+                        .setAbilityControlBlock(player.getTeamManager().getAbilityControlBlock());
+        emu.grasscutter.game.beyond.WonderlandLogic.describePlayer(player)
+                .ifPresent(team::setBeyondEntity);
+        proto.setTeamEnterInfo(team);
         proto.setMpLevelEntityInfo(
                 MPLevelEntityInfo.newBuilder()
                         .setEntityId(player.getWorld().getLevelEntityId())

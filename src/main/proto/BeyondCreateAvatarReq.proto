@@ -8,6 +8,6 @@ message BeyondCreateAvatarReq {
   uint32 DDHOENECDCP = 5;
   uint32 avatar_id = 6;
   _BeyondCostumeSetInfo avatar_costume_set = 11;
-  uint32 MDNEAOKALNF = 12;
+  uint32 voice_id = 12;
   uint32 DLGGMDAHIBD = 13;
 }

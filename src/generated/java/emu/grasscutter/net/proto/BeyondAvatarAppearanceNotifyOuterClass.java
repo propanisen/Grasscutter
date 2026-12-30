@@ -52,16 +52,16 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
     emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getCostumeSetOrBuilder();
 
     /**
-     * <code>uint32 BCBABNKEGGF = 20000;</code>
-     * @return The bCBABNKEGGF.
+     * <code>uint32 cur_costume_set_index = 11;</code>
+     * @return The curCostumeSetIndex.
      */
-    int getBCBABNKEGGF();
+    int getCurCostumeSetIndex();
 
     /**
-     * <code>uint32 OBNGHILBAGG = 20001;</code>
-     * @return The oBNGHILBAGG.
+     * <code>uint32 OMNALEIEJCD = 13;</code>
+     * @return The oMNALEIEJCD.
      */
-    int getOBNGHILBAGG();
+    int getOMNALEIEJCD();
   }
   /**
    * <pre>
@@ -147,26 +147,26 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
       return costumeSet_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : costumeSet_;
     }
 
-    public static final int BCBABNKEGGF_FIELD_NUMBER = 20000;
-    private int bCBABNKEGGF_ = 0;
+    public static final int CUR_COSTUME_SET_INDEX_FIELD_NUMBER = 11;
+    private int curCostumeSetIndex_ = 0;
     /**
-     * <code>uint32 BCBABNKEGGF = 20000;</code>
-     * @return The bCBABNKEGGF.
+     * <code>uint32 cur_costume_set_index = 11;</code>
+     * @return The curCostumeSetIndex.
      */
     @java.lang.Override
-    public int getBCBABNKEGGF() {
-      return bCBABNKEGGF_;
+    public int getCurCostumeSetIndex() {
+      return curCostumeSetIndex_;
     }
 
-    public static final int OBNGHILBAGG_FIELD_NUMBER = 20001;
-    private int oBNGHILBAGG_ = 0;
+    public static final int OMNALEIEJCD_FIELD_NUMBER = 13;
+    private int oMNALEIEJCD_ = 0;
     /**
-     * <code>uint32 OBNGHILBAGG = 20001;</code>
-     * @return The oBNGHILBAGG.
+     * <code>uint32 OMNALEIEJCD = 13;</code>
+     * @return The oMNALEIEJCD.
      */
     @java.lang.Override
-    public int getOBNGHILBAGG() {
-      return oBNGHILBAGG_;
+    public int getOMNALEIEJCD() {
+      return oMNALEIEJCD_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,14 +186,14 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(3, getCostumeSet());
       }
+      if (curCostumeSetIndex_ != 0) {
+        output.writeUInt32(11, curCostumeSetIndex_);
+      }
+      if (oMNALEIEJCD_ != 0) {
+        output.writeUInt32(13, oMNALEIEJCD_);
+      }
       if (avatarGuid_ != 0L) {
         output.writeUInt64(15, avatarGuid_);
-      }
-      if (bCBABNKEGGF_ != 0) {
-        output.writeUInt32(20000, bCBABNKEGGF_);
-      }
-      if (oBNGHILBAGG_ != 0) {
-        output.writeUInt32(20001, oBNGHILBAGG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -203,17 +203,17 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getCostumeSet());
       }
+      if (curCostumeSetIndex_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, curCostumeSetIndex_);
+      }
+      if (oMNALEIEJCD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, oMNALEIEJCD_);
+      }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(15, avatarGuid_);
-      }
-      if (bCBABNKEGGF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, bCBABNKEGGF_);
-      }
-      if (oBNGHILBAGG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, oBNGHILBAGG_);
       }
       return size;
     }
@@ -246,10 +246,10 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
         if (!getCostumeSet()
             .equals(other.getCostumeSet())) return false;
       }
-      if (getBCBABNKEGGF()
-          != other.getBCBABNKEGGF()) return false;
-      if (getOBNGHILBAGG()
-          != other.getOBNGHILBAGG()) return false;
+      if (getCurCostumeSetIndex()
+          != other.getCurCostumeSetIndex()) return false;
+      if (getOMNALEIEJCD()
+          != other.getOMNALEIEJCD()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -268,10 +268,10 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
         hash = (37 * hash) + COSTUME_SET_FIELD_NUMBER;
         hash = (53 * hash) + getCostumeSet().hashCode();
       }
-      hash = (37 * hash) + BCBABNKEGGF_FIELD_NUMBER;
-      hash = (53 * hash) + getBCBABNKEGGF();
-      hash = (37 * hash) + OBNGHILBAGG_FIELD_NUMBER;
-      hash = (53 * hash) + getOBNGHILBAGG();
+      hash = (37 * hash) + CUR_COSTUME_SET_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getCurCostumeSetIndex();
+      hash = (37 * hash) + OMNALEIEJCD_FIELD_NUMBER;
+      hash = (53 * hash) + getOMNALEIEJCD();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -419,8 +419,8 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
           costumeSetBuilder_.dispose();
           costumeSetBuilder_ = null;
         }
-        bCBABNKEGGF_ = 0;
-        oBNGHILBAGG_ = 0;
+        curCostumeSetIndex_ = 0;
+        oMNALEIEJCD_ = 0;
         return this;
       }
 
@@ -465,10 +465,10 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.bCBABNKEGGF_ = bCBABNKEGGF_;
+          result.curCostumeSetIndex_ = curCostumeSetIndex_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.oBNGHILBAGG_ = oBNGHILBAGG_;
+          result.oMNALEIEJCD_ = oMNALEIEJCD_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -491,11 +491,11 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
         if (other.hasCostumeSet()) {
           mergeCostumeSet(other.getCostumeSet());
         }
-        if (other.getBCBABNKEGGF() != 0) {
-          setBCBABNKEGGF(other.getBCBABNKEGGF());
+        if (other.getCurCostumeSetIndex() != 0) {
+          setCurCostumeSetIndex(other.getCurCostumeSetIndex());
         }
-        if (other.getOBNGHILBAGG() != 0) {
-          setOBNGHILBAGG(other.getOBNGHILBAGG());
+        if (other.getOMNALEIEJCD() != 0) {
+          setOMNALEIEJCD(other.getOMNALEIEJCD());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -528,21 +528,21 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
                 bitField0_ |= 0x00000002;
                 break;
               } // case 26
+              case 88: {
+                curCostumeSetIndex_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
+              case 104: {
+                oMNALEIEJCD_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 104
               case 120: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 120
-              case 160000: {
-                bCBABNKEGGF_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
-              case 160008: {
-                oBNGHILBAGG_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -711,66 +711,66 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
         return costumeSetBuilder_;
       }
 
-      private int bCBABNKEGGF_ ;
+      private int curCostumeSetIndex_ ;
       /**
-       * <code>uint32 BCBABNKEGGF = 20000;</code>
-       * @return The bCBABNKEGGF.
+       * <code>uint32 cur_costume_set_index = 11;</code>
+       * @return The curCostumeSetIndex.
        */
       @java.lang.Override
-      public int getBCBABNKEGGF() {
-        return bCBABNKEGGF_;
+      public int getCurCostumeSetIndex() {
+        return curCostumeSetIndex_;
       }
       /**
-       * <code>uint32 BCBABNKEGGF = 20000;</code>
-       * @param value The bCBABNKEGGF to set.
+       * <code>uint32 cur_costume_set_index = 11;</code>
+       * @param value The curCostumeSetIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setBCBABNKEGGF(int value) {
+      public Builder setCurCostumeSetIndex(int value) {
 
-        bCBABNKEGGF_ = value;
+        curCostumeSetIndex_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 BCBABNKEGGF = 20000;</code>
+       * <code>uint32 cur_costume_set_index = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBCBABNKEGGF() {
+      public Builder clearCurCostumeSetIndex() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        bCBABNKEGGF_ = 0;
+        curCostumeSetIndex_ = 0;
         onChanged();
         return this;
       }
 
-      private int oBNGHILBAGG_ ;
+      private int oMNALEIEJCD_ ;
       /**
-       * <code>uint32 OBNGHILBAGG = 20001;</code>
-       * @return The oBNGHILBAGG.
+       * <code>uint32 OMNALEIEJCD = 13;</code>
+       * @return The oMNALEIEJCD.
        */
       @java.lang.Override
-      public int getOBNGHILBAGG() {
-        return oBNGHILBAGG_;
+      public int getOMNALEIEJCD() {
+        return oMNALEIEJCD_;
       }
       /**
-       * <code>uint32 OBNGHILBAGG = 20001;</code>
-       * @param value The oBNGHILBAGG to set.
+       * <code>uint32 OMNALEIEJCD = 13;</code>
+       * @param value The oMNALEIEJCD to set.
        * @return This builder for chaining.
        */
-      public Builder setOBNGHILBAGG(int value) {
+      public Builder setOMNALEIEJCD(int value) {
 
-        oBNGHILBAGG_ = value;
+        oMNALEIEJCD_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OBNGHILBAGG = 20001;</code>
+       * <code>uint32 OMNALEIEJCD = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOBNGHILBAGG() {
+      public Builder clearOMNALEIEJCD() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        oBNGHILBAGG_ = 0;
+        oMNALEIEJCD_ = 0;
         onChanged();
         return this;
       }
@@ -841,12 +841,12 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
   static {
     java.lang.String[] descriptorData = {
       "\n\"BeyondAvatarAppearanceNotify.proto\032\033_B" +
-      "eyondCostumeSetInfo.proto\"\216\001\n\034BeyondAvat" +
+      "eyondCostumeSetInfo.proto\"\224\001\n\034BeyondAvat" +
       "arAppearanceNotify\022\023\n\013avatar_guid\030\017 \001(\004\022" +
       "+\n\013costume_set\030\003 \001(\0132\026._BeyondCostumeSet" +
-      "Info\022\025\n\013BCBABNKEGGF\030\240\234\001 \001(\r\022\025\n\013OBNGHILBA" +
-      "GG\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "Info\022\035\n\025cur_costume_set_index\030\013 \001(\r\022\023\n\013O" +
+      "MNALEIEJCD\030\r \001(\rB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -858,7 +858,7 @@ public final class BeyondAvatarAppearanceNotifyOuterClass extends com.google.pro
     internal_static_BeyondAvatarAppearanceNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BeyondAvatarAppearanceNotify_descriptor,
-        new java.lang.String[] { "AvatarGuid", "CostumeSet", "BCBABNKEGGF", "OBNGHILBAGG", });
+        new java.lang.String[] { "AvatarGuid", "CostumeSet", "CurCostumeSetIndex", "OMNALEIEJCD", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BeyondCostumeSetInfo.getDescriptor();
   }

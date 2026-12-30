@@ -22,6 +22,9 @@ public class ShopGoodsData extends GameResource {
     private int minPlayerLevel;
     private int maxPlayerLevel;
 
+    /** What has to be done first, as text; what it means depends on the shop. */
+    private List<String> preconditionParamList;
+
     private int buyLimit;
 
     @SerializedName(
@@ -68,6 +71,13 @@ public class ShopGoodsData extends GameResource {
                         default -> ShopInfo.ShopRefreshType.NONE;
                     };
         }
+    }
+
+    /** The condition of these goods, e.g. a level or a quest step, or 0. */
+    public int getPrecondition() {
+        if (this.preconditionParamList == null || this.preconditionParamList.isEmpty()) return 0;
+        var first = this.preconditionParamList.get(0);
+        return first != null && first.matches("\\d{1,9}") ? Integer.parseInt(first) : 0;
     }
 
     @Override

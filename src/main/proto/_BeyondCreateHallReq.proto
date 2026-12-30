@@ -1,0 +1,14 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "_BeyondHallAuthMode.proto";
+// 28259. Unresolved field names retained.
+message _BeyondCreateHallReq {
+  uint64 hall_passcode = 1;
+  repeated uint32 hall_tag_id_list = 5;
+  // The number of an own template, 0 for one of the collection.
+  uint32 HCEBOPMPGLP = 7;
+  string create_hall_description = 10;
+  _BeyondHallAuthMode.Value auth_mode = 11;
+  // The template of the collection, see BeyondHallExcelConfigData.
+  uint32 JKMAIAOEMCL = 13;
+}

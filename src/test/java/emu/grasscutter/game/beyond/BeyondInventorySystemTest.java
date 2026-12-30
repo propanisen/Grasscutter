@@ -126,9 +126,9 @@ final class BeyondInventorySystemTest {
                         .build();
         assertEquals(
                 Retcode.RET_BEYOND_COSTUME_SETTING_INVALID,
-                BeyondAvatarSystem.saveOutfit(player, avatar, changed));
+                BeyondOutfitPlans.save(player, avatar, changed, 0));
         BeyondInventorySystem.grantAll(player, 1);
-        assertEquals(Retcode.RET_SUCC, BeyondAvatarSystem.saveOutfit(player, avatar, changed));
+        assertEquals(Retcode.RET_SUCC, BeyondOutfitPlans.save(player, avatar, changed, 0));
         // Pieces of the makeup set that the costume set lost are added back (BeyondAvatarSystem.complete).
         assertEquals(BeyondAvatarSystem.complete(changed), BeyondAvatarSystem.outfit(avatar));
         assertFalse(BeyondInventorySystem.ownsCostume(player, 10000117, 260001, true));
@@ -148,6 +148,25 @@ final class BeyondInventorySystemTest {
         assertEquals(0, player.saves);
         assertTrue(player.packets.isEmpty());
         assertTrue(player.getBeyondInventory().getCostumes().isEmpty());
+    }
+
+    @Test
+    void eventCoresBecomeCrystalsAndNothingIsTakenWhenTheyAreNotEnough() {
+        var player = new RecordingPlayer();
+        var materials = player.getBeyondInventory().getMaterials();
+        materials.put(231, 10);
+        assertEquals(Retcode.RET_SUCC, BeyondInventorySystem.exchangeForCrystals(player, 3, 3));
+        assertEquals(Retcode.RET_SUCC, BeyondInventorySystem.exchangeForFestiveCores(player, 2));
+        // One festive core pays for the rest.
+        assertEquals(Retcode.RET_SUCC, BeyondInventorySystem.exchangeForCrystals(player, 2, 1));
+        assertEquals(
+                Retcode.RET_ITEM_COUNT_NOT_ENOUGH,
+                BeyondInventorySystem.exchangeForCrystals(player, 5, 5));
+        assertEquals(
+                Retcode.RET_SVR_ERROR, BeyondInventorySystem.exchangeForCrystals(player, 1, -1));
+        assertEquals(4, materials.get(231));
+        assertEquals(5, materials.get(241));
+        assertEquals(1, materials.get(244));
     }
 
     private static final class RecordingPlayer extends Player {

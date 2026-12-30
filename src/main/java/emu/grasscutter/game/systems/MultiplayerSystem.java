@@ -8,6 +8,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.Player.SceneLoadState;
 import emu.grasscutter.game.props.EnterReason;
 import emu.grasscutter.game.props.SceneType;
+import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.World;
 import emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType;
 import emu.grasscutter.net.proto.ReasonOuterClass;
@@ -100,6 +101,12 @@ public class MultiplayerSystem extends BaseGameSystem {
             return;
         }
 
+        enterWorld(hostPlayer, requester);
+    }
+
+    /** Brings a player into the world of another one; false when there is no place left. */
+    public synchronized boolean enterWorld(Player hostPlayer, Player requester) {
+        if (isFull(hostPlayer.getWorld())) return false;
         if (!hostPlayer.getWorld().isMultiplayer()) {
 
             World world = new World(hostPlayer, true);
@@ -130,9 +137,16 @@ public class MultiplayerSystem extends BaseGameSystem {
                         EnterReason.TeamJoin,
                         hostPlayer.getScene().getId(),
                         hostPlayer.getPosition()));
+        return true;
     }
 
     public synchronized boolean leaveCoop(Player player) {
+        return leaveCoop(player, player.getSceneId(), null, null);
+    }
+
+    /** Back into the own world, to another place there unless the position is null. */
+    public synchronized boolean leaveCoop(
+            Player player, int sceneId, Position position, Position rotation) {
         var home = player.getCurHomeWorld();
         if (home != null && home.isInHome(player)) {
             return false;
@@ -156,7 +170,9 @@ public class MultiplayerSystem extends BaseGameSystem {
         }
 
         World world = new World(player);
-        world.addPlayer(player);
+        world.addPlayer(player, sceneId);
+        if (position != null) player.getPosition().set(position);
+        if (rotation != null) player.getRotation().set(rotation);
         guestHostUids.remove(player.getUid());
 
         player.sendPacket(

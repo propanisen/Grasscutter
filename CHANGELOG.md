@@ -8,6 +8,51 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 7.2.0. The other releases and the history before are in
 [Grasscutter-old](https://github.com/propanisen/Grasscutter-old).
 
+## v7.3.0-17 (2026-12-30)
+
+> [!IMPORTANT]
+> **This release needs the current resource pack** (`Server/card_game_rules.json`,
+> `Server/wonderland_nodes.json`, `Server/wonderland_parts.json` and `Server/Wonderlands` are new;
+> `Server/world_quest_starts.json` changed).
+> Run `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`) in the server folder: it updates the jar,
+> the start scripts, `data/` and a resource pack cloned with git. **A resource pack from a zip has
+> to be replaced by hand.** Coming from v7.3.0-7 or older: see
+> [Updating](docs/setup.md#updating).
+
+### Highlights
+- **The card game is nearly complete:** own decks, card shop, levels, weekly guests, tavern
+  challenges, invitation duels and the TCG Player's Manual.
+- **Miliastra Wonderland:** wishes, outfits, own halls, and own Wonderlands to play, build and share.
+- **The official level editor works.** The first level made with it, "Who Is It?", comes with the
+  resource pack.
+
+Happy New Year 2027 to everyone!
+
+### Added
+- **Card game:** own decks that can be shared as a code, card levels and promotion duels, the shop,
+  the guests and challenges in the Cat's Tail, invitation duels, Proficiency with Dynamic Skins, the
+  TCG Player's Manual, and the special rules of 137 duels.
+- **Miliastra Wonderland:** all 20 event wishes and the standard wish, up to 50 outfit plans, own
+  halls with password and invitations, and a mail with the currencies.
+- **Own Wonderlands:** play them from the list, build them with `/build` and share them as files
+  ([guide](docs/wonderlands.md)).
+- **The level editor**, "My Miliastra Wonderland": building, test play and publishing. About 300 of
+  its 503 kinds of logic nodes work ([guide](docs/level-editor.md)).
+- `editor download` puts the package for the level editor on your server. **Server owners should do
+  this soon**, the official address does not offer 7.3.0 forever. GCLauncher 0.11.7 and newer gets
+  it from your server for the players.
+
+### Changed
+- Card game autoplay plays better: it uses support cards and turns cards nobody needs into dice.
+
+### Fixed
+- "My Miliastra Wonderland" closed itself at once, because the client could not read the login answer.
+- Card duels got stuck in "Reroll", and leaving one by teleport blocked all others until the next login.
+- The card duel in the world quest "The Temple Where Sand Flows Like Tears" starts by itself.
+- "Popular Wonderlands" opens without an error, and the Wonderland currencies are shown.
+
+Everything in detail: [release notes](https://github.com/propanisen/Grasscutter/releases/tag/v7.3.0-17).
+
 ## v7.3.0-16 (2026-12-29)
 
 > [!IMPORTANT]

@@ -16,7 +16,7 @@ import java.util.function.IntUnaryOperator;
 /** Validates the entire proposed item batch against current inventory capacity. */
 final class InventoryRewardAdmission {
     private static final Set<Integer> VIRTUAL_REWARDS =
-            Set.of(101, 102, 105, 106, 107, 121, 201, 202, 203, 204, 206);
+            Set.of(101, 102, 105, 106, 107, 121, 146, 201, 202, 203, 204, 206);
 
     private InventoryRewardAdmission() {}
 
@@ -99,7 +99,9 @@ final class InventoryRewardAdmission {
                 // Mail and other reward sources legitimately deliver avatar, namecard,
                 // glider and costume unlock cards. They consume no inventory slot.
                 // Count must be one: putItem invokes the direct-use action once per item.
-                if (item.getCount() != 1) {
+                // Two of the same card of the card game can come at once.
+                if (item.getCount() != 1
+                        && data.getMaterialType() != MaterialType.MATERIAL_GCG_CARD) {
                     return InventoryAddResult.Status.INVALID_ITEM;
                 }
                 if (data.getItemType() != ItemType.ITEM_MATERIAL
@@ -116,6 +118,10 @@ final class InventoryRewardAdmission {
                             case MATERIAL_NAMECARD -> ItemUseOp.ITEM_USE_GAIN_NAME_CARD;
                             case MATERIAL_PHOTOGRAPH_POSE ->
                                     ItemUseOp.ITEM_USE_UNLOCK_PHOTOGRAPH_POSE;
+                            case MATERIAL_GCG_CARD -> ItemUseOp.ITEM_USE_GAIN_GCG_CARD;
+                            case MATERIAL_GCG_CARD_FACE -> ItemUseOp.ITEM_USE_GAIN_GCG_CARD_FACE;
+                            case MATERIAL_GCG_CARD_BACK -> ItemUseOp.ITEM_USE_GAIN_GCG_CARD_BACK;
+                            case MATERIAL_GCG_FIELD -> ItemUseOp.ITEM_USE_GAIN_GCG_CARD_FIELD;
                             default -> null;
                         };
                 if (expected == null

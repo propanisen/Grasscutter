@@ -1,0 +1,119 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// Data of the Miliastra web services: the lists of Wonderlands and their pages.
+
+message _WonderlandCover {
+  string url = 1;
+  string url_small = 2;
+}
+message _WonderlandCard {
+  uint64 guid = 1;
+  string name = 2;
+  _WonderlandCover cover = 3;
+  string category = 6;
+  uint32 length = 7; // 1: long, 2: short
+  uint32 source = 10; // 2: official
+  _WonderlandCardExtra extra = 11; // the search needs it, even empty
+  uint32 mode = 17; // 1: classic, 2: overdrive
+}
+message _WonderlandCardExtra {
+}
+message _WonderlandList {
+  repeated _WonderlandCard card_list = 1;
+}
+// The page "popular Wonderlands".
+message _WonderlandFeature {
+  _WonderlandPage page = 1;
+}
+message _WonderlandFeatureList {
+  repeated _WonderlandFeature feature_list = 1;
+}
+message _WonderlandIndexReq {
+  string language = 1;
+}
+message _WonderlandIndex {
+  _WonderlandFeatureList featured = 1;
+  _WonderlandList popular = 2;
+  _WonderlandList monthly = 8;
+  _WonderlandList fresh = 9;
+}
+message _WonderlandSearchReq {
+  string language = 1;
+  string keyword = 3;
+  uint32 page = 4;
+  repeated _WonderlandFilter filter_list = 7;
+  string search_name = 10; // e.g. "All_Level_Search"
+}
+// The ids come from BeyondRecommendFilterNameExcelConfigData.
+message _WonderlandFilter {
+  uint32 kind = 1;
+  repeated _WonderlandChoice choice_list = 2;
+}
+message _WonderlandChoice {
+  uint32 id = 1;
+}
+message _WonderlandSearch {
+  repeated _WonderlandCard card_list = 1;
+  uint32 page = 2;
+  bool has_more = 3;
+}
+message _WonderlandDetailReq {
+  uint64 guid = 1;
+  string language = 3;
+}
+message _WonderlandDetail {
+  uint64 guid = 1;
+  _WonderlandNumbers numbers = 2;
+  _WonderlandPage page = 4;
+}
+message _WonderlandNumbers {
+  uint64 guid = 1;
+  uint64 heat = 2;
+  int64 average_seconds = 4;
+}
+message _WonderlandPage {
+  uint64 guid = 1;
+  string name = 2;
+  _WonderlandCover cover = 3;
+  string description = 5;
+  repeated string tag_list = 6;
+  string category = 7;
+  uint32 length = 8;
+  repeated _WonderlandCover picture_list = 9;
+  uint32 source = 13;
+  string intro = 17;
+  uint32 mode = 19;
+  int64 publish_time = 22;
+  uint32 publish_state = 23; // 2: normal
+}
+// levels/list: the names and pictures for the list "uploaded" of the editor.
+message _WonderlandEditorListReq {
+  message Key {
+    uint64 guid = 1;
+    uint32 server_version = 2;
+  }
+  repeated Key key_list = 1;
+  string language = 2;
+}
+message _WonderlandEditorList {
+  repeated _WonderlandEditorEntry entry_list = 1;
+}
+message _WonderlandEditorEntry {
+  uint64 guid = 1;
+  string name = 2;
+  _WonderlandCover cover = 3;
+  uint32 status = 4; // 3: passed
+  _WonderlandNumbers numbers = 8;
+  string category = 14;
+  uint32 mode = 17;
+  uint32 length = 18;
+}
+// The search has its own order of fields.
+message _WonderlandSearchAnswer {
+  int32 retcode = 1;
+  string message = 2;
+  _WonderlandSearch data = 3;
+  string search_name = 4; // the one of the question, or the game drops the answer
+}

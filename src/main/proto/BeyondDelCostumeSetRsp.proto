@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 27097.
+message BeyondDelCostumeSetRsp {
+  uint64 avatar_guid = 2;
+  uint32 costume_set_index = 10;
+  int32 retcode = 3;
+}

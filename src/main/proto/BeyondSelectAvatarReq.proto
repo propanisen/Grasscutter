@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 23651, seen in the game (change figure).
+message BeyondSelectAvatarReq {
+  uint64 avatar_guid = 7;
+}

@@ -10,8 +10,8 @@ public class HandlerGCGDSChangeCurDeckReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
         int deck = GCGDSChangeCurDeckReq.parseFrom(payload).getDeckId();
-        // There is only one deck so far, so nothing else can be chosen.
         if (deck == GcgAutoButton.ON || deck == GcgAutoButton.OFF)
             GcgSystem.pressAuto(session.getPlayer(), deck == GcgAutoButton.ON);
+        else GcgCollection.choose(session.getPlayer(), deck);
     }
 }

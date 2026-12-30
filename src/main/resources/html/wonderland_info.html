@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonderland</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: #1b2140; color: #eef0fa; font: 17px/1.5 system-ui, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 32px 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  h1 { grid-column: 1 / -1; margin: 0; font-size: 26px; font-weight: 600; }
+  label { display: block; margin-bottom: 18px; }
+  label span { display: block; margin-bottom: 6px; color: #b4bbdc; font-size: 15px; }
+  input[type=text], textarea, select { width: 100%; padding: 10px 12px; border: 1px solid #4a5488; border-radius: 6px; background: #262e55; color: inherit; font: inherit; }
+  textarea { height: 170px; resize: vertical; }
+  :focus-visible { outline: 2px solid #ffd780; outline-offset: 2px; }
+  #picture { width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; background: #262e55 center / cover; display: grid; place-items: center; color: #b4bbdc; margin-bottom: 12px; }
+  .button { display: inline-block; padding: 10px 24px; border: 0; border-radius: 22px; background: #4a5488; color: inherit; font: inherit; cursor: pointer; }
+  .button.main { background: #f3ead6; color: #333a5c; font-weight: 600; }
+  #file { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  #message { min-height: 26px; margin: 14px 0 0; color: #ffd780; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1 data-text="title"></h1>
+  <form id="texts">
+    <label><span data-text="name"></span><input type="text" id="name" maxlength="40" required></label>
+    <label><span data-text="intro"></span><input type="text" id="intro" maxlength="80"></label>
+    <label><span data-text="category"></span><select id="category"></select></label>
+    <label><span data-text="description"></span><textarea id="description" maxlength="1000"></textarea></label>
+    <button class="button main" data-text="save"></button>
+    <p id="message" role="status"></p>
+  </form>
+  <section>
+    <div id="picture"><span data-text="empty"></span></div>
+    <input type="file" id="file" accept="image/png,image/jpeg">
+    <label class="button" for="file" data-text="choose"></label>
+  </section>
+</main>
+<script>
+  const words = {
+    en: { title: 'About this Wonderland', name: 'Name', intro: 'Short introduction', category: 'Category',
+      description: 'Description', save: 'Save', choose: 'Choose a picture', empty: 'No picture yet',
+      saved: 'Saved.', failed: 'This could not be saved.', closed: 'Please open this page from the game again.' },
+    de: { title: 'Über dieses Wonderland', name: 'Name', intro: 'Kurze Einleitung', category: 'Kategorie',
+      description: 'Beschreibung', save: 'Speichern', choose: 'Bild auswählen', empty: 'Noch kein Bild',
+      saved: 'Gespeichert.', failed: 'Das konnte nicht gespeichert werden.', closed: 'Bitte öffne diese Seite im Spiel noch einmal.' }
+  };
+  const language = new URLSearchParams(location.search).get('lang') || 'en';
+  const text = words[language.slice(0, 2)] || words.en;
+  const element = id => document.getElementById(id);
+  const say = message => element('message').textContent = message;
+  const call = (name, options) => fetch(name + location.search, options).then(answer => {
+    if (!answer.ok) throw new Error(answer.status);
+    return answer;
+  });
+  document.documentElement.lang = language;
+  document.querySelectorAll('[data-text]').forEach(node => node.textContent = text[node.dataset.text]);
+
+  function showPicture(address) {
+    element('picture').style.backgroundImage = 'url("' + address + '")';
+    element('picture').textContent = '';
+  }
+
+  call('data').then(answer => answer.json()).then(page => {
+    for (const category of page.categories) element('category').add(new Option(category.name, category.id));
+    for (const field of ['name', 'intro', 'category', 'description']) element(field).value = page.texts[field] || '';
+    if (!element('category').value) element('category').selectedIndex = 0;
+    if (page.cover) showPicture(location.pathname.replace(/\/ys\/.*/, '/cover/' + page.cover + '?' + Date.now()));
+  }).catch(() => say(text.closed));
+
+  element('texts').addEventListener('submit', event => {
+    event.preventDefault();
+    const body = {};
+    for (const field of ['name', 'intro', 'category', 'description']) body[field] = element(field).value;
+    call('texts', { method: 'POST', body: JSON.stringify(body) }).then(() => say(text.saved), () => say(text.failed));
+  });
+
+  element('file').addEventListener('change', () => {
+    const picture = new Image();
+    picture.onload = () => {
+      // The game shows covers in 16:9.
+      const canvas = document.createElement('canvas');
+      canvas.width = 1280;
+      canvas.height = 720;
+      const scale = Math.max(1280 / picture.width, 720 / picture.height);
+      const width = picture.width * scale, height = picture.height * scale;
+      canvas.getContext('2d').drawImage(picture, (1280 - width) / 2, (720 - height) / 2, width, height);
+      canvas.toBlob(file => call('picture', { method: 'POST', body: file }).then(() => {
+        showPicture(canvas.toDataURL('image/jpeg', 0.8));
+        say(text.saved);
+      }, () => say(text.failed)), 'image/jpeg', 0.88);
+    };
+    picture.onerror = () => say(text.failed);
+    if (element('file').files[0]) picture.src = URL.createObjectURL(element('file').files[0]);
+  });
+</script>
+</body>
+</html>

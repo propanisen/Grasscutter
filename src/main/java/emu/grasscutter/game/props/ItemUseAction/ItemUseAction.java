@@ -28,6 +28,11 @@ public class ItemUseAction {
             case ITEM_USE_UNLOCK_AVATAR_TRACE -> new ItemUseGainTraceEffect(useParam);
             case ITEM_USE_UNLOCK_PROFILE_PICTURE -> new ItemUseUnlockProfilePicture(useParam);
             case ITEM_USE_UNLOCK_PHOTOGRAPH_POSE -> new ItemUseUnlockPhotographPose(useParam);
+            case ITEM_USE_GAIN_GCG_CARD,
+                    ITEM_USE_GAIN_GCG_CARD_FACE,
+                    ITEM_USE_GAIN_GCG_CARD_BACK,
+                    ITEM_USE_GAIN_GCG_CARD_FIELD ->
+                    new ItemUseGainGcg(data.getUseOp(), useParam);
             case ITEM_USE_CHEST_SELECT_ITEM -> new ItemUseChestSelectItem(useParam);
             case ITEM_USE_ADD_SELECT_ITEM -> new ItemUseAddSelectItem(useParam);
             case ITEM_USE_GRANT_SELECT_REWARD -> new ItemUseGrantSelectReward(useParam);

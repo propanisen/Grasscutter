@@ -12,3 +12,10 @@ To build it again, e.g. for a new game version, on Linux with Python 3 and inter
 
 It downloads the packages listed in `build.sh` from the npm registry, checks their checksums and
 writes `rules.js` and `VERSIONS.txt`, the list of everything inside with its licence.
+
+`levels.py` reads the special rules of single duels out of their descriptions and prints
+`Server/card_game_rules.json` for the resource pack. It lists the ones it does not understand:
+
+```sh
+python3 levels.py <resource pack> > <resource pack>/Server/card_game_rules.json
+```

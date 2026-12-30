@@ -71,6 +71,15 @@ public class ShopSystem extends BaseGameSystem {
     /** Wolfy's shop in the Imaginarium Theater. */
     private static final int THEATER_SHOP = 2100;
 
+    /** The shops for the card game: cards, card looks, card backs and boards, more looks. */
+    private static final int FIRST_CARD_SHOP = 2000;
+
+    private static final int LAST_CARD_SHOP = 2003;
+
+    public static boolean isCardShop(int shopId) {
+        return shopId >= FIRST_CARD_SHOP && shopId <= LAST_CARD_SHOP;
+    }
+
     /** The Miliastra merchant's SHOP_TYPE_BEYOND_* shops, 100000-105000. */
     public static boolean isMiliastraShop(int shopId) {
         return shopId >= 100000 && shopId <= 105999;
@@ -124,6 +133,7 @@ public class ShopSystem extends BaseGameSystem {
                     if (getShopData().containsKey(shopId)) return;
                     if (!GAME_OPTIONS.enableShopItems
                             && !isMiliastraShop(shopId)
+                            && !isCardShop(shopId)
                             && shopId != THEATER_SHOP) return;
 
                     var items = new ArrayList<ShopInfo>(v.size());

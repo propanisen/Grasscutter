@@ -69,7 +69,9 @@ final class BeyondHallInitializationTest {
         assertEquals(20764, packet.getOpcode());
         var data = LFPJDBOHNNF.parseFrom(packet.getData()).getCNLCIBODPKN();
         assertEquals((1099L << 32) | 2811, data.getHallGuid());
-        assertEquals(1099, data.getBHHLAKCIKDG());
+        // A public hall has no owner and does not close.
+        assertEquals(0, data.getFGFNCOIHNOL());
+        assertEquals(0, data.getJIIHMAONKDJ());
         assertEquals("千星奇域公共大厅", data.getMHEHLOLFJMO().getPANIBIBDGAI());
         var hall = data.getIDBNNGJHNGL().getDMPKBFGCNAJ();
         assertEquals(List.of(1099), hall.getPlayerUidListList());

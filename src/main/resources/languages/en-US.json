@@ -187,6 +187,9 @@
     "battlepass": {
       "description": "Manage battle-pass level purchases and premium reward access."
     },
+    "build": {
+      "description": "Build Wonderlands in the game: blocks, checkpoints, a try of the way, and a file to share."
+    },
     "gm": {
       "description": "Player tools without admin rights: /gm help lists them, /gm oculus collects oculi."
     },
@@ -492,7 +495,7 @@
       "description": "Useful debugging commands for developers."
     },
     "cards": {
-      "description": "Card game: \"cards auto on\" lets the server play your cards."
+      "description": "Card game: \"cards auto on\" lets the server play your cards. \"cards give\" and \"cards exp\" add cards and experience, \"cards win\" wins the running game, \"cards duel\" starts the one of an opponent in the world by its number."
     },
     "barrier": {
       "description": "Remove or restore the starter-region barrier for an online player."

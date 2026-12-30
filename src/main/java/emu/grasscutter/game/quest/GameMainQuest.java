@@ -289,6 +289,7 @@ public class GameMainQuest {
         }
         new emu.grasscutter.game.city.CityReputationManager(this.getOwner())
                 .onQuestFinished(this.parentQuestId);
+        emu.grasscutter.game.gcg.GcgCollection.onQuestFinished(this.getOwner(), this.parentQuestId);
     }
 
     /**

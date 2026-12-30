@@ -3,6 +3,7 @@ package emu.grasscutter.server.packet.send;
 import static emu.grasscutter.config.Configuration.GAME_OPTIONS;
 
 import emu.grasscutter.Grasscutter;
+import emu.grasscutter.game.beyond.BeyondInventorySystem;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.systems.ArtifactTransmuterSystem;
@@ -27,6 +28,8 @@ public class PacketPlayerStoreNotify extends BasePacket {
             Item itemProto = item.toProto();
             p.addItemList(itemProto);
         }
+
+        p.addAllItemList(BeyondInventorySystem.storeItems(player));
 
         this.setData(p.build());
 

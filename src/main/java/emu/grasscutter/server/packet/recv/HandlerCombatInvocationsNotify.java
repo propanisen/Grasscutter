@@ -1,5 +1,6 @@
 package emu.grasscutter.server.packet.recv;
 
+import com.google.protobuf.InvalidProtocolBufferException;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.game.dps.DPSAttackContext;
 import emu.grasscutter.game.entity.EntityAvatar;
@@ -20,6 +21,8 @@ import emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType;
 import emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo;
 import emu.grasscutter.net.proto.MotionStateOuterClass.MotionState;
 import emu.grasscutter.net.proto.PlayerDieTypeOuterClass;
+import emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo;
+import emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int;
 import emu.grasscutter.server.event.entity.EntityMoveEvent;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
@@ -27,12 +30,10 @@ import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.CombatInvocationsNotify)
 public class HandlerCombatInvocationsNotify extends PacketHandler {
-
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
         CombatInvocationsNotify notif = CombatInvocationsNotify.parseFrom(payload);
         for (CombatInvokeEntry entry : notif.getInvokeListList()) {
-
             switch (entry.getArgumentType()) {
                 case CombatTypeArgument_COMBAT_EVT_BEING_HIT -> {
                     EvtBeingHitInfo hitInfo = EvtBeingHitInfo.parseFrom(entry.getCombatData());
@@ -221,8 +222,14 @@ public class HandlerCombatInvocationsNotify extends PacketHandler {
                         EntityMoveEvent event =
                                 new EntityMoveEvent(
                                         entity,
-                                        new Position(motionInfo.getPos()),
-                                        new Position(motionInfo.getRot()),
+                                        // In Wonderlands only the speed of a landing comes this
+                                        // way, without a position.
+                                        motionInfo.hasPos()
+                                                ? new Position(motionInfo.getPos())
+                                                : entity.getPosition().clone(),
+                                        motionInfo.hasPos()
+                                                ? new Position(motionInfo.getRot())
+                                                : entity.getRotation().clone(),
                                         motionState);
                         event.call();
 
@@ -259,6 +266,8 @@ public class HandlerCombatInvocationsNotify extends PacketHandler {
                         }
                     }
                 }
+                case CombatTypeArgument_ENTITY_INTERPOLATE_MOVE ->
+                        moveInWonderland(session.getPlayer(), entry);
                 case CombatTypeArgument_COMBAT_ANIMATOR_PARAMETER_CHANGED -> {
                     EvtAnimatorParameterInfo paramInfo =
                             EvtAnimatorParameterInfo.parseFrom(entry.getCombatData());
@@ -286,6 +295,25 @@ public class HandlerCombatInvocationsNotify extends PacketHandler {
             session.getPlayer().getCombatInvokeHandler().update(session.getPlayer());
             applyQueuedAttacks(session.getPlayer());
         }
+    }
+
+    /** In Wonderlands the game reports positions this way, in thousandths. */
+    private static void moveInWonderland(Player player, CombatInvokeEntry entry)
+            throws InvalidProtocolBufferException {
+        var move = _InterpolateMoveInfo.parseFrom(entry.getCombatData());
+        var entity = player.getScene().getEntityById(move.getEntityId());
+        // With a reference the position is relative to a moving object.
+        if (entity == null
+                || !move.hasPos()
+                || move.getRefId() != 0
+                || player.getSceneLoadState() == Player.SceneLoadState.LOADING) return;
+        entity.move(thousandths(move.getPos()), thousandths(move.getRot()));
+        entity.setLastMoveSceneTimeMs(move.getSceneTime());
+        entity.setMotionState(move.getState());
+    }
+
+    private static Position thousandths(Vector3Int value) {
+        return new Position(value.getX() / 1000f, value.getY() / 1000f, value.getZ() / 1000f);
     }
 
     static void applyQueuedAttacks(emu.grasscutter.game.player.Player player) {

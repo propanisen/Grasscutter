@@ -428,6 +428,8 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
     private void triggerAddItemEvents(GameItem result) {
         try {
             triggerItemCountEvents(result.getItemId());
+            emu.grasscutter.game.gcg.GcgHandbook.onItem(
+                    getPlayer(), result.getItemId(), result.getCount());
             getPlayer()
                     .getQuestManager()
                     .queueEvent(QuestContent.QUEST_CONTENT_OBTAIN_VARIOUS_ITEM, result.getItemId());
@@ -541,6 +543,12 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
             }
             var params = new UseItemParams(this.player, data.getUseTarget());
             params.usedItemId = data.getId();
+            // Two of the same card of the card game can arrive at once.
+            if (data.getMaterialType() == MaterialType.MATERIAL_GCG_CARD) {
+                int card = emu.grasscutter.game.gcg.GcgCollection.cardOf(data);
+                emu.grasscutter.game.gcg.GcgCollection.addCard(this.player, card, item.getCount());
+                return new InsertResult(InventoryAddResult.Status.EFFECT_APPLIED, null);
+            }
             if (!this.player.getServer().getInventorySystem().useItemDirect(data, params)) {
                 Grasscutter.getLogger()
                         .warn(
@@ -688,6 +696,8 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
                     this.player.addLegendaryKey(count);
             case 121 -> // Home exp
                     this.player.getHome().addExp(this.player, count);
+            case 146 -> // Experience in the card game
+                    emu.grasscutter.game.gcg.GcgCollection.addExp(this.player, count);
             case 201 -> // Primogem
                     this.player.setPrimogems(this.player.getPrimogems() + count);
             case 202 -> // Mora

@@ -126061,6 +126061,94 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> 
+        getWeekNpcListList();
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo getWeekNpcList(int index);
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    int getWeekNpcListCount();
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> 
+        getWeekNpcListOrBuilderList();
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder getWeekNpcListOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> 
+        getConstNpcListList();
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo getConstNpcList(int index);
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    int getConstNpcListCount();
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> 
+        getConstNpcListOrBuilderList();
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder getConstNpcListOrBuilder(
+        int index);
+
+    /**
      * <code>.GCGTavernNpcInfo character_npc = 4;</code>
      * @return Whether the characterNpc field is set.
      */
@@ -126097,6 +126185,8 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       super(builder);
     }
     private GCGTavernNpcInfoNotify() {
+      weekNpcList_ = java.util.Collections.emptyList();
+      constNpcList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126118,6 +126208,128 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     }
 
     private int bitField0_;
+    public static final int WEEK_NPC_LIST_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> weekNpcList_;
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> getWeekNpcListList() {
+      return weekNpcList_;
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> 
+        getWeekNpcListOrBuilderList() {
+      return weekNpcList_;
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    @java.lang.Override
+    public int getWeekNpcListCount() {
+      return weekNpcList_.size();
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo getWeekNpcList(int index) {
+      return weekNpcList_.get(index);
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder getWeekNpcListOrBuilder(
+        int index) {
+      return weekNpcList_.get(index);
+    }
+
+    public static final int CONST_NPC_LIST_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> constNpcList_;
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> getConstNpcListList() {
+      return constNpcList_;
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> 
+        getConstNpcListOrBuilderList() {
+      return constNpcList_;
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    @java.lang.Override
+    public int getConstNpcListCount() {
+      return constNpcList_.size();
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo getConstNpcList(int index) {
+      return constNpcList_.get(index);
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder getConstNpcListOrBuilder(
+        int index) {
+      return constNpcList_.get(index);
+    }
+
     public static final int CHARACTER_NPC_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo characterNpc_;
     /**
@@ -126161,6 +126373,12 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(4, getCharacterNpc());
       }
+      for (int i = 0; i < constNpcList_.size(); i++) {
+        output.writeMessage(10, constNpcList_.get(i));
+      }
+      for (int i = 0; i < weekNpcList_.size(); i++) {
+        output.writeMessage(13, weekNpcList_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -126169,6 +126387,24 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getCharacterNpc());
       }
+
+          {
+            final int count = constNpcList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(constNpcList_.get(i));
+            }
+            size += 1 * count;
+          }
+
+          {
+            final int count = weekNpcList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(weekNpcList_.get(i));
+            }
+            size += 1 * count;
+          }
       return size;
     }
     @java.lang.Override
@@ -126193,6 +126429,10 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoNotify other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoNotify) obj;
 
+      if (!getWeekNpcListList()
+          .equals(other.getWeekNpcListList())) return false;
+      if (!getConstNpcListList()
+          .equals(other.getConstNpcListList())) return false;
       if (hasCharacterNpc() != other.hasCharacterNpc()) return false;
       if (hasCharacterNpc()) {
         if (!getCharacterNpc()
@@ -126209,6 +126449,14 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (getWeekNpcListCount() > 0) {
+        hash = (37 * hash) + WEEK_NPC_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getWeekNpcListList().hashCode();
+      }
+      if (getConstNpcListCount() > 0) {
+        hash = (37 * hash) + CONST_NPC_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getConstNpcListList().hashCode();
+      }
       if (hasCharacterNpc()) {
         hash = (37 * hash) + CHARACTER_NPC_FIELD_NUMBER;
         hash = (53 * hash) + getCharacterNpc().hashCode();
@@ -126343,6 +126591,8 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
+          internalGetWeekNpcListFieldBuilder();
+          internalGetConstNpcListFieldBuilder();
           internalGetCharacterNpcFieldBuilder();
         }
       }
@@ -126350,6 +126600,20 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        if (weekNpcListBuilder_ == null) {
+          weekNpcList_ = java.util.Collections.emptyList();
+        } else {
+          weekNpcList_ = null;
+          weekNpcListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (constNpcListBuilder_ == null) {
+          constNpcList_ = java.util.Collections.emptyList();
+        } else {
+          constNpcList_ = null;
+          constNpcListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
         characterNpc_ = null;
         if (characterNpcBuilder_ != null) {
           characterNpcBuilder_.dispose();
@@ -126381,15 +126645,37 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       @java.lang.Override
       public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoNotify buildPartial() {
         emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoNotify result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoNotify(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
+      private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoNotify result) {
+        if (weekNpcListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            weekNpcList_ = java.util.Collections.unmodifiableList(weekNpcList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.weekNpcList_ = weekNpcList_;
+        } else {
+          result.weekNpcList_ = weekNpcListBuilder_.build();
+        }
+        if (constNpcListBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            constNpcList_ = java.util.Collections.unmodifiableList(constNpcList_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.constNpcList_ = constNpcList_;
+        } else {
+          result.constNpcList_ = constNpcListBuilder_.build();
+        }
+      }
+
       private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoNotify result) {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.characterNpc_ = characterNpcBuilder_ == null
               ? characterNpc_
               : characterNpcBuilder_.build();
@@ -126410,6 +126696,58 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoNotify other) {
         if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoNotify.getDefaultInstance()) return this;
+        if (weekNpcListBuilder_ == null) {
+          if (!other.weekNpcList_.isEmpty()) {
+            if (weekNpcList_.isEmpty()) {
+              weekNpcList_ = other.weekNpcList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureWeekNpcListIsMutable();
+              weekNpcList_.addAll(other.weekNpcList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.weekNpcList_.isEmpty()) {
+            if (weekNpcListBuilder_.isEmpty()) {
+              weekNpcListBuilder_.dispose();
+              weekNpcListBuilder_ = null;
+              weekNpcList_ = other.weekNpcList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              weekNpcListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetWeekNpcListFieldBuilder() : null;
+            } else {
+              weekNpcListBuilder_.addAllMessages(other.weekNpcList_);
+            }
+          }
+        }
+        if (constNpcListBuilder_ == null) {
+          if (!other.constNpcList_.isEmpty()) {
+            if (constNpcList_.isEmpty()) {
+              constNpcList_ = other.constNpcList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureConstNpcListIsMutable();
+              constNpcList_.addAll(other.constNpcList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.constNpcList_.isEmpty()) {
+            if (constNpcListBuilder_.isEmpty()) {
+              constNpcListBuilder_.dispose();
+              constNpcListBuilder_ = null;
+              constNpcList_ = other.constNpcList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              constNpcListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetConstNpcListFieldBuilder() : null;
+            } else {
+              constNpcListBuilder_.addAllMessages(other.constNpcList_);
+            }
+          }
+        }
         if (other.hasCharacterNpc()) {
           mergeCharacterNpc(other.getCharacterNpc());
         }
@@ -126441,9 +126779,35 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
                 input.readMessage(
                     internalGetCharacterNpcFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 34
+              case 82: {
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.parser(),
+                        extensionRegistry);
+                if (constNpcListBuilder_ == null) {
+                  ensureConstNpcListIsMutable();
+                  constNpcList_.add(m);
+                } else {
+                  constNpcListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 82
+              case 106: {
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.parser(),
+                        extensionRegistry);
+                if (weekNpcListBuilder_ == null) {
+                  ensureWeekNpcListIsMutable();
+                  weekNpcList_.add(m);
+                } else {
+                  weekNpcListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -126461,6 +126825,618 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       private int bitField0_;
 
+      private java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> weekNpcList_ =
+        java.util.Collections.emptyList();
+      private void ensureWeekNpcListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          weekNpcList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo>(weekNpcList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> weekNpcListBuilder_;
+
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> getWeekNpcListList() {
+        if (weekNpcListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(weekNpcList_);
+        } else {
+          return weekNpcListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public int getWeekNpcListCount() {
+        if (weekNpcListBuilder_ == null) {
+          return weekNpcList_.size();
+        } else {
+          return weekNpcListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo getWeekNpcList(int index) {
+        if (weekNpcListBuilder_ == null) {
+          return weekNpcList_.get(index);
+        } else {
+          return weekNpcListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public Builder setWeekNpcList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo value) {
+        if (weekNpcListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureWeekNpcListIsMutable();
+          weekNpcList_.set(index, value);
+          onChanged();
+        } else {
+          weekNpcListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public Builder setWeekNpcList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder builderForValue) {
+        if (weekNpcListBuilder_ == null) {
+          ensureWeekNpcListIsMutable();
+          weekNpcList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          weekNpcListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public Builder addWeekNpcList(emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo value) {
+        if (weekNpcListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureWeekNpcListIsMutable();
+          weekNpcList_.add(value);
+          onChanged();
+        } else {
+          weekNpcListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public Builder addWeekNpcList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo value) {
+        if (weekNpcListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureWeekNpcListIsMutable();
+          weekNpcList_.add(index, value);
+          onChanged();
+        } else {
+          weekNpcListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public Builder addWeekNpcList(
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder builderForValue) {
+        if (weekNpcListBuilder_ == null) {
+          ensureWeekNpcListIsMutable();
+          weekNpcList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          weekNpcListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public Builder addWeekNpcList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder builderForValue) {
+        if (weekNpcListBuilder_ == null) {
+          ensureWeekNpcListIsMutable();
+          weekNpcList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          weekNpcListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public Builder addAllWeekNpcList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> values) {
+        if (weekNpcListBuilder_ == null) {
+          ensureWeekNpcListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, weekNpcList_);
+          onChanged();
+        } else {
+          weekNpcListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public Builder clearWeekNpcList() {
+        if (weekNpcListBuilder_ == null) {
+          weekNpcList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          weekNpcListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public Builder removeWeekNpcList(int index) {
+        if (weekNpcListBuilder_ == null) {
+          ensureWeekNpcListIsMutable();
+          weekNpcList_.remove(index);
+          onChanged();
+        } else {
+          weekNpcListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder getWeekNpcListBuilder(
+          int index) {
+        return internalGetWeekNpcListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder getWeekNpcListOrBuilder(
+          int index) {
+        if (weekNpcListBuilder_ == null) {
+          return weekNpcList_.get(index);  } else {
+          return weekNpcListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> 
+           getWeekNpcListOrBuilderList() {
+        if (weekNpcListBuilder_ != null) {
+          return weekNpcListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(weekNpcList_);
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder addWeekNpcListBuilder() {
+        return internalGetWeekNpcListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder addWeekNpcListBuilder(
+          int index) {
+        return internalGetWeekNpcListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo week_npc_list = 13;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder> 
+           getWeekNpcListBuilderList() {
+        return internalGetWeekNpcListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> 
+          internalGetWeekNpcListFieldBuilder() {
+        if (weekNpcListBuilder_ == null) {
+          weekNpcListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder>(
+                  weekNpcList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          weekNpcList_ = null;
+        }
+        return weekNpcListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> constNpcList_ =
+        java.util.Collections.emptyList();
+      private void ensureConstNpcListIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          constNpcList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo>(constNpcList_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> constNpcListBuilder_;
+
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> getConstNpcListList() {
+        if (constNpcListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(constNpcList_);
+        } else {
+          return constNpcListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public int getConstNpcListCount() {
+        if (constNpcListBuilder_ == null) {
+          return constNpcList_.size();
+        } else {
+          return constNpcListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo getConstNpcList(int index) {
+        if (constNpcListBuilder_ == null) {
+          return constNpcList_.get(index);
+        } else {
+          return constNpcListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public Builder setConstNpcList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo value) {
+        if (constNpcListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureConstNpcListIsMutable();
+          constNpcList_.set(index, value);
+          onChanged();
+        } else {
+          constNpcListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public Builder setConstNpcList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder builderForValue) {
+        if (constNpcListBuilder_ == null) {
+          ensureConstNpcListIsMutable();
+          constNpcList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          constNpcListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public Builder addConstNpcList(emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo value) {
+        if (constNpcListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureConstNpcListIsMutable();
+          constNpcList_.add(value);
+          onChanged();
+        } else {
+          constNpcListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public Builder addConstNpcList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo value) {
+        if (constNpcListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureConstNpcListIsMutable();
+          constNpcList_.add(index, value);
+          onChanged();
+        } else {
+          constNpcListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public Builder addConstNpcList(
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder builderForValue) {
+        if (constNpcListBuilder_ == null) {
+          ensureConstNpcListIsMutable();
+          constNpcList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          constNpcListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public Builder addConstNpcList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder builderForValue) {
+        if (constNpcListBuilder_ == null) {
+          ensureConstNpcListIsMutable();
+          constNpcList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          constNpcListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public Builder addAllConstNpcList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo> values) {
+        if (constNpcListBuilder_ == null) {
+          ensureConstNpcListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, constNpcList_);
+          onChanged();
+        } else {
+          constNpcListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public Builder clearConstNpcList() {
+        if (constNpcListBuilder_ == null) {
+          constNpcList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          constNpcListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public Builder removeConstNpcList(int index) {
+        if (constNpcListBuilder_ == null) {
+          ensureConstNpcListIsMutable();
+          constNpcList_.remove(index);
+          onChanged();
+        } else {
+          constNpcListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder getConstNpcListBuilder(
+          int index) {
+        return internalGetConstNpcListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder getConstNpcListOrBuilder(
+          int index) {
+        if (constNpcListBuilder_ == null) {
+          return constNpcList_.get(index);  } else {
+          return constNpcListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> 
+           getConstNpcListOrBuilderList() {
+        if (constNpcListBuilder_ != null) {
+          return constNpcListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(constNpcList_);
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder addConstNpcListBuilder() {
+        return internalGetConstNpcListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder addConstNpcListBuilder(
+          int index) {
+        return internalGetConstNpcListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .GCGTavernNpcInfo const_npc_list = 10;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder> 
+           getConstNpcListBuilderList() {
+        return internalGetConstNpcListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> 
+          internalGetConstNpcListFieldBuilder() {
+        if (constNpcListBuilder_ == null) {
+          constNpcListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder>(
+                  constNpcList_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          constNpcList_ = null;
+        }
+        return constNpcListBuilder_;
+      }
+
       private emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo characterNpc_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfoOrBuilder> characterNpcBuilder_;
@@ -126469,7 +127445,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
        * @return Whether the characterNpc field is set.
        */
       public boolean hasCharacterNpc() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.GCGTavernNpcInfo character_npc = 4;</code>
@@ -126492,7 +127468,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         } else {
           characterNpcBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -126506,7 +127482,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         } else {
           characterNpcBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -126515,7 +127491,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
        */
       public Builder mergeCharacterNpc(emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo value) {
         if (characterNpcBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             characterNpc_ != null &&
             characterNpc_ != emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.getDefaultInstance()) {
             getCharacterNpcBuilder().mergeFrom(value);
@@ -126526,7 +127502,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
           characterNpcBuilder_.mergeFrom(value);
         }
         if (characterNpc_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -126535,7 +127511,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
        * <code>.GCGTavernNpcInfo character_npc = 4;</code>
        */
       public Builder clearCharacterNpc() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         characterNpc_ = null;
         if (characterNpcBuilder_ != null) {
           characterNpcBuilder_.dispose();
@@ -126548,7 +127524,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
        * <code>.GCGTavernNpcInfo character_npc = 4;</code>
        */
       public emu.grasscutter.net.proto.GCGDuelMessages.GCGTavernNpcInfo.Builder getCharacterNpcBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetCharacterNpcFieldBuilder().getBuilder();
       }
@@ -127221,6 +128197,50 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
+        getTakenRewardListList();
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getTakenRewardList(int index);
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    int getTakenRewardListCount();
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getTakenRewardListOrBuilderList();
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getTakenRewardListOrBuilder(
+        int index);
+
+    /**
      * <code>repeated .GCGWeekChallengeInfo challenge_info_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfo> 
@@ -127243,6 +128263,12 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
      */
     emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoOrBuilder getChallengeInfoListOrBuilder(
         int index);
+
+    /**
+     * <code>uint32 reward_level = 13;</code>
+     * @return The rewardLevel.
+     */
+    int getRewardLevel();
 
     /**
      * <code>bool is_notify_npc_change = 12;</code>
@@ -127278,6 +128304,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       super(builder);
     }
     private GCGWeekChallengeInfoNotify() {
+      takenRewardList_ = java.util.Collections.emptyList();
       challengeInfoList_ = java.util.Collections.emptyList();
     }
 
@@ -127297,6 +128324,67 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGWeekChallengeInfoNotify_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoNotify.Builder.class);
+    }
+
+    public static final int TAKEN_REWARD_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> takenRewardList_;
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getTakenRewardListList() {
+      return takenRewardList_;
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getTakenRewardListOrBuilderList() {
+      return takenRewardList_;
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    @java.lang.Override
+    public int getTakenRewardListCount() {
+      return takenRewardList_.size();
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getTakenRewardList(int index) {
+      return takenRewardList_.get(index);
+    }
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>repeated .ItemParam taken_reward_list = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getTakenRewardListOrBuilder(
+        int index) {
+      return takenRewardList_.get(index);
     }
 
     public static final int CHALLENGE_INFO_LIST_FIELD_NUMBER = 9;
@@ -127340,6 +128428,17 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       return challengeInfoList_.get(index);
     }
 
+    public static final int REWARD_LEVEL_FIELD_NUMBER = 13;
+    private int rewardLevel_ = 0;
+    /**
+     * <code>uint32 reward_level = 13;</code>
+     * @return The rewardLevel.
+     */
+    @java.lang.Override
+    public int getRewardLevel() {
+      return rewardLevel_;
+    }
+
     public static final int IS_NOTIFY_NPC_CHANGE_FIELD_NUMBER = 12;
     private boolean isNotifyNpcChange_ = false;
     /**
@@ -127376,6 +128475,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      for (int i = 0; i < takenRewardList_.size(); i++) {
+        output.writeMessage(3, takenRewardList_.get(i));
+      }
       if (nextRefreshTime_ != 0) {
         output.writeUInt32(8, nextRefreshTime_);
       }
@@ -127385,10 +128487,22 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       if (isNotifyNpcChange_ != false) {
         output.writeBool(12, isNotifyNpcChange_);
       }
+      if (rewardLevel_ != 0) {
+        output.writeUInt32(13, rewardLevel_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = takenRewardList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(takenRewardList_.get(i));
+            }
+            size += 1 * count;
+          }
       if (nextRefreshTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, nextRefreshTime_);
@@ -127405,6 +128519,10 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       if (isNotifyNpcChange_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(12, isNotifyNpcChange_);
+      }
+      if (rewardLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, rewardLevel_);
       }
       return size;
     }
@@ -127430,8 +128548,12 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoNotify other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoNotify) obj;
 
+      if (!getTakenRewardListList()
+          .equals(other.getTakenRewardListList())) return false;
       if (!getChallengeInfoListList()
           .equals(other.getChallengeInfoListList())) return false;
+      if (getRewardLevel()
+          != other.getRewardLevel()) return false;
       if (getIsNotifyNpcChange()
           != other.getIsNotifyNpcChange()) return false;
       if (getNextRefreshTime()
@@ -127447,10 +128569,16 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (getTakenRewardListCount() > 0) {
+        hash = (37 * hash) + TAKEN_REWARD_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTakenRewardListList().hashCode();
+      }
       if (getChallengeInfoListCount() > 0) {
         hash = (37 * hash) + CHALLENGE_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getChallengeInfoListList().hashCode();
       }
+      hash = (37 * hash) + REWARD_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getRewardLevel();
       hash = (37 * hash) + IS_NOTIFY_NPC_CHANGE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNotifyNpcChange());
@@ -127587,13 +128715,21 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        if (takenRewardListBuilder_ == null) {
+          takenRewardList_ = java.util.Collections.emptyList();
+        } else {
+          takenRewardList_ = null;
+          takenRewardListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
         if (challengeInfoListBuilder_ == null) {
           challengeInfoList_ = java.util.Collections.emptyList();
         } else {
           challengeInfoList_ = null;
           challengeInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
+        rewardLevel_ = 0;
         isNotifyNpcChange_ = false;
         nextRefreshTime_ = 0;
         return this;
@@ -127629,10 +128765,19 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoNotify result) {
-        if (challengeInfoListBuilder_ == null) {
+        if (takenRewardListBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            challengeInfoList_ = java.util.Collections.unmodifiableList(challengeInfoList_);
+            takenRewardList_ = java.util.Collections.unmodifiableList(takenRewardList_);
             bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.takenRewardList_ = takenRewardList_;
+        } else {
+          result.takenRewardList_ = takenRewardListBuilder_.build();
+        }
+        if (challengeInfoListBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            challengeInfoList_ = java.util.Collections.unmodifiableList(challengeInfoList_);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.challengeInfoList_ = challengeInfoList_;
         } else {
@@ -127642,10 +128787,13 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
 
       private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoNotify result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.rewardLevel_ = rewardLevel_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isNotifyNpcChange_ = isNotifyNpcChange_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.nextRefreshTime_ = nextRefreshTime_;
         }
       }
@@ -127662,11 +128810,37 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoNotify other) {
         if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoNotify.getDefaultInstance()) return this;
+        if (takenRewardListBuilder_ == null) {
+          if (!other.takenRewardList_.isEmpty()) {
+            if (takenRewardList_.isEmpty()) {
+              takenRewardList_ = other.takenRewardList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureTakenRewardListIsMutable();
+              takenRewardList_.addAll(other.takenRewardList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.takenRewardList_.isEmpty()) {
+            if (takenRewardListBuilder_.isEmpty()) {
+              takenRewardListBuilder_.dispose();
+              takenRewardListBuilder_ = null;
+              takenRewardList_ = other.takenRewardList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              takenRewardListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetTakenRewardListFieldBuilder() : null;
+            } else {
+              takenRewardListBuilder_.addAllMessages(other.takenRewardList_);
+            }
+          }
+        }
         if (challengeInfoListBuilder_ == null) {
           if (!other.challengeInfoList_.isEmpty()) {
             if (challengeInfoList_.isEmpty()) {
               challengeInfoList_ = other.challengeInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureChallengeInfoListIsMutable();
               challengeInfoList_.addAll(other.challengeInfoList_);
@@ -127679,7 +128853,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               challengeInfoListBuilder_.dispose();
               challengeInfoListBuilder_ = null;
               challengeInfoList_ = other.challengeInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               challengeInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetChallengeInfoListFieldBuilder() : null;
@@ -127687,6 +128861,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               challengeInfoListBuilder_.addAllMessages(other.challengeInfoList_);
             }
           }
+        }
+        if (other.getRewardLevel() != 0) {
+          setRewardLevel(other.getRewardLevel());
         }
         if (other.getIsNotifyNpcChange() != false) {
           setIsNotifyNpcChange(other.getIsNotifyNpcChange());
@@ -127718,9 +128895,22 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               case 0:
                 done = true;
                 break;
+              case 26: {
+                emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
+                        extensionRegistry);
+                if (takenRewardListBuilder_ == null) {
+                  ensureTakenRewardListIsMutable();
+                  takenRewardList_.add(m);
+                } else {
+                  takenRewardListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
               case 64: {
                 nextRefreshTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 64
               case 74: {
@@ -127738,9 +128928,14 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               } // case 74
               case 96: {
                 isNotifyNpcChange_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 96
+              case 104: {
+                rewardLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -127758,12 +128953,318 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       private int bitField0_;
 
+      private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> takenRewardList_ =
+        java.util.Collections.emptyList();
+      private void ensureTakenRewardListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          takenRewardList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(takenRewardList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> takenRewardListBuilder_;
+
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getTakenRewardListList() {
+        if (takenRewardListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(takenRewardList_);
+        } else {
+          return takenRewardListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public int getTakenRewardListCount() {
+        if (takenRewardListBuilder_ == null) {
+          return takenRewardList_.size();
+        } else {
+          return takenRewardListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getTakenRewardList(int index) {
+        if (takenRewardListBuilder_ == null) {
+          return takenRewardList_.get(index);
+        } else {
+          return takenRewardListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public Builder setTakenRewardList(
+          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (takenRewardListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTakenRewardListIsMutable();
+          takenRewardList_.set(index, value);
+          onChanged();
+        } else {
+          takenRewardListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public Builder setTakenRewardList(
+          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
+        if (takenRewardListBuilder_ == null) {
+          ensureTakenRewardListIsMutable();
+          takenRewardList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          takenRewardListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public Builder addTakenRewardList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (takenRewardListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTakenRewardListIsMutable();
+          takenRewardList_.add(value);
+          onChanged();
+        } else {
+          takenRewardListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public Builder addTakenRewardList(
+          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (takenRewardListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTakenRewardListIsMutable();
+          takenRewardList_.add(index, value);
+          onChanged();
+        } else {
+          takenRewardListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public Builder addTakenRewardList(
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
+        if (takenRewardListBuilder_ == null) {
+          ensureTakenRewardListIsMutable();
+          takenRewardList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          takenRewardListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public Builder addTakenRewardList(
+          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
+        if (takenRewardListBuilder_ == null) {
+          ensureTakenRewardListIsMutable();
+          takenRewardList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          takenRewardListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public Builder addAllTakenRewardList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
+        if (takenRewardListBuilder_ == null) {
+          ensureTakenRewardListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, takenRewardList_);
+          onChanged();
+        } else {
+          takenRewardListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public Builder clearTakenRewardList() {
+        if (takenRewardListBuilder_ == null) {
+          takenRewardList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          takenRewardListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public Builder removeTakenRewardList(int index) {
+        if (takenRewardListBuilder_ == null) {
+          ensureTakenRewardListIsMutable();
+          takenRewardList_.remove(index);
+          onChanged();
+        } else {
+          takenRewardListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getTakenRewardListBuilder(
+          int index) {
+        return internalGetTakenRewardListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getTakenRewardListOrBuilder(
+          int index) {
+        if (takenRewardListBuilder_ == null) {
+          return takenRewardList_.get(index);  } else {
+          return takenRewardListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+           getTakenRewardListOrBuilderList() {
+        if (takenRewardListBuilder_ != null) {
+          return takenRewardListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(takenRewardList_);
+        }
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addTakenRewardListBuilder() {
+        return internalGetTakenRewardListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addTakenRewardListBuilder(
+          int index) {
+        return internalGetTakenRewardListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>repeated .ItemParam taken_reward_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
+           getTakenRewardListBuilderList() {
+        return internalGetTakenRewardListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+          internalGetTakenRewardListFieldBuilder() {
+        if (takenRewardListBuilder_ == null) {
+          takenRewardListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
+                  takenRewardList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          takenRewardList_ = null;
+        }
+        return takenRewardListBuilder_;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfo> challengeInfoList_ =
         java.util.Collections.emptyList();
       private void ensureChallengeInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           challengeInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfo>(challengeInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -127907,7 +129408,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       public Builder clearChallengeInfoList() {
         if (challengeInfoListBuilder_ == null) {
           challengeInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           challengeInfoListBuilder_.clear();
@@ -127984,12 +129485,44 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
           challengeInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfo, emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfo.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGWeekChallengeInfoOrBuilder>(
                   challengeInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           challengeInfoList_ = null;
         }
         return challengeInfoListBuilder_;
+      }
+
+      private int rewardLevel_ ;
+      /**
+       * <code>uint32 reward_level = 13;</code>
+       * @return The rewardLevel.
+       */
+      @java.lang.Override
+      public int getRewardLevel() {
+        return rewardLevel_;
+      }
+      /**
+       * <code>uint32 reward_level = 13;</code>
+       * @param value The rewardLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRewardLevel(int value) {
+
+        rewardLevel_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reward_level = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRewardLevel() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        rewardLevel_ = 0;
+        onChanged();
+        return this;
       }
 
       private boolean isNotifyNpcChange_ ;
@@ -128009,7 +129542,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       public Builder setIsNotifyNpcChange(boolean value) {
 
         isNotifyNpcChange_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -128018,7 +129551,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearIsNotifyNpcChange() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         isNotifyNpcChange_ = false;
         onChanged();
         return this;
@@ -128041,7 +129574,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       public Builder setNextRefreshTime(int value) {
 
         nextRefreshTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -128050,7 +129583,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearNextRefreshTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         nextRefreshTime_ = 0;
         onChanged();
         return this;
@@ -129393,28 +130926,16 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         int index);
 
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
      * @return A list containing the unlockCardBackIdList.
      */
     java.util.List<java.lang.Integer> getUnlockCardBackIdListList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
      * @return The count of unlockCardBackIdList.
      */
     int getUnlockCardBackIdListCount();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The unlockCardBackIdList at the given index.
@@ -129422,28 +130943,16 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     int getUnlockCardBackIdList(int index);
 
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_field_id_list = 10;</code>
      * @return A list containing the unlockFieldIdList.
      */
     java.util.List<java.lang.Integer> getUnlockFieldIdListList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_field_id_list = 10;</code>
      * @return The count of unlockFieldIdList.
      */
     int getUnlockFieldIdListCount();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_field_id_list = 10;</code>
      * @param index The index of the element to return.
      * @return The unlockFieldIdList at the given index.
@@ -129451,33 +130960,21 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     int getUnlockFieldIdList(int index);
 
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
-     * @return A list containing the unlockCardFaceIdList.
+     * <code>repeated uint32 unlock_deck_id_list = 5;</code>
+     * @return A list containing the unlockDeckIdList.
      */
-    java.util.List<java.lang.Integer> getUnlockCardFaceIdListList();
+    java.util.List<java.lang.Integer> getUnlockDeckIdListList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
-     * @return The count of unlockCardFaceIdList.
+     * <code>repeated uint32 unlock_deck_id_list = 5;</code>
+     * @return The count of unlockDeckIdList.
      */
-    int getUnlockCardFaceIdListCount();
+    int getUnlockDeckIdListCount();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
+     * <code>repeated uint32 unlock_deck_id_list = 5;</code>
      * @param index The index of the element to return.
-     * @return The unlockCardFaceIdList at the given index.
+     * @return The unlockDeckIdList at the given index.
      */
-    int getUnlockCardFaceIdList(int index);
+    int getUnlockDeckIdList(int index);
 
     /**
      * <code>uint32 cur_deck_id = 2;</code>
@@ -129511,7 +131008,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       deckList_ = java.util.Collections.emptyList();
       unlockCardBackIdList_ = emptyIntList();
       unlockFieldIdList_ = emptyIntList();
-      unlockCardFaceIdList_ = emptyIntList();
+      unlockDeckIdList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -129619,10 +131116,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     private com.google.protobuf.Internal.IntList unlockCardBackIdList_ =
         emptyIntList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
      * @return A list containing the unlockCardBackIdList.
      */
@@ -129632,10 +131125,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       return unlockCardBackIdList_;
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
      * @return The count of unlockCardBackIdList.
      */
@@ -129643,10 +131132,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       return unlockCardBackIdList_.size();
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The unlockCardBackIdList at the given index.
@@ -129661,10 +131146,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     private com.google.protobuf.Internal.IntList unlockFieldIdList_ =
         emptyIntList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_field_id_list = 10;</code>
      * @return A list containing the unlockFieldIdList.
      */
@@ -129674,10 +131155,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       return unlockFieldIdList_;
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_field_id_list = 10;</code>
      * @return The count of unlockFieldIdList.
      */
@@ -129685,10 +131162,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       return unlockFieldIdList_.size();
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
      * <code>repeated uint32 unlock_field_id_list = 10;</code>
      * @param index The index of the element to return.
      * @return The unlockFieldIdList at the given index.
@@ -129698,47 +131171,35 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     }
     private int unlockFieldIdListMemoizedSerializedSize = -1;
 
-    public static final int UNLOCK_CARD_FACE_ID_LIST_FIELD_NUMBER = 5;
+    public static final int UNLOCK_DECK_ID_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockCardFaceIdList_ =
+    private com.google.protobuf.Internal.IntList unlockDeckIdList_ =
         emptyIntList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
-     * @return A list containing the unlockCardFaceIdList.
+     * <code>repeated uint32 unlock_deck_id_list = 5;</code>
+     * @return A list containing the unlockDeckIdList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getUnlockCardFaceIdListList() {
-      return unlockCardFaceIdList_;
+        getUnlockDeckIdListList() {
+      return unlockDeckIdList_;
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
-     * @return The count of unlockCardFaceIdList.
+     * <code>repeated uint32 unlock_deck_id_list = 5;</code>
+     * @return The count of unlockDeckIdList.
      */
-    public int getUnlockCardFaceIdListCount() {
-      return unlockCardFaceIdList_.size();
+    public int getUnlockDeckIdListCount() {
+      return unlockDeckIdList_.size();
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
+     * <code>repeated uint32 unlock_deck_id_list = 5;</code>
      * @param index The index of the element to return.
-     * @return The unlockCardFaceIdList at the given index.
+     * @return The unlockDeckIdList at the given index.
      */
-    public int getUnlockCardFaceIdList(int index) {
-      return unlockCardFaceIdList_.getInt(index);
+    public int getUnlockDeckIdList(int index) {
+      return unlockDeckIdList_.getInt(index);
     }
-    private int unlockCardFaceIdListMemoizedSerializedSize = -1;
+    private int unlockDeckIdListMemoizedSerializedSize = -1;
 
     public static final int CUR_DECK_ID_FIELD_NUMBER = 2;
     private int curDeckId_ = 0;
@@ -129776,12 +131237,12 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       for (int i = 0; i < unlockCardBackIdList_.size(); i++) {
         output.writeUInt32NoTag(unlockCardBackIdList_.getInt(i));
       }
-      if (getUnlockCardFaceIdListList().size() > 0) {
+      if (getUnlockDeckIdListList().size() > 0) {
         output.writeUInt32NoTag(42);
-        output.writeUInt32NoTag(unlockCardFaceIdListMemoizedSerializedSize);
+        output.writeUInt32NoTag(unlockDeckIdListMemoizedSerializedSize);
       }
-      for (int i = 0; i < unlockCardFaceIdList_.size(); i++) {
-        output.writeUInt32NoTag(unlockCardFaceIdList_.getInt(i));
+      for (int i = 0; i < unlockDeckIdList_.size(); i++) {
+        output.writeUInt32NoTag(unlockDeckIdList_.getInt(i));
       }
       if (getUnlockFieldIdListList().size() > 0) {
         output.writeUInt32NoTag(82);
@@ -129820,17 +131281,17 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < unlockCardFaceIdList_.size(); i++) {
+        for (int i = 0; i < unlockDeckIdList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(unlockCardFaceIdList_.getInt(i));
+            .computeUInt32SizeNoTag(unlockDeckIdList_.getInt(i));
         }
         size += dataSize;
-        if (!getUnlockCardFaceIdListList().isEmpty()) {
+        if (!getUnlockDeckIdListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        unlockCardFaceIdListMemoizedSerializedSize = dataSize;
+        unlockDeckIdListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -129896,8 +131357,8 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
           .equals(other.getUnlockCardBackIdListList())) return false;
       if (!getUnlockFieldIdListList()
           .equals(other.getUnlockFieldIdListList())) return false;
-      if (!getUnlockCardFaceIdListList()
-          .equals(other.getUnlockCardFaceIdListList())) return false;
+      if (!getUnlockDeckIdListList()
+          .equals(other.getUnlockDeckIdListList())) return false;
       if (getCurDeckId()
           != other.getCurDeckId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -129927,9 +131388,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         hash = (37 * hash) + UNLOCK_FIELD_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getUnlockFieldIdListList().hashCode();
       }
-      if (getUnlockCardFaceIdListCount() > 0) {
-        hash = (37 * hash) + UNLOCK_CARD_FACE_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getUnlockCardFaceIdListList().hashCode();
+      if (getUnlockDeckIdListCount() > 0) {
+        hash = (37 * hash) + UNLOCK_DECK_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnlockDeckIdListList().hashCode();
       }
       hash = (37 * hash) + CUR_DECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCurDeckId();
@@ -130080,7 +131541,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         bitField0_ = (bitField0_ & ~0x00000002);
         unlockCardBackIdList_ = emptyIntList();
         unlockFieldIdList_ = emptyIntList();
-        unlockCardFaceIdList_ = emptyIntList();
+        unlockDeckIdList_ = emptyIntList();
         curDeckId_ = 0;
         return this;
       }
@@ -130146,8 +131607,8 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
           result.unlockFieldIdList_ = unlockFieldIdList_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          unlockCardFaceIdList_.makeImmutable();
-          result.unlockCardFaceIdList_ = unlockCardFaceIdList_;
+          unlockDeckIdList_.makeImmutable();
+          result.unlockDeckIdList_ = unlockDeckIdList_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.curDeckId_ = curDeckId_;
@@ -130240,14 +131701,14 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
           }
           onChanged();
         }
-        if (!other.unlockCardFaceIdList_.isEmpty()) {
-          if (unlockCardFaceIdList_.isEmpty()) {
-            unlockCardFaceIdList_ = other.unlockCardFaceIdList_;
-            unlockCardFaceIdList_.makeImmutable();
+        if (!other.unlockDeckIdList_.isEmpty()) {
+          if (unlockDeckIdList_.isEmpty()) {
+            unlockDeckIdList_ = other.unlockDeckIdList_;
+            unlockDeckIdList_.makeImmutable();
             bitField0_ |= 0x00000010;
           } else {
-            ensureUnlockCardFaceIdListIsMutable();
-            unlockCardFaceIdList_.addAll(other.unlockCardFaceIdList_);
+            ensureUnlockDeckIdListIsMutable();
+            unlockDeckIdList_.addAll(other.unlockDeckIdList_);
           }
           onChanged();
         }
@@ -130301,16 +131762,16 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               } // case 34
               case 40: {
                 int v = input.readUInt32();
-                ensureUnlockCardFaceIdListIsMutable();
-                unlockCardFaceIdList_.addInt(v);
+                ensureUnlockDeckIdListIsMutable();
+                unlockDeckIdList_.addInt(v);
                 break;
               } // case 40
               case 42: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureUnlockCardFaceIdListIsMutable();
+                ensureUnlockDeckIdListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  unlockCardFaceIdList_.addInt(input.readUInt32());
+                  unlockDeckIdList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -130850,10 +132311,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         bitField0_ |= 0x00000004;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
        * @return A list containing the unlockCardBackIdList.
        */
@@ -130863,10 +132320,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return unlockCardBackIdList_;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
        * @return The count of unlockCardBackIdList.
        */
@@ -130874,10 +132327,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return unlockCardBackIdList_.size();
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
        * @param index The index of the element to return.
        * @return The unlockCardBackIdList at the given index.
@@ -130886,10 +132335,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return unlockCardBackIdList_.getInt(index);
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
        * @param index The index to set the value at.
        * @param value The unlockCardBackIdList to set.
@@ -130905,10 +132350,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
        * @param value The unlockCardBackIdList to add.
        * @return This builder for chaining.
@@ -130922,10 +132363,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
        * @param values The unlockCardBackIdList to add.
        * @return This builder for chaining.
@@ -130940,10 +132377,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_card_back_id_list = 4;</code>
        * @return This builder for chaining.
        */
@@ -130962,10 +132395,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         bitField0_ |= 0x00000008;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_field_id_list = 10;</code>
        * @return A list containing the unlockFieldIdList.
        */
@@ -130975,10 +132404,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return unlockFieldIdList_;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_field_id_list = 10;</code>
        * @return The count of unlockFieldIdList.
        */
@@ -130986,10 +132411,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return unlockFieldIdList_.size();
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_field_id_list = 10;</code>
        * @param index The index of the element to return.
        * @return The unlockFieldIdList at the given index.
@@ -130998,10 +132419,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return unlockFieldIdList_.getInt(index);
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_field_id_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The unlockFieldIdList to set.
@@ -131017,10 +132434,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_field_id_list = 10;</code>
        * @param value The unlockFieldIdList to add.
        * @return This builder for chaining.
@@ -131034,10 +132447,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_field_id_list = 10;</code>
        * @param values The unlockFieldIdList to add.
        * @return This builder for chaining.
@@ -131052,10 +132461,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
        * <code>repeated uint32 unlock_field_id_list = 10;</code>
        * @return This builder for chaining.
        */
@@ -131066,113 +132471,85 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList unlockCardFaceIdList_ = emptyIntList();
-      private void ensureUnlockCardFaceIdListIsMutable() {
-        if (!unlockCardFaceIdList_.isModifiable()) {
-          unlockCardFaceIdList_ = makeMutableCopy(unlockCardFaceIdList_);
+      private com.google.protobuf.Internal.IntList unlockDeckIdList_ = emptyIntList();
+      private void ensureUnlockDeckIdListIsMutable() {
+        if (!unlockDeckIdList_.isModifiable()) {
+          unlockDeckIdList_ = makeMutableCopy(unlockDeckIdList_);
         }
         bitField0_ |= 0x00000010;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
-       * @return A list containing the unlockCardFaceIdList.
+       * <code>repeated uint32 unlock_deck_id_list = 5;</code>
+       * @return A list containing the unlockDeckIdList.
        */
       public java.util.List<java.lang.Integer>
-          getUnlockCardFaceIdListList() {
-        unlockCardFaceIdList_.makeImmutable();
-        return unlockCardFaceIdList_;
+          getUnlockDeckIdListList() {
+        unlockDeckIdList_.makeImmutable();
+        return unlockDeckIdList_;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
-       * @return The count of unlockCardFaceIdList.
+       * <code>repeated uint32 unlock_deck_id_list = 5;</code>
+       * @return The count of unlockDeckIdList.
        */
-      public int getUnlockCardFaceIdListCount() {
-        return unlockCardFaceIdList_.size();
+      public int getUnlockDeckIdListCount() {
+        return unlockDeckIdList_.size();
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
+       * <code>repeated uint32 unlock_deck_id_list = 5;</code>
        * @param index The index of the element to return.
-       * @return The unlockCardFaceIdList at the given index.
+       * @return The unlockDeckIdList at the given index.
        */
-      public int getUnlockCardFaceIdList(int index) {
-        return unlockCardFaceIdList_.getInt(index);
+      public int getUnlockDeckIdList(int index) {
+        return unlockDeckIdList_.getInt(index);
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
+       * <code>repeated uint32 unlock_deck_id_list = 5;</code>
        * @param index The index to set the value at.
-       * @param value The unlockCardFaceIdList to set.
+       * @param value The unlockDeckIdList to set.
        * @return This builder for chaining.
        */
-      public Builder setUnlockCardFaceIdList(
+      public Builder setUnlockDeckIdList(
           int index, int value) {
 
-        ensureUnlockCardFaceIdListIsMutable();
-        unlockCardFaceIdList_.setInt(index, value);
+        ensureUnlockDeckIdListIsMutable();
+        unlockDeckIdList_.setInt(index, value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
-       * @param value The unlockCardFaceIdList to add.
+       * <code>repeated uint32 unlock_deck_id_list = 5;</code>
+       * @param value The unlockDeckIdList to add.
        * @return This builder for chaining.
        */
-      public Builder addUnlockCardFaceIdList(int value) {
+      public Builder addUnlockDeckIdList(int value) {
 
-        ensureUnlockCardFaceIdListIsMutable();
-        unlockCardFaceIdList_.addInt(value);
+        ensureUnlockDeckIdListIsMutable();
+        unlockDeckIdList_.addInt(value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
-       * @param values The unlockCardFaceIdList to add.
+       * <code>repeated uint32 unlock_deck_id_list = 5;</code>
+       * @param values The unlockDeckIdList to add.
        * @return This builder for chaining.
        */
-      public Builder addAllUnlockCardFaceIdList(
+      public Builder addAllUnlockDeckIdList(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureUnlockCardFaceIdListIsMutable();
+        ensureUnlockDeckIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, unlockCardFaceIdList_);
+            values, unlockDeckIdList_);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 unlock_card_face_id_list = 5;</code>
+       * <code>repeated uint32 unlock_deck_id_list = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUnlockCardFaceIdList() {
-        unlockCardFaceIdList_ = emptyIntList();
+      public Builder clearUnlockDeckIdList() {
+        unlockDeckIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -131266,58 +132643,34 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 face_type_list = 12;</code>
+     * <code>repeated uint32 face_type_list = 8;</code>
      * @return A list containing the faceTypeList.
      */
     java.util.List<java.lang.Integer> getFaceTypeListList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 face_type_list = 12;</code>
+     * <code>repeated uint32 face_type_list = 8;</code>
      * @return The count of faceTypeList.
      */
     int getFaceTypeListCount();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 face_type_list = 12;</code>
+     * <code>repeated uint32 face_type_list = 8;</code>
      * @param index The index of the element to return.
      * @return The faceTypeList at the given index.
      */
     int getFaceTypeList(int index);
 
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+     * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
      * @return A list containing the proficiencyRewardTakenList.
      */
     java.util.List<java.lang.Integer> getProficiencyRewardTakenListList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+     * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
      * @return The count of proficiencyRewardTakenList.
      */
     int getProficiencyRewardTakenListCount();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+     * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
      * @param index The index of the element to return.
      * @return The proficiencyRewardTakenList at the given index.
      */
@@ -131391,16 +132744,12 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardData.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardData.Builder.class);
     }
 
-    public static final int FACE_TYPE_LIST_FIELD_NUMBER = 12;
+    public static final int FACE_TYPE_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList faceTypeList_ =
         emptyIntList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 face_type_list = 12;</code>
+     * <code>repeated uint32 face_type_list = 8;</code>
      * @return A list containing the faceTypeList.
      */
     @java.lang.Override
@@ -131409,22 +132758,14 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       return faceTypeList_;
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 face_type_list = 12;</code>
+     * <code>repeated uint32 face_type_list = 8;</code>
      * @return The count of faceTypeList.
      */
     public int getFaceTypeListCount() {
       return faceTypeList_.size();
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 face_type_list = 12;</code>
+     * <code>repeated uint32 face_type_list = 8;</code>
      * @param index The index of the element to return.
      * @return The faceTypeList at the given index.
      */
@@ -131433,16 +132774,12 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     }
     private int faceTypeListMemoizedSerializedSize = -1;
 
-    public static final int PROFICIENCY_REWARD_TAKEN_LIST_FIELD_NUMBER = 8;
+    public static final int PROFICIENCY_REWARD_TAKEN_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList proficiencyRewardTakenList_ =
         emptyIntList();
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+     * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
      * @return A list containing the proficiencyRewardTakenList.
      */
     @java.lang.Override
@@ -131451,22 +132788,14 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       return proficiencyRewardTakenList_;
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+     * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
      * @return The count of proficiencyRewardTakenList.
      */
     public int getProficiencyRewardTakenListCount() {
       return proficiencyRewardTakenList_.size();
     }
     /**
-     * <pre>
-     * name not yet verified in game
-     * </pre>
-     *
-     * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+     * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
      * @param index The index of the element to return.
      * @return The proficiencyRewardTakenList at the given index.
      */
@@ -131543,22 +132872,22 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       if (proficiency_ != 0) {
         output.writeUInt32(6, proficiency_);
       }
-      if (getProficiencyRewardTakenListList().size() > 0) {
-        output.writeUInt32NoTag(66);
-        output.writeUInt32NoTag(proficiencyRewardTakenListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < proficiencyRewardTakenList_.size(); i++) {
-        output.writeUInt32NoTag(proficiencyRewardTakenList_.getInt(i));
-      }
-      if (cardId_ != 0) {
-        output.writeUInt32(10, cardId_);
-      }
       if (getFaceTypeListList().size() > 0) {
-        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(faceTypeListMemoizedSerializedSize);
       }
       for (int i = 0; i < faceTypeList_.size(); i++) {
         output.writeUInt32NoTag(faceTypeList_.getInt(i));
+      }
+      if (cardId_ != 0) {
+        output.writeUInt32(10, cardId_);
+      }
+      if (getProficiencyRewardTakenListList().size() > 0) {
+        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(proficiencyRewardTakenListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < proficiencyRewardTakenList_.size(); i++) {
+        output.writeUInt32NoTag(proficiencyRewardTakenList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -131578,24 +132907,6 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < proficiencyRewardTakenList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(proficiencyRewardTakenList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getProficiencyRewardTakenListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        proficiencyRewardTakenListMemoizedSerializedSize = dataSize;
-      }
-      if (cardId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, cardId_);
-      }
-      {
-        int dataSize = 0;
         for (int i = 0; i < faceTypeList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(faceTypeList_.getInt(i));
@@ -131607,6 +132918,24 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               .computeInt32SizeNoTag(dataSize);
         }
         faceTypeListMemoizedSerializedSize = dataSize;
+      }
+      if (cardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, cardId_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < proficiencyRewardTakenList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(proficiencyRewardTakenList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getProficiencyRewardTakenListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        proficiencyRewardTakenListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -131950,16 +133279,16 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               } // case 48
               case 64: {
                 int v = input.readUInt32();
-                ensureProficiencyRewardTakenListIsMutable();
-                proficiencyRewardTakenList_.addInt(v);
+                ensureFaceTypeListIsMutable();
+                faceTypeList_.addInt(v);
                 break;
               } // case 64
               case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureProficiencyRewardTakenListIsMutable();
+                ensureFaceTypeListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  proficiencyRewardTakenList_.addInt(input.readUInt32());
+                  faceTypeList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -131971,16 +133300,16 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               } // case 80
               case 96: {
                 int v = input.readUInt32();
-                ensureFaceTypeListIsMutable();
-                faceTypeList_.addInt(v);
+                ensureProficiencyRewardTakenListIsMutable();
+                proficiencyRewardTakenList_.addInt(v);
                 break;
               } // case 96
               case 98: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureFaceTypeListIsMutable();
+                ensureProficiencyRewardTakenListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  faceTypeList_.addInt(input.readUInt32());
+                  proficiencyRewardTakenList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -132010,11 +133339,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         bitField0_ |= 0x00000001;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 face_type_list = 12;</code>
+       * <code>repeated uint32 face_type_list = 8;</code>
        * @return A list containing the faceTypeList.
        */
       public java.util.List<java.lang.Integer>
@@ -132023,22 +133348,14 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return faceTypeList_;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 face_type_list = 12;</code>
+       * <code>repeated uint32 face_type_list = 8;</code>
        * @return The count of faceTypeList.
        */
       public int getFaceTypeListCount() {
         return faceTypeList_.size();
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 face_type_list = 12;</code>
+       * <code>repeated uint32 face_type_list = 8;</code>
        * @param index The index of the element to return.
        * @return The faceTypeList at the given index.
        */
@@ -132046,11 +133363,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return faceTypeList_.getInt(index);
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 face_type_list = 12;</code>
+       * <code>repeated uint32 face_type_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The faceTypeList to set.
        * @return This builder for chaining.
@@ -132065,11 +133378,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 face_type_list = 12;</code>
+       * <code>repeated uint32 face_type_list = 8;</code>
        * @param value The faceTypeList to add.
        * @return This builder for chaining.
        */
@@ -132082,11 +133391,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 face_type_list = 12;</code>
+       * <code>repeated uint32 face_type_list = 8;</code>
        * @param values The faceTypeList to add.
        * @return This builder for chaining.
        */
@@ -132100,11 +133405,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 face_type_list = 12;</code>
+       * <code>repeated uint32 face_type_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearFaceTypeList() {
@@ -132122,11 +133423,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         bitField0_ |= 0x00000002;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+       * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
        * @return A list containing the proficiencyRewardTakenList.
        */
       public java.util.List<java.lang.Integer>
@@ -132135,22 +133432,14 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return proficiencyRewardTakenList_;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+       * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
        * @return The count of proficiencyRewardTakenList.
        */
       public int getProficiencyRewardTakenListCount() {
         return proficiencyRewardTakenList_.size();
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+       * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
        * @param index The index of the element to return.
        * @return The proficiencyRewardTakenList at the given index.
        */
@@ -132158,11 +133447,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return proficiencyRewardTakenList_.getInt(index);
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+       * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The proficiencyRewardTakenList to set.
        * @return This builder for chaining.
@@ -132177,11 +133462,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+       * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
        * @param value The proficiencyRewardTakenList to add.
        * @return This builder for chaining.
        */
@@ -132194,11 +133475,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+       * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
        * @param values The proficiencyRewardTakenList to add.
        * @return This builder for chaining.
        */
@@ -132212,11 +133489,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       /**
-       * <pre>
-       * name not yet verified in game
-       * </pre>
-       *
-       * <code>repeated uint32 proficiency_reward_taken_list = 8;</code>
+       * <code>repeated uint32 proficiency_reward_taken_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearProficiencyRewardTakenList() {
@@ -134687,6 +135960,4171 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
 
     @java.lang.Override
     public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardProficiencyNotify getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSTakeCardProficiencyRewardReqOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSTakeCardProficiencyRewardReq)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
+        getRewardListList();
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getRewardList(int index);
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    int getRewardListCount();
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getRewardListOrBuilderList();
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getRewardListOrBuilder(
+        int index);
+  }
+  /**
+   * <pre>
+   * Card -&gt; which of its rewards, counted from 1.
+   * </pre>
+   *
+   * Protobuf type {@code GCGDSTakeCardProficiencyRewardReq}
+   */
+  public static final class GCGDSTakeCardProficiencyRewardReq extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSTakeCardProficiencyRewardReq)
+      GCGDSTakeCardProficiencyRewardReqOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSTakeCardProficiencyRewardReq");
+    }
+    // Use GCGDSTakeCardProficiencyRewardReq.newBuilder() to construct.
+    private GCGDSTakeCardProficiencyRewardReq(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSTakeCardProficiencyRewardReq() {
+      rewardList_ = java.util.Collections.emptyList();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardReq_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardReq_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardReq_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq.Builder.class);
+    }
+
+    public static final int REWARD_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> rewardList_;
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getRewardListList() {
+      return rewardList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getRewardListOrBuilderList() {
+      return rewardList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    @java.lang.Override
+    public int getRewardListCount() {
+      return rewardList_.size();
+    }
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getRewardList(int index) {
+      return rewardList_.get(index);
+    }
+    /**
+     * <code>repeated .Uint32Pair reward_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getRewardListOrBuilder(
+        int index) {
+      return rewardList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < rewardList_.size(); i++) {
+        output.writeMessage(4, rewardList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+
+          {
+            final int count = rewardList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(rewardList_.get(i));
+            }
+            size += 1 * count;
+          }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq) obj;
+
+      if (!getRewardListList()
+          .equals(other.getRewardListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getRewardListCount() > 0) {
+        hash = (37 * hash) + REWARD_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRewardListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * Card -&gt; which of its rewards, counted from 1.
+     * </pre>
+     *
+     * Protobuf type {@code GCGDSTakeCardProficiencyRewardReq}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSTakeCardProficiencyRewardReq)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReqOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardReq_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardReq_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (rewardListBuilder_ == null) {
+          rewardList_ = java.util.Collections.emptyList();
+        } else {
+          rewardList_ = null;
+          rewardListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardReq_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq result) {
+        if (rewardListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            rewardList_ = java.util.Collections.unmodifiableList(rewardList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.rewardList_ = rewardList_;
+        } else {
+          result.rewardList_ = rewardListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq.getDefaultInstance()) return this;
+        if (rewardListBuilder_ == null) {
+          if (!other.rewardList_.isEmpty()) {
+            if (rewardList_.isEmpty()) {
+              rewardList_ = other.rewardList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureRewardListIsMutable();
+              rewardList_.addAll(other.rewardList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.rewardList_.isEmpty()) {
+            if (rewardListBuilder_.isEmpty()) {
+              rewardListBuilder_.dispose();
+              rewardListBuilder_ = null;
+              rewardList_ = other.rewardList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              rewardListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetRewardListFieldBuilder() : null;
+            } else {
+              rewardListBuilder_.addAllMessages(other.rewardList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 34: {
+                emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
+                        extensionRegistry);
+                if (rewardListBuilder_ == null) {
+                  ensureRewardListIsMutable();
+                  rewardList_.add(m);
+                } else {
+                  rewardListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> rewardList_ =
+        java.util.Collections.emptyList();
+      private void ensureRewardListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          rewardList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(rewardList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> rewardListBuilder_;
+
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getRewardListList() {
+        if (rewardListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(rewardList_);
+        } else {
+          return rewardListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public int getRewardListCount() {
+        if (rewardListBuilder_ == null) {
+          return rewardList_.size();
+        } else {
+          return rewardListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getRewardList(int index) {
+        if (rewardListBuilder_ == null) {
+          return rewardList_.get(index);
+        } else {
+          return rewardListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public Builder setRewardList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (rewardListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureRewardListIsMutable();
+          rewardList_.set(index, value);
+          onChanged();
+        } else {
+          rewardListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public Builder setRewardList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (rewardListBuilder_ == null) {
+          ensureRewardListIsMutable();
+          rewardList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          rewardListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public Builder addRewardList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (rewardListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureRewardListIsMutable();
+          rewardList_.add(value);
+          onChanged();
+        } else {
+          rewardListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public Builder addRewardList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (rewardListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureRewardListIsMutable();
+          rewardList_.add(index, value);
+          onChanged();
+        } else {
+          rewardListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public Builder addRewardList(
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (rewardListBuilder_ == null) {
+          ensureRewardListIsMutable();
+          rewardList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          rewardListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public Builder addRewardList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (rewardListBuilder_ == null) {
+          ensureRewardListIsMutable();
+          rewardList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          rewardListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public Builder addAllRewardList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
+        if (rewardListBuilder_ == null) {
+          ensureRewardListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, rewardList_);
+          onChanged();
+        } else {
+          rewardListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public Builder clearRewardList() {
+        if (rewardListBuilder_ == null) {
+          rewardList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          rewardListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public Builder removeRewardList(int index) {
+        if (rewardListBuilder_ == null) {
+          ensureRewardListIsMutable();
+          rewardList_.remove(index);
+          onChanged();
+        } else {
+          rewardListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getRewardListBuilder(
+          int index) {
+        return internalGetRewardListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getRewardListOrBuilder(
+          int index) {
+        if (rewardListBuilder_ == null) {
+          return rewardList_.get(index);  } else {
+          return rewardListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+           getRewardListOrBuilderList() {
+        if (rewardListBuilder_ != null) {
+          return rewardListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(rewardList_);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addRewardListBuilder() {
+        return internalGetRewardListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addRewardListBuilder(
+          int index) {
+        return internalGetRewardListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair reward_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
+           getRewardListBuilderList() {
+        return internalGetRewardListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+          internalGetRewardListFieldBuilder() {
+        if (rewardListBuilder_ == null) {
+          rewardListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
+                  rewardList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          rewardList_ = null;
+        }
+        return rewardListBuilder_;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSTakeCardProficiencyRewardReq)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSTakeCardProficiencyRewardReq)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSTakeCardProficiencyRewardReq>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSTakeCardProficiencyRewardReq>() {
+      @java.lang.Override
+      public GCGDSTakeCardProficiencyRewardReq parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSTakeCardProficiencyRewardReq> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSTakeCardProficiencyRewardReq> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardReq getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSTakeCardProficiencyRewardRspOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSTakeCardProficiencyRewardRsp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
+        getTakenListList();
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTakenList(int index);
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    int getTakenListCount();
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getTakenListOrBuilderList();
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTakenListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
+        getFailedListList();
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getFailedList(int index);
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    int getFailedListCount();
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getFailedListOrBuilderList();
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getFailedListOrBuilder(
+        int index);
+
+    /**
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+  }
+  /**
+   * Protobuf type {@code GCGDSTakeCardProficiencyRewardRsp}
+   */
+  public static final class GCGDSTakeCardProficiencyRewardRsp extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSTakeCardProficiencyRewardRsp)
+      GCGDSTakeCardProficiencyRewardRspOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSTakeCardProficiencyRewardRsp");
+    }
+    // Use GCGDSTakeCardProficiencyRewardRsp.newBuilder() to construct.
+    private GCGDSTakeCardProficiencyRewardRsp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSTakeCardProficiencyRewardRsp() {
+      takenList_ = java.util.Collections.emptyList();
+      failedList_ = java.util.Collections.emptyList();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardRsp_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardRsp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardRsp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp.Builder.class);
+    }
+
+    public static final int TAKEN_LIST_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> takenList_;
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getTakenListList() {
+      return takenList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getTakenListOrBuilderList() {
+      return takenList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    @java.lang.Override
+    public int getTakenListCount() {
+      return takenList_.size();
+    }
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTakenList(int index) {
+      return takenList_.get(index);
+    }
+    /**
+     * <code>repeated .Uint32Pair taken_list = 9;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTakenListOrBuilder(
+        int index) {
+      return takenList_.get(index);
+    }
+
+    public static final int FAILED_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> failedList_;
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getFailedListList() {
+      return failedList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getFailedListOrBuilderList() {
+      return failedList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    @java.lang.Override
+    public int getFailedListCount() {
+      return failedList_.size();
+    }
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getFailedList(int index) {
+      return failedList_.get(index);
+    }
+    /**
+     * <code>repeated .Uint32Pair failed_list = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getFailedListOrBuilder(
+        int index) {
+      return failedList_.get(index);
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 6;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < failedList_.size(); i++) {
+        output.writeMessage(3, failedList_.get(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(6, retcode_);
+      }
+      for (int i = 0; i < takenList_.size(); i++) {
+        output.writeMessage(9, takenList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+
+          {
+            final int count = failedList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(failedList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, retcode_);
+      }
+
+          {
+            final int count = takenList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(takenList_.get(i));
+            }
+            size += 1 * count;
+          }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp) obj;
+
+      if (!getTakenListList()
+          .equals(other.getTakenListList())) return false;
+      if (!getFailedListList()
+          .equals(other.getFailedListList())) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getTakenListCount() > 0) {
+        hash = (37 * hash) + TAKEN_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTakenListList().hashCode();
+      }
+      if (getFailedListCount() > 0) {
+        hash = (37 * hash) + FAILED_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getFailedListList().hashCode();
+      }
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSTakeCardProficiencyRewardRsp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSTakeCardProficiencyRewardRsp)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRspOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardRsp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardRsp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (takenListBuilder_ == null) {
+          takenList_ = java.util.Collections.emptyList();
+        } else {
+          takenList_ = null;
+          takenListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (failedListBuilder_ == null) {
+          failedList_ = java.util.Collections.emptyList();
+        } else {
+          failedList_ = null;
+          failedListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSTakeCardProficiencyRewardRsp_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp result) {
+        if (takenListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            takenList_ = java.util.Collections.unmodifiableList(takenList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.takenList_ = takenList_;
+        } else {
+          result.takenList_ = takenListBuilder_.build();
+        }
+        if (failedListBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            failedList_ = java.util.Collections.unmodifiableList(failedList_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.failedList_ = failedList_;
+        } else {
+          result.failedList_ = failedListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.retcode_ = retcode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp.getDefaultInstance()) return this;
+        if (takenListBuilder_ == null) {
+          if (!other.takenList_.isEmpty()) {
+            if (takenList_.isEmpty()) {
+              takenList_ = other.takenList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureTakenListIsMutable();
+              takenList_.addAll(other.takenList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.takenList_.isEmpty()) {
+            if (takenListBuilder_.isEmpty()) {
+              takenListBuilder_.dispose();
+              takenListBuilder_ = null;
+              takenList_ = other.takenList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              takenListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetTakenListFieldBuilder() : null;
+            } else {
+              takenListBuilder_.addAllMessages(other.takenList_);
+            }
+          }
+        }
+        if (failedListBuilder_ == null) {
+          if (!other.failedList_.isEmpty()) {
+            if (failedList_.isEmpty()) {
+              failedList_ = other.failedList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureFailedListIsMutable();
+              failedList_.addAll(other.failedList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.failedList_.isEmpty()) {
+            if (failedListBuilder_.isEmpty()) {
+              failedListBuilder_.dispose();
+              failedListBuilder_ = null;
+              failedList_ = other.failedList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              failedListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetFailedListFieldBuilder() : null;
+            } else {
+              failedListBuilder_.addAllMessages(other.failedList_);
+            }
+          }
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 26: {
+                emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
+                        extensionRegistry);
+                if (failedListBuilder_ == null) {
+                  ensureFailedListIsMutable();
+                  failedList_.add(m);
+                } else {
+                  failedListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              case 48: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 74: {
+                emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
+                        extensionRegistry);
+                if (takenListBuilder_ == null) {
+                  ensureTakenListIsMutable();
+                  takenList_.add(m);
+                } else {
+                  takenListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 74
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> takenList_ =
+        java.util.Collections.emptyList();
+      private void ensureTakenListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          takenList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(takenList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> takenListBuilder_;
+
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getTakenListList() {
+        if (takenListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(takenList_);
+        } else {
+          return takenListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public int getTakenListCount() {
+        if (takenListBuilder_ == null) {
+          return takenList_.size();
+        } else {
+          return takenListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTakenList(int index) {
+        if (takenListBuilder_ == null) {
+          return takenList_.get(index);
+        } else {
+          return takenListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public Builder setTakenList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (takenListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTakenListIsMutable();
+          takenList_.set(index, value);
+          onChanged();
+        } else {
+          takenListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public Builder setTakenList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (takenListBuilder_ == null) {
+          ensureTakenListIsMutable();
+          takenList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          takenListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public Builder addTakenList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (takenListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTakenListIsMutable();
+          takenList_.add(value);
+          onChanged();
+        } else {
+          takenListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public Builder addTakenList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (takenListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTakenListIsMutable();
+          takenList_.add(index, value);
+          onChanged();
+        } else {
+          takenListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public Builder addTakenList(
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (takenListBuilder_ == null) {
+          ensureTakenListIsMutable();
+          takenList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          takenListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public Builder addTakenList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (takenListBuilder_ == null) {
+          ensureTakenListIsMutable();
+          takenList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          takenListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public Builder addAllTakenList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
+        if (takenListBuilder_ == null) {
+          ensureTakenListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, takenList_);
+          onChanged();
+        } else {
+          takenListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public Builder clearTakenList() {
+        if (takenListBuilder_ == null) {
+          takenList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          takenListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public Builder removeTakenList(int index) {
+        if (takenListBuilder_ == null) {
+          ensureTakenListIsMutable();
+          takenList_.remove(index);
+          onChanged();
+        } else {
+          takenListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getTakenListBuilder(
+          int index) {
+        return internalGetTakenListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTakenListOrBuilder(
+          int index) {
+        if (takenListBuilder_ == null) {
+          return takenList_.get(index);  } else {
+          return takenListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+           getTakenListOrBuilderList() {
+        if (takenListBuilder_ != null) {
+          return takenListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(takenList_);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addTakenListBuilder() {
+        return internalGetTakenListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addTakenListBuilder(
+          int index) {
+        return internalGetTakenListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair taken_list = 9;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
+           getTakenListBuilderList() {
+        return internalGetTakenListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+          internalGetTakenListFieldBuilder() {
+        if (takenListBuilder_ == null) {
+          takenListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
+                  takenList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          takenList_ = null;
+        }
+        return takenListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> failedList_ =
+        java.util.Collections.emptyList();
+      private void ensureFailedListIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          failedList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(failedList_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> failedListBuilder_;
+
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getFailedListList() {
+        if (failedListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(failedList_);
+        } else {
+          return failedListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public int getFailedListCount() {
+        if (failedListBuilder_ == null) {
+          return failedList_.size();
+        } else {
+          return failedListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getFailedList(int index) {
+        if (failedListBuilder_ == null) {
+          return failedList_.get(index);
+        } else {
+          return failedListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public Builder setFailedList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (failedListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFailedListIsMutable();
+          failedList_.set(index, value);
+          onChanged();
+        } else {
+          failedListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public Builder setFailedList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (failedListBuilder_ == null) {
+          ensureFailedListIsMutable();
+          failedList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          failedListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public Builder addFailedList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (failedListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFailedListIsMutable();
+          failedList_.add(value);
+          onChanged();
+        } else {
+          failedListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public Builder addFailedList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (failedListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFailedListIsMutable();
+          failedList_.add(index, value);
+          onChanged();
+        } else {
+          failedListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public Builder addFailedList(
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (failedListBuilder_ == null) {
+          ensureFailedListIsMutable();
+          failedList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          failedListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public Builder addFailedList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (failedListBuilder_ == null) {
+          ensureFailedListIsMutable();
+          failedList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          failedListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public Builder addAllFailedList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
+        if (failedListBuilder_ == null) {
+          ensureFailedListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, failedList_);
+          onChanged();
+        } else {
+          failedListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public Builder clearFailedList() {
+        if (failedListBuilder_ == null) {
+          failedList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          failedListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public Builder removeFailedList(int index) {
+        if (failedListBuilder_ == null) {
+          ensureFailedListIsMutable();
+          failedList_.remove(index);
+          onChanged();
+        } else {
+          failedListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getFailedListBuilder(
+          int index) {
+        return internalGetFailedListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getFailedListOrBuilder(
+          int index) {
+        if (failedListBuilder_ == null) {
+          return failedList_.get(index);  } else {
+          return failedListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+           getFailedListOrBuilderList() {
+        if (failedListBuilder_ != null) {
+          return failedListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(failedList_);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addFailedListBuilder() {
+        return internalGetFailedListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addFailedListBuilder(
+          int index) {
+        return internalGetFailedListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair failed_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
+           getFailedListBuilderList() {
+        return internalGetFailedListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+          internalGetFailedListFieldBuilder() {
+        if (failedListBuilder_ == null) {
+          failedListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
+                  failedList_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          failedList_ = null;
+        }
+        return failedListBuilder_;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSTakeCardProficiencyRewardRsp)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSTakeCardProficiencyRewardRsp)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSTakeCardProficiencyRewardRsp>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSTakeCardProficiencyRewardRsp>() {
+      @java.lang.Override
+      public GCGDSTakeCardProficiencyRewardRsp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSTakeCardProficiencyRewardRsp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSTakeCardProficiencyRewardRsp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSTakeCardProficiencyRewardRsp getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSDeckCodeReqOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSDeckCodeReq)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string deck_code = 15;</code>
+     * @return The deckCode.
+     */
+    java.lang.String getDeckCode();
+    /**
+     * <code>string deck_code = 15;</code>
+     * @return The bytes for deckCode.
+     */
+    com.google.protobuf.ByteString
+        getDeckCodeBytes();
+  }
+  /**
+   * <pre>
+   * The client writes and reads the codes itself; the server only says whether it may.
+   * </pre>
+   *
+   * Protobuf type {@code GCGDSDeckCodeReq}
+   */
+  public static final class GCGDSDeckCodeReq extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSDeckCodeReq)
+      GCGDSDeckCodeReqOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSDeckCodeReq");
+    }
+    // Use GCGDSDeckCodeReq.newBuilder() to construct.
+    private GCGDSDeckCodeReq(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSDeckCodeReq() {
+      deckCode_ = "";
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeReq_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeReq_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeReq_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq.Builder.class);
+    }
+
+    public static final int DECK_CODE_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object deckCode_ = "";
+    /**
+     * <code>string deck_code = 15;</code>
+     * @return The deckCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDeckCode() {
+      java.lang.Object ref = deckCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        deckCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string deck_code = 15;</code>
+     * @return The bytes for deckCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDeckCodeBytes() {
+      java.lang.Object ref = deckCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        deckCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(deckCode_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 15, deckCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(deckCode_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(15, deckCode_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq) obj;
+
+      if (!getDeckCode()
+          .equals(other.getDeckCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DECK_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * The client writes and reads the codes itself; the server only says whether it may.
+     * </pre>
+     *
+     * Protobuf type {@code GCGDSDeckCodeReq}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSDeckCodeReq)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReqOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeReq_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeReq_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        deckCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeReq_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.deckCode_ = deckCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq.getDefaultInstance()) return this;
+        if (!other.getDeckCode().isEmpty()) {
+          deckCode_ = other.deckCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 122: {
+                deckCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 122
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object deckCode_ = "";
+      /**
+       * <code>string deck_code = 15;</code>
+       * @return The deckCode.
+       */
+      public java.lang.String getDeckCode() {
+        java.lang.Object ref = deckCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          deckCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string deck_code = 15;</code>
+       * @return The bytes for deckCode.
+       */
+      public com.google.protobuf.ByteString
+          getDeckCodeBytes() {
+        java.lang.Object ref = deckCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          deckCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string deck_code = 15;</code>
+       * @param value The deckCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckCode(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        deckCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string deck_code = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckCode() {
+        deckCode_ = getDefaultInstance().getDeckCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string deck_code = 15;</code>
+       * @param value The bytes for deckCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckCodeBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        deckCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSDeckCodeReq)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSDeckCodeReq)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSDeckCodeReq>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSDeckCodeReq>() {
+      @java.lang.Override
+      public GCGDSDeckCodeReq parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSDeckCodeReq> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSDeckCodeReq> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeReq getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSDeckCodeRspOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSDeckCodeRsp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string deck_code = 4;</code>
+     * @return The deckCode.
+     */
+    java.lang.String getDeckCode();
+    /**
+     * <code>string deck_code = 4;</code>
+     * @return The bytes for deckCode.
+     */
+    com.google.protobuf.ByteString
+        getDeckCodeBytes();
+
+    /**
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+  }
+  /**
+   * Protobuf type {@code GCGDSDeckCodeRsp}
+   */
+  public static final class GCGDSDeckCodeRsp extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSDeckCodeRsp)
+      GCGDSDeckCodeRspOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSDeckCodeRsp");
+    }
+    // Use GCGDSDeckCodeRsp.newBuilder() to construct.
+    private GCGDSDeckCodeRsp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSDeckCodeRsp() {
+      deckCode_ = "";
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeRsp_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeRsp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeRsp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp.Builder.class);
+    }
+
+    public static final int DECK_CODE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object deckCode_ = "";
+    /**
+     * <code>string deck_code = 4;</code>
+     * @return The deckCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDeckCode() {
+      java.lang.Object ref = deckCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        deckCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string deck_code = 4;</code>
+     * @return The bytes for deckCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDeckCodeBytes() {
+      java.lang.Object ref = deckCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        deckCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 1;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (retcode_ != 0) {
+        output.writeInt32(1, retcode_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(deckCode_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 4, deckCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, retcode_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(deckCode_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, deckCode_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp) obj;
+
+      if (!getDeckCode()
+          .equals(other.getDeckCode())) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DECK_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckCode().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSDeckCodeRsp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSDeckCodeRsp)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRspOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeRsp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeRsp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        deckCode_ = "";
+        retcode_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckCodeRsp_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.deckCode_ = deckCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.retcode_ = retcode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp.getDefaultInstance()) return this;
+        if (!other.getDeckCode().isEmpty()) {
+          deckCode_ = other.deckCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 8
+              case 34: {
+                deckCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object deckCode_ = "";
+      /**
+       * <code>string deck_code = 4;</code>
+       * @return The deckCode.
+       */
+      public java.lang.String getDeckCode() {
+        java.lang.Object ref = deckCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          deckCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string deck_code = 4;</code>
+       * @return The bytes for deckCode.
+       */
+      public com.google.protobuf.ByteString
+          getDeckCodeBytes() {
+        java.lang.Object ref = deckCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          deckCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string deck_code = 4;</code>
+       * @param value The deckCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckCode(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        deckCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string deck_code = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckCode() {
+        deckCode_ = getDefaultInstance().getDeckCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string deck_code = 4;</code>
+       * @param value The bytes for deckCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckCodeBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        deckCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSDeckCodeRsp)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSDeckCodeRsp)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSDeckCodeRsp>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSDeckCodeRsp>() {
+      @java.lang.Override
+      public GCGDSDeckCodeRsp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSDeckCodeRsp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSDeckCodeRsp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckCodeRsp getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSImportDeckCodeReqOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSImportDeckCodeReq)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string deck_code = 1;</code>
+     * @return The deckCode.
+     */
+    java.lang.String getDeckCode();
+    /**
+     * <code>string deck_code = 1;</code>
+     * @return The bytes for deckCode.
+     */
+    com.google.protobuf.ByteString
+        getDeckCodeBytes();
+  }
+  /**
+   * Protobuf type {@code GCGDSImportDeckCodeReq}
+   */
+  public static final class GCGDSImportDeckCodeReq extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSImportDeckCodeReq)
+      GCGDSImportDeckCodeReqOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSImportDeckCodeReq");
+    }
+    // Use GCGDSImportDeckCodeReq.newBuilder() to construct.
+    private GCGDSImportDeckCodeReq(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSImportDeckCodeReq() {
+      deckCode_ = "";
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeReq_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeReq_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeReq_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq.Builder.class);
+    }
+
+    public static final int DECK_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object deckCode_ = "";
+    /**
+     * <code>string deck_code = 1;</code>
+     * @return The deckCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDeckCode() {
+      java.lang.Object ref = deckCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        deckCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string deck_code = 1;</code>
+     * @return The bytes for deckCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDeckCodeBytes() {
+      java.lang.Object ref = deckCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        deckCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(deckCode_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 1, deckCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(deckCode_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, deckCode_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq) obj;
+
+      if (!getDeckCode()
+          .equals(other.getDeckCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DECK_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSImportDeckCodeReq}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSImportDeckCodeReq)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReqOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeReq_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeReq_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        deckCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeReq_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.deckCode_ = deckCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq.getDefaultInstance()) return this;
+        if (!other.getDeckCode().isEmpty()) {
+          deckCode_ = other.deckCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                deckCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object deckCode_ = "";
+      /**
+       * <code>string deck_code = 1;</code>
+       * @return The deckCode.
+       */
+      public java.lang.String getDeckCode() {
+        java.lang.Object ref = deckCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          deckCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string deck_code = 1;</code>
+       * @return The bytes for deckCode.
+       */
+      public com.google.protobuf.ByteString
+          getDeckCodeBytes() {
+        java.lang.Object ref = deckCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          deckCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string deck_code = 1;</code>
+       * @param value The deckCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckCode(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        deckCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string deck_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckCode() {
+        deckCode_ = getDefaultInstance().getDeckCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string deck_code = 1;</code>
+       * @param value The bytes for deckCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckCodeBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        deckCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSImportDeckCodeReq)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSImportDeckCodeReq)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSImportDeckCodeReq>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSImportDeckCodeReq>() {
+      @java.lang.Override
+      public GCGDSImportDeckCodeReq parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSImportDeckCodeReq> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSImportDeckCodeReq> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeReq getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSImportDeckCodeRspOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSImportDeckCodeRsp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string deck_code = 5;</code>
+     * @return The deckCode.
+     */
+    java.lang.String getDeckCode();
+    /**
+     * <code>string deck_code = 5;</code>
+     * @return The bytes for deckCode.
+     */
+    com.google.protobuf.ByteString
+        getDeckCodeBytes();
+
+    /**
+     * <code>int32 retcode = 2;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+  }
+  /**
+   * Protobuf type {@code GCGDSImportDeckCodeRsp}
+   */
+  public static final class GCGDSImportDeckCodeRsp extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSImportDeckCodeRsp)
+      GCGDSImportDeckCodeRspOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSImportDeckCodeRsp");
+    }
+    // Use GCGDSImportDeckCodeRsp.newBuilder() to construct.
+    private GCGDSImportDeckCodeRsp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSImportDeckCodeRsp() {
+      deckCode_ = "";
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeRsp_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeRsp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeRsp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp.Builder.class);
+    }
+
+    public static final int DECK_CODE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object deckCode_ = "";
+    /**
+     * <code>string deck_code = 5;</code>
+     * @return The deckCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDeckCode() {
+      java.lang.Object ref = deckCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        deckCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string deck_code = 5;</code>
+     * @return The bytes for deckCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDeckCodeBytes() {
+      java.lang.Object ref = deckCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        deckCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 2;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 2;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (retcode_ != 0) {
+        output.writeInt32(2, retcode_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(deckCode_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 5, deckCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, retcode_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(deckCode_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, deckCode_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp) obj;
+
+      if (!getDeckCode()
+          .equals(other.getDeckCode())) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DECK_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckCode().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSImportDeckCodeRsp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSImportDeckCodeRsp)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRspOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeRsp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeRsp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        deckCode_ = "";
+        retcode_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSImportDeckCodeRsp_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.deckCode_ = deckCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.retcode_ = retcode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp.getDefaultInstance()) return this;
+        if (!other.getDeckCode().isEmpty()) {
+          deckCode_ = other.deckCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 16: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 42: {
+                deckCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 42
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object deckCode_ = "";
+      /**
+       * <code>string deck_code = 5;</code>
+       * @return The deckCode.
+       */
+      public java.lang.String getDeckCode() {
+        java.lang.Object ref = deckCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          deckCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string deck_code = 5;</code>
+       * @return The bytes for deckCode.
+       */
+      public com.google.protobuf.ByteString
+          getDeckCodeBytes() {
+        java.lang.Object ref = deckCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          deckCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string deck_code = 5;</code>
+       * @param value The deckCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckCode(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        deckCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string deck_code = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckCode() {
+        deckCode_ = getDefaultInstance().getDeckCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string deck_code = 5;</code>
+       * @param value The bytes for deckCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckCodeBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        deckCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSImportDeckCodeRsp)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSImportDeckCodeRsp)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSImportDeckCodeRsp>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSImportDeckCodeRsp>() {
+      @java.lang.Override
+      public GCGDSImportDeckCodeRsp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSImportDeckCodeRsp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSImportDeckCodeRsp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSImportDeckCodeRsp getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -139125,6 +144563,12 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     int getCardBackId();
 
     /**
+     * <code>bool is_all_decks = 5;</code>
+     * @return The isAllDecks.
+     */
+    boolean getIsAllDecks();
+
+    /**
      * <code>uint32 deck_id = 4;</code>
      * @return The deckId.
      */
@@ -139183,6 +144627,17 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       return cardBackId_;
     }
 
+    public static final int IS_ALL_DECKS_FIELD_NUMBER = 5;
+    private boolean isAllDecks_ = false;
+    /**
+     * <code>bool is_all_decks = 5;</code>
+     * @return The isAllDecks.
+     */
+    @java.lang.Override
+    public boolean getIsAllDecks() {
+      return isAllDecks_;
+    }
+
     public static final int DECK_ID_FIELD_NUMBER = 4;
     private int deckId_ = 0;
     /**
@@ -139211,6 +144666,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       if (deckId_ != 0) {
         output.writeUInt32(4, deckId_);
       }
+      if (isAllDecks_ != false) {
+        output.writeBool(5, isAllDecks_);
+      }
       if (cardBackId_ != 0) {
         output.writeUInt32(9, cardBackId_);
       }
@@ -139221,6 +144679,10 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       if (deckId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, deckId_);
+      }
+      if (isAllDecks_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(5, isAllDecks_);
       }
       if (cardBackId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -139252,6 +144714,8 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
 
       if (getCardBackId()
           != other.getCardBackId()) return false;
+      if (getIsAllDecks()
+          != other.getIsAllDecks()) return false;
       if (getDeckId()
           != other.getDeckId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -139267,6 +144731,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CARD_BACK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCardBackId();
+      hash = (37 * hash) + IS_ALL_DECKS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAllDecks());
       hash = (37 * hash) + DECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDeckId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -139401,6 +144868,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         super.clear();
         bitField0_ = 0;
         cardBackId_ = 0;
+        isAllDecks_ = false;
         deckId_ = 0;
         return this;
       }
@@ -139439,6 +144907,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
           result.cardBackId_ = cardBackId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isAllDecks_ = isAllDecks_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.deckId_ = deckId_;
         }
       }
@@ -139457,6 +144928,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackReq.getDefaultInstance()) return this;
         if (other.getCardBackId() != 0) {
           setCardBackId(other.getCardBackId());
+        }
+        if (other.getIsAllDecks() != false) {
+          setIsAllDecks(other.getIsAllDecks());
         }
         if (other.getDeckId() != 0) {
           setDeckId(other.getDeckId());
@@ -139487,9 +144961,14 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
                 break;
               case 32: {
                 deckId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 32
+              case 40: {
+                isAllDecks_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
               case 72: {
                 cardBackId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
@@ -139544,6 +145023,38 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
 
+      private boolean isAllDecks_ ;
+      /**
+       * <code>bool is_all_decks = 5;</code>
+       * @return The isAllDecks.
+       */
+      @java.lang.Override
+      public boolean getIsAllDecks() {
+        return isAllDecks_;
+      }
+      /**
+       * <code>bool is_all_decks = 5;</code>
+       * @param value The isAllDecks to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAllDecks(boolean value) {
+
+        isAllDecks_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_all_decks = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAllDecks() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isAllDecks_ = false;
+        onChanged();
+        return this;
+      }
+
       private int deckId_ ;
       /**
        * <code>uint32 deck_id = 4;</code>
@@ -139561,7 +145072,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       public Builder setDeckId(int value) {
 
         deckId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -139570,7 +145081,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearDeckId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         deckId_ = 0;
         onChanged();
         return this;
@@ -140730,6 +146241,12 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_all_decks = 12;</code>
+     * @return The isAllDecks.
+     */
+    boolean getIsAllDecks();
+
+    /**
      * <code>uint32 deck_id = 2;</code>
      * @return The deckId.
      */
@@ -140783,6 +146300,17 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
               emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldReq.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldReq.Builder.class);
     }
 
+    public static final int IS_ALL_DECKS_FIELD_NUMBER = 12;
+    private boolean isAllDecks_ = false;
+    /**
+     * <code>bool is_all_decks = 12;</code>
+     * @return The isAllDecks.
+     */
+    @java.lang.Override
+    public boolean getIsAllDecks() {
+      return isAllDecks_;
+    }
+
     public static final int DECK_ID_FIELD_NUMBER = 2;
     private int deckId_ = 0;
     /**
@@ -140825,6 +146353,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       if (fieldId_ != 0) {
         output.writeUInt32(7, fieldId_);
       }
+      if (isAllDecks_ != false) {
+        output.writeBool(12, isAllDecks_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -140836,6 +146367,10 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       if (fieldId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, fieldId_);
+      }
+      if (isAllDecks_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, isAllDecks_);
       }
       return size;
     }
@@ -140861,6 +146396,8 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldReq other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldReq) obj;
 
+      if (getIsAllDecks()
+          != other.getIsAllDecks()) return false;
       if (getDeckId()
           != other.getDeckId()) return false;
       if (getFieldId()
@@ -140876,6 +146413,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_ALL_DECKS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAllDecks());
       hash = (37 * hash) + DECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDeckId();
       hash = (37 * hash) + FIELD_ID_FIELD_NUMBER;
@@ -141011,6 +146551,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isAllDecks_ = false;
         deckId_ = 0;
         fieldId_ = 0;
         return this;
@@ -141047,9 +146588,12 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.deckId_ = deckId_;
+          result.isAllDecks_ = isAllDecks_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.deckId_ = deckId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.fieldId_ = fieldId_;
         }
       }
@@ -141066,6 +146610,9 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldReq other) {
         if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldReq.getDefaultInstance()) return this;
+        if (other.getIsAllDecks() != false) {
+          setIsAllDecks(other.getIsAllDecks());
+        }
         if (other.getDeckId() != 0) {
           setDeckId(other.getDeckId());
         }
@@ -141098,14 +146645,19 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
                 break;
               case 16: {
                 deckId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 56: {
                 fieldId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 56
+              case 96: {
+                isAllDecks_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -141122,6 +146674,38 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
         return this;
       }
       private int bitField0_;
+
+      private boolean isAllDecks_ ;
+      /**
+       * <code>bool is_all_decks = 12;</code>
+       * @return The isAllDecks.
+       */
+      @java.lang.Override
+      public boolean getIsAllDecks() {
+        return isAllDecks_;
+      }
+      /**
+       * <code>bool is_all_decks = 12;</code>
+       * @param value The isAllDecks to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAllDecks(boolean value) {
+
+        isAllDecks_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_all_decks = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAllDecks() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isAllDecks_ = false;
+        onChanged();
+        return this;
+      }
 
       private int deckId_ ;
       /**
@@ -141140,7 +146724,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       public Builder setDeckId(int value) {
 
         deckId_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -141149,7 +146733,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearDeckId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         deckId_ = 0;
         onChanged();
         return this;
@@ -141172,7 +146756,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       public Builder setFieldId(int value) {
 
         fieldId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -141181,7 +146765,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearFieldId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         fieldId_ = 0;
         onChanged();
         return this;
@@ -141233,6 +146817,3783 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
 
     @java.lang.Override
     public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldReq getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSCurDeckChangeNotifyOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSCurDeckChangeNotify)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>uint32 deck_id = 1;</code>
+     * @return The deckId.
+     */
+    int getDeckId();
+  }
+  /**
+   * Protobuf type {@code GCGDSCurDeckChangeNotify}
+   */
+  public static final class GCGDSCurDeckChangeNotify extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSCurDeckChangeNotify)
+      GCGDSCurDeckChangeNotifyOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSCurDeckChangeNotify");
+    }
+    // Use GCGDSCurDeckChangeNotify.newBuilder() to construct.
+    private GCGDSCurDeckChangeNotify(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSCurDeckChangeNotify() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCurDeckChangeNotify_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCurDeckChangeNotify_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCurDeckChangeNotify_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify.Builder.class);
+    }
+
+    public static final int DECK_ID_FIELD_NUMBER = 1;
+    private int deckId_ = 0;
+    /**
+     * <code>uint32 deck_id = 1;</code>
+     * @return The deckId.
+     */
+    @java.lang.Override
+    public int getDeckId() {
+      return deckId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (deckId_ != 0) {
+        output.writeUInt32(1, deckId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (deckId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, deckId_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify) obj;
+
+      if (getDeckId()
+          != other.getDeckId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckId();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSCurDeckChangeNotify}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSCurDeckChangeNotify)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotifyOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCurDeckChangeNotify_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCurDeckChangeNotify_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        deckId_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCurDeckChangeNotify_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.deckId_ = deckId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify.getDefaultInstance()) return this;
+        if (other.getDeckId() != 0) {
+          setDeckId(other.getDeckId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                deckId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int deckId_ ;
+      /**
+       * <code>uint32 deck_id = 1;</code>
+       * @return The deckId.
+       */
+      @java.lang.Override
+      public int getDeckId() {
+        return deckId_;
+      }
+      /**
+       * <code>uint32 deck_id = 1;</code>
+       * @param value The deckId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckId(int value) {
+
+        deckId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 deck_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        deckId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSCurDeckChangeNotify)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSCurDeckChangeNotify)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSCurDeckChangeNotify>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSCurDeckChangeNotify>() {
+      @java.lang.Override
+      public GCGDSCurDeckChangeNotify parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSCurDeckChangeNotify> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSCurDeckChangeNotify> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCurDeckChangeNotify getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSCardFaceUnlockNotifyOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSCardFaceUnlockNotify)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>uint32 card_id = 2;</code>
+     * @return The cardId.
+     */
+    int getCardId();
+
+    /**
+     * <code>uint32 face_type = 8;</code>
+     * @return The faceType.
+     */
+    int getFaceType();
+  }
+  /**
+   * Protobuf type {@code GCGDSCardFaceUnlockNotify}
+   */
+  public static final class GCGDSCardFaceUnlockNotify extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSCardFaceUnlockNotify)
+      GCGDSCardFaceUnlockNotifyOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSCardFaceUnlockNotify");
+    }
+    // Use GCGDSCardFaceUnlockNotify.newBuilder() to construct.
+    private GCGDSCardFaceUnlockNotify(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSCardFaceUnlockNotify() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCardFaceUnlockNotify_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCardFaceUnlockNotify_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCardFaceUnlockNotify_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify.Builder.class);
+    }
+
+    public static final int CARD_ID_FIELD_NUMBER = 2;
+    private int cardId_ = 0;
+    /**
+     * <code>uint32 card_id = 2;</code>
+     * @return The cardId.
+     */
+    @java.lang.Override
+    public int getCardId() {
+      return cardId_;
+    }
+
+    public static final int FACE_TYPE_FIELD_NUMBER = 8;
+    private int faceType_ = 0;
+    /**
+     * <code>uint32 face_type = 8;</code>
+     * @return The faceType.
+     */
+    @java.lang.Override
+    public int getFaceType() {
+      return faceType_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (cardId_ != 0) {
+        output.writeUInt32(2, cardId_);
+      }
+      if (faceType_ != 0) {
+        output.writeUInt32(8, faceType_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (cardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, cardId_);
+      }
+      if (faceType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, faceType_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify) obj;
+
+      if (getCardId()
+          != other.getCardId()) return false;
+      if (getFaceType()
+          != other.getFaceType()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CARD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCardId();
+      hash = (37 * hash) + FACE_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getFaceType();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSCardFaceUnlockNotify}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSCardFaceUnlockNotify)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotifyOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCardFaceUnlockNotify_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCardFaceUnlockNotify_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        cardId_ = 0;
+        faceType_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSCardFaceUnlockNotify_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.cardId_ = cardId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.faceType_ = faceType_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify.getDefaultInstance()) return this;
+        if (other.getCardId() != 0) {
+          setCardId(other.getCardId());
+        }
+        if (other.getFaceType() != 0) {
+          setFaceType(other.getFaceType());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 16: {
+                cardId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 64: {
+                faceType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int cardId_ ;
+      /**
+       * <code>uint32 card_id = 2;</code>
+       * @return The cardId.
+       */
+      @java.lang.Override
+      public int getCardId() {
+        return cardId_;
+      }
+      /**
+       * <code>uint32 card_id = 2;</code>
+       * @param value The cardId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCardId(int value) {
+
+        cardId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 card_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCardId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        cardId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int faceType_ ;
+      /**
+       * <code>uint32 face_type = 8;</code>
+       * @return The faceType.
+       */
+      @java.lang.Override
+      public int getFaceType() {
+        return faceType_;
+      }
+      /**
+       * <code>uint32 face_type = 8;</code>
+       * @param value The faceType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFaceType(int value) {
+
+        faceType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 face_type = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFaceType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        faceType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSCardFaceUnlockNotify)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSCardFaceUnlockNotify)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSCardFaceUnlockNotify>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSCardFaceUnlockNotify>() {
+      @java.lang.Override
+      public GCGDSCardFaceUnlockNotify parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSCardFaceUnlockNotify> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSCardFaceUnlockNotify> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSCardFaceUnlockNotify getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSDeckUnlockNotifyOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSDeckUnlockNotify)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>uint32 deck_id = 4;</code>
+     * @return The deckId.
+     */
+    int getDeckId();
+  }
+  /**
+   * Protobuf type {@code GCGDSDeckUnlockNotify}
+   */
+  public static final class GCGDSDeckUnlockNotify extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSDeckUnlockNotify)
+      GCGDSDeckUnlockNotifyOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSDeckUnlockNotify");
+    }
+    // Use GCGDSDeckUnlockNotify.newBuilder() to construct.
+    private GCGDSDeckUnlockNotify(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSDeckUnlockNotify() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckUnlockNotify_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckUnlockNotify_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckUnlockNotify_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify.Builder.class);
+    }
+
+    public static final int DECK_ID_FIELD_NUMBER = 4;
+    private int deckId_ = 0;
+    /**
+     * <code>uint32 deck_id = 4;</code>
+     * @return The deckId.
+     */
+    @java.lang.Override
+    public int getDeckId() {
+      return deckId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (deckId_ != 0) {
+        output.writeUInt32(4, deckId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (deckId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, deckId_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify) obj;
+
+      if (getDeckId()
+          != other.getDeckId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckId();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSDeckUnlockNotify}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSDeckUnlockNotify)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotifyOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckUnlockNotify_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckUnlockNotify_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        deckId_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeckUnlockNotify_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.deckId_ = deckId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify.getDefaultInstance()) return this;
+        if (other.getDeckId() != 0) {
+          setDeckId(other.getDeckId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 32: {
+                deckId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 32
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int deckId_ ;
+      /**
+       * <code>uint32 deck_id = 4;</code>
+       * @return The deckId.
+       */
+      @java.lang.Override
+      public int getDeckId() {
+        return deckId_;
+      }
+      /**
+       * <code>uint32 deck_id = 4;</code>
+       * @param value The deckId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckId(int value) {
+
+        deckId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 deck_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        deckId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSDeckUnlockNotify)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSDeckUnlockNotify)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSDeckUnlockNotify>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSDeckUnlockNotify>() {
+      @java.lang.Override
+      public GCGDSDeckUnlockNotify parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSDeckUnlockNotify> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSDeckUnlockNotify> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeckUnlockNotify getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSChangeCurDeckRspOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSChangeCurDeckRsp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>uint32 deck_id = 14;</code>
+     * @return The deckId.
+     */
+    int getDeckId();
+
+    /**
+     * <code>int32 retcode = 9;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+  }
+  /**
+   * Protobuf type {@code GCGDSChangeCurDeckRsp}
+   */
+  public static final class GCGDSChangeCurDeckRsp extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSChangeCurDeckRsp)
+      GCGDSChangeCurDeckRspOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSChangeCurDeckRsp");
+    }
+    // Use GCGDSChangeCurDeckRsp.newBuilder() to construct.
+    private GCGDSChangeCurDeckRsp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSChangeCurDeckRsp() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCurDeckRsp_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCurDeckRsp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCurDeckRsp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp.Builder.class);
+    }
+
+    public static final int DECK_ID_FIELD_NUMBER = 14;
+    private int deckId_ = 0;
+    /**
+     * <code>uint32 deck_id = 14;</code>
+     * @return The deckId.
+     */
+    @java.lang.Override
+    public int getDeckId() {
+      return deckId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 9;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 9;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (retcode_ != 0) {
+        output.writeInt32(9, retcode_);
+      }
+      if (deckId_ != 0) {
+        output.writeUInt32(14, deckId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, retcode_);
+      }
+      if (deckId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, deckId_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp) obj;
+
+      if (getDeckId()
+          != other.getDeckId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSChangeCurDeckRsp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSChangeCurDeckRsp)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRspOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCurDeckRsp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCurDeckRsp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        deckId_ = 0;
+        retcode_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCurDeckRsp_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.deckId_ = deckId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.retcode_ = retcode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp.getDefaultInstance()) return this;
+        if (other.getDeckId() != 0) {
+          setDeckId(other.getDeckId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 72: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 112: {
+                deckId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 112
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int deckId_ ;
+      /**
+       * <code>uint32 deck_id = 14;</code>
+       * @return The deckId.
+       */
+      @java.lang.Override
+      public int getDeckId() {
+        return deckId_;
+      }
+      /**
+       * <code>uint32 deck_id = 14;</code>
+       * @param value The deckId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckId(int value) {
+
+        deckId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 deck_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        deckId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 9;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 9;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSChangeCurDeckRsp)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSChangeCurDeckRsp)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSChangeCurDeckRsp>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSChangeCurDeckRsp>() {
+      @java.lang.Override
+      public GCGDSChangeCurDeckRsp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSChangeCurDeckRsp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSChangeCurDeckRsp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCurDeckRsp getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSDeleteDeckRspOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSDeleteDeckRsp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>uint32 deck_id = 5;</code>
+     * @return The deckId.
+     */
+    int getDeckId();
+
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+  }
+  /**
+   * Protobuf type {@code GCGDSDeleteDeckRsp}
+   */
+  public static final class GCGDSDeleteDeckRsp extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSDeleteDeckRsp)
+      GCGDSDeleteDeckRspOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSDeleteDeckRsp");
+    }
+    // Use GCGDSDeleteDeckRsp.newBuilder() to construct.
+    private GCGDSDeleteDeckRsp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSDeleteDeckRsp() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeleteDeckRsp_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeleteDeckRsp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeleteDeckRsp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp.Builder.class);
+    }
+
+    public static final int DECK_ID_FIELD_NUMBER = 5;
+    private int deckId_ = 0;
+    /**
+     * <code>uint32 deck_id = 5;</code>
+     * @return The deckId.
+     */
+    @java.lang.Override
+    public int getDeckId() {
+      return deckId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 14;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (deckId_ != 0) {
+        output.writeUInt32(5, deckId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(14, retcode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (deckId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, deckId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(14, retcode_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp) obj;
+
+      if (getDeckId()
+          != other.getDeckId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSDeleteDeckRsp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSDeleteDeckRsp)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRspOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeleteDeckRsp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeleteDeckRsp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        deckId_ = 0;
+        retcode_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSDeleteDeckRsp_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.deckId_ = deckId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.retcode_ = retcode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp.getDefaultInstance()) return this;
+        if (other.getDeckId() != 0) {
+          setDeckId(other.getDeckId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 40: {
+                deckId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
+              case 112: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int deckId_ ;
+      /**
+       * <code>uint32 deck_id = 5;</code>
+       * @return The deckId.
+       */
+      @java.lang.Override
+      public int getDeckId() {
+        return deckId_;
+      }
+      /**
+       * <code>uint32 deck_id = 5;</code>
+       * @param value The deckId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckId(int value) {
+
+        deckId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 deck_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        deckId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSDeleteDeckRsp)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSDeleteDeckRsp)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSDeleteDeckRsp>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSDeleteDeckRsp>() {
+      @java.lang.Override
+      public GCGDSDeleteDeckRsp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSDeleteDeckRsp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSDeleteDeckRsp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSDeleteDeckRsp getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSChangeCardBackRspOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSChangeCardBackRsp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>bool is_all_decks = 11;</code>
+     * @return The isAllDecks.
+     */
+    boolean getIsAllDecks();
+
+    /**
+     * <code>uint32 deck_id = 6;</code>
+     * @return The deckId.
+     */
+    int getDeckId();
+
+    /**
+     * <code>uint32 card_back_id = 1;</code>
+     * @return The cardBackId.
+     */
+    int getCardBackId();
+
+    /**
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+  }
+  /**
+   * Protobuf type {@code GCGDSChangeCardBackRsp}
+   */
+  public static final class GCGDSChangeCardBackRsp extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSChangeCardBackRsp)
+      GCGDSChangeCardBackRspOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSChangeCardBackRsp");
+    }
+    // Use GCGDSChangeCardBackRsp.newBuilder() to construct.
+    private GCGDSChangeCardBackRsp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSChangeCardBackRsp() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCardBackRsp_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCardBackRsp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCardBackRsp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp.Builder.class);
+    }
+
+    public static final int IS_ALL_DECKS_FIELD_NUMBER = 11;
+    private boolean isAllDecks_ = false;
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>bool is_all_decks = 11;</code>
+     * @return The isAllDecks.
+     */
+    @java.lang.Override
+    public boolean getIsAllDecks() {
+      return isAllDecks_;
+    }
+
+    public static final int DECK_ID_FIELD_NUMBER = 6;
+    private int deckId_ = 0;
+    /**
+     * <code>uint32 deck_id = 6;</code>
+     * @return The deckId.
+     */
+    @java.lang.Override
+    public int getDeckId() {
+      return deckId_;
+    }
+
+    public static final int CARD_BACK_ID_FIELD_NUMBER = 1;
+    private int cardBackId_ = 0;
+    /**
+     * <code>uint32 card_back_id = 1;</code>
+     * @return The cardBackId.
+     */
+    @java.lang.Override
+    public int getCardBackId() {
+      return cardBackId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 3;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (cardBackId_ != 0) {
+        output.writeUInt32(1, cardBackId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(3, retcode_);
+      }
+      if (deckId_ != 0) {
+        output.writeUInt32(6, deckId_);
+      }
+      if (isAllDecks_ != false) {
+        output.writeBool(11, isAllDecks_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (cardBackId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, cardBackId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, retcode_);
+      }
+      if (deckId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, deckId_);
+      }
+      if (isAllDecks_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isAllDecks_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp) obj;
+
+      if (getIsAllDecks()
+          != other.getIsAllDecks()) return false;
+      if (getDeckId()
+          != other.getDeckId()) return false;
+      if (getCardBackId()
+          != other.getCardBackId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_ALL_DECKS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAllDecks());
+      hash = (37 * hash) + DECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckId();
+      hash = (37 * hash) + CARD_BACK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCardBackId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSChangeCardBackRsp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSChangeCardBackRsp)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRspOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCardBackRsp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCardBackRsp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        isAllDecks_ = false;
+        deckId_ = 0;
+        cardBackId_ = 0;
+        retcode_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeCardBackRsp_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isAllDecks_ = isAllDecks_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.deckId_ = deckId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.cardBackId_ = cardBackId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.retcode_ = retcode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp.getDefaultInstance()) return this;
+        if (other.getIsAllDecks() != false) {
+          setIsAllDecks(other.getIsAllDecks());
+        }
+        if (other.getDeckId() != 0) {
+          setDeckId(other.getDeckId());
+        }
+        if (other.getCardBackId() != 0) {
+          setCardBackId(other.getCardBackId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                cardBackId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 8
+              case 24: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 24
+              case 48: {
+                deckId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
+              case 88: {
+                isAllDecks_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 88
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean isAllDecks_ ;
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>bool is_all_decks = 11;</code>
+       * @return The isAllDecks.
+       */
+      @java.lang.Override
+      public boolean getIsAllDecks() {
+        return isAllDecks_;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>bool is_all_decks = 11;</code>
+       * @param value The isAllDecks to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAllDecks(boolean value) {
+
+        isAllDecks_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>bool is_all_decks = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAllDecks() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isAllDecks_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int deckId_ ;
+      /**
+       * <code>uint32 deck_id = 6;</code>
+       * @return The deckId.
+       */
+      @java.lang.Override
+      public int getDeckId() {
+        return deckId_;
+      }
+      /**
+       * <code>uint32 deck_id = 6;</code>
+       * @param value The deckId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckId(int value) {
+
+        deckId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 deck_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        deckId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int cardBackId_ ;
+      /**
+       * <code>uint32 card_back_id = 1;</code>
+       * @return The cardBackId.
+       */
+      @java.lang.Override
+      public int getCardBackId() {
+        return cardBackId_;
+      }
+      /**
+       * <code>uint32 card_back_id = 1;</code>
+       * @param value The cardBackId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCardBackId(int value) {
+
+        cardBackId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 card_back_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCardBackId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        cardBackId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSChangeCardBackRsp)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSChangeCardBackRsp)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSChangeCardBackRsp>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSChangeCardBackRsp>() {
+      @java.lang.Override
+      public GCGDSChangeCardBackRsp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSChangeCardBackRsp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSChangeCardBackRsp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeCardBackRsp getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGDSChangeFieldRspOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGDSChangeFieldRsp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>bool is_all_decks = 11;</code>
+     * @return The isAllDecks.
+     */
+    boolean getIsAllDecks();
+
+    /**
+     * <code>uint32 deck_id = 10;</code>
+     * @return The deckId.
+     */
+    int getDeckId();
+
+    /**
+     * <code>uint32 field_id = 12;</code>
+     * @return The fieldId.
+     */
+    int getFieldId();
+
+    /**
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+  }
+  /**
+   * Protobuf type {@code GCGDSChangeFieldRsp}
+   */
+  public static final class GCGDSChangeFieldRsp extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGDSChangeFieldRsp)
+      GCGDSChangeFieldRspOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGDSChangeFieldRsp");
+    }
+    // Use GCGDSChangeFieldRsp.newBuilder() to construct.
+    private GCGDSChangeFieldRsp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGDSChangeFieldRsp() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeFieldRsp_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeFieldRsp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeFieldRsp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp.Builder.class);
+    }
+
+    public static final int IS_ALL_DECKS_FIELD_NUMBER = 11;
+    private boolean isAllDecks_ = false;
+    /**
+     * <pre>
+     * name not yet verified in game
+     * </pre>
+     *
+     * <code>bool is_all_decks = 11;</code>
+     * @return The isAllDecks.
+     */
+    @java.lang.Override
+    public boolean getIsAllDecks() {
+      return isAllDecks_;
+    }
+
+    public static final int DECK_ID_FIELD_NUMBER = 10;
+    private int deckId_ = 0;
+    /**
+     * <code>uint32 deck_id = 10;</code>
+     * @return The deckId.
+     */
+    @java.lang.Override
+    public int getDeckId() {
+      return deckId_;
+    }
+
+    public static final int FIELD_ID_FIELD_NUMBER = 12;
+    private int fieldId_ = 0;
+    /**
+     * <code>uint32 field_id = 12;</code>
+     * @return The fieldId.
+     */
+    @java.lang.Override
+    public int getFieldId() {
+      return fieldId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 3;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (retcode_ != 0) {
+        output.writeInt32(3, retcode_);
+      }
+      if (deckId_ != 0) {
+        output.writeUInt32(10, deckId_);
+      }
+      if (isAllDecks_ != false) {
+        output.writeBool(11, isAllDecks_);
+      }
+      if (fieldId_ != 0) {
+        output.writeUInt32(12, fieldId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, retcode_);
+      }
+      if (deckId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, deckId_);
+      }
+      if (isAllDecks_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isAllDecks_);
+      }
+      if (fieldId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, fieldId_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp) obj;
+
+      if (getIsAllDecks()
+          != other.getIsAllDecks()) return false;
+      if (getDeckId()
+          != other.getDeckId()) return false;
+      if (getFieldId()
+          != other.getFieldId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_ALL_DECKS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAllDecks());
+      hash = (37 * hash) + DECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDeckId();
+      hash = (37 * hash) + FIELD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getFieldId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGDSChangeFieldRsp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGDSChangeFieldRsp)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRspOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeFieldRsp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeFieldRsp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        isAllDecks_ = false;
+        deckId_ = 0;
+        fieldId_ = 0;
+        retcode_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGDSChangeFieldRsp_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isAllDecks_ = isAllDecks_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.deckId_ = deckId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.fieldId_ = fieldId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.retcode_ = retcode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp.getDefaultInstance()) return this;
+        if (other.getIsAllDecks() != false) {
+          setIsAllDecks(other.getIsAllDecks());
+        }
+        if (other.getDeckId() != 0) {
+          setDeckId(other.getDeckId());
+        }
+        if (other.getFieldId() != 0) {
+          setFieldId(other.getFieldId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 24: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 24
+              case 80: {
+                deckId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
+              case 88: {
+                isAllDecks_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 88
+              case 96: {
+                fieldId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean isAllDecks_ ;
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>bool is_all_decks = 11;</code>
+       * @return The isAllDecks.
+       */
+      @java.lang.Override
+      public boolean getIsAllDecks() {
+        return isAllDecks_;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>bool is_all_decks = 11;</code>
+       * @param value The isAllDecks to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAllDecks(boolean value) {
+
+        isAllDecks_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * name not yet verified in game
+       * </pre>
+       *
+       * <code>bool is_all_decks = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAllDecks() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isAllDecks_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int deckId_ ;
+      /**
+       * <code>uint32 deck_id = 10;</code>
+       * @return The deckId.
+       */
+      @java.lang.Override
+      public int getDeckId() {
+        return deckId_;
+      }
+      /**
+       * <code>uint32 deck_id = 10;</code>
+       * @param value The deckId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeckId(int value) {
+
+        deckId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 deck_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeckId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        deckId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int fieldId_ ;
+      /**
+       * <code>uint32 field_id = 12;</code>
+       * @return The fieldId.
+       */
+      @java.lang.Override
+      public int getFieldId() {
+        return fieldId_;
+      }
+      /**
+       * <code>uint32 field_id = 12;</code>
+       * @param value The fieldId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFieldId(int value) {
+
+        fieldId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 field_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFieldId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        fieldId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGDSChangeFieldRsp)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGDSChangeFieldRsp)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGDSChangeFieldRsp>
+        PARSER = new com.google.protobuf.AbstractParser<GCGDSChangeFieldRsp>() {
+      @java.lang.Override
+      public GCGDSChangeFieldRsp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGDSChangeFieldRsp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGDSChangeFieldRsp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGDSChangeFieldRsp getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -142746,6 +152107,3788 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
 
   }
 
+  public interface GCGTCInviteReqOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGTCInviteReq)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>uint32 character_id = 8;</code>
+     * @return The characterId.
+     */
+    int getCharacterId();
+
+    /**
+     * <code>uint32 level_id = 11;</code>
+     * @return The levelId.
+     */
+    int getLevelId();
+  }
+  /**
+   * Protobuf type {@code GCGTCInviteReq}
+   */
+  public static final class GCGTCInviteReq extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGTCInviteReq)
+      GCGTCInviteReqOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGTCInviteReq");
+    }
+    // Use GCGTCInviteReq.newBuilder() to construct.
+    private GCGTCInviteReq(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGTCInviteReq() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteReq_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteReq_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteReq_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq.Builder.class);
+    }
+
+    public static final int CHARACTER_ID_FIELD_NUMBER = 8;
+    private int characterId_ = 0;
+    /**
+     * <code>uint32 character_id = 8;</code>
+     * @return The characterId.
+     */
+    @java.lang.Override
+    public int getCharacterId() {
+      return characterId_;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 11;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 11;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (characterId_ != 0) {
+        output.writeUInt32(8, characterId_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(11, levelId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (characterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, characterId_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, levelId_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq) obj;
+
+      if (getCharacterId()
+          != other.getCharacterId()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHARACTER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCharacterId();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGTCInviteReq}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGTCInviteReq)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReqOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteReq_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteReq_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        characterId_ = 0;
+        levelId_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteReq_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.characterId_ = characterId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.levelId_ = levelId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq.getDefaultInstance()) return this;
+        if (other.getCharacterId() != 0) {
+          setCharacterId(other.getCharacterId());
+        }
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 64: {
+                characterId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 64
+              case 88: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int characterId_ ;
+      /**
+       * <code>uint32 character_id = 8;</code>
+       * @return The characterId.
+       */
+      @java.lang.Override
+      public int getCharacterId() {
+        return characterId_;
+      }
+      /**
+       * <code>uint32 character_id = 8;</code>
+       * @param value The characterId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCharacterId(int value) {
+
+        characterId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 character_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCharacterId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        characterId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 11;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 11;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGTCInviteReq)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGTCInviteReq)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGTCInviteReq>
+        PARSER = new com.google.protobuf.AbstractParser<GCGTCInviteReq>() {
+      @java.lang.Override
+      public GCGTCInviteReq parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGTCInviteReq> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGTCInviteReq> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteReq getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGTCInviteRspOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGTCInviteRsp)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>uint32 character_id = 9;</code>
+     * @return The characterId.
+     */
+    int getCharacterId();
+
+    /**
+     * <code>int32 retcode = 10;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+  }
+  /**
+   * Protobuf type {@code GCGTCInviteRsp}
+   */
+  public static final class GCGTCInviteRsp extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGTCInviteRsp)
+      GCGTCInviteRspOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGTCInviteRsp");
+    }
+    // Use GCGTCInviteRsp.newBuilder() to construct.
+    private GCGTCInviteRsp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGTCInviteRsp() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteRsp_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteRsp_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteRsp_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp.Builder.class);
+    }
+
+    public static final int CHARACTER_ID_FIELD_NUMBER = 9;
+    private int characterId_ = 0;
+    /**
+     * <code>uint32 character_id = 9;</code>
+     * @return The characterId.
+     */
+    @java.lang.Override
+    public int getCharacterId() {
+      return characterId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 10;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 10;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (characterId_ != 0) {
+        output.writeUInt32(9, characterId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(10, retcode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (characterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, characterId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(10, retcode_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp) obj;
+
+      if (getCharacterId()
+          != other.getCharacterId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHARACTER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCharacterId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGTCInviteRsp}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGTCInviteRsp)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRspOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteRsp_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteRsp_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        characterId_ = 0;
+        retcode_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCInviteRsp_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.characterId_ = characterId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.retcode_ = retcode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp.getDefaultInstance()) return this;
+        if (other.getCharacterId() != 0) {
+          setCharacterId(other.getCharacterId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 72: {
+                characterId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 72
+              case 80: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int characterId_ ;
+      /**
+       * <code>uint32 character_id = 9;</code>
+       * @return The characterId.
+       */
+      @java.lang.Override
+      public int getCharacterId() {
+        return characterId_;
+      }
+      /**
+       * <code>uint32 character_id = 9;</code>
+       * @param value The characterId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCharacterId(int value) {
+
+        characterId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 character_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCharacterId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        characterId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 10;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 10;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGTCInviteRsp)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGTCInviteRsp)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGTCInviteRsp>
+        PARSER = new com.google.protobuf.AbstractParser<GCGTCInviteRsp>() {
+      @java.lang.Override
+      public GCGTCInviteRsp parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGTCInviteRsp> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGTCInviteRsp> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCInviteRsp getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGTCTavernChallengeDataNotifyOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGTCTavernChallengeDataNotify)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData> 
+        getTavernChallengeListList();
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData getTavernChallengeList(int index);
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    int getTavernChallengeListCount();
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder> 
+        getTavernChallengeListOrBuilderList();
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder getTavernChallengeListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code GCGTCTavernChallengeDataNotify}
+   */
+  public static final class GCGTCTavernChallengeDataNotify extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGTCTavernChallengeDataNotify)
+      GCGTCTavernChallengeDataNotifyOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGTCTavernChallengeDataNotify");
+    }
+    // Use GCGTCTavernChallengeDataNotify.newBuilder() to construct.
+    private GCGTCTavernChallengeDataNotify(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGTCTavernChallengeDataNotify() {
+      tavernChallengeList_ = java.util.Collections.emptyList();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeDataNotify_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeDataNotify_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeDataNotify_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify.Builder.class);
+    }
+
+    public static final int TAVERN_CHALLENGE_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData> tavernChallengeList_;
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData> getTavernChallengeListList() {
+      return tavernChallengeList_;
+    }
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder> 
+        getTavernChallengeListOrBuilderList() {
+      return tavernChallengeList_;
+    }
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    @java.lang.Override
+    public int getTavernChallengeListCount() {
+      return tavernChallengeList_.size();
+    }
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData getTavernChallengeList(int index) {
+      return tavernChallengeList_.get(index);
+    }
+    /**
+     * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder getTavernChallengeListOrBuilder(
+        int index) {
+      return tavernChallengeList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < tavernChallengeList_.size(); i++) {
+        output.writeMessage(4, tavernChallengeList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+
+          {
+            final int count = tavernChallengeList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(tavernChallengeList_.get(i));
+            }
+            size += 1 * count;
+          }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify) obj;
+
+      if (!getTavernChallengeListList()
+          .equals(other.getTavernChallengeListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getTavernChallengeListCount() > 0) {
+        hash = (37 * hash) + TAVERN_CHALLENGE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTavernChallengeListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGTCTavernChallengeDataNotify}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGTCTavernChallengeDataNotify)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotifyOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeDataNotify_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeDataNotify_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (tavernChallengeListBuilder_ == null) {
+          tavernChallengeList_ = java.util.Collections.emptyList();
+        } else {
+          tavernChallengeList_ = null;
+          tavernChallengeListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeDataNotify_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify result) {
+        if (tavernChallengeListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            tavernChallengeList_ = java.util.Collections.unmodifiableList(tavernChallengeList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.tavernChallengeList_ = tavernChallengeList_;
+        } else {
+          result.tavernChallengeList_ = tavernChallengeListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify.getDefaultInstance()) return this;
+        if (tavernChallengeListBuilder_ == null) {
+          if (!other.tavernChallengeList_.isEmpty()) {
+            if (tavernChallengeList_.isEmpty()) {
+              tavernChallengeList_ = other.tavernChallengeList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureTavernChallengeListIsMutable();
+              tavernChallengeList_.addAll(other.tavernChallengeList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.tavernChallengeList_.isEmpty()) {
+            if (tavernChallengeListBuilder_.isEmpty()) {
+              tavernChallengeListBuilder_.dispose();
+              tavernChallengeListBuilder_ = null;
+              tavernChallengeList_ = other.tavernChallengeList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              tavernChallengeListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetTavernChallengeListFieldBuilder() : null;
+            } else {
+              tavernChallengeListBuilder_.addAllMessages(other.tavernChallengeList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 34: {
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.parser(),
+                        extensionRegistry);
+                if (tavernChallengeListBuilder_ == null) {
+                  ensureTavernChallengeListIsMutable();
+                  tavernChallengeList_.add(m);
+                } else {
+                  tavernChallengeListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData> tavernChallengeList_ =
+        java.util.Collections.emptyList();
+      private void ensureTavernChallengeListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          tavernChallengeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData>(tavernChallengeList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder> tavernChallengeListBuilder_;
+
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData> getTavernChallengeListList() {
+        if (tavernChallengeListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(tavernChallengeList_);
+        } else {
+          return tavernChallengeListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public int getTavernChallengeListCount() {
+        if (tavernChallengeListBuilder_ == null) {
+          return tavernChallengeList_.size();
+        } else {
+          return tavernChallengeListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData getTavernChallengeList(int index) {
+        if (tavernChallengeListBuilder_ == null) {
+          return tavernChallengeList_.get(index);
+        } else {
+          return tavernChallengeListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public Builder setTavernChallengeList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData value) {
+        if (tavernChallengeListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTavernChallengeListIsMutable();
+          tavernChallengeList_.set(index, value);
+          onChanged();
+        } else {
+          tavernChallengeListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public Builder setTavernChallengeList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder builderForValue) {
+        if (tavernChallengeListBuilder_ == null) {
+          ensureTavernChallengeListIsMutable();
+          tavernChallengeList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          tavernChallengeListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public Builder addTavernChallengeList(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData value) {
+        if (tavernChallengeListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTavernChallengeListIsMutable();
+          tavernChallengeList_.add(value);
+          onChanged();
+        } else {
+          tavernChallengeListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public Builder addTavernChallengeList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData value) {
+        if (tavernChallengeListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTavernChallengeListIsMutable();
+          tavernChallengeList_.add(index, value);
+          onChanged();
+        } else {
+          tavernChallengeListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public Builder addTavernChallengeList(
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder builderForValue) {
+        if (tavernChallengeListBuilder_ == null) {
+          ensureTavernChallengeListIsMutable();
+          tavernChallengeList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          tavernChallengeListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public Builder addTavernChallengeList(
+          int index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder builderForValue) {
+        if (tavernChallengeListBuilder_ == null) {
+          ensureTavernChallengeListIsMutable();
+          tavernChallengeList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          tavernChallengeListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public Builder addAllTavernChallengeList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData> values) {
+        if (tavernChallengeListBuilder_ == null) {
+          ensureTavernChallengeListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, tavernChallengeList_);
+          onChanged();
+        } else {
+          tavernChallengeListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public Builder clearTavernChallengeList() {
+        if (tavernChallengeListBuilder_ == null) {
+          tavernChallengeList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          tavernChallengeListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public Builder removeTavernChallengeList(int index) {
+        if (tavernChallengeListBuilder_ == null) {
+          ensureTavernChallengeListIsMutable();
+          tavernChallengeList_.remove(index);
+          onChanged();
+        } else {
+          tavernChallengeListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder getTavernChallengeListBuilder(
+          int index) {
+        return internalGetTavernChallengeListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder getTavernChallengeListOrBuilder(
+          int index) {
+        if (tavernChallengeListBuilder_ == null) {
+          return tavernChallengeList_.get(index);  } else {
+          return tavernChallengeListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder> 
+           getTavernChallengeListOrBuilderList() {
+        if (tavernChallengeListBuilder_ != null) {
+          return tavernChallengeListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(tavernChallengeList_);
+        }
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder addTavernChallengeListBuilder() {
+        return internalGetTavernChallengeListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder addTavernChallengeListBuilder(
+          int index) {
+        return internalGetTavernChallengeListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder> 
+           getTavernChallengeListBuilderList() {
+        return internalGetTavernChallengeListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder> 
+          internalGetTavernChallengeListFieldBuilder() {
+        if (tavernChallengeListBuilder_ == null) {
+          tavernChallengeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder>(
+                  tavernChallengeList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          tavernChallengeList_ = null;
+        }
+        return tavernChallengeListBuilder_;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGTCTavernChallengeDataNotify)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGTCTavernChallengeDataNotify)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGTCTavernChallengeDataNotify>
+        PARSER = new com.google.protobuf.AbstractParser<GCGTCTavernChallengeDataNotify>() {
+      @java.lang.Override
+      public GCGTCTavernChallengeDataNotify parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGTCTavernChallengeDataNotify> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGTCTavernChallengeDataNotify> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataNotify getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGTCTavernChallengeUpdateNotifyOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGTCTavernChallengeUpdateNotify)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+     * @return Whether the tavernChallenge field is set.
+     */
+    boolean hasTavernChallenge();
+    /**
+     * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+     * @return The tavernChallenge.
+     */
+    emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData getTavernChallenge();
+    /**
+     * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+     */
+    emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder getTavernChallengeOrBuilder();
+  }
+  /**
+   * Protobuf type {@code GCGTCTavernChallengeUpdateNotify}
+   */
+  public static final class GCGTCTavernChallengeUpdateNotify extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGTCTavernChallengeUpdateNotify)
+      GCGTCTavernChallengeUpdateNotifyOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGTCTavernChallengeUpdateNotify");
+    }
+    // Use GCGTCTavernChallengeUpdateNotify.newBuilder() to construct.
+    private GCGTCTavernChallengeUpdateNotify(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGTCTavernChallengeUpdateNotify() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeUpdateNotify_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeUpdateNotify_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeUpdateNotify_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify.Builder.class);
+    }
+
+    private int bitField0_;
+    public static final int TAVERN_CHALLENGE_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData tavernChallenge_;
+    /**
+     * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+     * @return Whether the tavernChallenge field is set.
+     */
+    @java.lang.Override
+    public boolean hasTavernChallenge() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+     * @return The tavernChallenge.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData getTavernChallenge() {
+      return tavernChallenge_ == null ? emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.getDefaultInstance() : tavernChallenge_;
+    }
+    /**
+     * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder getTavernChallengeOrBuilder() {
+      return tavernChallenge_ == null ? emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.getDefaultInstance() : tavernChallenge_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(15, getTavernChallenge());
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getTavernChallenge());
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify) obj;
+
+      if (hasTavernChallenge() != other.hasTavernChallenge()) return false;
+      if (hasTavernChallenge()) {
+        if (!getTavernChallenge()
+            .equals(other.getTavernChallenge())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasTavernChallenge()) {
+        hash = (37 * hash) + TAVERN_CHALLENGE_FIELD_NUMBER;
+        hash = (53 * hash) + getTavernChallenge().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGTCTavernChallengeUpdateNotify}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGTCTavernChallengeUpdateNotify)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotifyOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeUpdateNotify_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeUpdateNotify_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify.newBuilder()
+      private Builder() {
+        maybeForceBuilderInitialization();
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessage
+                .alwaysUseFieldBuilders) {
+          internalGetTavernChallengeFieldBuilder();
+        }
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        tavernChallenge_ = null;
+        if (tavernChallengeBuilder_ != null) {
+          tavernChallengeBuilder_.dispose();
+          tavernChallengeBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeUpdateNotify_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify result) {
+        int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.tavernChallenge_ = tavernChallengeBuilder_ == null
+              ? tavernChallenge_
+              : tavernChallengeBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify.getDefaultInstance()) return this;
+        if (other.hasTavernChallenge()) {
+          mergeTavernChallenge(other.getTavernChallenge());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 122: {
+                input.readMessage(
+                    internalGetTavernChallengeFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 122
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData tavernChallenge_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder> tavernChallengeBuilder_;
+      /**
+       * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+       * @return Whether the tavernChallenge field is set.
+       */
+      public boolean hasTavernChallenge() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+       * @return The tavernChallenge.
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData getTavernChallenge() {
+        if (tavernChallengeBuilder_ == null) {
+          return tavernChallenge_ == null ? emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.getDefaultInstance() : tavernChallenge_;
+        } else {
+          return tavernChallengeBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+       */
+      public Builder setTavernChallenge(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData value) {
+        if (tavernChallengeBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          tavernChallenge_ = value;
+        } else {
+          tavernChallengeBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+       */
+      public Builder setTavernChallenge(
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder builderForValue) {
+        if (tavernChallengeBuilder_ == null) {
+          tavernChallenge_ = builderForValue.build();
+        } else {
+          tavernChallengeBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+       */
+      public Builder mergeTavernChallenge(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData value) {
+        if (tavernChallengeBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            tavernChallenge_ != null &&
+            tavernChallenge_ != emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.getDefaultInstance()) {
+            getTavernChallengeBuilder().mergeFrom(value);
+          } else {
+            tavernChallenge_ = value;
+          }
+        } else {
+          tavernChallengeBuilder_.mergeFrom(value);
+        }
+        if (tavernChallenge_ != null) {
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+       */
+      public Builder clearTavernChallenge() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        tavernChallenge_ = null;
+        if (tavernChallengeBuilder_ != null) {
+          tavernChallengeBuilder_.dispose();
+          tavernChallengeBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder getTavernChallengeBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return internalGetTavernChallengeFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+       */
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder getTavernChallengeOrBuilder() {
+        if (tavernChallengeBuilder_ != null) {
+          return tavernChallengeBuilder_.getMessageOrBuilder();
+        } else {
+          return tavernChallenge_ == null ?
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.getDefaultInstance() : tavernChallenge_;
+        }
+      }
+      /**
+       * <code>.GCGTCTavernChallengeData tavern_challenge = 15;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder> 
+          internalGetTavernChallengeFieldBuilder() {
+        if (tavernChallengeBuilder_ == null) {
+          tavernChallengeBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder>(
+                  getTavernChallenge(),
+                  getParentForChildren(),
+                  isClean());
+          tavernChallenge_ = null;
+        }
+        return tavernChallengeBuilder_;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGTCTavernChallengeUpdateNotify)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGTCTavernChallengeUpdateNotify)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGTCTavernChallengeUpdateNotify>
+        PARSER = new com.google.protobuf.AbstractParser<GCGTCTavernChallengeUpdateNotify>() {
+      @java.lang.Override
+      public GCGTCTavernChallengeUpdateNotify parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGTCTavernChallengeUpdateNotify> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGTCTavernChallengeUpdateNotify> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeUpdateNotify getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGTCTavernChallengeDataOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGTCTavernChallengeData)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated uint32 unlock_level_id_list = 3;</code>
+     * @return A list containing the unlockLevelIdList.
+     */
+    java.util.List<java.lang.Integer> getUnlockLevelIdListList();
+    /**
+     * <code>repeated uint32 unlock_level_id_list = 3;</code>
+     * @return The count of unlockLevelIdList.
+     */
+    int getUnlockLevelIdListCount();
+    /**
+     * <code>repeated uint32 unlock_level_id_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The unlockLevelIdList at the given index.
+     */
+    int getUnlockLevelIdList(int index);
+
+    /**
+     * <code>uint32 character_id = 5;</code>
+     * @return The characterId.
+     */
+    int getCharacterId();
+  }
+  /**
+   * Protobuf type {@code GCGTCTavernChallengeData}
+   */
+  public static final class GCGTCTavernChallengeData extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGTCTavernChallengeData)
+      GCGTCTavernChallengeDataOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGTCTavernChallengeData");
+    }
+    // Use GCGTCTavernChallengeData.newBuilder() to construct.
+    private GCGTCTavernChallengeData(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGTCTavernChallengeData() {
+      unlockLevelIdList_ = emptyIntList();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeData_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeData_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeData_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder.class);
+    }
+
+    public static final int UNLOCK_LEVEL_ID_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList unlockLevelIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 unlock_level_id_list = 3;</code>
+     * @return A list containing the unlockLevelIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getUnlockLevelIdListList() {
+      return unlockLevelIdList_;
+    }
+    /**
+     * <code>repeated uint32 unlock_level_id_list = 3;</code>
+     * @return The count of unlockLevelIdList.
+     */
+    public int getUnlockLevelIdListCount() {
+      return unlockLevelIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 unlock_level_id_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The unlockLevelIdList at the given index.
+     */
+    public int getUnlockLevelIdList(int index) {
+      return unlockLevelIdList_.getInt(index);
+    }
+    private int unlockLevelIdListMemoizedSerializedSize = -1;
+
+    public static final int CHARACTER_ID_FIELD_NUMBER = 5;
+    private int characterId_ = 0;
+    /**
+     * <code>uint32 character_id = 5;</code>
+     * @return The characterId.
+     */
+    @java.lang.Override
+    public int getCharacterId() {
+      return characterId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      getSerializedSize();
+      if (getUnlockLevelIdListList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(unlockLevelIdListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < unlockLevelIdList_.size(); i++) {
+        output.writeUInt32NoTag(unlockLevelIdList_.getInt(i));
+      }
+      if (characterId_ != 0) {
+        output.writeUInt32(5, characterId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < unlockLevelIdList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(unlockLevelIdList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getUnlockLevelIdListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        unlockLevelIdListMemoizedSerializedSize = dataSize;
+      }
+      if (characterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, characterId_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData) obj;
+
+      if (!getUnlockLevelIdListList()
+          .equals(other.getUnlockLevelIdListList())) return false;
+      if (getCharacterId()
+          != other.getCharacterId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getUnlockLevelIdListCount() > 0) {
+        hash = (37 * hash) + UNLOCK_LEVEL_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnlockLevelIdListList().hashCode();
+      }
+      hash = (37 * hash) + CHARACTER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCharacterId();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGTCTavernChallengeData}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGTCTavernChallengeData)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeDataOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeData_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeData_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        unlockLevelIdList_ = emptyIntList();
+        characterId_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernChallengeData_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          unlockLevelIdList_.makeImmutable();
+          result.unlockLevelIdList_ = unlockLevelIdList_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.characterId_ = characterId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData.getDefaultInstance()) return this;
+        if (!other.unlockLevelIdList_.isEmpty()) {
+          if (unlockLevelIdList_.isEmpty()) {
+            unlockLevelIdList_ = other.unlockLevelIdList_;
+            unlockLevelIdList_.makeImmutable();
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureUnlockLevelIdListIsMutable();
+            unlockLevelIdList_.addAll(other.unlockLevelIdList_);
+          }
+          onChanged();
+        }
+        if (other.getCharacterId() != 0) {
+          setCharacterId(other.getCharacterId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 24: {
+                int v = input.readUInt32();
+                ensureUnlockLevelIdListIsMutable();
+                unlockLevelIdList_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureUnlockLevelIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  unlockLevelIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 40: {
+                characterId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private com.google.protobuf.Internal.IntList unlockLevelIdList_ = emptyIntList();
+      private void ensureUnlockLevelIdListIsMutable() {
+        if (!unlockLevelIdList_.isModifiable()) {
+          unlockLevelIdList_ = makeMutableCopy(unlockLevelIdList_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <code>repeated uint32 unlock_level_id_list = 3;</code>
+       * @return A list containing the unlockLevelIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getUnlockLevelIdListList() {
+        unlockLevelIdList_.makeImmutable();
+        return unlockLevelIdList_;
+      }
+      /**
+       * <code>repeated uint32 unlock_level_id_list = 3;</code>
+       * @return The count of unlockLevelIdList.
+       */
+      public int getUnlockLevelIdListCount() {
+        return unlockLevelIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 unlock_level_id_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The unlockLevelIdList at the given index.
+       */
+      public int getUnlockLevelIdList(int index) {
+        return unlockLevelIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 unlock_level_id_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The unlockLevelIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnlockLevelIdList(
+          int index, int value) {
+
+        ensureUnlockLevelIdListIsMutable();
+        unlockLevelIdList_.setInt(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unlock_level_id_list = 3;</code>
+       * @param value The unlockLevelIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addUnlockLevelIdList(int value) {
+
+        ensureUnlockLevelIdListIsMutable();
+        unlockLevelIdList_.addInt(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unlock_level_id_list = 3;</code>
+       * @param values The unlockLevelIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUnlockLevelIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureUnlockLevelIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, unlockLevelIdList_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unlock_level_id_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnlockLevelIdList() {
+        unlockLevelIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+
+      private int characterId_ ;
+      /**
+       * <code>uint32 character_id = 5;</code>
+       * @return The characterId.
+       */
+      @java.lang.Override
+      public int getCharacterId() {
+        return characterId_;
+      }
+      /**
+       * <code>uint32 character_id = 5;</code>
+       * @param value The characterId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCharacterId(int value) {
+
+        characterId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 character_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCharacterId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        characterId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGTCTavernChallengeData)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGTCTavernChallengeData)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGTCTavernChallengeData>
+        PARSER = new com.google.protobuf.AbstractParser<GCGTCTavernChallengeData>() {
+      @java.lang.Override
+      public GCGTCTavernChallengeData parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGTCTavernChallengeData> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGTCTavernChallengeData> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernChallengeData getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GCGTCTavernInfoNotifyOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:GCGTCTavernInfoNotify)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>bool is_last_duel_win = 13;</code>
+     * @return The isLastDuelWin.
+     */
+    boolean getIsLastDuelWin();
+
+    /**
+     * <code>uint32 character_id = 4;</code>
+     * @return The characterId.
+     */
+    int getCharacterId();
+
+    /**
+     * <code>uint32 avatar_id = 5;</code>
+     * @return The avatarId.
+     */
+    int getAvatarId();
+
+    /**
+     * <code>uint32 level_id = 12;</code>
+     * @return The levelId.
+     */
+    int getLevelId();
+
+    /**
+     * <code>uint32 element_type = 2;</code>
+     * @return The elementType.
+     */
+    int getElementType();
+
+    /**
+     * <code>uint32 point_id = 9;</code>
+     * @return The pointId.
+     */
+    int getPointId();
+  }
+  /**
+   * Protobuf type {@code GCGTCTavernInfoNotify}
+   */
+  public static final class GCGTCTavernInfoNotify extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:GCGTCTavernInfoNotify)
+      GCGTCTavernInfoNotifyOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "GCGTCTavernInfoNotify");
+    }
+    // Use GCGTCTavernInfoNotify.newBuilder() to construct.
+    private GCGTCTavernInfoNotify(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private GCGTCTavernInfoNotify() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernInfoNotify_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernInfoNotify_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernInfoNotify_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify.Builder.class);
+    }
+
+    public static final int IS_LAST_DUEL_WIN_FIELD_NUMBER = 13;
+    private boolean isLastDuelWin_ = false;
+    /**
+     * <code>bool is_last_duel_win = 13;</code>
+     * @return The isLastDuelWin.
+     */
+    @java.lang.Override
+    public boolean getIsLastDuelWin() {
+      return isLastDuelWin_;
+    }
+
+    public static final int CHARACTER_ID_FIELD_NUMBER = 4;
+    private int characterId_ = 0;
+    /**
+     * <code>uint32 character_id = 4;</code>
+     * @return The characterId.
+     */
+    @java.lang.Override
+    public int getCharacterId() {
+      return characterId_;
+    }
+
+    public static final int AVATAR_ID_FIELD_NUMBER = 5;
+    private int avatarId_ = 0;
+    /**
+     * <code>uint32 avatar_id = 5;</code>
+     * @return The avatarId.
+     */
+    @java.lang.Override
+    public int getAvatarId() {
+      return avatarId_;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 12;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
+    }
+
+    public static final int ELEMENT_TYPE_FIELD_NUMBER = 2;
+    private int elementType_ = 0;
+    /**
+     * <code>uint32 element_type = 2;</code>
+     * @return The elementType.
+     */
+    @java.lang.Override
+    public int getElementType() {
+      return elementType_;
+    }
+
+    public static final int POINT_ID_FIELD_NUMBER = 9;
+    private int pointId_ = 0;
+    /**
+     * <code>uint32 point_id = 9;</code>
+     * @return The pointId.
+     */
+    @java.lang.Override
+    public int getPointId() {
+      return pointId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (elementType_ != 0) {
+        output.writeUInt32(2, elementType_);
+      }
+      if (characterId_ != 0) {
+        output.writeUInt32(4, characterId_);
+      }
+      if (avatarId_ != 0) {
+        output.writeUInt32(5, avatarId_);
+      }
+      if (pointId_ != 0) {
+        output.writeUInt32(9, pointId_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(12, levelId_);
+      }
+      if (isLastDuelWin_ != false) {
+        output.writeBool(13, isLastDuelWin_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (elementType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, elementType_);
+      }
+      if (characterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, characterId_);
+      }
+      if (avatarId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, avatarId_);
+      }
+      if (pointId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, pointId_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, levelId_);
+      }
+      if (isLastDuelWin_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, isLastDuelWin_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify other = (emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify) obj;
+
+      if (getIsLastDuelWin()
+          != other.getIsLastDuelWin()) return false;
+      if (getCharacterId()
+          != other.getCharacterId()) return false;
+      if (getAvatarId()
+          != other.getAvatarId()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
+      if (getElementType()
+          != other.getElementType()) return false;
+      if (getPointId()
+          != other.getPointId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_LAST_DUEL_WIN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsLastDuelWin());
+      hash = (37 * hash) + CHARACTER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCharacterId();
+      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAvatarId();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + ELEMENT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getElementType();
+      hash = (37 * hash) + POINT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPointId();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code GCGTCTavernInfoNotify}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:GCGTCTavernInfoNotify)
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotifyOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernInfoNotify_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernInfoNotify_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify.class, emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        isLastDuelWin_ = false;
+        characterId_ = 0;
+        avatarId_ = 0;
+        levelId_ = 0;
+        elementType_ = 0;
+        pointId_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.internal_static_GCGTCTavernInfoNotify_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify build() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify buildPartial() {
+        emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify result = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isLastDuelWin_ = isLastDuelWin_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.characterId_ = characterId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.avatarId_ = avatarId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.levelId_ = levelId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.elementType_ = elementType_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.pointId_ = pointId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify) {
+          return mergeFrom((emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify other) {
+        if (other == emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify.getDefaultInstance()) return this;
+        if (other.getIsLastDuelWin() != false) {
+          setIsLastDuelWin(other.getIsLastDuelWin());
+        }
+        if (other.getCharacterId() != 0) {
+          setCharacterId(other.getCharacterId());
+        }
+        if (other.getAvatarId() != 0) {
+          setAvatarId(other.getAvatarId());
+        }
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
+        }
+        if (other.getElementType() != 0) {
+          setElementType(other.getElementType());
+        }
+        if (other.getPointId() != 0) {
+          setPointId(other.getPointId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 16: {
+                elementType_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 16
+              case 32: {
+                characterId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 40: {
+                avatarId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 72: {
+                pointId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 72
+              case 96: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 96
+              case 104: {
+                isLastDuelWin_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 104
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean isLastDuelWin_ ;
+      /**
+       * <code>bool is_last_duel_win = 13;</code>
+       * @return The isLastDuelWin.
+       */
+      @java.lang.Override
+      public boolean getIsLastDuelWin() {
+        return isLastDuelWin_;
+      }
+      /**
+       * <code>bool is_last_duel_win = 13;</code>
+       * @param value The isLastDuelWin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsLastDuelWin(boolean value) {
+
+        isLastDuelWin_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_last_duel_win = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsLastDuelWin() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isLastDuelWin_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int characterId_ ;
+      /**
+       * <code>uint32 character_id = 4;</code>
+       * @return The characterId.
+       */
+      @java.lang.Override
+      public int getCharacterId() {
+        return characterId_;
+      }
+      /**
+       * <code>uint32 character_id = 4;</code>
+       * @param value The characterId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCharacterId(int value) {
+
+        characterId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 character_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCharacterId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        characterId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int avatarId_ ;
+      /**
+       * <code>uint32 avatar_id = 5;</code>
+       * @return The avatarId.
+       */
+      @java.lang.Override
+      public int getAvatarId() {
+        return avatarId_;
+      }
+      /**
+       * <code>uint32 avatar_id = 5;</code>
+       * @param value The avatarId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarId(int value) {
+
+        avatarId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 avatar_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 12;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 12;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int elementType_ ;
+      /**
+       * <code>uint32 element_type = 2;</code>
+       * @return The elementType.
+       */
+      @java.lang.Override
+      public int getElementType() {
+        return elementType_;
+      }
+      /**
+       * <code>uint32 element_type = 2;</code>
+       * @param value The elementType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setElementType(int value) {
+
+        elementType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 element_type = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearElementType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        elementType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pointId_ ;
+      /**
+       * <code>uint32 point_id = 9;</code>
+       * @return The pointId.
+       */
+      @java.lang.Override
+      public int getPointId() {
+        return pointId_;
+      }
+      /**
+       * <code>uint32 point_id = 9;</code>
+       * @param value The pointId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPointId(int value) {
+
+        pointId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 point_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPointId() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        pointId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:GCGTCTavernInfoNotify)
+    }
+
+    // @@protoc_insertion_point(class_scope:GCGTCTavernInfoNotify)
+    private static final emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify();
+    }
+
+    public static emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GCGTCTavernInfoNotify>
+        PARSER = new com.google.protobuf.AbstractParser<GCGTCTavernInfoNotify>() {
+      @java.lang.Override
+      public GCGTCTavernInfoNotify parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GCGTCTavernInfoNotify> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GCGTCTavernInfoNotify> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GCGDuelMessages.GCGTCTavernInfoNotify getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_GCGStartChallengeReq_descriptor;
   private static final 
@@ -143522,6 +156665,36 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_GCGDSCardProficiencyNotify_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSTakeCardProficiencyRewardReq_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSTakeCardProficiencyRewardReq_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSTakeCardProficiencyRewardRsp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSTakeCardProficiencyRewardRsp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSDeckCodeReq_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSDeckCodeReq_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSDeckCodeRsp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSDeckCodeRsp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSImportDeckCodeReq_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSImportDeckCodeReq_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSImportDeckCodeRsp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSImportDeckCodeRsp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_GCGDSDeckSaveReq_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -143577,6 +156750,41 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_GCGDSChangeFieldReq_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSCurDeckChangeNotify_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSCurDeckChangeNotify_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSCardFaceUnlockNotify_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSCardFaceUnlockNotify_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSDeckUnlockNotify_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSDeckUnlockNotify_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSChangeCurDeckRsp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSChangeCurDeckRsp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSDeleteDeckRsp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSDeleteDeckRsp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSChangeCardBackRsp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSChangeCardBackRsp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGDSChangeFieldRsp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGDSChangeFieldRsp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_GCGDSCardBackUnlockNotify_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -143591,6 +156799,36 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_GCGGameCreateFailReasonNotify_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGTCInviteReq_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGTCInviteReq_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGTCInviteRsp_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGTCInviteRsp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGTCTavernChallengeDataNotify_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGTCTavernChallengeDataNotify_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGTCTavernChallengeUpdateNotify_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGTCTavernChallengeUpdateNotify_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGTCTavernChallengeData_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGTCTavernChallengeData_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_GCGTCTavernInfoNotify_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_GCGTCTavernInfoNotify_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -144053,207 +157291,247 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       "GLevelChallengeDeleteNotify\022\025\n\rlevel_id_" +
       "list\030\003 \003(\r\"M\n\034GCGBossChallengeUpdateNoti" +
       "fy\022-\n\016boss_challenge\030\003 \001(\0132\025.GCGBossChal" +
-      "lengeData\"B\n\026GCGTavernNpcInfoNotify\022(\n\rc" +
-      "haracter_npc\030\004 \001(\0132\021.GCGTavernNpcInfo\"H\n" +
-      "\020GCGTavernNpcInfo\022\020\n\010level_id\030\004 \001(\r\022\026\n\016s" +
-      "cene_point_id\030\001 \001(\r\022\n\n\002id\030\006 \001(\r\"\211\001\n\032GCGW" +
-      "eekChallengeInfoNotify\0222\n\023challenge_info" +
-      "_list\030\t \003(\0132\025.GCGWeekChallengeInfo\022\034\n\024is" +
-      "_notify_npc_change\030\014 \001(\010\022\031\n\021next_refresh" +
-      "_time\030\010 \001(\r\"P\n\024GCGWeekChallengeInfo\022\023\n\013u" +
-      "nlock_time\030\001 \001(\r\022\016\n\006npc_id\030\013 \001(\r\022\023\n\013is_f" +
-      "inished\030\r \001(\010\"T\n\030GCGChallengeUpdateNotif" +
-      "y\022$\n\tchallenge\030\007 \001(\0132\021.GCGDuelChallenge\022" +
-      "\022\n\nserver_seq\030\017 \001(\r\"\316\001\n\017GCGDSDataNotify\022" +
-      "!\n\tcard_list\030\r \003(\0132\016.GCGDSCardData\022!\n\tde" +
-      "ck_list\030\013 \003(\0132\016.GCGDSDeckData\022 \n\030unlock_" +
-      "card_back_id_list\030\004 \003(\r\022\034\n\024unlock_field_" +
-      "id_list\030\n \003(\r\022 \n\030unlock_card_face_id_lis" +
-      "t\030\005 \003(\r\022\023\n\013cur_deck_id\030\002 \001(\r\"\224\001\n\rGCGDSCa" +
-      "rdData\022\026\n\016face_type_list\030\014 \003(\r\022%\n\035profic" +
-      "iency_reward_taken_list\030\010 \003(\r\022\021\n\tface_ty" +
-      "pe\030\001 \001(\r\022\017\n\007card_id\030\n \001(\r\022\013\n\003num\030\002 \001(\r\022\023" +
-      "\n\013proficiency\030\006 \001(\r\"\250\001\n\rGCGDSDeckData\022\033\n" +
-      "\023character_card_list\030\001 \003(\r\022\021\n\tcard_list\030" +
-      "\014 \003(\r\022\014\n\004name\030\017 \001(\t\022\n\n\002id\030\t \001(\r\022\024\n\014card_" +
-      "back_id\030\r \001(\r\022\023\n\013create_time\030\016 \001(\007\022\020\n\010fi" +
-      "eld_id\030\010 \001(\r\022\020\n\010is_valid\030\n \001(\010\"8\n\030GCGDSC" +
-      "ardNumChangeNotify\022\017\n\007card_id\030\005 \001(\r\022\013\n\003n" +
-      "um\030\013 \001(\r\"B\n\032GCGDSCardProficiencyNotify\022\017" +
-      "\n\007card_id\030\017 \001(\r\022\023\n\013proficiency\030\005 \001(\r\"a\n\020" +
-      "GCGDSDeckSaveReq\022\033\n\023character_card_list\030" +
-      "\006 \003(\r\022\021\n\tcard_list\030\005 \003(\r\022\014\n\004name\030\r \001(\t\022\017" +
-      "\n\007deck_id\030\002 \001(\r\"[\n\020GCGDSDeckSaveRsp\022\020\n\010i" +
-      "s_valid\030\t \001(\010\022\023\n\013create_time\030\010 \001(\007\022\017\n\007re" +
-      "tcode\030\013 \001(\005\022\017\n\007deck_id\030\006 \001(\r\":\n\025GCGDSDec" +
-      "kUpdateNotify\022\017\n\007deck_id\030\005 \001(\r\022\020\n\010is_val" +
-      "id\030\004 \001(\010\"(\n\025GCGDSChangeCurDeckReq\022\017\n\007dec" +
-      "k_id\030\003 \001(\r\"%\n\022GCGDSDeleteDeckReq\022\017\n\007deck" +
-      "_id\030\006 \001(\r\"N\n\026GCGDSChangeDeckNameReq\022\014\n\004n" +
-      "ame\030\003 \001(\t\022\025\n\ris_only_check\030\016 \001(\010\022\017\n\007deck" +
-      "_id\030\t \001(\r\"_\n\026GCGDSChangeDeckNameRsp\022\014\n\004n" +
-      "ame\030\014 \001(\t\022\017\n\007retcode\030\004 \001(\005\022\017\n\007deck_id\030\r " +
-      "\001(\r\022\025\n\ris_only_check\030\006 \001(\010\"?\n\026GCGDSChang" +
-      "eCardBackReq\022\024\n\014card_back_id\030\t \001(\r\022\017\n\007de" +
-      "ck_id\030\004 \001(\r\"<\n\026GCGDSChangeCardFaceReq\022\017\n" +
-      "\007card_id\030\005 \001(\r\022\021\n\tface_type\030\t \001(\r\"M\n\026GCG" +
-      "DSChangeCardFaceRsp\022\021\n\tface_type\030\n \001(\r\022\017" +
-      "\n\007retcode\030\014 \001(\005\022\017\n\007card_id\030\010 \001(\r\"8\n\023GCGD" +
-      "SChangeFieldReq\022\017\n\007deck_id\030\002 \001(\r\022\020\n\010fiel" +
-      "d_id\030\007 \001(\r\"1\n\031GCGDSCardBackUnlockNotify\022" +
-      "\024\n\014card_back_id\030\014 \001(\r\"*\n\026GCGDSFieldUnloc" +
-      "kNotify\022\020\n\010field_id\030\t \001(\r\"\214\003\n\035GCGGameCre" +
-      "ateFailReasonNotify\022B\n\006reason\030\005 \001(\01622.GC" +
-      "GGameCreateFailReasonNotify.GCGGameCreat" +
-      "eReason\"\246\002\n\023GCGGameCreateReason\022\037\n\033GCG_G" +
-      "AME_CREATE_REASON_NONE\020\000\022#\n\037GCG_GAME_CRE" +
-      "ATE_REASON_GAME_MAX\020\001\0224\n0GCG_GAME_CREATE" +
-      "_REASON_CLIENT_VERSION_NOT_LATEST\020\002\0220\n,G" +
-      "CG_GAME_CREATE_REASON_RESOURCE_NOT_COMPL" +
-      "ETE\020\003\022\"\n\036GCG_GAME_CREATE_REASON_TIMEOUT\020" +
-      "\004\022=\n9GCG_GAME_CREATE_REASON_OPPONENT_CLI" +
-      "ENT_VERSION_NOT_LATEST\020\005*\215\003\n\014GCGLevelTyp" +
-      "e\022\027\n\023GCG_LEVEL_TYPE_NONE\020\000\022\030\n\024GCG_LEVEL_" +
-      "TYPE_CONST\020\001\022\027\n\023GCG_LEVEL_TYPE_WEEK\020\002\022\030\n" +
-      "\024GCG_LEVEL_TYPE_WORLD\020\003\022\027\n\023GCG_LEVEL_TYP" +
-      "E_BOSS\020\004\022\034\n\030GCG_LEVEL_TYPE_CHARACTER\020\005\022\030" +
-      "\n\024GCG_LEVEL_TYPE_BREAK\020\006\022\030\n\024GCG_LEVEL_TY" +
-      "PE_QUEST\020\007\022\036\n\032GCG_LEVEL_TYPE_GUIDE_GROUP" +
-      "\020\010\022\030\n\024GCG_LEVEL_TYPE_OTHER\020\t\022\032\n\026GCG_LEVE" +
-      "L_TYPE_JOURNEY\020\n\022\026\n\022GCG_LEVEL_TYPE_PVE\020\013" +
-      "\022\037\n\033GCG_LEVEL_TYPE_PVE_INFINITE\020\014\022\035\n\031GCG" +
-      "_LEVEL_TYPE_PVE_PUZZLE\020\r*\236\006\n\023GCGGameBusi" +
-      "nessType\022\037\n\033GCG_GAME_BUSINESS_TYPE_NONE\020" +
-      "\000\022\035\n\031GCG_GAME_BUSINESS_TYPE_GM\020\001\022 \n\034GCG_" +
-      "GAME_BUSINESS_TYPE_MATCH\020\002\022\036\n\032GCG_GAME_B" +
-      "USINESS_TYPE_PVP\020\003\022+\n\'GCG_GAME_BUSINESS_" +
-      "TYPE_TAVERN_CHALLENGE\020\004\022*\n&GCG_GAME_BUSI" +
-      "NESS_TYPE_CONST_CHALLENGE\020\005\022*\n&GCG_GAME_" +
-      "BUSINESS_TYPE_WORLD_CHALLENGE\020\006\022)\n%GCG_G" +
-      "AME_BUSINESS_TYPE_BOSS_CHALLENGE\020\007\022)\n%GC" +
-      "G_GAME_BUSINESS_TYPE_WEEK_CHALLENGE\020\010\022*\n" +
-      "&GCG_GAME_BUSINESS_TYPE_BREAK_CHALLENGE\020" +
-      "\t\022 \n\034GCG_GAME_BUSINESS_TYPE_QUEST\020\n\022&\n\"G" +
-      "CG_GAME_BUSINESS_TYPE_GUIDE_GROUP\020\013\022 \n\034G" +
-      "CG_GAME_BUSINESS_TYPE_OTHER\020\014\022+\n\'GCG_GAM" +
-      "E_BUSINESS_TYPE_ACTIVITY_JOURNEY\020\r\022\'\n#GC" +
-      "G_GAME_BUSINESS_TYPE_PVE_ACTIVITY\020\016\022 \n\034G" +
-      "CG_GAME_BUSINESS_TYPE_ARENA\020\017\0220\n,GCG_GAM" +
-      "E_BUSINESS_TYPE_ACTIVITY_PVE_INFINITE\020\020\022" +
-      ".\n*GCG_GAME_BUSINESS_TYPE_ACTIVITY_PVE_P" +
-      "UZZLE\020\021\0228\n4GCG_GAME_BUSINESS_TYPE_ACTIVI" +
-      "TY_PVE_AUTO_BATTLE_CARD\020\022*\241\002\n\017GCGDiceSid" +
-      "eType\022\036\n\032GCG_DICE_SIDE_TYPE_INVALID\020\000\022\033\n" +
-      "\027GCG_DICE_SIDE_TYPE_CRYO\020\001\022\034\n\030GCG_DICE_S" +
-      "IDE_TYPE_HYDRO\020\002\022\033\n\027GCG_DICE_SIDE_TYPE_P" +
-      "YRO\020\003\022\036\n\032GCG_DICE_SIDE_TYPE_ELECTRO\020\004\022\032\n" +
-      "\026GCG_DICE_SIDE_TYPE_GEO\020\005\022\035\n\031GCG_DICE_SI" +
-      "DE_TYPE_DENDRO\020\006\022\034\n\030GCG_DICE_SIDE_TYPE_A" +
-      "NEMO\020\007\022\035\n\031GCG_DICE_SIDE_TYPE_PAIMON\020\010*\322\007" +
-      "\n\tGCGReason\022\026\n\022GCG_REASON_DEFAULT\020\000\022\025\n\021G" +
-      "CG_REASON_EFFECT\020\001\022\023\n\017GCG_REASON_COST\020\002\022" +
-      "\021\n\rGCG_REASON_GM\020\003\022\025\n\021GCG_REASON_ATTACK\020" +
-      "\004\022\025\n\021GCG_REASON_REBOOT\020\005\022\030\n\024GCG_REASON_P" +
-      "LAY_CARD\020\006\022\036\n\032GCG_REASON_QUICKLY_ONSTAGE" +
-      "\020\007\022\037\n\033GCG_REASON_REMOVE_AFTER_DIE\020\010\022\023\n\017G" +
-      "CG_REASON_INIT\020\t\022\034\n\030GCG_REASON_EFFECT_DA" +
-      "MAGE\020\n\022\032\n\026GCG_REASON_EFFECT_HEAL\020\013\022\034\n\030GC" +
-      "G_REASON_EFFECT_REVIVE\020\014\022\033\n\027GCG_REASON_I" +
-      "NIT_ONSTAGE\020\r\022\032\n\026GCG_REASON_DIE_ONSTAGE\020" +
-      "\016\022\035\n\031GCG_REASON_SELECT_ONSTAGE\020\017\022\034\n\030GCG_" +
-      "REASON_CHARACTER_DIE\020\020\022 \n\034GCG_REASON_REV" +
-      "IVE_WHEN_DEATH\020\021\022#\n\037GCG_REASON_TRANSFER_" +
-      "TO_OPPONENT\020\022\022\034\n\030GCG_REASON_TRANSFER_DIC" +
-      "E\020\023\022&\n\"GCG_REASON_PLAY_CARD_BEING_COUNTE" +
-      "R\020\024\022 \n\034GCG_REASON_USE_VEHICLE_SKILL\020\025\022\027\n" +
-      "\023GCG_REASON_DISCOVER\020\026\022\036\n\032GCG_REASON_ABC" +
-      "_RECALCULATE\020\027\022\034\n\030GCG_REASON_ABC_CHARGE_" +
-      "UP\020\030\022\033\n\027GCG_REASON_CHAR_REPLACE\020\031\022\034\n\030GCG" +
-      "_REASON_CHAR_BREAK_UP\020\032\022\"\n\036GCG_REASON_RE" +
-      "TURN_ALL_MODIFIER\020\033\022!\n\035GCG_REASON_REFRES" +
-      "H_LIFE_TOKEN\020\034\022$\n GCG_REASON_CARD_DICE_C" +
-      "OST_CHANGE\020\035\022\"\n\036GCG_REASON_AUTO_PLAY_HAN" +
-      "D_CARD\020\036\0220\n,GCG_REASON_AUTO_PLAY_HAND_CA" +
-      "RD_BEING_COUNTER\020\037*\347\003\n\014GCGPhaseType\022\032\n\026G" +
-      "CG_PHASE_TYPE_INVALID\020\000\022\030\n\024GCG_PHASE_TYP" +
-      "E_START\020\001\022\027\n\023GCG_PHASE_TYPE_DRAW\020\002\022\033\n\027GC" +
-      "G_PHASE_TYPE_ON_STAGE\020\003\022\027\n\023GCG_PHASE_TYP" +
-      "E_DICE\020\004\022\027\n\023GCG_PHASE_TYPE_MAIN\020\005\022\026\n\022GCG" +
-      "_PHASE_TYPE_END\020\006\022\026\n\022GCG_PHASE_TYPE_DIE\020" +
-      "\007\022\026\n\022GCG_PHASE_TYPE_FIN\020\010\022\033\n\027GCG_PHASE_T" +
-      "YPE_PRE_MAIN\020\t\022\031\n\025GCG_PHASE_TYPE_REROLL\020" +
-      "\n\022\031\n\025GCG_PHASE_TYPE_REDRAW\020\013\022\033\n\027GCG_PHAS" +
-      "E_TYPE_DISCOVER\020\014\022)\n%GCG_PHASE_TYPE_AUTO" +
-      "_BATTLE_CARD_START\020\r\022(\n$GCG_PHASE_TYPE_A" +
-      "UTO_BATTLE_CARD_MAIN\020\016\022,\n(GCG_PHASE_TYPE" +
-      "_AUTO_BATTLE_CARD_PRE_MAIN\020\017*\366\001\n\013GCGZone" +
-      "Type\022\031\n\025GCG_ZONE_TYPE_INVALID\020\000\022\026\n\022GCG_Z" +
-      "ONE_TYPE_DECK\020\001\022\026\n\022GCG_ZONE_TYPE_HAND\020\002\022" +
-      "\033\n\027GCG_ZONE_TYPE_CHARACTER\020\003\022\030\n\024GCG_ZONE" +
-      "_TYPE_MODIFY\020\004\022\030\n\024GCG_ZONE_TYPE_SUMMON\020\005" +
-      "\022\030\n\024GCG_ZONE_TYPE_ASSIST\020\007\022\031\n\025GCG_ZONE_T" +
-      "YPE_ONSTAGE\020\010\022\026\n\022GCG_ZONE_TYPE_RULE\020\t*\314\002" +
-      "\n\024GCGClientPerformType\022#\n\037GCG_CLIENT_PER" +
-      "FORM_TYPE_INVALID\020\000\022)\n%GCG_CLIENT_PERFOR" +
-      "M_TYPE_CARD_EXCHANGE\020\001\022&\n\"GCG_CLIENT_PER" +
-      "FORM_TYPE_FIRST_HAND\020\002\022\"\n\036GCG_CLIENT_PER" +
-      "FORM_TYPE_REROLL\020\003\022/\n+GCG_CLIENT_PERFORM" +
-      "_TYPE_PREFORM_COST_REVISE\020\004\022\"\n\036GCG_CLIEN" +
-      "T_PERFORM_TYPE_REDRAW\020\005\022#\n\037GCG_CLIENT_PE" +
-      "RFORM_TYPE_HISTORY\020\006\022\036\n\032GCG_PERFORM_BEFO" +
-      "RE_HENSHIN\020\007*\321\002\n\014GCGEndReason\022\032\n\026GCG_END" +
-      "_REASON_DEFAULT\020\000\022\026\n\022GCG_END_REASON_DIE\020" +
-      "\001\022\034\n\030GCG_END_REASON_SURRENDER\020\002\022\037\n\033GCG_E" +
-      "ND_REASON_DISCONNECTED\020\003\022\036\n\032GCG_END_REAS" +
-      "ON_ROUND_LIMIT\020\004\022\025\n\021GCG_END_REASON_GM\020\005\022" +
-      "\034\n\030GCG_END_REASON_NO_PLAYER\020\006\022\032\n\026GCG_END" +
-      "_REASON_GIVE_UP\020\007\022\037\n\033GCG_END_REASON_INIT" +
-      "_TIMEOUT\020\010\022\031\n\025GCG_END_REASON_EFFECT\020\t\022!\n" +
-      "\035GCG_END_REASON_EXPIRE_TIMEOUT\020\n*^\n\026GCGI" +
-      "ntentionChangeType\022\"\n\036GCG_INTENTION_CHAN" +
-      "GE_TYPE_NONE\020\000\022 \n\034GCG_INTENTION_CHANGE_T" +
-      "YPE_RM\020\001*\276\n\n\rGCGActionType\022\030\n\024GCG_ACTION" +
-      "_TYPE_NONE\020\000\022!\n\035GCG_ACTION_TYPE_SPECIAL_" +
-      "PHASE\020\001\022\036\n\032GCG_ACTION_TYPE_NEXT_PHASE\020\002\022" +
-      "\030\n\024GCG_ACTION_TYPE_DRAW\020\003\022\032\n\026GCG_ACTION_" +
-      "TYPE_REDRAW\020\004\022\"\n\036GCG_ACTION_TYPE_SELECT_" +
-      "ONSTAGE\020\005\022\030\n\024GCG_ACTION_TYPE_ROLL\020\006\022\032\n\026G" +
-      "CG_ACTION_TYPE_REROLL\020\007\022\032\n\026GCG_ACTION_TY" +
-      "PE_ATTACK\020\010\022\035\n\031GCG_ACTION_TYPE_PLAY_CARD" +
-      "\020\t\022\030\n\024GCG_ACTION_TYPE_PASS\020\n\022\032\n\026GCG_ACTI" +
-      "ON_TYPE_REBOOT\020\013\022\035\n\031GCG_ACTION_TYPE_GAME" +
-      "_OVER\020\014\022\033\n\027GCG_ACTION_TYPE_TRIGGER\020\r\022\036\n\032" +
-      "GCG_ACTION_TYPE_PHASE_EXIT\020\016\022\032\n\026GCG_ACTI" +
-      "ON_TYPE_CUSTOM\020\017\022\037\n\033GCG_ACTION_TYPE_NOTI" +
-      "FY_COST\020\020\022#\n\037GCG_ACTION_TYPE_AFTER_OPERA" +
-      "TION\020\021\022\035\n\031GCG_ACTION_TYPE_USE_SKILL\020\022\022(\n" +
-      "$GCG_ACTION_TYPE_NOTIFY_SKILL_PREVIEW\020\023\022" +
-      "\"\n\036GCG_ACTION_TYPE_PREVIEW_ATTACK\020\024\022(\n$G" +
-      "CG_ACTION_TYPE_PREVIEW_AFTER_ATTACK\020\025\022 \n" +
-      "\034GCG_ACTION_TYPE_SEND_MESSAGE\020\026\022%\n!GCG_A" +
-      "CTION_TYPE_WAITING_CHARACTER\020\027\022!\n\035GCG_AC" +
-      "TION_TYPE_TRIGGER_SKILL\020\030\022)\n%GCG_ACTION_" +
-      "TYPE_BEFORE_NEXT_OPERATION\020\031\022)\n%GCG_ACTI" +
-      "ON_TYPE_REMOVE_CHARACTER_CARD\020\032\022\034\n\030GCG_A" +
-      "CTION_ONSTAGE_CHECK\020\033\022/\n+GCG_ACTION_RECO" +
-      "RD_BEFORE_OPERATION_DICE_NUM\020\034\022$\n GCG_AC" +
-      "TION_CREATE_AUTO_OPERATION\020\035\022%\n!GCG_ACTI" +
-      "ON_START_CONTROLLER_TIMER\020\036\022 \n\034GCG_ACTIO" +
-      "N_USE_VEHICLE_SKILL\020\037\022(\n$GCG_ACTION_PREV" +
-      "IEW_USE_VEHICLE_SKILL\020 \022\027\n\023GCG_ACTION_DI" +
-      "SCOVER\020!\022)\n%GCG_ACTION_AUTO_BATTLE_CARD_" +
-      "PLAY_CARD\020#\022%\n!GCG_ACTION_CHANGE_CHARACT" +
-      "ER_INDEX\020$\022\037\n\033GCG_ACTION_DISCOVER_REFRES" +
-      "H\020%\022 \n\034GCG_ACTION_REPLACE_CHARACTER\020&\022\"\n" +
-      "\036GCG_ACTION_AUTO_PLAY_HAND_CARD\020\'*\230\001\n\017GC" +
-      "GSettleOption\022\036\n\032GCG_SETTLE_OPTION_OPT_N" +
-      "ONE\020\000\022\036\n\032GCG_SETTLE_OPTION_OPT_EXIT\020\001\022\"\n" +
-      "\036GCG_SETTLE_OPTION_OPT_CONTINUE\020\002\022!\n\035GCG" +
-      "_SETTLE_OPTION_OPT_RESTART\020\003*\201\001\n\024GCGSkil" +
-      "lHpChangeType\022!\n\035GCG_SKILL_HP_CHANGE_TYP" +
-      "E_NONE\020\000\022#\n\037GCG_SKILL_HP_CHANGE_TYPE_DAM" +
-      "AGE\020\001\022!\n\035GCG_SKILL_HP_CHANGE_TYPE_HEAL\020\002" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "lengeData\"\227\001\n\026GCGTavernNpcInfoNotify\022(\n\r" +
+      "week_npc_list\030\r \003(\0132\021.GCGTavernNpcInfo\022)" +
+      "\n\016const_npc_list\030\n \003(\0132\021.GCGTavernNpcInf" +
+      "o\022(\n\rcharacter_npc\030\004 \001(\0132\021.GCGTavernNpcI" +
+      "nfo\"H\n\020GCGTavernNpcInfo\022\020\n\010level_id\030\004 \001(" +
+      "\r\022\026\n\016scene_point_id\030\001 \001(\r\022\n\n\002id\030\006 \001(\r\"\306\001" +
+      "\n\032GCGWeekChallengeInfoNotify\022%\n\021taken_re" +
+      "ward_list\030\003 \003(\0132\n.ItemParam\0222\n\023challenge" +
+      "_info_list\030\t \003(\0132\025.GCGWeekChallengeInfo\022" +
+      "\024\n\014reward_level\030\r \001(\r\022\034\n\024is_notify_npc_c" +
+      "hange\030\014 \001(\010\022\031\n\021next_refresh_time\030\010 \001(\r\"P" +
+      "\n\024GCGWeekChallengeInfo\022\023\n\013unlock_time\030\001 " +
+      "\001(\r\022\016\n\006npc_id\030\013 \001(\r\022\023\n\013is_finished\030\r \001(\010" +
+      "\"T\n\030GCGChallengeUpdateNotify\022$\n\tchalleng" +
+      "e\030\007 \001(\0132\021.GCGDuelChallenge\022\022\n\nserver_seq" +
+      "\030\017 \001(\r\"\311\001\n\017GCGDSDataNotify\022!\n\tcard_list\030" +
+      "\r \003(\0132\016.GCGDSCardData\022!\n\tdeck_list\030\013 \003(\013" +
+      "2\016.GCGDSDeckData\022 \n\030unlock_card_back_id_" +
+      "list\030\004 \003(\r\022\034\n\024unlock_field_id_list\030\n \003(\r" +
+      "\022\033\n\023unlock_deck_id_list\030\005 \003(\r\022\023\n\013cur_dec" +
+      "k_id\030\002 \001(\r\"\224\001\n\rGCGDSCardData\022\026\n\016face_typ" +
+      "e_list\030\010 \003(\r\022%\n\035proficiency_reward_taken" +
+      "_list\030\014 \003(\r\022\021\n\tface_type\030\001 \001(\r\022\017\n\007card_i" +
+      "d\030\n \001(\r\022\013\n\003num\030\002 \001(\r\022\023\n\013proficiency\030\006 \001(" +
+      "\r\"\250\001\n\rGCGDSDeckData\022\033\n\023character_card_li" +
+      "st\030\001 \003(\r\022\021\n\tcard_list\030\014 \003(\r\022\014\n\004name\030\017 \001(" +
+      "\t\022\n\n\002id\030\t \001(\r\022\024\n\014card_back_id\030\r \001(\r\022\023\n\013c" +
+      "reate_time\030\016 \001(\007\022\020\n\010field_id\030\010 \001(\r\022\020\n\010is" +
+      "_valid\030\n \001(\010\"8\n\030GCGDSCardNumChangeNotify" +
+      "\022\017\n\007card_id\030\005 \001(\r\022\013\n\003num\030\013 \001(\r\"B\n\032GCGDSC" +
+      "ardProficiencyNotify\022\017\n\007card_id\030\017 \001(\r\022\023\n" +
+      "\013proficiency\030\005 \001(\r\"E\n!GCGDSTakeCardProfi" +
+      "ciencyRewardReq\022 \n\013reward_list\030\004 \003(\0132\013.U" +
+      "int32Pair\"w\n!GCGDSTakeCardProficiencyRew" +
+      "ardRsp\022\037\n\ntaken_list\030\t \003(\0132\013.Uint32Pair\022" +
+      " \n\013failed_list\030\003 \003(\0132\013.Uint32Pair\022\017\n\007ret" +
+      "code\030\006 \001(\005\"%\n\020GCGDSDeckCodeReq\022\021\n\tdeck_c" +
+      "ode\030\017 \001(\t\"6\n\020GCGDSDeckCodeRsp\022\021\n\tdeck_co" +
+      "de\030\004 \001(\t\022\017\n\007retcode\030\001 \001(\005\"+\n\026GCGDSImport" +
+      "DeckCodeReq\022\021\n\tdeck_code\030\001 \001(\t\"<\n\026GCGDSI" +
+      "mportDeckCodeRsp\022\021\n\tdeck_code\030\005 \001(\t\022\017\n\007r" +
+      "etcode\030\002 \001(\005\"a\n\020GCGDSDeckSaveReq\022\033\n\023char" +
+      "acter_card_list\030\006 \003(\r\022\021\n\tcard_list\030\005 \003(\r" +
+      "\022\014\n\004name\030\r \001(\t\022\017\n\007deck_id\030\002 \001(\r\"[\n\020GCGDS" +
+      "DeckSaveRsp\022\020\n\010is_valid\030\t \001(\010\022\023\n\013create_" +
+      "time\030\010 \001(\007\022\017\n\007retcode\030\013 \001(\005\022\017\n\007deck_id\030\006" +
+      " \001(\r\":\n\025GCGDSDeckUpdateNotify\022\017\n\007deck_id" +
+      "\030\005 \001(\r\022\020\n\010is_valid\030\004 \001(\010\"(\n\025GCGDSChangeC" +
+      "urDeckReq\022\017\n\007deck_id\030\003 \001(\r\"%\n\022GCGDSDelet" +
+      "eDeckReq\022\017\n\007deck_id\030\006 \001(\r\"N\n\026GCGDSChange" +
+      "DeckNameReq\022\014\n\004name\030\003 \001(\t\022\025\n\ris_only_che" +
+      "ck\030\016 \001(\010\022\017\n\007deck_id\030\t \001(\r\"_\n\026GCGDSChange" +
+      "DeckNameRsp\022\014\n\004name\030\014 \001(\t\022\017\n\007retcode\030\004 \001" +
+      "(\005\022\017\n\007deck_id\030\r \001(\r\022\025\n\ris_only_check\030\006 \001" +
+      "(\010\"U\n\026GCGDSChangeCardBackReq\022\024\n\014card_bac" +
+      "k_id\030\t \001(\r\022\024\n\014is_all_decks\030\005 \001(\010\022\017\n\007deck" +
+      "_id\030\004 \001(\r\"<\n\026GCGDSChangeCardFaceReq\022\017\n\007c" +
+      "ard_id\030\005 \001(\r\022\021\n\tface_type\030\t \001(\r\"M\n\026GCGDS" +
+      "ChangeCardFaceRsp\022\021\n\tface_type\030\n \001(\r\022\017\n\007" +
+      "retcode\030\014 \001(\005\022\017\n\007card_id\030\010 \001(\r\"N\n\023GCGDSC" +
+      "hangeFieldReq\022\024\n\014is_all_decks\030\014 \001(\010\022\017\n\007d" +
+      "eck_id\030\002 \001(\r\022\020\n\010field_id\030\007 \001(\r\"+\n\030GCGDSC" +
+      "urDeckChangeNotify\022\017\n\007deck_id\030\001 \001(\r\"?\n\031G" +
+      "CGDSCardFaceUnlockNotify\022\017\n\007card_id\030\002 \001(" +
+      "\r\022\021\n\tface_type\030\010 \001(\r\"(\n\025GCGDSDeckUnlockN" +
+      "otify\022\017\n\007deck_id\030\004 \001(\r\"9\n\025GCGDSChangeCur" +
+      "DeckRsp\022\017\n\007deck_id\030\016 \001(\r\022\017\n\007retcode\030\t \001(" +
+      "\005\"6\n\022GCGDSDeleteDeckRsp\022\017\n\007deck_id\030\005 \001(\r" +
+      "\022\017\n\007retcode\030\016 \001(\005\"f\n\026GCGDSChangeCardBack" +
+      "Rsp\022\024\n\014is_all_decks\030\013 \001(\010\022\017\n\007deck_id\030\006 \001" +
+      "(\r\022\024\n\014card_back_id\030\001 \001(\r\022\017\n\007retcode\030\003 \001(" +
+      "\005\"_\n\023GCGDSChangeFieldRsp\022\024\n\014is_all_decks" +
+      "\030\013 \001(\010\022\017\n\007deck_id\030\n \001(\r\022\020\n\010field_id\030\014 \001(" +
+      "\r\022\017\n\007retcode\030\003 \001(\005\"1\n\031GCGDSCardBackUnloc" +
+      "kNotify\022\024\n\014card_back_id\030\014 \001(\r\"*\n\026GCGDSFi" +
+      "eldUnlockNotify\022\020\n\010field_id\030\t \001(\r\"\214\003\n\035GC" +
+      "GGameCreateFailReasonNotify\022B\n\006reason\030\005 " +
+      "\001(\01622.GCGGameCreateFailReasonNotify.GCGG" +
+      "ameCreateReason\"\246\002\n\023GCGGameCreateReason\022" +
+      "\037\n\033GCG_GAME_CREATE_REASON_NONE\020\000\022#\n\037GCG_" +
+      "GAME_CREATE_REASON_GAME_MAX\020\001\0224\n0GCG_GAM" +
+      "E_CREATE_REASON_CLIENT_VERSION_NOT_LATES" +
+      "T\020\002\0220\n,GCG_GAME_CREATE_REASON_RESOURCE_N" +
+      "OT_COMPLETE\020\003\022\"\n\036GCG_GAME_CREATE_REASON_" +
+      "TIMEOUT\020\004\022=\n9GCG_GAME_CREATE_REASON_OPPO" +
+      "NENT_CLIENT_VERSION_NOT_LATEST\020\005\"8\n\016GCGT" +
+      "CInviteReq\022\024\n\014character_id\030\010 \001(\r\022\020\n\010leve" +
+      "l_id\030\013 \001(\r\"7\n\016GCGTCInviteRsp\022\024\n\014characte" +
+      "r_id\030\t \001(\r\022\017\n\007retcode\030\n \001(\005\"Z\n\036GCGTCTave" +
+      "rnChallengeDataNotify\0228\n\025tavern_challeng" +
+      "e_list\030\004 \003(\0132\031.GCGTCTavernChallengeData\"" +
+      "W\n GCGTCTavernChallengeUpdateNotify\0223\n\020t" +
+      "avern_challenge\030\017 \001(\0132\031.GCGTCTavernChall" +
+      "engeData\"N\n\030GCGTCTavernChallengeData\022\034\n\024" +
+      "unlock_level_id_list\030\003 \003(\r\022\024\n\014character_" +
+      "id\030\005 \001(\r\"\224\001\n\025GCGTCTavernInfoNotify\022\030\n\020is" +
+      "_last_duel_win\030\r \001(\010\022\024\n\014character_id\030\004 \001" +
+      "(\r\022\021\n\tavatar_id\030\005 \001(\r\022\020\n\010level_id\030\014 \001(\r\022" +
+      "\024\n\014element_type\030\002 \001(\r\022\020\n\010point_id\030\t \001(\r*" +
+      "\215\003\n\014GCGLevelType\022\027\n\023GCG_LEVEL_TYPE_NONE\020" +
+      "\000\022\030\n\024GCG_LEVEL_TYPE_CONST\020\001\022\027\n\023GCG_LEVEL" +
+      "_TYPE_WEEK\020\002\022\030\n\024GCG_LEVEL_TYPE_WORLD\020\003\022\027" +
+      "\n\023GCG_LEVEL_TYPE_BOSS\020\004\022\034\n\030GCG_LEVEL_TYP" +
+      "E_CHARACTER\020\005\022\030\n\024GCG_LEVEL_TYPE_BREAK\020\006\022" +
+      "\030\n\024GCG_LEVEL_TYPE_QUEST\020\007\022\036\n\032GCG_LEVEL_T" +
+      "YPE_GUIDE_GROUP\020\010\022\030\n\024GCG_LEVEL_TYPE_OTHE" +
+      "R\020\t\022\032\n\026GCG_LEVEL_TYPE_JOURNEY\020\n\022\026\n\022GCG_L" +
+      "EVEL_TYPE_PVE\020\013\022\037\n\033GCG_LEVEL_TYPE_PVE_IN" +
+      "FINITE\020\014\022\035\n\031GCG_LEVEL_TYPE_PVE_PUZZLE\020\r*" +
+      "\236\006\n\023GCGGameBusinessType\022\037\n\033GCG_GAME_BUSI" +
+      "NESS_TYPE_NONE\020\000\022\035\n\031GCG_GAME_BUSINESS_TY" +
+      "PE_GM\020\001\022 \n\034GCG_GAME_BUSINESS_TYPE_MATCH\020" +
+      "\002\022\036\n\032GCG_GAME_BUSINESS_TYPE_PVP\020\003\022+\n\'GCG" +
+      "_GAME_BUSINESS_TYPE_TAVERN_CHALLENGE\020\004\022*" +
+      "\n&GCG_GAME_BUSINESS_TYPE_CONST_CHALLENGE" +
+      "\020\005\022*\n&GCG_GAME_BUSINESS_TYPE_WORLD_CHALL" +
+      "ENGE\020\006\022)\n%GCG_GAME_BUSINESS_TYPE_BOSS_CH" +
+      "ALLENGE\020\007\022)\n%GCG_GAME_BUSINESS_TYPE_WEEK" +
+      "_CHALLENGE\020\010\022*\n&GCG_GAME_BUSINESS_TYPE_B" +
+      "REAK_CHALLENGE\020\t\022 \n\034GCG_GAME_BUSINESS_TY" +
+      "PE_QUEST\020\n\022&\n\"GCG_GAME_BUSINESS_TYPE_GUI" +
+      "DE_GROUP\020\013\022 \n\034GCG_GAME_BUSINESS_TYPE_OTH" +
+      "ER\020\014\022+\n\'GCG_GAME_BUSINESS_TYPE_ACTIVITY_" +
+      "JOURNEY\020\r\022\'\n#GCG_GAME_BUSINESS_TYPE_PVE_" +
+      "ACTIVITY\020\016\022 \n\034GCG_GAME_BUSINESS_TYPE_ARE" +
+      "NA\020\017\0220\n,GCG_GAME_BUSINESS_TYPE_ACTIVITY_" +
+      "PVE_INFINITE\020\020\022.\n*GCG_GAME_BUSINESS_TYPE" +
+      "_ACTIVITY_PVE_PUZZLE\020\021\0228\n4GCG_GAME_BUSIN" +
+      "ESS_TYPE_ACTIVITY_PVE_AUTO_BATTLE_CARD\020\022" +
+      "*\241\002\n\017GCGDiceSideType\022\036\n\032GCG_DICE_SIDE_TY" +
+      "PE_INVALID\020\000\022\033\n\027GCG_DICE_SIDE_TYPE_CRYO\020" +
+      "\001\022\034\n\030GCG_DICE_SIDE_TYPE_HYDRO\020\002\022\033\n\027GCG_D" +
+      "ICE_SIDE_TYPE_PYRO\020\003\022\036\n\032GCG_DICE_SIDE_TY" +
+      "PE_ELECTRO\020\004\022\032\n\026GCG_DICE_SIDE_TYPE_GEO\020\005" +
+      "\022\035\n\031GCG_DICE_SIDE_TYPE_DENDRO\020\006\022\034\n\030GCG_D" +
+      "ICE_SIDE_TYPE_ANEMO\020\007\022\035\n\031GCG_DICE_SIDE_T" +
+      "YPE_PAIMON\020\010*\322\007\n\tGCGReason\022\026\n\022GCG_REASON" +
+      "_DEFAULT\020\000\022\025\n\021GCG_REASON_EFFECT\020\001\022\023\n\017GCG" +
+      "_REASON_COST\020\002\022\021\n\rGCG_REASON_GM\020\003\022\025\n\021GCG" +
+      "_REASON_ATTACK\020\004\022\025\n\021GCG_REASON_REBOOT\020\005\022" +
+      "\030\n\024GCG_REASON_PLAY_CARD\020\006\022\036\n\032GCG_REASON_" +
+      "QUICKLY_ONSTAGE\020\007\022\037\n\033GCG_REASON_REMOVE_A" +
+      "FTER_DIE\020\010\022\023\n\017GCG_REASON_INIT\020\t\022\034\n\030GCG_R" +
+      "EASON_EFFECT_DAMAGE\020\n\022\032\n\026GCG_REASON_EFFE" +
+      "CT_HEAL\020\013\022\034\n\030GCG_REASON_EFFECT_REVIVE\020\014\022" +
+      "\033\n\027GCG_REASON_INIT_ONSTAGE\020\r\022\032\n\026GCG_REAS" +
+      "ON_DIE_ONSTAGE\020\016\022\035\n\031GCG_REASON_SELECT_ON" +
+      "STAGE\020\017\022\034\n\030GCG_REASON_CHARACTER_DIE\020\020\022 \n" +
+      "\034GCG_REASON_REVIVE_WHEN_DEATH\020\021\022#\n\037GCG_R" +
+      "EASON_TRANSFER_TO_OPPONENT\020\022\022\034\n\030GCG_REAS" +
+      "ON_TRANSFER_DICE\020\023\022&\n\"GCG_REASON_PLAY_CA" +
+      "RD_BEING_COUNTER\020\024\022 \n\034GCG_REASON_USE_VEH" +
+      "ICLE_SKILL\020\025\022\027\n\023GCG_REASON_DISCOVER\020\026\022\036\n" +
+      "\032GCG_REASON_ABC_RECALCULATE\020\027\022\034\n\030GCG_REA" +
+      "SON_ABC_CHARGE_UP\020\030\022\033\n\027GCG_REASON_CHAR_R" +
+      "EPLACE\020\031\022\034\n\030GCG_REASON_CHAR_BREAK_UP\020\032\022\"" +
+      "\n\036GCG_REASON_RETURN_ALL_MODIFIER\020\033\022!\n\035GC" +
+      "G_REASON_REFRESH_LIFE_TOKEN\020\034\022$\n GCG_REA" +
+      "SON_CARD_DICE_COST_CHANGE\020\035\022\"\n\036GCG_REASO" +
+      "N_AUTO_PLAY_HAND_CARD\020\036\0220\n,GCG_REASON_AU" +
+      "TO_PLAY_HAND_CARD_BEING_COUNTER\020\037*\347\003\n\014GC" +
+      "GPhaseType\022\032\n\026GCG_PHASE_TYPE_INVALID\020\000\022\030" +
+      "\n\024GCG_PHASE_TYPE_START\020\001\022\027\n\023GCG_PHASE_TY" +
+      "PE_DRAW\020\002\022\033\n\027GCG_PHASE_TYPE_ON_STAGE\020\003\022\027" +
+      "\n\023GCG_PHASE_TYPE_DICE\020\004\022\027\n\023GCG_PHASE_TYP" +
+      "E_MAIN\020\005\022\026\n\022GCG_PHASE_TYPE_END\020\006\022\026\n\022GCG_" +
+      "PHASE_TYPE_DIE\020\007\022\026\n\022GCG_PHASE_TYPE_FIN\020\010" +
+      "\022\033\n\027GCG_PHASE_TYPE_PRE_MAIN\020\t\022\031\n\025GCG_PHA" +
+      "SE_TYPE_REROLL\020\n\022\031\n\025GCG_PHASE_TYPE_REDRA" +
+      "W\020\013\022\033\n\027GCG_PHASE_TYPE_DISCOVER\020\014\022)\n%GCG_" +
+      "PHASE_TYPE_AUTO_BATTLE_CARD_START\020\r\022(\n$G" +
+      "CG_PHASE_TYPE_AUTO_BATTLE_CARD_MAIN\020\016\022,\n" +
+      "(GCG_PHASE_TYPE_AUTO_BATTLE_CARD_PRE_MAI" +
+      "N\020\017*\366\001\n\013GCGZoneType\022\031\n\025GCG_ZONE_TYPE_INV" +
+      "ALID\020\000\022\026\n\022GCG_ZONE_TYPE_DECK\020\001\022\026\n\022GCG_ZO" +
+      "NE_TYPE_HAND\020\002\022\033\n\027GCG_ZONE_TYPE_CHARACTE" +
+      "R\020\003\022\030\n\024GCG_ZONE_TYPE_MODIFY\020\004\022\030\n\024GCG_ZON" +
+      "E_TYPE_SUMMON\020\005\022\030\n\024GCG_ZONE_TYPE_ASSIST\020" +
+      "\007\022\031\n\025GCG_ZONE_TYPE_ONSTAGE\020\010\022\026\n\022GCG_ZONE" +
+      "_TYPE_RULE\020\t*\314\002\n\024GCGClientPerformType\022#\n" +
+      "\037GCG_CLIENT_PERFORM_TYPE_INVALID\020\000\022)\n%GC" +
+      "G_CLIENT_PERFORM_TYPE_CARD_EXCHANGE\020\001\022&\n" +
+      "\"GCG_CLIENT_PERFORM_TYPE_FIRST_HAND\020\002\022\"\n" +
+      "\036GCG_CLIENT_PERFORM_TYPE_REROLL\020\003\022/\n+GCG" +
+      "_CLIENT_PERFORM_TYPE_PREFORM_COST_REVISE" +
+      "\020\004\022\"\n\036GCG_CLIENT_PERFORM_TYPE_REDRAW\020\005\022#" +
+      "\n\037GCG_CLIENT_PERFORM_TYPE_HISTORY\020\006\022\036\n\032G" +
+      "CG_PERFORM_BEFORE_HENSHIN\020\007*\321\002\n\014GCGEndRe" +
+      "ason\022\032\n\026GCG_END_REASON_DEFAULT\020\000\022\026\n\022GCG_" +
+      "END_REASON_DIE\020\001\022\034\n\030GCG_END_REASON_SURRE" +
+      "NDER\020\002\022\037\n\033GCG_END_REASON_DISCONNECTED\020\003\022" +
+      "\036\n\032GCG_END_REASON_ROUND_LIMIT\020\004\022\025\n\021GCG_E" +
+      "ND_REASON_GM\020\005\022\034\n\030GCG_END_REASON_NO_PLAY" +
+      "ER\020\006\022\032\n\026GCG_END_REASON_GIVE_UP\020\007\022\037\n\033GCG_" +
+      "END_REASON_INIT_TIMEOUT\020\010\022\031\n\025GCG_END_REA" +
+      "SON_EFFECT\020\t\022!\n\035GCG_END_REASON_EXPIRE_TI" +
+      "MEOUT\020\n*^\n\026GCGIntentionChangeType\022\"\n\036GCG" +
+      "_INTENTION_CHANGE_TYPE_NONE\020\000\022 \n\034GCG_INT" +
+      "ENTION_CHANGE_TYPE_RM\020\001*\276\n\n\rGCGActionTyp" +
+      "e\022\030\n\024GCG_ACTION_TYPE_NONE\020\000\022!\n\035GCG_ACTIO" +
+      "N_TYPE_SPECIAL_PHASE\020\001\022\036\n\032GCG_ACTION_TYP" +
+      "E_NEXT_PHASE\020\002\022\030\n\024GCG_ACTION_TYPE_DRAW\020\003" +
+      "\022\032\n\026GCG_ACTION_TYPE_REDRAW\020\004\022\"\n\036GCG_ACTI" +
+      "ON_TYPE_SELECT_ONSTAGE\020\005\022\030\n\024GCG_ACTION_T" +
+      "YPE_ROLL\020\006\022\032\n\026GCG_ACTION_TYPE_REROLL\020\007\022\032" +
+      "\n\026GCG_ACTION_TYPE_ATTACK\020\010\022\035\n\031GCG_ACTION" +
+      "_TYPE_PLAY_CARD\020\t\022\030\n\024GCG_ACTION_TYPE_PAS" +
+      "S\020\n\022\032\n\026GCG_ACTION_TYPE_REBOOT\020\013\022\035\n\031GCG_A" +
+      "CTION_TYPE_GAME_OVER\020\014\022\033\n\027GCG_ACTION_TYP" +
+      "E_TRIGGER\020\r\022\036\n\032GCG_ACTION_TYPE_PHASE_EXI" +
+      "T\020\016\022\032\n\026GCG_ACTION_TYPE_CUSTOM\020\017\022\037\n\033GCG_A" +
+      "CTION_TYPE_NOTIFY_COST\020\020\022#\n\037GCG_ACTION_T" +
+      "YPE_AFTER_OPERATION\020\021\022\035\n\031GCG_ACTION_TYPE" +
+      "_USE_SKILL\020\022\022(\n$GCG_ACTION_TYPE_NOTIFY_S" +
+      "KILL_PREVIEW\020\023\022\"\n\036GCG_ACTION_TYPE_PREVIE" +
+      "W_ATTACK\020\024\022(\n$GCG_ACTION_TYPE_PREVIEW_AF" +
+      "TER_ATTACK\020\025\022 \n\034GCG_ACTION_TYPE_SEND_MES" +
+      "SAGE\020\026\022%\n!GCG_ACTION_TYPE_WAITING_CHARAC" +
+      "TER\020\027\022!\n\035GCG_ACTION_TYPE_TRIGGER_SKILL\020\030" +
+      "\022)\n%GCG_ACTION_TYPE_BEFORE_NEXT_OPERATIO" +
+      "N\020\031\022)\n%GCG_ACTION_TYPE_REMOVE_CHARACTER_" +
+      "CARD\020\032\022\034\n\030GCG_ACTION_ONSTAGE_CHECK\020\033\022/\n+" +
+      "GCG_ACTION_RECORD_BEFORE_OPERATION_DICE_" +
+      "NUM\020\034\022$\n GCG_ACTION_CREATE_AUTO_OPERATIO" +
+      "N\020\035\022%\n!GCG_ACTION_START_CONTROLLER_TIMER" +
+      "\020\036\022 \n\034GCG_ACTION_USE_VEHICLE_SKILL\020\037\022(\n$" +
+      "GCG_ACTION_PREVIEW_USE_VEHICLE_SKILL\020 \022\027" +
+      "\n\023GCG_ACTION_DISCOVER\020!\022)\n%GCG_ACTION_AU" +
+      "TO_BATTLE_CARD_PLAY_CARD\020#\022%\n!GCG_ACTION" +
+      "_CHANGE_CHARACTER_INDEX\020$\022\037\n\033GCG_ACTION_" +
+      "DISCOVER_REFRESH\020%\022 \n\034GCG_ACTION_REPLACE" +
+      "_CHARACTER\020&\022\"\n\036GCG_ACTION_AUTO_PLAY_HAN" +
+      "D_CARD\020\'*\230\001\n\017GCGSettleOption\022\036\n\032GCG_SETT" +
+      "LE_OPTION_OPT_NONE\020\000\022\036\n\032GCG_SETTLE_OPTIO" +
+      "N_OPT_EXIT\020\001\022\"\n\036GCG_SETTLE_OPTION_OPT_CO" +
+      "NTINUE\020\002\022!\n\035GCG_SETTLE_OPTION_OPT_RESTAR" +
+      "T\020\003*\201\001\n\024GCGSkillHpChangeType\022!\n\035GCG_SKIL" +
+      "L_HP_CHANGE_TYPE_NONE\020\000\022#\n\037GCG_SKILL_HP_" +
+      "CHANGE_TYPE_DAMAGE\020\001\022!\n\035GCG_SKILL_HP_CHA" +
+      "NGE_TYPE_HEAL\020\002B\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -145138,7 +158416,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     internal_static_GCGTavernNpcInfoNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGTavernNpcInfoNotify_descriptor,
-        new java.lang.String[] { "CharacterNpc", });
+        new java.lang.String[] { "WeekNpcList", "ConstNpcList", "CharacterNpc", });
     internal_static_GCGTavernNpcInfo_descriptor =
       getDescriptor().getMessageType(136);
     internal_static_GCGTavernNpcInfo_fieldAccessorTable = new
@@ -145150,7 +158428,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     internal_static_GCGWeekChallengeInfoNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGWeekChallengeInfoNotify_descriptor,
-        new java.lang.String[] { "ChallengeInfoList", "IsNotifyNpcChange", "NextRefreshTime", });
+        new java.lang.String[] { "TakenRewardList", "ChallengeInfoList", "RewardLevel", "IsNotifyNpcChange", "NextRefreshTime", });
     internal_static_GCGWeekChallengeInfo_descriptor =
       getDescriptor().getMessageType(138);
     internal_static_GCGWeekChallengeInfo_fieldAccessorTable = new
@@ -145168,7 +158446,7 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
     internal_static_GCGDSDataNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSDataNotify_descriptor,
-        new java.lang.String[] { "CardList", "DeckList", "UnlockCardBackIdList", "UnlockFieldIdList", "UnlockCardFaceIdList", "CurDeckId", });
+        new java.lang.String[] { "CardList", "DeckList", "UnlockCardBackIdList", "UnlockFieldIdList", "UnlockDeckIdList", "CurDeckId", });
     internal_static_GCGDSCardData_descriptor =
       getDescriptor().getMessageType(141);
     internal_static_GCGDSCardData_fieldAccessorTable = new
@@ -145193,90 +158471,204 @@ emu.grasscutter.net.proto.GCGDuelMessages.GCGSkillPreviewHpInfo defaultValue) {
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSCardProficiencyNotify_descriptor,
         new java.lang.String[] { "CardId", "Proficiency", });
-    internal_static_GCGDSDeckSaveReq_descriptor =
+    internal_static_GCGDSTakeCardProficiencyRewardReq_descriptor =
       getDescriptor().getMessageType(145);
+    internal_static_GCGDSTakeCardProficiencyRewardReq_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSTakeCardProficiencyRewardReq_descriptor,
+        new java.lang.String[] { "RewardList", });
+    internal_static_GCGDSTakeCardProficiencyRewardRsp_descriptor =
+      getDescriptor().getMessageType(146);
+    internal_static_GCGDSTakeCardProficiencyRewardRsp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSTakeCardProficiencyRewardRsp_descriptor,
+        new java.lang.String[] { "TakenList", "FailedList", "Retcode", });
+    internal_static_GCGDSDeckCodeReq_descriptor =
+      getDescriptor().getMessageType(147);
+    internal_static_GCGDSDeckCodeReq_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSDeckCodeReq_descriptor,
+        new java.lang.String[] { "DeckCode", });
+    internal_static_GCGDSDeckCodeRsp_descriptor =
+      getDescriptor().getMessageType(148);
+    internal_static_GCGDSDeckCodeRsp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSDeckCodeRsp_descriptor,
+        new java.lang.String[] { "DeckCode", "Retcode", });
+    internal_static_GCGDSImportDeckCodeReq_descriptor =
+      getDescriptor().getMessageType(149);
+    internal_static_GCGDSImportDeckCodeReq_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSImportDeckCodeReq_descriptor,
+        new java.lang.String[] { "DeckCode", });
+    internal_static_GCGDSImportDeckCodeRsp_descriptor =
+      getDescriptor().getMessageType(150);
+    internal_static_GCGDSImportDeckCodeRsp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSImportDeckCodeRsp_descriptor,
+        new java.lang.String[] { "DeckCode", "Retcode", });
+    internal_static_GCGDSDeckSaveReq_descriptor =
+      getDescriptor().getMessageType(151);
     internal_static_GCGDSDeckSaveReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSDeckSaveReq_descriptor,
         new java.lang.String[] { "CharacterCardList", "CardList", "Name", "DeckId", });
     internal_static_GCGDSDeckSaveRsp_descriptor =
-      getDescriptor().getMessageType(146);
+      getDescriptor().getMessageType(152);
     internal_static_GCGDSDeckSaveRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSDeckSaveRsp_descriptor,
         new java.lang.String[] { "IsValid", "CreateTime", "Retcode", "DeckId", });
     internal_static_GCGDSDeckUpdateNotify_descriptor =
-      getDescriptor().getMessageType(147);
+      getDescriptor().getMessageType(153);
     internal_static_GCGDSDeckUpdateNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSDeckUpdateNotify_descriptor,
         new java.lang.String[] { "DeckId", "IsValid", });
     internal_static_GCGDSChangeCurDeckReq_descriptor =
-      getDescriptor().getMessageType(148);
+      getDescriptor().getMessageType(154);
     internal_static_GCGDSChangeCurDeckReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSChangeCurDeckReq_descriptor,
         new java.lang.String[] { "DeckId", });
     internal_static_GCGDSDeleteDeckReq_descriptor =
-      getDescriptor().getMessageType(149);
+      getDescriptor().getMessageType(155);
     internal_static_GCGDSDeleteDeckReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSDeleteDeckReq_descriptor,
         new java.lang.String[] { "DeckId", });
     internal_static_GCGDSChangeDeckNameReq_descriptor =
-      getDescriptor().getMessageType(150);
+      getDescriptor().getMessageType(156);
     internal_static_GCGDSChangeDeckNameReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSChangeDeckNameReq_descriptor,
         new java.lang.String[] { "Name", "IsOnlyCheck", "DeckId", });
     internal_static_GCGDSChangeDeckNameRsp_descriptor =
-      getDescriptor().getMessageType(151);
+      getDescriptor().getMessageType(157);
     internal_static_GCGDSChangeDeckNameRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSChangeDeckNameRsp_descriptor,
         new java.lang.String[] { "Name", "Retcode", "DeckId", "IsOnlyCheck", });
     internal_static_GCGDSChangeCardBackReq_descriptor =
-      getDescriptor().getMessageType(152);
+      getDescriptor().getMessageType(158);
     internal_static_GCGDSChangeCardBackReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSChangeCardBackReq_descriptor,
-        new java.lang.String[] { "CardBackId", "DeckId", });
+        new java.lang.String[] { "CardBackId", "IsAllDecks", "DeckId", });
     internal_static_GCGDSChangeCardFaceReq_descriptor =
-      getDescriptor().getMessageType(153);
+      getDescriptor().getMessageType(159);
     internal_static_GCGDSChangeCardFaceReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSChangeCardFaceReq_descriptor,
         new java.lang.String[] { "CardId", "FaceType", });
     internal_static_GCGDSChangeCardFaceRsp_descriptor =
-      getDescriptor().getMessageType(154);
+      getDescriptor().getMessageType(160);
     internal_static_GCGDSChangeCardFaceRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSChangeCardFaceRsp_descriptor,
         new java.lang.String[] { "FaceType", "Retcode", "CardId", });
     internal_static_GCGDSChangeFieldReq_descriptor =
-      getDescriptor().getMessageType(155);
+      getDescriptor().getMessageType(161);
     internal_static_GCGDSChangeFieldReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSChangeFieldReq_descriptor,
-        new java.lang.String[] { "DeckId", "FieldId", });
+        new java.lang.String[] { "IsAllDecks", "DeckId", "FieldId", });
+    internal_static_GCGDSCurDeckChangeNotify_descriptor =
+      getDescriptor().getMessageType(162);
+    internal_static_GCGDSCurDeckChangeNotify_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSCurDeckChangeNotify_descriptor,
+        new java.lang.String[] { "DeckId", });
+    internal_static_GCGDSCardFaceUnlockNotify_descriptor =
+      getDescriptor().getMessageType(163);
+    internal_static_GCGDSCardFaceUnlockNotify_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSCardFaceUnlockNotify_descriptor,
+        new java.lang.String[] { "CardId", "FaceType", });
+    internal_static_GCGDSDeckUnlockNotify_descriptor =
+      getDescriptor().getMessageType(164);
+    internal_static_GCGDSDeckUnlockNotify_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSDeckUnlockNotify_descriptor,
+        new java.lang.String[] { "DeckId", });
+    internal_static_GCGDSChangeCurDeckRsp_descriptor =
+      getDescriptor().getMessageType(165);
+    internal_static_GCGDSChangeCurDeckRsp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSChangeCurDeckRsp_descriptor,
+        new java.lang.String[] { "DeckId", "Retcode", });
+    internal_static_GCGDSDeleteDeckRsp_descriptor =
+      getDescriptor().getMessageType(166);
+    internal_static_GCGDSDeleteDeckRsp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSDeleteDeckRsp_descriptor,
+        new java.lang.String[] { "DeckId", "Retcode", });
+    internal_static_GCGDSChangeCardBackRsp_descriptor =
+      getDescriptor().getMessageType(167);
+    internal_static_GCGDSChangeCardBackRsp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSChangeCardBackRsp_descriptor,
+        new java.lang.String[] { "IsAllDecks", "DeckId", "CardBackId", "Retcode", });
+    internal_static_GCGDSChangeFieldRsp_descriptor =
+      getDescriptor().getMessageType(168);
+    internal_static_GCGDSChangeFieldRsp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGDSChangeFieldRsp_descriptor,
+        new java.lang.String[] { "IsAllDecks", "DeckId", "FieldId", "Retcode", });
     internal_static_GCGDSCardBackUnlockNotify_descriptor =
-      getDescriptor().getMessageType(156);
+      getDescriptor().getMessageType(169);
     internal_static_GCGDSCardBackUnlockNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSCardBackUnlockNotify_descriptor,
         new java.lang.String[] { "CardBackId", });
     internal_static_GCGDSFieldUnlockNotify_descriptor =
-      getDescriptor().getMessageType(157);
+      getDescriptor().getMessageType(170);
     internal_static_GCGDSFieldUnlockNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGDSFieldUnlockNotify_descriptor,
         new java.lang.String[] { "FieldId", });
     internal_static_GCGGameCreateFailReasonNotify_descriptor =
-      getDescriptor().getMessageType(158);
+      getDescriptor().getMessageType(171);
     internal_static_GCGGameCreateFailReasonNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GCGGameCreateFailReasonNotify_descriptor,
         new java.lang.String[] { "Reason", });
+    internal_static_GCGTCInviteReq_descriptor =
+      getDescriptor().getMessageType(172);
+    internal_static_GCGTCInviteReq_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGTCInviteReq_descriptor,
+        new java.lang.String[] { "CharacterId", "LevelId", });
+    internal_static_GCGTCInviteRsp_descriptor =
+      getDescriptor().getMessageType(173);
+    internal_static_GCGTCInviteRsp_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGTCInviteRsp_descriptor,
+        new java.lang.String[] { "CharacterId", "Retcode", });
+    internal_static_GCGTCTavernChallengeDataNotify_descriptor =
+      getDescriptor().getMessageType(174);
+    internal_static_GCGTCTavernChallengeDataNotify_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGTCTavernChallengeDataNotify_descriptor,
+        new java.lang.String[] { "TavernChallengeList", });
+    internal_static_GCGTCTavernChallengeUpdateNotify_descriptor =
+      getDescriptor().getMessageType(175);
+    internal_static_GCGTCTavernChallengeUpdateNotify_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGTCTavernChallengeUpdateNotify_descriptor,
+        new java.lang.String[] { "TavernChallenge", });
+    internal_static_GCGTCTavernChallengeData_descriptor =
+      getDescriptor().getMessageType(176);
+    internal_static_GCGTCTavernChallengeData_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGTCTavernChallengeData_descriptor,
+        new java.lang.String[] { "UnlockLevelIdList", "CharacterId", });
+    internal_static_GCGTCTavernInfoNotify_descriptor =
+      getDescriptor().getMessageType(177);
+    internal_static_GCGTCTavernInfoNotify_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_GCGTCTavernInfoNotify_descriptor,
+        new java.lang.String[] { "IsLastDuelWin", "CharacterId", "AvatarId", "LevelId", "ElementType", "PointId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ProfilePictureOuterClass.getDescriptor();

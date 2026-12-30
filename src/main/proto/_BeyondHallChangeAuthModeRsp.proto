@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "_BeyondHallAuthMode.proto";
+// 25129.
+message _BeyondHallChangeAuthModeRsp {
+  uint64 hall_passcode = 2;
+  int32 retcode = 5;
+  _BeyondHallAuthMode.Value auth_mode = 10;
+}

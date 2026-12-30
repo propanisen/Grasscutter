@@ -1,0 +1,8 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "_BeyondHallAuthMode.proto";
+// 28853.
+message _BeyondHallChangeAuthModeNotify {
+  uint64 hall_guid = 10;
+  _BeyondHallAuthMode.Value auth_mode = 11;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 1283, players to invite into the hall
+message BeyondHallRecommendPlayerRsp {
+  repeated uint32 uid_list = 11;
+  int32 retcode = 5;
+}
+
+// CmdId: 5715, players to invite into the team
+message BeyondTeamRecommendPlayerRsp {
+  repeated uint32 uid_list = 13;
+  int32 retcode = 3;
+}

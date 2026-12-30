@@ -67,6 +67,12 @@ public class EntityMonster extends GameEntity {
      */
     @Getter @Setter private boolean envGatherRewarded;
 
+    /** What this is in a Wonderland from the editor. */
+    @Setter
+    private java.util.function.Supplier<
+                    emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo>
+            wonderlandEntity;
+
     private boolean commissionDeathReported;
     @Getter @Setter private boolean goldenHousePhaseTransitionPending;
 
@@ -398,6 +404,9 @@ public class EntityMonster extends GameEntity {
     public void onDeath(int killerId) {
         super.onDeath(killerId); // Invoke super class's onDeath() method.
         var scene = this.getScene();
+        emu.grasscutter.game.beyond.BeyondLevelSystem.onMonsterDeath(scene, this.getId());
+        if (this.wonderlandEntity != null)
+            emu.grasscutter.game.beyond.WonderlandLogic.onDefeated(scene, this.getId(), killerId);
         // The reward flower belongs to the monster's actual death. Handle it before
         // unrelated Lua/challenge callbacks, which may fail and abort death processing.
         try {
@@ -679,6 +688,8 @@ public class EntityMonster extends GameEntity {
         }
 
         entityInfo.setMonster(monsterInfo);
+        if (this.wonderlandEntity != null)
+            entityInfo.setBeyondEntity(this.wonderlandEntity.get());
 
         return entityInfo.build();
     }

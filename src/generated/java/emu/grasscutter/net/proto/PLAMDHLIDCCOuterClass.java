@@ -129,10 +129,10 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
-     * <code>bool OBOFHKLPDHL = 1;</code>
-     * @return The oBOFHKLPDHL.
+     * <code>bool is_random = 1;</code>
+     * @return The isRandom.
      */
-    boolean getOBOFHKLPDHL();
+    boolean getIsRandom();
 
     /**
      * <code>repeated .BDCGCFADGKB DEJPKKGFBIB = 3;</code>
@@ -553,15 +553,15 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       return gGLPFPHKDLF_.get(index);
     }
 
-    public static final int OBOFHKLPDHL_FIELD_NUMBER = 1;
-    private boolean oBOFHKLPDHL_ = false;
+    public static final int IS_RANDOM_FIELD_NUMBER = 1;
+    private boolean isRandom_ = false;
     /**
-     * <code>bool OBOFHKLPDHL = 1;</code>
-     * @return The oBOFHKLPDHL.
+     * <code>bool is_random = 1;</code>
+     * @return The isRandom.
      */
     @java.lang.Override
-    public boolean getOBOFHKLPDHL() {
-      return oBOFHKLPDHL_;
+    public boolean getIsRandom() {
+      return isRandom_;
     }
 
     public static final int DEJPKKGFBIB_FIELD_NUMBER = 3;
@@ -823,8 +823,8 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (oBOFHKLPDHL_ != false) {
-        output.writeBool(1, oBOFHKLPDHL_);
+      if (isRandom_ != false) {
+        output.writeBool(1, isRandom_);
       }
       for (int i = 0; i < hFEGJAEDANM_.size(); i++) {
         output.writeMessage(2, hFEGJAEDANM_.get(i));
@@ -866,9 +866,9 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (oBOFHKLPDHL_ != false) {
+      if (isRandom_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, oBOFHKLPDHL_);
+          .computeBoolSize(1, isRandom_);
       }
 
           {
@@ -991,8 +991,8 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
           other.internalGetNFDNIEOLBOE())) return false;
       if (!getGGLPFPHKDLFList()
           .equals(other.getGGLPFPHKDLFList())) return false;
-      if (getOBOFHKLPDHL()
-          != other.getOBOFHKLPDHL()) return false;
+      if (getIsRandom()
+          != other.getIsRandom()) return false;
       if (!getDEJPKKGFBIBList()
           .equals(other.getDEJPKKGFBIBList())) return false;
       if (!getDAJMFPCDFDOList()
@@ -1032,9 +1032,9 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         hash = (37 * hash) + GGLPFPHKDLF_FIELD_NUMBER;
         hash = (53 * hash) + getGGLPFPHKDLFList().hashCode();
       }
-      hash = (37 * hash) + OBOFHKLPDHL_FIELD_NUMBER;
+      hash = (37 * hash) + IS_RANDOM_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOBOFHKLPDHL());
+          getIsRandom());
       if (getDEJPKKGFBIBCount() > 0) {
         hash = (37 * hash) + DEJPKKGFBIB_FIELD_NUMBER;
         hash = (53 * hash) + getDEJPKKGFBIBList().hashCode();
@@ -1232,7 +1232,7 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
           gGLPFPHKDLFBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);
-        oBOFHKLPDHL_ = false;
+        isRandom_ = false;
         if (dEJPKKGFBIBBuilder_ == null) {
           dEJPKKGFBIB_ = java.util.Collections.emptyList();
         } else {
@@ -1382,7 +1382,7 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
           result.nFDNIEOLBOE_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.oBOFHKLPDHL_ = oBOFHKLPDHL_;
+          result.isRandom_ = isRandom_;
         }
       }
 
@@ -1462,8 +1462,8 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
             }
           }
         }
-        if (other.getOBOFHKLPDHL() != false) {
-          setOBOFHKLPDHL(other.getOBOFHKLPDHL());
+        if (other.getIsRandom() != false) {
+          setIsRandom(other.getIsRandom());
         }
         if (dEJPKKGFBIBBuilder_ == null) {
           if (!other.dEJPKKGFBIB_.isEmpty()) {
@@ -1620,7 +1620,7 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
                 done = true;
                 break;
               case 8: {
-                oBOFHKLPDHL_ = input.readBool();
+                isRandom_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 8
@@ -2445,34 +2445,34 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
         return gGLPFPHKDLFBuilder_;
       }
 
-      private boolean oBOFHKLPDHL_ ;
+      private boolean isRandom_ ;
       /**
-       * <code>bool OBOFHKLPDHL = 1;</code>
-       * @return The oBOFHKLPDHL.
+       * <code>bool is_random = 1;</code>
+       * @return The isRandom.
        */
       @java.lang.Override
-      public boolean getOBOFHKLPDHL() {
-        return oBOFHKLPDHL_;
+      public boolean getIsRandom() {
+        return isRandom_;
       }
       /**
-       * <code>bool OBOFHKLPDHL = 1;</code>
-       * @param value The oBOFHKLPDHL to set.
+       * <code>bool is_random = 1;</code>
+       * @param value The isRandom to set.
        * @return This builder for chaining.
        */
-      public Builder setOBOFHKLPDHL(boolean value) {
+      public Builder setIsRandom(boolean value) {
 
-        oBOFHKLPDHL_ = value;
+        isRandom_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>bool OBOFHKLPDHL = 1;</code>
+       * <code>bool is_random = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOBOFHKLPDHL() {
+      public Builder clearIsRandom() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        oBOFHKLPDHL_ = false;
+        isRandom_ = false;
         onChanged();
         return this;
       }
@@ -3865,19 +3865,19 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
       "BHPINMNMLDI.proto\032\021BMMLJLLBLFA.proto\032\034Be" +
       "yondOwnedCostumeInfo.proto\032\021FMFGHJOMDCM." +
       "proto\032\021GMHCCPBEBGB.proto\032\021KPIHCLPPNAP.pr" +
-      "oto\"\321\003\n\013PLAMDHLIDCC\022\025\n\013FEOKACJEDCE\030\240\234\001 \001" +
+      "oto\"\317\003\n\013PLAMDHLIDCC\022\025\n\013FEOKACJEDCE\030\240\234\001 \001" +
       "(\r\022\025\n\013GMGGIEDNLPF\030\241\234\001 \001(\r\022!\n\013HFEGJAEDANM" +
       "\030\002 \003(\0132\014.BMMLJLLBLFA\022\025\n\013CEJNLFNIKDB\030\243\234\001 " +
       "\001(\r\0222\n\013NFDNIEOLBOE\030\013 \003(\0132\035.PLAMDHLIDCC.N" +
       "FDNIEOLBOEEntry\022,\n\013GGLPFPHKDLF\030\r \003(\0132\027.B" +
-      "eyondOwnedCostumeInfo\022\023\n\013OBOFHKLPDHL\030\001 \001" +
-      "(\010\022!\n\013DEJPKKGFBIB\030\003 \003(\0132\014.BDCGCFADGKB\022!\n" +
-      "\013DAJMFPCDFDO\030\n \003(\0132\014.FMFGHJOMDCM\022\"\n\013MMBN" +
-      "DNKGEDD\030\274\003 \003(\0132\014.KPIHCLPPNAP\022!\n\013LAINGBDD" +
-      "AIG\030\004 \003(\0132\014.GMHCCPBEBGB\022\"\n\013AHKINKOGLJN\030\204" +
-      "\010 \003(\0132\014.BHPINMNMLDI\0322\n\020NFDNIEOLBOEEntry\022" +
-      "\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "eyondOwnedCostumeInfo\022\021\n\tis_random\030\001 \001(\010" +
+      "\022!\n\013DEJPKKGFBIB\030\003 \003(\0132\014.BDCGCFADGKB\022!\n\013D" +
+      "AJMFPCDFDO\030\n \003(\0132\014.FMFGHJOMDCM\022\"\n\013MMBNDN" +
+      "KGEDD\030\274\003 \003(\0132\014.KPIHCLPPNAP\022!\n\013LAINGBDDAI" +
+      "G\030\004 \003(\0132\014.GMHCCPBEBGB\022\"\n\013AHKINKOGLJN\030\204\010 " +
+      "\003(\0132\014.BHPINMNMLDI\0322\n\020NFDNIEOLBOEEntry\022\013\n" +
+      "\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3895,7 +3895,7 @@ public final class PLAMDHLIDCCOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_PLAMDHLIDCC_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PLAMDHLIDCC_descriptor,
-        new java.lang.String[] { "FEOKACJEDCE", "GMGGIEDNLPF", "HFEGJAEDANM", "CEJNLFNIKDB", "NFDNIEOLBOE", "GGLPFPHKDLF", "OBOFHKLPDHL", "DEJPKKGFBIB", "DAJMFPCDFDO", "MMBNDNKGEDD", "LAINGBDDAIG", "AHKINKOGLJN", });
+        new java.lang.String[] { "FEOKACJEDCE", "GMGGIEDNLPF", "HFEGJAEDANM", "CEJNLFNIKDB", "NFDNIEOLBOE", "GGLPFPHKDLF", "IsRandom", "DEJPKKGFBIB", "DAJMFPCDFDO", "MMBNDNKGEDD", "LAINGBDDAIG", "AHKINKOGLJN", });
     internal_static_PLAMDHLIDCC_NFDNIEOLBOEEntry_descriptor =
       internal_static_PLAMDHLIDCC_descriptor.getNestedType(0);
     internal_static_PLAMDHLIDCC_NFDNIEOLBOEEntry_fieldAccessorTable = new

@@ -87,6 +87,9 @@ public final class BeyondItemCatalog {
                     clothingSlots.add(row.get("KLGIDMBANOI").getAsString());
             }
             var costumes = new HashMap<Integer, Costume>();
+            // A set's clothes name the set they belong to. The set's own list only holds the face
+            // that goes with it, which is sold separately.
+            var suitPieces = new HashMap<Integer, List<Integer>>();
             for (var value : table("BeyondCostumeExcelConfigData.json")) {
                 var row = value.getAsJsonObject();
                 var bodies = new HashSet<String>();
@@ -103,17 +106,17 @@ public final class BeyondItemCatalog {
                     }
                 int id = row.get("costumeId").getAsInt();
                 costumes.put(id, new Costume(id, Set.copyOf(bodies), clothing));
+                if (row.has("suitId"))
+                    suitPieces
+                            .computeIfAbsent(
+                                    row.get("suitId").getAsInt(), suit -> new ArrayList<>())
+                            .add(id);
             }
             var suits = new HashMap<Integer, List<Integer>>();
             for (var value : table("BeyondCostumeSuitExcelConfigData.json")) {
                 var row = value.getAsJsonObject();
-                var pieces = new ArrayList<Integer>();
-                if (row.has("FKLBIDGKEJK"))
-                    for (var piece : row.getAsJsonArray("FKLBIDGKEJK")) {
-                        int id = piece.getAsInt();
-                        if (costumes.containsKey(id)) pieces.add(id);
-                    }
-                suits.put(row.get("suitId").getAsInt(), List.copyOf(pieces));
+                int id = row.get("suitId").getAsInt();
+                suits.put(id, List.copyOf(suitPieces.getOrDefault(id, List.of())));
             }
             var currencies = new TreeSet<Integer>();
             var ordinary = new TreeSet<Integer>();

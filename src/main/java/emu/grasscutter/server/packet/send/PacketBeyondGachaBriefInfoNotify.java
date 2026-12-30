@@ -15,7 +15,9 @@ public final class PacketBeyondGachaBriefInfoNotify extends BasePacket {
                     _BeyondGachaBriefInfo.newBuilder()
                             .setScheduleId(banner.getScheduleId())
                             .setBeyondGachaType(banner.getBeyondGachaType())
-                            .setNPGMIFEJBGC(banner.getNPGMIFEJBGC()));
+                            .setPreviewId(banner.getPreviewId())
+                            .setTabId(banner.getTabId())
+                            .setSortId(banner.getSortId()));
         setData(data);
     }
 }

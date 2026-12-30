@@ -36,7 +36,7 @@ final class GcgLessons {
     }
 
     static GcgRules.Mode mode(Lesson lesson, boolean adventure) {
-        if (lesson == null) return new GcgRules.Mode(adventure, false, List.of(), 0);
+        if (lesson == null) return new GcgRules.Mode(adventure, false, List.of(), List.of(), 0);
         var dice =
                 lesson.dice == null
                         ? List.<List<Integer>>of()
@@ -46,7 +46,7 @@ final class GcgLessons {
         if (dice.stream().anyMatch(roll -> roll.contains(0))) {
             throw new IllegalArgumentException("unknown die in lesson " + lesson.game);
         }
-        return new GcgRules.Mode(adventure, lesson.fixedHand, dice, lesson.first);
+        return new GcgRules.Mode(adventure, lesson.fixedHand, dice, List.of(), lesson.first);
     }
 
     static Map<Integer, Lesson> load(Path file) {

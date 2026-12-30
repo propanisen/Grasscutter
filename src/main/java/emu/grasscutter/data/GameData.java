@@ -402,6 +402,34 @@ public final class GameData {
             new Int2ObjectOpenHashMap<>();
 
     @Getter
+    private static final Int2ObjectMap<GcgDeckCardData> gcgDeckCardDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgDeckStorageData> gcgDeckStorageDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgLevelData> gcgLevelDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgLevelLockData> gcgLevelLockDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgCardFaceData> gcgCardFaceDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgChallengeData> gcgChallengeDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgGameRewardData> gcgGameRewardDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
     private static final Int2ObjectMap<GcgDeckData> gcgDeckDataMap =
             new Int2ObjectOpenHashMap<>();
 
@@ -424,6 +452,34 @@ public final class GameData {
     @Getter
     private static final Int2ObjectMap<GcgWorldLevelData> gcgWorldLevelDataMap =
             new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgWeekLevelData> gcgWeekLevelDataMap =
+            new Int2ObjectLinkedOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgWeekRewardData> gcgWeekRewardDataMap =
+            new Int2ObjectLinkedOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgConstNpcData> gcgConstNpcDataMap =
+            new Int2ObjectLinkedOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgSceneDistributionData> gcgSceneDistributionDataMap =
+            new Int2ObjectLinkedOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgProficiencyRewardData> gcgProficiencyRewardDataMap =
+            new Int2ObjectOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgBossLevelData> gcgBossLevelDataMap =
+            new Int2ObjectLinkedOpenHashMap<>();
+
+    @Getter
+    private static final Int2ObjectMap<GcgCharacterLevelData> gcgCharacterLevelDataMap =
+            new Int2ObjectLinkedOpenHashMap<>();
 
     @Getter
     private static final Int2ObjectMap<HomeWorldLeastShopData> homeWorldLeastShopDataMap =

@@ -5,15 +5,15 @@ import "BeyondCostumePlanName.proto";
 import "Uint32Pair.proto";
 import "_BeyondCostumeSetInfo.proto";
 import "_BeyondExpressionInfo.proto";
-// 7.3 JMJFLDJOFDA (in notify 26274). MDNEAOKALNF is also in the creation request (value 4 there).
+// 7.3 JMJFLDJOFDA (in notify 26274). The voice is also in the creation request.
 message BeyondAvatarCostumeData {
-  uint32 MDNEAOKALNF = 7;
+  uint32 voice_id = 7;
   uint64 avatar_guid = 11;
   repeated BeyondCostumePlanName plan_name_list = 14;
   uint32 OMNALEIEJCD = 10;
   BeyondCostumeDisplayInfo display_info = 8;
   repeated _BeyondExpressionInfo expression_list = 12;
-  uint32 OICAGJBJBDA = 13;
+  uint32 cur_costume_set_index = 13;
   repeated Uint32Pair style_order_list = 9;
   repeated _BeyondCostumeSetInfo costume_set_list = 1;
 }

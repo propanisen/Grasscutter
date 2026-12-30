@@ -44,6 +44,9 @@ public class GameSession implements GameSessionManager.KcpChannel {
     /** The player is on a phone or tablet. */
     @Getter @Setter private boolean mobile;
 
+    /** The client's version as its login names it, see {@code ClientVersion}. */
+    @Getter @Setter private String clientVersion = "";
+
     @Getter private long encryptSeed = Crypto.ENCRYPT_SEED;
     private byte[] encryptKey = Crypto.ENCRYPT_KEY;
 

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 21931: without it the outfit screen cannot open inside a hall.
+message BeyondCurAvatarNotify {
+  uint64 avatar_guid = 13;
+}

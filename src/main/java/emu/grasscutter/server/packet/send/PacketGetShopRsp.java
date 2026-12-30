@@ -104,7 +104,6 @@ public class PacketGetShopRsp extends BasePacket {
             }
         }
 
-        emu.grasscutter.game.shop.ShopProbe.apply(shop);
         return shop;
     }
 

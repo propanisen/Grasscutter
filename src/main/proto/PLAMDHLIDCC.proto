@@ -17,7 +17,7 @@ message PLAMDHLIDCC {
   uint32 CEJNLFNIKDB = 20003;
   map<uint32, uint32> NFDNIEOLBOE = 11;
   repeated BeyondOwnedCostumeInfo GGLPFPHKDLF = 13;
-  bool OBOFHKLPDHL = 1;
+  bool is_random = 1;
   repeated BDCGCFADGKB DEJPKKGFBIB = 3;
   repeated FMFGHJOMDCM DAJMFPCDFDO = 10;
   repeated KPIHCLPPNAP MMBNDNKGEDD = 444; // transfer effects

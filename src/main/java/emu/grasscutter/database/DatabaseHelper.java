@@ -521,6 +521,20 @@ public final class DatabaseHelper {
         }
     }
 
+    /** The best times of a Wonderland, empty when nobody has finished it yet. */
+    public static emu.grasscutter.game.beyond.WonderlandRecord getWonderlandRecord(long guid) {
+        var record =
+                DatabaseManager.getGameDatastore()
+                        .find(emu.grasscutter.game.beyond.WonderlandRecord.class)
+                        .filter(Filters.eq("_id", guid))
+                        .first();
+        return record == null ? new emu.grasscutter.game.beyond.WonderlandRecord(guid) : record;
+    }
+
+    public static void saveWonderlandRecord(emu.grasscutter.game.beyond.WonderlandRecord record) {
+        DatabaseHelper.asyncOperation(() -> saveWithRetry(record));
+    }
+
     /**
      * Saves on the executor, retrying the two failures that are races rather than real errors.
      *

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 28278.
+message BeyondRenameCostumeSetRsp {
+  string new_costume_set_name = 11;
+  uint32 costume_set_index = 7;
+  int32 retcode = 1;
+  uint64 avatar_guid = 5;
+}

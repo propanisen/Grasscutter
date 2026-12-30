@@ -1,9 +1,9 @@
 syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
-// Pinned 7.2 reference; unresolved field names retained.
+// An owned outfit catalogue.
 message BDCGCFADGKB {
-  uint32 KBIAOLBOADB = 8;
+  uint32 drawing_id = 12;
   uint32 _obtain_time = 15;
-  uint32 MDIGNPFOJLO = 12;
+  uint32 count = 8;
 }

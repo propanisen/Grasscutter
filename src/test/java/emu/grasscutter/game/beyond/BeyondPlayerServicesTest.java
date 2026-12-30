@@ -123,12 +123,12 @@ final class BeyondPlayerServicesTest {
         assertEquals(321, PacketHead.parseFrom(packet.getHeader()).getClientSequenceId());
         var response = _GetBeyondPlayerSocialInfoRsp.parseFrom(packet.getData());
         assertEquals(-2, response.getParam());
-        assertEquals(List.of(97, 99), response.getInvalidPlayerUidListList());
+        assertEquals(List.of(), response.getInvalidPlayerUidListList());
         var profile = response.getBeyondPlayerSocialInfoList(0);
         assertEquals(1099, profile.getUid());
         assertEquals("Test Nickname", profile.getNickname());
         assertEquals("Test Signature", profile.getSignature());
-        assertEquals(900003, profile.getBeyondProfilePicture().getProfilePictureId());
+        assertEquals(900001, profile.getBeyondProfilePicture().getProfilePictureId());
         assertEquals(2, profile.getProfilePicture().getProfilePictureId());
         assertEquals(0, player.saves);
     }

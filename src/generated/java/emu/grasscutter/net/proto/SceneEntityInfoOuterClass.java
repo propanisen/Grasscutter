@@ -319,6 +319,21 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     int getLDAODDFLPGB();
 
     /**
+     * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+     * @return Whether the beyondEntity field is set.
+     */
+    boolean hasBeyondEntity();
+    /**
+     * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+     * @return The beyondEntity.
+     */
+    emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo getBeyondEntity();
+    /**
+     * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+     */
+    emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder getBeyondEntityOrBuilder();
+
+    /**
      * <code>.SceneAvatarInfo avatar = 10;</code>
      * @return Whether the avatar field is set.
      */
@@ -988,6 +1003,32 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       return lDAODDFLPGB_;
     }
 
+    public static final int _BEYOND_ENTITY_FIELD_NUMBER = 24;
+    private emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo BeyondEntity_;
+    /**
+     * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+     * @return Whether the beyondEntity field is set.
+     */
+    @java.lang.Override
+    public boolean hasBeyondEntity() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+     * @return The beyondEntity.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo getBeyondEntity() {
+      return BeyondEntity_ == null ? emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance() : BeyondEntity_;
+    }
+    /**
+     * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder getBeyondEntityOrBuilder() {
+      return BeyondEntity_ == null ? emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance() : BeyondEntity_;
+    }
+
     public static final int AVATAR_FIELD_NUMBER = 10;
     /**
      * <code>.SceneAvatarInfo avatar = 10;</code>
@@ -1183,6 +1224,9 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       for (int i = 0; i < serverBuffList_.size(); i++) {
         output.writeMessage(23, serverBuffList_.get(i));
       }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        output.writeMessage(24, getBeyondEntity());
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(25, getInterpolateMoveInfo());
       }
@@ -1303,6 +1347,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
             }
             size += 2 * count;
           }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(24, getBeyondEntity());
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(25, getInterpolateMoveInfo());
@@ -1398,6 +1446,11 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       if (entityType_ != other.entityType_) return false;
       if (getLDAODDFLPGB()
           != other.getLDAODDFLPGB()) return false;
+      if (hasBeyondEntity() != other.hasBeyondEntity()) return false;
+      if (hasBeyondEntity()) {
+        if (!getBeyondEntity()
+            .equals(other.getBeyondEntity())) return false;
+      }
       if (!getEntityCase().equals(other.getEntityCase())) return false;
       switch (entityCase_) {
         case 10:
@@ -1492,6 +1545,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       hash = (53 * hash) + entityType_;
       hash = (37 * hash) + LDAODDFLPGB_FIELD_NUMBER;
       hash = (53 * hash) + getLDAODDFLPGB();
+      if (hasBeyondEntity()) {
+        hash = (37 * hash) + _BEYOND_ENTITY_FIELD_NUMBER;
+        hash = (53 * hash) + getBeyondEntity().hashCode();
+      }
       switch (entityCase_) {
         case 10:
           hash = (37 * hash) + AVATAR_FIELD_NUMBER;
@@ -1653,6 +1710,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           internalGetMotionInfoFieldBuilder();
           internalGetEntityClientDataFieldBuilder();
           internalGetServerBuffListFieldBuilder();
+          internalGetBeyondEntityFieldBuilder();
         }
       }
       @java.lang.Override
@@ -1733,6 +1791,11 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         entityId_ = 0;
         entityType_ = 0;
         lDAODDFLPGB_ = 0;
+        BeyondEntity_ = null;
+        if (BeyondEntityBuilder_ != null) {
+          BeyondEntityBuilder_.dispose();
+          BeyondEntityBuilder_ = null;
+        }
         if (avatarBuilder_ != null) {
           avatarBuilder_.clear();
         }
@@ -1891,6 +1954,12 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
           result.lDAODDFLPGB_ = lDAODDFLPGB_;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.BeyondEntity_ = BeyondEntityBuilder_ == null
+              ? BeyondEntity_
+              : BeyondEntityBuilder_.build();
+          to_bitField0_ |= 0x00000040;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -2109,6 +2178,9 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         if (other.getLDAODDFLPGB() != 0) {
           setLDAODDFLPGB(other.getLDAODDFLPGB());
         }
+        if (other.hasBeyondEntity()) {
+          mergeBeyondEntity(other.getBeyondEntity());
+        }
         switch (other.getEntityCase()) {
           case AVATAR: {
             mergeAvatar(other.getAvatar());
@@ -2303,6 +2375,13 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
                 }
                 break;
               } // case 186
+              case 194: {
+                input.readMessage(
+                    internalGetBeyondEntityFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 194
               case 202: {
                 input.readMessage(
                     internalGetInterpolateMoveInfoFieldBuilder().getBuilder(),
@@ -4640,6 +4719,125 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
+      private emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo BeyondEntity_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder> BeyondEntityBuilder_;
+      /**
+       * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+       * @return Whether the beyondEntity field is set.
+       */
+      public boolean hasBeyondEntity() {
+        return ((bitField0_ & 0x00080000) != 0);
+      }
+      /**
+       * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+       * @return The beyondEntity.
+       */
+      public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo getBeyondEntity() {
+        if (BeyondEntityBuilder_ == null) {
+          return BeyondEntity_ == null ? emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance() : BeyondEntity_;
+        } else {
+          return BeyondEntityBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+       */
+      public Builder setBeyondEntity(emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo value) {
+        if (BeyondEntityBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          BeyondEntity_ = value;
+        } else {
+          BeyondEntityBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+       */
+      public Builder setBeyondEntity(
+          emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder builderForValue) {
+        if (BeyondEntityBuilder_ == null) {
+          BeyondEntity_ = builderForValue.build();
+        } else {
+          BeyondEntityBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+       */
+      public Builder mergeBeyondEntity(emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo value) {
+        if (BeyondEntityBuilder_ == null) {
+          if (((bitField0_ & 0x00080000) != 0) &&
+            BeyondEntity_ != null &&
+            BeyondEntity_ != emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance()) {
+            getBeyondEntityBuilder().mergeFrom(value);
+          } else {
+            BeyondEntity_ = value;
+          }
+        } else {
+          BeyondEntityBuilder_.mergeFrom(value);
+        }
+        if (BeyondEntity_ != null) {
+          bitField0_ |= 0x00080000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+       */
+      public Builder clearBeyondEntity() {
+        bitField0_ = (bitField0_ & ~0x00080000);
+        BeyondEntity_ = null;
+        if (BeyondEntityBuilder_ != null) {
+          BeyondEntityBuilder_.dispose();
+          BeyondEntityBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder getBeyondEntityBuilder() {
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return internalGetBeyondEntityFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder getBeyondEntityOrBuilder() {
+        if (BeyondEntityBuilder_ != null) {
+          return BeyondEntityBuilder_.getMessageOrBuilder();
+        } else {
+          return BeyondEntity_ == null ?
+              emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance() : BeyondEntity_;
+        }
+      }
+      /**
+       * <code>._GraphEntityInfo _beyond_entity = 24;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder> 
+          internalGetBeyondEntityFieldBuilder() {
+        if (BeyondEntityBuilder_ == null) {
+          BeyondEntityBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder>(
+                  getBeyondEntity(),
+                  getParentForChildren(),
+                  isClean());
+          BeyondEntity_ = null;
+        }
+        return BeyondEntityBuilder_;
+      }
+
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo, emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo.Builder, emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfoOrBuilder> avatarBuilder_;
       /**
@@ -5274,30 +5472,31 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       "EntityType.proto\032\025SceneAvatarInfo.proto\032" +
       "\025SceneGadgetInfo.proto\032\026SceneMonsterInfo" +
       ".proto\032\022SceneNpcInfo.proto\032\020ServerBuff.p" +
-      "roto\032\032_InterpolateMoveInfo.proto\"\332\006\n\017Sce" +
-      "neEntityInfo\0225\n\026_interpolate_move_info\030\031" +
-      " \001(\0132\025._InterpolateMoveInfo\022\'\n\017fight_pro" +
-      "p_list\030\006 \003(\0132\016.FightPropPair\022#\n\013KCKNNKCA" +
-      "FCE\030\240\234\001 \001(\0132\014.ILFPMCGGMOA\022\020\n\010tag_list\030\026 " +
-      "\003(\t\022\034\n\tprop_list\030\005 \003(\0132\t.PropPair\022;\n\022ani" +
-      "mator_para_list\030\t \003(\0132\037.AnimatorParamete" +
-      "rValueInfoPair\0223\n\025entity_authority_info\030" +
-      "\025 \001(\0132\024.EntityAuthorityInfo\022\014\n\004name\030\003 \001(" +
-      "\t\022<\n\034entity_environment_info_list\030\024 \003(\0132" +
-      "\026.EntityEnvironmentInfo\022#\n\013DGACEKDBNKC\030\241" +
-      "\234\001 \001(\0132\014.JCCEBIEEGFL\022 \n\013motion_info\030\004 \001(" +
-      "\0132\013.MotionInfo\022-\n\022entity_client_data\030\023 \001" +
-      "(\0132\021.EntityClientData\022%\n\020server_buff_lis" +
-      "t\030\027 \003(\0132\013.ServerBuff\022\037\n\027last_move_scene_" +
-      "time_ms\030\021 \001(\r\022\022\n\nlife_state\030\007 \001(\r\022\036\n\026las" +
-      "t_move_reliable_seq\030\022 \001(\r\022\021\n\tentity_id\030\002" +
-      " \001(\r\022$\n\013entity_type\030\001 \001(\0162\017.ProtEntityTy" +
-      "pe\022\023\n\013LDAODDFLPGB\030\032 \001(\r\022\"\n\006avatar\030\n \001(\0132" +
-      "\020.SceneAvatarInfoH\000\022$\n\007monster\030\013 \001(\0132\021.S" +
-      "ceneMonsterInfoH\000\022\034\n\003npc\030\014 \001(\0132\r.SceneNp" +
-      "cInfoH\000\022\"\n\006gadget\030\r \001(\0132\020.SceneGadgetInf" +
-      "oH\000B\010\n\006entityB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "roto\032\022_BeyondGraph.proto\032\032_InterpolateMo" +
+      "veInfo.proto\"\205\007\n\017SceneEntityInfo\0225\n\026_int" +
+      "erpolate_move_info\030\031 \001(\0132\025._InterpolateM" +
+      "oveInfo\022\'\n\017fight_prop_list\030\006 \003(\0132\016.Fight" +
+      "PropPair\022#\n\013KCKNNKCAFCE\030\240\234\001 \001(\0132\014.ILFPMC" +
+      "GGMOA\022\020\n\010tag_list\030\026 \003(\t\022\034\n\tprop_list\030\005 \003" +
+      "(\0132\t.PropPair\022;\n\022animator_para_list\030\t \003(" +
+      "\0132\037.AnimatorParameterValueInfoPair\0223\n\025en" +
+      "tity_authority_info\030\025 \001(\0132\024.EntityAuthor" +
+      "ityInfo\022\014\n\004name\030\003 \001(\t\022<\n\034entity_environm" +
+      "ent_info_list\030\024 \003(\0132\026.EntityEnvironmentI" +
+      "nfo\022#\n\013DGACEKDBNKC\030\241\234\001 \001(\0132\014.JCCEBIEEGFL" +
+      "\022 \n\013motion_info\030\004 \001(\0132\013.MotionInfo\022-\n\022en" +
+      "tity_client_data\030\023 \001(\0132\021.EntityClientDat" +
+      "a\022%\n\020server_buff_list\030\027 \003(\0132\013.ServerBuff" +
+      "\022\037\n\027last_move_scene_time_ms\030\021 \001(\r\022\022\n\nlif" +
+      "e_state\030\007 \001(\r\022\036\n\026last_move_reliable_seq\030" +
+      "\022 \001(\r\022\021\n\tentity_id\030\002 \001(\r\022$\n\013entity_type\030" +
+      "\001 \001(\0162\017.ProtEntityType\022\023\n\013LDAODDFLPGB\030\032 " +
+      "\001(\r\022)\n\016_beyond_entity\030\030 \001(\0132\021._GraphEnti" +
+      "tyInfo\022\"\n\006avatar\030\n \001(\0132\020.SceneAvatarInfo" +
+      "H\000\022$\n\007monster\030\013 \001(\0132\021.SceneMonsterInfoH\000" +
+      "\022\034\n\003npc\030\014 \001(\0132\r.SceneNpcInfoH\000\022\"\n\006gadget" +
+      "\030\r \001(\0132\020.SceneGadgetInfoH\000B\010\n\006entityB\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5317,6 +5516,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           emu.grasscutter.net.proto.SceneMonsterInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.SceneNpcInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ServerBuffOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondGraph.getDescriptor(),
           emu.grasscutter.net.proto.InterpolateMoveInfo.getDescriptor(),
         });
     internal_static_SceneEntityInfo_descriptor =
@@ -5324,7 +5524,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     internal_static_SceneEntityInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneEntityInfo_descriptor,
-        new java.lang.String[] { "InterpolateMoveInfo", "FightPropList", "KCKNNKCAFCE", "TagList", "PropList", "AnimatorParaList", "EntityAuthorityInfo", "Name", "EntityEnvironmentInfoList", "DGACEKDBNKC", "MotionInfo", "EntityClientData", "ServerBuffList", "LastMoveSceneTimeMs", "LifeState", "LastMoveReliableSeq", "EntityId", "EntityType", "LDAODDFLPGB", "Avatar", "Monster", "Npc", "Gadget", "Entity", });
+        new java.lang.String[] { "InterpolateMoveInfo", "FightPropList", "KCKNNKCAFCE", "TagList", "PropList", "AnimatorParaList", "EntityAuthorityInfo", "Name", "EntityEnvironmentInfoList", "DGACEKDBNKC", "MotionInfo", "EntityClientData", "ServerBuffList", "LastMoveSceneTimeMs", "LifeState", "LastMoveReliableSeq", "EntityId", "EntityType", "LDAODDFLPGB", "BeyondEntity", "Avatar", "Monster", "Npc", "Gadget", "Entity", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.getDescriptor();
     emu.grasscutter.net.proto.EntityAuthorityInfoOuterClass.getDescriptor();
@@ -5341,6 +5541,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     emu.grasscutter.net.proto.SceneMonsterInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.SceneNpcInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ServerBuffOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondGraph.getDescriptor();
     emu.grasscutter.net.proto.InterpolateMoveInfo.getDescriptor();
   }
 

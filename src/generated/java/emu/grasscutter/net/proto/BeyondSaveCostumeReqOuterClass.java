@@ -31,10 +31,10 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 save_request_id = 7;</code>
-     * @return The saveRequestId.
+     * <code>uint32 list_position = 7;</code>
+     * @return The listPosition.
      */
-    int getSaveRequestId();
+    int getListPosition();
 
     /**
      * <code>._BeyondCostumeSetInfo _costume_set_detail = 10;</code>
@@ -52,16 +52,16 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
     emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getCostumeSetDetailOrBuilder();
 
     /**
-     * <code>uint32 AHAJBLEAJDD = 20001;</code>
+     * <code>uint32 AHAJBLEAJDD = 3;</code>
      * @return The aHAJBLEAJDD.
      */
     int getAHAJBLEAJDD();
 
     /**
-     * <code>uint32 source_style_index = 12;</code>
-     * @return The sourceStyleIndex.
+     * <code>uint32 save_request_id = 12;</code>
+     * @return The saveRequestId.
      */
-    int getSourceStyleIndex();
+    int getSaveRequestId();
 
     /**
      * <code>uint64 avatar_guid = 2;</code>
@@ -116,15 +116,15 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
     }
 
     private int bitField0_;
-    public static final int SAVE_REQUEST_ID_FIELD_NUMBER = 7;
-    private int saveRequestId_ = 0;
+    public static final int LIST_POSITION_FIELD_NUMBER = 7;
+    private int listPosition_ = 0;
     /**
-     * <code>uint32 save_request_id = 7;</code>
-     * @return The saveRequestId.
+     * <code>uint32 list_position = 7;</code>
+     * @return The listPosition.
      */
     @java.lang.Override
-    public int getSaveRequestId() {
-      return saveRequestId_;
+    public int getListPosition() {
+      return listPosition_;
     }
 
     public static final int _COSTUME_SET_DETAIL_FIELD_NUMBER = 10;
@@ -153,10 +153,10 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       return CostumeSetDetail_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : CostumeSetDetail_;
     }
 
-    public static final int AHAJBLEAJDD_FIELD_NUMBER = 20001;
+    public static final int AHAJBLEAJDD_FIELD_NUMBER = 3;
     private int aHAJBLEAJDD_ = 0;
     /**
-     * <code>uint32 AHAJBLEAJDD = 20001;</code>
+     * <code>uint32 AHAJBLEAJDD = 3;</code>
      * @return The aHAJBLEAJDD.
      */
     @java.lang.Override
@@ -164,15 +164,15 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       return aHAJBLEAJDD_;
     }
 
-    public static final int SOURCE_STYLE_INDEX_FIELD_NUMBER = 12;
-    private int sourceStyleIndex_ = 0;
+    public static final int SAVE_REQUEST_ID_FIELD_NUMBER = 12;
+    private int saveRequestId_ = 0;
     /**
-     * <code>uint32 source_style_index = 12;</code>
-     * @return The sourceStyleIndex.
+     * <code>uint32 save_request_id = 12;</code>
+     * @return The saveRequestId.
      */
     @java.lang.Override
-    public int getSourceStyleIndex() {
-      return sourceStyleIndex_;
+    public int getSaveRequestId() {
+      return saveRequestId_;
     }
 
     public static final int AVATAR_GUID_FIELD_NUMBER = 2;
@@ -203,17 +203,17 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       if (avatarGuid_ != 0L) {
         output.writeUInt64(2, avatarGuid_);
       }
-      if (saveRequestId_ != 0) {
-        output.writeUInt32(7, saveRequestId_);
+      if (aHAJBLEAJDD_ != 0) {
+        output.writeUInt32(3, aHAJBLEAJDD_);
+      }
+      if (listPosition_ != 0) {
+        output.writeUInt32(7, listPosition_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(10, getCostumeSetDetail());
       }
-      if (sourceStyleIndex_ != 0) {
-        output.writeUInt32(12, sourceStyleIndex_);
-      }
-      if (aHAJBLEAJDD_ != 0) {
-        output.writeUInt32(20001, aHAJBLEAJDD_);
+      if (saveRequestId_ != 0) {
+        output.writeUInt32(12, saveRequestId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -223,21 +223,21 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(2, avatarGuid_);
       }
-      if (saveRequestId_ != 0) {
+      if (aHAJBLEAJDD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, saveRequestId_);
+          .computeUInt32Size(3, aHAJBLEAJDD_);
+      }
+      if (listPosition_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, listPosition_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(10, getCostumeSetDetail());
       }
-      if (sourceStyleIndex_ != 0) {
+      if (saveRequestId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, sourceStyleIndex_);
-      }
-      if (aHAJBLEAJDD_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, aHAJBLEAJDD_);
+          .computeUInt32Size(12, saveRequestId_);
       }
       return size;
     }
@@ -263,8 +263,8 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.BeyondSaveCostumeReqOuterClass.BeyondSaveCostumeReq other = (emu.grasscutter.net.proto.BeyondSaveCostumeReqOuterClass.BeyondSaveCostumeReq) obj;
 
-      if (getSaveRequestId()
-          != other.getSaveRequestId()) return false;
+      if (getListPosition()
+          != other.getListPosition()) return false;
       if (hasCostumeSetDetail() != other.hasCostumeSetDetail()) return false;
       if (hasCostumeSetDetail()) {
         if (!getCostumeSetDetail()
@@ -272,8 +272,8 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       }
       if (getAHAJBLEAJDD()
           != other.getAHAJBLEAJDD()) return false;
-      if (getSourceStyleIndex()
-          != other.getSourceStyleIndex()) return false;
+      if (getSaveRequestId()
+          != other.getSaveRequestId()) return false;
       if (getAvatarGuid()
           != other.getAvatarGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -287,16 +287,16 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SAVE_REQUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSaveRequestId();
+      hash = (37 * hash) + LIST_POSITION_FIELD_NUMBER;
+      hash = (53 * hash) + getListPosition();
       if (hasCostumeSetDetail()) {
         hash = (37 * hash) + _COSTUME_SET_DETAIL_FIELD_NUMBER;
         hash = (53 * hash) + getCostumeSetDetail().hashCode();
       }
       hash = (37 * hash) + AHAJBLEAJDD_FIELD_NUMBER;
       hash = (53 * hash) + getAHAJBLEAJDD();
-      hash = (37 * hash) + SOURCE_STYLE_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getSourceStyleIndex();
+      hash = (37 * hash) + SAVE_REQUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSaveRequestId();
       hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAvatarGuid());
@@ -441,14 +441,14 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        saveRequestId_ = 0;
+        listPosition_ = 0;
         CostumeSetDetail_ = null;
         if (CostumeSetDetailBuilder_ != null) {
           CostumeSetDetailBuilder_.dispose();
           CostumeSetDetailBuilder_ = null;
         }
         aHAJBLEAJDD_ = 0;
-        sourceStyleIndex_ = 0;
+        saveRequestId_ = 0;
         avatarGuid_ = 0L;
         return this;
       }
@@ -484,7 +484,7 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.BeyondSaveCostumeReqOuterClass.BeyondSaveCostumeReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.saveRequestId_ = saveRequestId_;
+          result.listPosition_ = listPosition_;
         }
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -497,7 +497,7 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
           result.aHAJBLEAJDD_ = aHAJBLEAJDD_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.sourceStyleIndex_ = sourceStyleIndex_;
+          result.saveRequestId_ = saveRequestId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.avatarGuid_ = avatarGuid_;
@@ -517,8 +517,8 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondSaveCostumeReqOuterClass.BeyondSaveCostumeReq other) {
         if (other == emu.grasscutter.net.proto.BeyondSaveCostumeReqOuterClass.BeyondSaveCostumeReq.getDefaultInstance()) return this;
-        if (other.getSaveRequestId() != 0) {
-          setSaveRequestId(other.getSaveRequestId());
+        if (other.getListPosition() != 0) {
+          setListPosition(other.getListPosition());
         }
         if (other.hasCostumeSetDetail()) {
           mergeCostumeSetDetail(other.getCostumeSetDetail());
@@ -526,8 +526,8 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
         if (other.getAHAJBLEAJDD() != 0) {
           setAHAJBLEAJDD(other.getAHAJBLEAJDD());
         }
-        if (other.getSourceStyleIndex() != 0) {
-          setSourceStyleIndex(other.getSourceStyleIndex());
+        if (other.getSaveRequestId() != 0) {
+          setSaveRequestId(other.getSaveRequestId());
         }
         if (other.getAvatarGuid() != 0L) {
           setAvatarGuid(other.getAvatarGuid());
@@ -561,8 +561,13 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
                 bitField0_ |= 0x00000010;
                 break;
               } // case 16
+              case 24: {
+                aHAJBLEAJDD_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               case 56: {
-                saveRequestId_ = input.readUInt32();
+                listPosition_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 56
@@ -574,15 +579,10 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
                 break;
               } // case 82
               case 96: {
-                sourceStyleIndex_ = input.readUInt32();
+                saveRequestId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 96
-              case 160008: {
-                aHAJBLEAJDD_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -600,34 +600,34 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private int saveRequestId_ ;
+      private int listPosition_ ;
       /**
-       * <code>uint32 save_request_id = 7;</code>
-       * @return The saveRequestId.
+       * <code>uint32 list_position = 7;</code>
+       * @return The listPosition.
        */
       @java.lang.Override
-      public int getSaveRequestId() {
-        return saveRequestId_;
+      public int getListPosition() {
+        return listPosition_;
       }
       /**
-       * <code>uint32 save_request_id = 7;</code>
-       * @param value The saveRequestId to set.
+       * <code>uint32 list_position = 7;</code>
+       * @param value The listPosition to set.
        * @return This builder for chaining.
        */
-      public Builder setSaveRequestId(int value) {
+      public Builder setListPosition(int value) {
 
-        saveRequestId_ = value;
+        listPosition_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 save_request_id = 7;</code>
+       * <code>uint32 list_position = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSaveRequestId() {
+      public Builder clearListPosition() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        saveRequestId_ = 0;
+        listPosition_ = 0;
         onChanged();
         return this;
       }
@@ -753,7 +753,7 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
 
       private int aHAJBLEAJDD_ ;
       /**
-       * <code>uint32 AHAJBLEAJDD = 20001;</code>
+       * <code>uint32 AHAJBLEAJDD = 3;</code>
        * @return The aHAJBLEAJDD.
        */
       @java.lang.Override
@@ -761,7 +761,7 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
         return aHAJBLEAJDD_;
       }
       /**
-       * <code>uint32 AHAJBLEAJDD = 20001;</code>
+       * <code>uint32 AHAJBLEAJDD = 3;</code>
        * @param value The aHAJBLEAJDD to set.
        * @return This builder for chaining.
        */
@@ -773,7 +773,7 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 AHAJBLEAJDD = 20001;</code>
+       * <code>uint32 AHAJBLEAJDD = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAHAJBLEAJDD() {
@@ -783,34 +783,34 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private int sourceStyleIndex_ ;
+      private int saveRequestId_ ;
       /**
-       * <code>uint32 source_style_index = 12;</code>
-       * @return The sourceStyleIndex.
+       * <code>uint32 save_request_id = 12;</code>
+       * @return The saveRequestId.
        */
       @java.lang.Override
-      public int getSourceStyleIndex() {
-        return sourceStyleIndex_;
+      public int getSaveRequestId() {
+        return saveRequestId_;
       }
       /**
-       * <code>uint32 source_style_index = 12;</code>
-       * @param value The sourceStyleIndex to set.
+       * <code>uint32 save_request_id = 12;</code>
+       * @param value The saveRequestId to set.
        * @return This builder for chaining.
        */
-      public Builder setSourceStyleIndex(int value) {
+      public Builder setSaveRequestId(int value) {
 
-        sourceStyleIndex_ = value;
+        saveRequestId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 source_style_index = 12;</code>
+       * <code>uint32 save_request_id = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSourceStyleIndex() {
+      public Builder clearSaveRequestId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        sourceStyleIndex_ = 0;
+        saveRequestId_ = 0;
         onChanged();
         return this;
       }
@@ -913,12 +913,12 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032BeyondSaveCostumeReq.proto\032\033_BeyondCos" +
-      "tumeSetInfo.proto\"\254\001\n\024BeyondSaveCostumeR" +
-      "eq\022\027\n\017save_request_id\030\007 \001(\r\0223\n\023_costume_" +
-      "set_detail\030\n \001(\0132\026._BeyondCostumeSetInfo" +
-      "\022\025\n\013AHAJBLEAJDD\030\241\234\001 \001(\r\022\032\n\022source_style_" +
-      "index\030\014 \001(\r\022\023\n\013avatar_guid\030\002 \001(\004B\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "tumeSetInfo.proto\"\245\001\n\024BeyondSaveCostumeR" +
+      "eq\022\025\n\rlist_position\030\007 \001(\r\0223\n\023_costume_se" +
+      "t_detail\030\n \001(\0132\026._BeyondCostumeSetInfo\022\023" +
+      "\n\013AHAJBLEAJDD\030\003 \001(\r\022\027\n\017save_request_id\030\014" +
+      " \001(\r\022\023\n\013avatar_guid\030\002 \001(\004B\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -930,7 +930,7 @@ public final class BeyondSaveCostumeReqOuterClass extends com.google.protobuf.Ge
     internal_static_BeyondSaveCostumeReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BeyondSaveCostumeReq_descriptor,
-        new java.lang.String[] { "SaveRequestId", "CostumeSetDetail", "AHAJBLEAJDD", "SourceStyleIndex", "AvatarGuid", });
+        new java.lang.String[] { "ListPosition", "CostumeSetDetail", "AHAJBLEAJDD", "SaveRequestId", "AvatarGuid", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BeyondCostumeSetInfo.getDescriptor();
   }

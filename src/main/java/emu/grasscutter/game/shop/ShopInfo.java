@@ -22,6 +22,9 @@ public class ShopInfo {
     @Getter @Setter private int disableType = 0;
     @Getter @Setter private int secondarySheetId = 0;
 
+    /** See {@link ShopGoodsData#getPrecondition}. */
+    @Getter private transient int precondition;
+
     private String refreshType;
     @Setter private transient ShopRefreshType shopRefreshType;
     @Getter @Setter private int shopRefreshParam;
@@ -55,6 +58,7 @@ public class ShopInfo {
             this.hcoin = sgd.getMiliastraPrice();
         }
         this.secondarySheetId = sgd.getSubTabId();
+        this.precondition = sgd.getPrecondition();
         this.shopRefreshType = sgd.getRefreshType();
         this.shopRefreshParam = sgd.getRefreshParam();
     }

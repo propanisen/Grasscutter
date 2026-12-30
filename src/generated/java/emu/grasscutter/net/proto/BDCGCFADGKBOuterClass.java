@@ -31,10 +31,10 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 KBIAOLBOADB = 8;</code>
-     * @return The kBIAOLBOADB.
+     * <code>uint32 drawing_id = 12;</code>
+     * @return The drawingId.
      */
-    int getKBIAOLBOADB();
+    int getDrawingId();
 
     /**
      * <code>uint32 _obtain_time = 15;</code>
@@ -43,14 +43,14 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
     int getObtainTime();
 
     /**
-     * <code>uint32 MDIGNPFOJLO = 12;</code>
-     * @return The mDIGNPFOJLO.
+     * <code>uint32 count = 8;</code>
+     * @return The count.
      */
-    int getMDIGNPFOJLO();
+    int getCount();
   }
   /**
    * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
+   * An owned outfit catalogue.
    * </pre>
    *
    * Protobuf type {@code BDCGCFADGKB}
@@ -94,15 +94,15 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB.class, emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB.Builder.class);
     }
 
-    public static final int KBIAOLBOADB_FIELD_NUMBER = 8;
-    private int kBIAOLBOADB_ = 0;
+    public static final int DRAWING_ID_FIELD_NUMBER = 12;
+    private int drawingId_ = 0;
     /**
-     * <code>uint32 KBIAOLBOADB = 8;</code>
-     * @return The kBIAOLBOADB.
+     * <code>uint32 drawing_id = 12;</code>
+     * @return The drawingId.
      */
     @java.lang.Override
-    public int getKBIAOLBOADB() {
-      return kBIAOLBOADB_;
+    public int getDrawingId() {
+      return drawingId_;
     }
 
     public static final int _OBTAIN_TIME_FIELD_NUMBER = 15;
@@ -116,15 +116,15 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       return ObtainTime_;
     }
 
-    public static final int MDIGNPFOJLO_FIELD_NUMBER = 12;
-    private int mDIGNPFOJLO_ = 0;
+    public static final int COUNT_FIELD_NUMBER = 8;
+    private int count_ = 0;
     /**
-     * <code>uint32 MDIGNPFOJLO = 12;</code>
-     * @return The mDIGNPFOJLO.
+     * <code>uint32 count = 8;</code>
+     * @return The count.
      */
     @java.lang.Override
-    public int getMDIGNPFOJLO() {
-      return mDIGNPFOJLO_;
+    public int getCount() {
+      return count_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -141,11 +141,11 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (kBIAOLBOADB_ != 0) {
-        output.writeUInt32(8, kBIAOLBOADB_);
+      if (count_ != 0) {
+        output.writeUInt32(8, count_);
       }
-      if (mDIGNPFOJLO_ != 0) {
-        output.writeUInt32(12, mDIGNPFOJLO_);
+      if (drawingId_ != 0) {
+        output.writeUInt32(12, drawingId_);
       }
       if (ObtainTime_ != 0) {
         output.writeUInt32(15, ObtainTime_);
@@ -154,13 +154,13 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (kBIAOLBOADB_ != 0) {
+      if (count_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, kBIAOLBOADB_);
+          .computeUInt32Size(8, count_);
       }
-      if (mDIGNPFOJLO_ != 0) {
+      if (drawingId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, mDIGNPFOJLO_);
+          .computeUInt32Size(12, drawingId_);
       }
       if (ObtainTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -190,12 +190,12 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB other = (emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB) obj;
 
-      if (getKBIAOLBOADB()
-          != other.getKBIAOLBOADB()) return false;
+      if (getDrawingId()
+          != other.getDrawingId()) return false;
       if (getObtainTime()
           != other.getObtainTime()) return false;
-      if (getMDIGNPFOJLO()
-          != other.getMDIGNPFOJLO()) return false;
+      if (getCount()
+          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -207,12 +207,12 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + KBIAOLBOADB_FIELD_NUMBER;
-      hash = (53 * hash) + getKBIAOLBOADB();
+      hash = (37 * hash) + DRAWING_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDrawingId();
       hash = (37 * hash) + _OBTAIN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getObtainTime();
-      hash = (37 * hash) + MDIGNPFOJLO_FIELD_NUMBER;
-      hash = (53 * hash) + getMDIGNPFOJLO();
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getCount();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,7 +312,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
     }
     /**
      * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
+     * An owned outfit catalogue.
      * </pre>
      *
      * Protobuf type {@code BDCGCFADGKB}
@@ -348,9 +348,9 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kBIAOLBOADB_ = 0;
+        drawingId_ = 0;
         ObtainTime_ = 0;
-        mDIGNPFOJLO_ = 0;
+        count_ = 0;
         return this;
       }
 
@@ -385,13 +385,13 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.kBIAOLBOADB_ = kBIAOLBOADB_;
+          result.drawingId_ = drawingId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.ObtainTime_ = ObtainTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mDIGNPFOJLO_ = mDIGNPFOJLO_;
+          result.count_ = count_;
         }
       }
 
@@ -407,14 +407,14 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB other) {
         if (other == emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB.getDefaultInstance()) return this;
-        if (other.getKBIAOLBOADB() != 0) {
-          setKBIAOLBOADB(other.getKBIAOLBOADB());
+        if (other.getDrawingId() != 0) {
+          setDrawingId(other.getDrawingId());
         }
         if (other.getObtainTime() != 0) {
           setObtainTime(other.getObtainTime());
         }
-        if (other.getMDIGNPFOJLO() != 0) {
-          setMDIGNPFOJLO(other.getMDIGNPFOJLO());
+        if (other.getCount() != 0) {
+          setCount(other.getCount());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -441,13 +441,13 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
                 done = true;
                 break;
               case 64: {
-                kBIAOLBOADB_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                count_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 64
               case 96: {
-                mDIGNPFOJLO_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                drawingId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 96
               case 120: {
@@ -472,34 +472,34 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private int kBIAOLBOADB_ ;
+      private int drawingId_ ;
       /**
-       * <code>uint32 KBIAOLBOADB = 8;</code>
-       * @return The kBIAOLBOADB.
+       * <code>uint32 drawing_id = 12;</code>
+       * @return The drawingId.
        */
       @java.lang.Override
-      public int getKBIAOLBOADB() {
-        return kBIAOLBOADB_;
+      public int getDrawingId() {
+        return drawingId_;
       }
       /**
-       * <code>uint32 KBIAOLBOADB = 8;</code>
-       * @param value The kBIAOLBOADB to set.
+       * <code>uint32 drawing_id = 12;</code>
+       * @param value The drawingId to set.
        * @return This builder for chaining.
        */
-      public Builder setKBIAOLBOADB(int value) {
+      public Builder setDrawingId(int value) {
 
-        kBIAOLBOADB_ = value;
+        drawingId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KBIAOLBOADB = 8;</code>
+       * <code>uint32 drawing_id = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKBIAOLBOADB() {
+      public Builder clearDrawingId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        kBIAOLBOADB_ = 0;
+        drawingId_ = 0;
         onChanged();
         return this;
       }
@@ -536,34 +536,34 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private int mDIGNPFOJLO_ ;
+      private int count_ ;
       /**
-       * <code>uint32 MDIGNPFOJLO = 12;</code>
-       * @return The mDIGNPFOJLO.
+       * <code>uint32 count = 8;</code>
+       * @return The count.
        */
       @java.lang.Override
-      public int getMDIGNPFOJLO() {
-        return mDIGNPFOJLO_;
+      public int getCount() {
+        return count_;
       }
       /**
-       * <code>uint32 MDIGNPFOJLO = 12;</code>
-       * @param value The mDIGNPFOJLO to set.
+       * <code>uint32 count = 8;</code>
+       * @param value The count to set.
        * @return This builder for chaining.
        */
-      public Builder setMDIGNPFOJLO(int value) {
+      public Builder setCount(int value) {
 
-        mDIGNPFOJLO_ = value;
+        count_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MDIGNPFOJLO = 12;</code>
+       * <code>uint32 count = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMDIGNPFOJLO() {
+      public Builder clearCount() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        mDIGNPFOJLO_ = 0;
+        count_ = 0;
         onChanged();
         return this;
       }
@@ -633,10 +633,10 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BDCGCFADGKB.proto\"M\n\013BDCGCFADGKB\022\023\n\013KB" +
-      "IAOLBOADB\030\010 \001(\r\022\024\n\014_obtain_time\030\017 \001(\r\022\023\n" +
-      "\013MDIGNPFOJLO\030\014 \001(\rB\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "\n\021BDCGCFADGKB.proto\"F\n\013BDCGCFADGKB\022\022\n\ndr" +
+      "awing_id\030\014 \001(\r\022\024\n\014_obtain_time\030\017 \001(\r\022\r\n\005" +
+      "count\030\010 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -647,7 +647,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_BDCGCFADGKB_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BDCGCFADGKB_descriptor,
-        new java.lang.String[] { "KBIAOLBOADB", "ObtainTime", "MDIGNPFOJLO", });
+        new java.lang.String[] { "DrawingId", "ObtainTime", "Count", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

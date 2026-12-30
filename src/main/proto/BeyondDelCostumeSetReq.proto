@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 8170.
+message BeyondDelCostumeSetReq {
+  uint32 costume_set_index = 6;
+  uint64 avatar_guid = 8;
+}

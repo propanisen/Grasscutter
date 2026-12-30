@@ -1278,6 +1278,7 @@ public final class TeamManager extends BasePlayerDataManager {
             Scene scene, Player player, PlayerDieType dieType, int killerEntityId) {
         if (player == null) return;
         if (player.getTheaterManager().onTeamDefeated()) return;
+        if (emu.grasscutter.game.beyond.BeyondLevelSystem.onTeamDefeated(player)) return;
         if (scene != null
                 && scene.getSceneType() == SceneType.SCENE_DUNGEON
                 && scene.getDungeonManager() != null) {

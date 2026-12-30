@@ -119,6 +119,7 @@ public class GameQuest {
         RequiredStoryChapterSupport.onQuestStarted(this);
         UnplayableQuests.onQuestStarted(this);
         QuestRecipes.giveMissing(this);
+        emu.grasscutter.game.gcg.GcgSystem.onQuestStep(this.getOwner(), this.questData);
         if (this.mainQuestId == 1012 && this.subQuestId == 101210)
             LiyuePerfumeQuestSupport.sendFormulas(getOwner());
 

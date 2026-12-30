@@ -7,13 +7,13 @@ import "LMELNGMLHEH.proto";
 // Pinned author 7.2 reference; unresolved field names retained.
 message MKOMLABLNNI {
   repeated uint32 NJFFKPNHLBG = 9;
-  repeated LMELNGMLHEH ENDNDIDBGJB = 20000;
-  uint32 HOPHJKLOKJG = 20001;
+  repeated LMELNGMLHEH ENDNDIDBGJB = 5;
+  uint32 HOPHJKLOKJG = 4;
   repeated uint32 player_uid_list = 8;
-  repeated DCDBLACLIKF GHBEOLFFDIP = 20002;
+  repeated DCDBLACLIKF GHBEOLFFDIP = 6;
   bool AEJEJBODHLA = 12;
-  uint32 OMAEBMMIJPP = 20003;
-  uint32 HPCIHIGCEBE = 20004;
-  CBBNGLIKLPN CEBKMJFLDHD = 20005;
-  LLIKHFLIDBE MHEHLOLFJMO = 20006;
+  uint32 OMAEBMMIJPP = 1;
+  uint32 HPCIHIGCEBE = 7;
+  CBBNGLIKLPN CEBKMJFLDHD = 1486;
+  LLIKHFLIDBE MHEHLOLFJMO = 205;
 }

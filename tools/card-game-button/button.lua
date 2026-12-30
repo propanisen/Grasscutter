@@ -82,7 +82,14 @@ else
   label.fontSize = 20
   label.alignment = 3 -- MiddleLeft
   label.raycastTarget = true
-  button:AddComponent(typeof(U.UI.Button))
+  -- Scripts do not know the type before the game has used it for them, so ask a button for it.
+  local all = page:GetComponentsInChildren(typeof(U.Component), true)
+  for i = 0, all.Length - 1 do
+    if tostring(all[i]:GetType()):gsub(": %-?%d+$", "") == "UnityEngine.UI.Button" then
+      button:AddComponent(all[i]:GetType())
+      break
+    end
+  end
 end
 
 local function show()

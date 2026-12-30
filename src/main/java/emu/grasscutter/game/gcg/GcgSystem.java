@@ -30,9 +30,6 @@ public final class GcgSystem {
     /** The short form of it, for players who meet the game elsewhere first. */
     private static final int SHORT_INTRO_QUEST = 70526;
 
-    /** The deck every player starts with. */
-    private static final int STARTING_DECK = 1;
-
     private static final int WON = 1, LOST = 2;
 
     private static final Map<Player, Session> SESSIONS = new ConcurrentHashMap<>();
@@ -49,8 +46,11 @@ public final class GcgSystem {
 
     private static final class Session {
         Level level;
+        Setup setup;
         volatile GcgDuel duel;
         volatile boolean settled;
+        /** The scene of the duel once the player went there, 0 before. */
+        volatile int room;
         /** How far the player got in a group of lessons. */
         int progress;
 
@@ -66,7 +66,14 @@ public final class GcgSystem {
     static int levelOf(GCGLevelType type, int configId, int levelId) {
         if (type == GCGLevelType.GCG_LEVEL_TYPE_QUEST) {
             var quest = GameData.getGcgQuestLevelDataMap().get(configId);
-            return quest == null ? 0 : quest.getLevelId();
+            if (quest != null) return quest.getLevelId();
+            // A few steps are missing there, but name the game themselves.
+            var step = GameData.getQuestDataMap().get(configId);
+            var condition = step == null ? null : cardCondition(step);
+            if (condition == null || condition.getType() != QuestContent.QUEST_CONTENT_GCG_LEVEL_WIN)
+                return 0;
+            int game = condition.getParam()[0];
+            return GameData.getGcgGameDataMap().containsKey(game) ? game : 0;
         }
         if (type == GCGLevelType.GCG_LEVEL_TYPE_GUIDE_GROUP) {
             var group = GameData.getGcgGameGroupDataMap().get(configId);
@@ -108,11 +115,22 @@ public final class GcgSystem {
                 fixed);
     }
 
-    static Setup setupOf(Level level) {
+    /** Whether a level is played with the player's own cards. */
+    static boolean needsDeck(int level) {
+        var game = GameData.getGcgGameDataMap().get(level);
+        return game != null && game.getCardGroupId() <= 0;
+    }
+
+    /**
+     * What a level is played with, or null if there is something missing.
+     *
+     * @param mine the player's own deck, for the levels that bring none
+     */
+    static Setup setupOf(Level level, GcgRules.Deck mine) {
         var game = GameData.getGcgGameDataMap().get(level.id());
         if (game == null) return null;
         boolean lesson = isLesson(level);
-        var own = deck(game.getCardGroupId() > 0 ? game.getCardGroupId() : STARTING_DECK, lesson);
+        var own = game.getCardGroupId() > 0 ? deck(game.getCardGroupId(), lesson) : mine;
         var other = deck(game.getEnemyCardGroupId(), lesson);
         if (own == null || other == null) return null;
         var skill =
@@ -121,7 +139,8 @@ public final class GcgSystem {
                     case GCG_LEVEL_TYPE_BOSS -> GcgRules.Skill.HARD;
                     default -> GcgRules.Skill.NORMAL;
                 };
-        return new Setup(own, other, skill, GcgLessons.modeOf(level.id(), game.isAdventure()));
+        var mode = GcgLessons.modeOf(level.id(), game.isAdventure());
+        return new Setup(own, other, skill, GcgSpecialRules.addTo(mode, level.id()));
     }
 
     private static boolean unlocked(Player player) {
@@ -144,6 +163,11 @@ public final class GcgSystem {
         return step != null && step.getState() == QuestState.QUEST_STATE_FINISHED;
     }
 
+    /** The level as a card player; 0 for somebody who has not learned the game. */
+    public static int levelOf(Player player) {
+        return hasCardCase(player) ? GcgCollection.of(player).level : 0;
+    }
+
     /** Everybody in the world who plays against somebody with these main quests behind them. */
     static List<Integer> opponents(java.util.function.IntPredicate finished) {
         return GameData.getGcgWorldLevelDataMap().values().stream()
@@ -158,7 +182,7 @@ public final class GcgSystem {
     }
 
     /** What the client was last told; it offers a game in a conversation only with these. */
-    private static final Map<Player, List<Integer>> OPPONENTS = new ConcurrentHashMap<>();
+    private static final Map<Player, List<Object>> OPPONENTS = new ConcurrentHashMap<>();
 
     private static void tellOpponents(Player player) {
         if (!hasCardCase(player)) return;
@@ -169,11 +193,18 @@ public final class GcgSystem {
                             var quest = quests.getMainQuestById(id);
                             return quest != null && quest.isFinished();
                         });
-        if (open.equals(OPPONENTS.put(player, open))) return;
+        var cats = GcgTavern.cats(player);
+        var known = new java.util.ArrayList<Object>(open);
+        known.addAll(cats);
+        if (known.equals(OPPONENTS.put(player, known))) return;
         send(
                 player,
                 PacketOpcodes.GCGLevelChallengeNotify,
-                GCGLevelChallengeNotify.newBuilder().addAllUnlockWorldChallengeList(open).build());
+                GCGLevelChallengeNotify.newBuilder()
+                        .addAllUnlockWorldChallengeList(open)
+                        .addAllUnlockBossChallengeList(cats)
+                        .addAllLevelList(GcgCollection.finishedLevels(player))
+                        .build());
     }
 
     // --- starting --------------------------------------------------------------------------
@@ -191,13 +222,20 @@ public final class GcgSystem {
             java.util.function.IntConsumer answer) {
         Grasscutter.getLogger()
                 .debug("Card game wanted: {} {} {}", type, configId, levelId);
-        int id = levelOf(type, configId, levelId);
+        int id =
+                GcgTavern.isPlayedThere(type)
+                        ? GcgTavern.levelOf(player, type, configId, levelId)
+                        : levelOf(type, configId, levelId);
         int error = 0;
         if (id == 0) error = Retcode.RET_GCG_GAME_ID_INVALID_VALUE;
-        else if (!unlocked(player)) error = Retcode.RET_GCG_CONST_LEVEL_LOCKED_VALUE;
+        // A quest goes on even for somebody who never learned the game.
+        else if (type != GCGLevelType.GCG_LEVEL_TYPE_QUEST && !unlocked(player))
+            error = Retcode.RET_GCG_CONST_LEVEL_LOCKED_VALUE;
         else if (player.getWorld() == null || player.getWorld().isMultiplayer())
             error = Retcode.RET_GCG_NOT_IN_SELF_WORLD_VALUE;
         else if (SESSIONS.containsKey(player)) error = Retcode.RET_GCG_ALREADY_IN_DUEL_VALUE;
+        else if (needsDeck(id) && GcgCollection.current(player) == null)
+            error = Retcode.RET_GCG_CUR_DECK_INVALID_VALUE;
         if (error != 0) {
             Grasscutter.getLogger()
                     .debug(
@@ -247,11 +285,74 @@ public final class GcgSystem {
         if (quest == null) return;
         var steps =
                 quest.getChildQuests().values().stream()
-                        .filter(step -> step.getState() == QuestState.QUEST_STATE_UNFINISHED)
+                        .filter(
+                                step ->
+                                        step.getState() == QuestState.QUEST_STATE_UNFINISHED
+                                                // The talk itself leads to the duel here.
+                                                || step.getState() == QuestState.QUEST_STATE_UNSTARTED
+                                                        && GcgCollection.isPromotion(talk.getQuestId()))
                         .map(GameQuest::getQuestData)
                         .toList();
         var level = duelAfter(talk, steps);
         if (level != null) startLater(player, level, talkId);
+    }
+
+    /**
+     * A few steps of quests are nothing but a duel and name nobody to talk to. If the client does not
+     * ask for the game, the quest would stop there, also after leaving in the middle of the duel.
+     */
+    public static void onQuestStep(Player player, QuestData step) {
+        var level = duelOf(step);
+        if (level != null) startWhenThere(player, step.getSubId(), level, 30);
+    }
+
+    private static void startWhenThere(Player player, int stepId, Level level, int tries) {
+        player.getServer()
+                .getScheduler()
+                .scheduleDelayedTask(
+                        () -> {
+                            var step = player.getQuestManager().getQuestById(stepId);
+                            if (tries <= 0
+                                    || !player.isOnline()
+                                    || SESSIONS.containsKey(player)
+                                    || step == null
+                                    || step.getState() != QuestState.QUEST_STATE_UNFINISHED) return;
+                            if (player.getSceneLoadState() != Player.SceneLoadState.LOADED) {
+                                startWhenThere(player, stepId, level, tries - 1);
+                                return;
+                            }
+                            Grasscutter.getLogger()
+                                    .debug("Card game {} starts with quest step {}", level.id(), stepId);
+                            start(player, level.type(), level.configId(), level.id(), error -> {});
+                        },
+                        3);
+    }
+
+    /** The game of a step that is only a duel and leads to nobody, or null. */
+    static Level duelOf(QuestData step) {
+        var condition = cardCondition(step);
+        if (condition == null
+                || condition.getType() != QuestContent.QUEST_CONTENT_GCG_LEVEL_WIN
+                || condition.getParam()[1] != WON
+                || step.getGuide() != null && "QUEST_GUIDE_NPC".equals(step.getGuide().getType()))
+            return null;
+        int game = condition.getParam()[0];
+        // An opponent in the world shows the decks first, and then the client asks.
+        for (var opponent : GameData.getGcgWorldLevelDataMap().values()) {
+            if (opponent.getLevelId() == game) return null;
+        }
+        // A step behind a duel only counts how it ended.
+        if (step.getAcceptCond() != null) {
+            for (var before : step.getAcceptCond()) {
+                if (before.getType() != QuestCond.QUEST_COND_STATE_EQUAL) continue;
+                var other = GameData.getQuestDataMap().get(before.getParam()[0]);
+                if (other != null && cardCondition(other) != null) return null;
+            }
+        }
+        int level = levelOf(GCGLevelType.GCG_LEVEL_TYPE_QUEST, step.getSubId(), 0);
+        return level == 0
+                ? null
+                : new Level(GCGLevelType.GCG_LEVEL_TYPE_QUEST, step.getSubId(), level);
     }
 
     /** Leaves the client the time to ask for the game itself. */
@@ -299,6 +400,21 @@ public final class GcgSystem {
         return null;
     }
 
+    /** The step that leads to the duel of a quest: the talk with the opponent, or 0. */
+    static int stepBefore(int level) {
+        for (var step : GameData.getQuestDataMap().values()) {
+            var condition = cardCondition(step);
+            if (condition == null
+                    || condition.getParam()[0] != level
+                    || step.getGuide() == null
+                    || step.getAcceptCond() == null) continue;
+            for (var before : step.getAcceptCond()) {
+                if (before.getType() == QuestCond.QUEST_COND_STATE_EQUAL) return before.getParam()[0];
+            }
+        }
+        return 0;
+    }
+
     private static QuestData.QuestContentCondition cardCondition(QuestData step) {
         if (step.getFinishCond() == null) return null;
         for (var condition : step.getFinishCond()) {
@@ -311,11 +427,15 @@ public final class GcgSystem {
 
     /** What the client has to know about a player's cards before it opens anything of the game. */
     public static void onLogin(Player player) {
-        send(
-                player,
-                PacketOpcodes.GCGBasicDataNotify,
-                GCGBasicDataNotify.newBuilder().setLevel(1).build());
+        GcgCollection.sendAll(player);
+        GcgCollection.invite(player);
         OPPONENTS.remove(player);
+        for (var quest : player.getQuestManager().getActiveMainQuests()) {
+            for (var step : quest.getChildQuests().values()) {
+                if (step.getState() == QuestState.QUEST_STATE_UNFINISHED && step.getQuestData() != null)
+                    onQuestStep(player, step.getQuestData());
+            }
+        }
         if (hasCardCase(player)) tellOpponents(player);
         else {
             send(
@@ -323,31 +443,16 @@ public final class GcgSystem {
                     PacketOpcodes.GCGLevelChallengeNotify,
                     GCGLevelChallengeNotify.getDefaultInstance());
         }
-        var deck = GameData.getGcgDeckDataMap().get(STARTING_DECK);
-        if (deck == null) return;
-        var cards = new TreeMap<Integer, Integer>();
-        deck.getCharacterList().forEach(card -> cards.merge(card, 1, Integer::sum));
-        deck.getCardList().forEach(card -> cards.merge(card, 1, Integer::sum));
-        var data = GCGDSDataNotify.newBuilder().setCurDeckId(1);
-        cards.forEach(
-                (card, count) ->
-                        data.addCardList(GCGDSCardData.newBuilder().setCardId(card).setNum(count)));
-        data.addDeckList(
-                GCGDSDeckData.newBuilder()
-                        .setId(1)
-                        .addAllCharacterCardList(deck.getCharacterList())
-                        .addAllCardList(deck.getCardList())
-                        .setIsValid(true));
-        send(player, PacketOpcodes.GCGDSDataNotify, data.build());
     }
 
     private static CompletableFuture<GcgMatch> deal(Player player, Session session, Level level) {
-        var setup = setupOf(level);
+        var setup = setupOf(level, GcgCollection.current(player));
         if (setup == null) {
             return CompletableFuture.failedFuture(
                     new IllegalArgumentException("no decks for game " + level.id()));
         }
         session.level = level;
+        session.setup = setup;
         session.settled = false;
         var duel =
                 new GcgDuel(
@@ -369,13 +474,21 @@ public final class GcgSystem {
 
                             @Override
                             public void onEnd(int winner, GCGEndReason reason) {
-                                settle(player, session, winner, reason);
+                                // The rules hold the duel here. Whoever changes the player has to wait
+                                // for the server's tick, which waits for the duel.
+                                CompletableFuture.runAsync(
+                                                () -> settle(player, session, winner, reason))
+                                        .exceptionally(failed -> {
+                                            Grasscutter.getLogger()
+                                                    .error("Card game result failed", failed);
+                                            return null;
+                                        });
                             }
 
                             @Override
                             public void onFailed(String error) {
                                 Grasscutter.getLogger().error("Card game {}: {}", level.id(), error);
-                                leave(player);
+                                CompletableFuture.runAsync(() -> leave(player));
                             }
                         });
         session.duel = duel;
@@ -394,6 +507,7 @@ public final class GcgSystem {
             // A login in the middle of a game starts where the player sat down.
             player.setPrevSceneForDungeon(session.scene);
             player.setPrevPosForDungeon(new Position(session.position));
+            session.room = player.getSceneId();
             return;
         }
         SESSIONS.remove(player, session);
@@ -401,7 +515,7 @@ public final class GcgSystem {
     }
 
     private static void sendBrief(Player player, Session session) {
-        var setup = setupOf(session.level);
+        var setup = session.setup;
         int game = LAST_GAME.incrementAndGet();
         send(
                 player,
@@ -433,7 +547,7 @@ public final class GcgSystem {
 
     // --- playing ---------------------------------------------------------------------------
 
-    private static void send(Player player, int opcode, MessageLite message) {
+    static void send(Player player, int opcode, MessageLite message) {
         var packet = new BasePacket(opcode);
         packet.setData(message);
         player.sendPacket(packet);
@@ -504,8 +618,23 @@ public final class GcgSystem {
     }
 
     public static void onTick(Player player) {
-        if (player.hasSentLoginPackets()) tellOpponents(player);
+        if (player.hasSentLoginPackets()) {
+            tellOpponents(player);
+            if (hasCardCase(player)) {
+                GcgTavern.onTick(player);
+                GcgHandbook.onTick(player);
+            }
+        }
         if (SESSIONS.isEmpty()) return;
+        var session = SESSIONS.get(player);
+        if (session != null && session.room != 0 && session.room != player.getSceneId()) {
+            // Teleported away: without this the player could never start another game.
+            if (SESSIONS.remove(player, session)) {
+                session.duel.giveUp();
+                reportProgress(player, session);
+            }
+            return;
+        }
         var duel = duelOf(player);
         if (duel != null) duel.onTick(System.currentTimeMillis());
     }
@@ -548,22 +677,49 @@ public final class GcgSystem {
                                 AUTO.contains(player), player.getSession().getLanguage())));
     }
 
+    /** Asks a character to come to the tavern for a duel. */
+    public static void invite(Player player, GCGTCInviteReq request) {
+        GcgTavern.invite(player, request);
+    }
+
     // --- the end ---------------------------------------------------------------------------
+
+    /** Starts the game of an opponent in the world, wherever the player is; tells the return code. */
+    public static void startWorldGame(Player player, int game, java.util.function.IntConsumer answer) {
+        for (var opponent : GameData.getGcgWorldLevelDataMap().values()) {
+            if (opponent.getLevelId() != game) continue;
+            start(player, GCGLevelType.GCG_LEVEL_TYPE_WORLD, opponent.getId(), game, answer);
+            return;
+        }
+        answer.accept(Retcode.RET_GCG_GAME_ID_INVALID_VALUE);
+    }
+
+    /** Lets the player win the running game at once; false if there is none. */
+    public static boolean win(Player player) {
+        var session = SESSIONS.get(player);
+        if (session == null || session.settled) return false;
+        session.duel.win();
+        return true;
+    }
 
     private static void settle(Player player, Session session, int winner, GCGEndReason reason) {
         session.settled = true;
         var level = session.level;
         boolean won = winner == 1;
-        send(
-                player,
-                PacketOpcodes.GCGSettleNotify,
+        var result =
                 GCGSettleNotify.newBuilder()
                         .setGameId(level.id())
                         .setBusinessType(businessOf(level.type()))
                         .setWinControllerId(winner)
                         .setIsWin(won)
-                        .setReason(reason)
-                        .build());
+                        .setReason(reason);
+        if (won) {
+            GcgCollection.reward(player, GcgTavern.goalsOf(level.id()), session.duel.score(), result);
+            GcgTavern.onWon(player, level, result);
+            if (needsDeck(level.id())) GcgCollection.improve(player, session.setup.own().characters());
+        }
+        send(player, PacketOpcodes.GCGSettleNotify, result.build());
+        GcgTavern.onEnd(player, level, won);
         var quests = player.getQuestManager();
         quests.queueEvent(
                 QuestContent.QUEST_CONTENT_GCG_LEVEL_WIN, level.id(), won ? WON : LOST);
@@ -611,7 +767,9 @@ public final class GcgSystem {
             }
         }
         var wanted = new Level(level.type(), level.configId(), next);
-        if (setupOf(wanted) == null) return Retcode.RET_GCG_GAME_ID_INVALID_VALUE;
+        var mine = GcgCollection.current(player);
+        if (needsDeck(next) && mine == null) return Retcode.RET_GCG_CUR_DECK_INVALID_VALUE;
+        if (setupOf(wanted, mine) == null) return Retcode.RET_GCG_GAME_ID_INVALID_VALUE;
         return 0;
     }
 
@@ -659,6 +817,8 @@ public final class GcgSystem {
     public static void onLogout(Player player) {
         AUTO.remove(player);
         OPPONENTS.remove(player);
+        GcgTavern.onLogout(player);
+        GcgHandbook.onLogout(player);
         var session = SESSIONS.remove(player);
         if (session != null) session.duel.giveUp();
     }

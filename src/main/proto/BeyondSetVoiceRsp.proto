@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 20189.
+message BeyondSetVoiceRsp {
+  uint32 avatar_id = 11;
+  uint32 voice_id = 14;
+  int32 retcode = 4;
+}

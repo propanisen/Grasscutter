@@ -33,6 +33,8 @@ public final class GmCommand implements CommandHandler {
                             + " disappear from the map and go into your bag",
                     "gm oculus offer - offer your oculi to the Statue of The Seven of the region"
                             + " you are in, as its menu would",
+                    "gm give <item id> [amount] - put an item or a currency into your bag, e.g."
+                            + " gm give 201 1600 for Primogems (needs the permission of /give)",
                     "gm wonderland - go into the Miliastra Wonderland hall, or back to Teyvat"
                             + " when you are in a hall",
                     "gm quest skip [quest] [rounds|all] - finish the current step of a quest the"
@@ -47,6 +49,7 @@ public final class GmCommand implements CommandHandler {
         oculus.addSubcommand("collect", new OculusCollect(sender, targetPlayer));
         oculus.addSubcommand("offer", new OculusOffer(sender, targetPlayer));
         root.addSubcommand("oculus", oculus, "oculi");
+        root.addSubcommand("give", new Give(sender, targetPlayer));
         root.addSubcommand("wonderland", new Wonderland(sender, targetPlayer), "hall");
         // The same skip the admin command /quest skip has, for the player's own quests.
         var quest = new CommandLine(new QuestRoot(sender));
@@ -126,6 +129,30 @@ public final class GmCommand implements CommandHandler {
      * The client only enters a hall by itself right after the Wonderland figure is made; the
      * request it sends from the Teyvat menu later is not known yet.
      */
+    /** The short form of /give, which also checks the permission. */
+    @CommandLine.Command(name = "give")
+    private static final class Give implements Runnable {
+        private final Player sender;
+        private final Player targetPlayer;
+
+        @Parameters(index = "0", paramLabel = "<item id>")
+        private int item;
+
+        @Parameters(index = "1", arity = "0..1", defaultValue = "1", paramLabel = "<amount>")
+        private int amount;
+
+        private Give(Player sender, Player targetPlayer) {
+            this.sender = sender;
+            this.targetPlayer = targetPlayer;
+        }
+
+        @Override
+        public void run() {
+            CommandMap.getInstance()
+                    .invoke(sender, targetPlayer, "give " + item + " --amount " + amount);
+        }
+    }
+
     @CommandLine.Command(name = "wonderland")
     private static final class Wonderland implements Runnable {
         private final Player sender;

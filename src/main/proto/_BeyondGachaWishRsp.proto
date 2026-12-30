@@ -1,0 +1,12 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+import "_BeyondGachaWishInfo.proto";
+
+// CmdId: 23703
+message _BeyondGachaWishRsp {
+  int32 retcode = 4;
+  _BeyondGachaWishInfo wish_info = 7;
+  uint32 schedule_id = 8;
+  uint32 beyond_gacha_type = 10;
+  uint32 wish_item_id = 12;
+}

@@ -31,19 +31,19 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
-     * @return Whether the kAHECAKOMLD field is set.
+     * <code>._GraphEntityInfo _beyond_entity = 4;</code>
+     * @return Whether the beyondEntity field is set.
      */
-    boolean hasKAHECAKOMLD();
+    boolean hasBeyondEntity();
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
-     * @return The kAHECAKOMLD.
+     * <code>._GraphEntityInfo _beyond_entity = 4;</code>
+     * @return The beyondEntity.
      */
-    emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA getKAHECAKOMLD();
+    emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo getBeyondEntity();
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
+     * <code>._GraphEntityInfo _beyond_entity = 4;</code>
      */
-    emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKAHECAKOMLDOrBuilder();
+    emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder getBeyondEntityOrBuilder();
 
     /**
      * <code>.AbilityControlBlock ability_control_block = 5;</code>
@@ -155,30 +155,30 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int KAHECAKOMLD_FIELD_NUMBER = 4;
-    private emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA kAHECAKOMLD_;
+    public static final int _BEYOND_ENTITY_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo BeyondEntity_;
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
-     * @return Whether the kAHECAKOMLD field is set.
+     * <code>._GraphEntityInfo _beyond_entity = 4;</code>
+     * @return Whether the beyondEntity field is set.
      */
     @java.lang.Override
-    public boolean hasKAHECAKOMLD() {
+    public boolean hasBeyondEntity() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
-     * @return The kAHECAKOMLD.
+     * <code>._GraphEntityInfo _beyond_entity = 4;</code>
+     * @return The beyondEntity.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA getKAHECAKOMLD() {
-      return kAHECAKOMLD_ == null ? emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.getDefaultInstance() : kAHECAKOMLD_;
+    public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo getBeyondEntity() {
+      return BeyondEntity_ == null ? emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance() : BeyondEntity_;
     }
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
+     * <code>._GraphEntityInfo _beyond_entity = 4;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKAHECAKOMLDOrBuilder() {
-      return kAHECAKOMLD_ == null ? emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.getDefaultInstance() : kAHECAKOMLD_;
+    public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder getBeyondEntityOrBuilder() {
+      return BeyondEntity_ == null ? emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance() : BeyondEntity_;
     }
 
     public static final int ABILITY_CONTROL_BLOCK_FIELD_NUMBER = 5;
@@ -311,7 +311,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getKAHECAKOMLD());
+        output.writeMessage(4, getBeyondEntity());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(5, getAbilityControlBlock());
@@ -334,7 +334,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getKAHECAKOMLD());
+          .computeMessageSize(4, getBeyondEntity());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -385,10 +385,10 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo other = (emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo) obj;
 
-      if (hasKAHECAKOMLD() != other.hasKAHECAKOMLD()) return false;
-      if (hasKAHECAKOMLD()) {
-        if (!getKAHECAKOMLD()
-            .equals(other.getKAHECAKOMLD())) return false;
+      if (hasBeyondEntity() != other.hasBeyondEntity()) return false;
+      if (hasBeyondEntity()) {
+        if (!getBeyondEntity()
+            .equals(other.getBeyondEntity())) return false;
       }
       if (hasAbilityControlBlock() != other.hasAbilityControlBlock()) return false;
       if (hasAbilityControlBlock()) {
@@ -418,9 +418,9 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasKAHECAKOMLD()) {
-        hash = (37 * hash) + KAHECAKOMLD_FIELD_NUMBER;
-        hash = (53 * hash) + getKAHECAKOMLD().hashCode();
+      if (hasBeyondEntity()) {
+        hash = (37 * hash) + _BEYOND_ENTITY_FIELD_NUMBER;
+        hash = (53 * hash) + getBeyondEntity().hashCode();
       }
       if (hasAbilityControlBlock()) {
         hash = (37 * hash) + ABILITY_CONTROL_BLOCK_FIELD_NUMBER;
@@ -569,7 +569,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetKAHECAKOMLDFieldBuilder();
+          internalGetBeyondEntityFieldBuilder();
           internalGetAbilityControlBlockFieldBuilder();
           internalGetJFAHOBMFLFEFieldBuilder();
           internalGetTeamAbilityInfoFieldBuilder();
@@ -579,10 +579,10 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kAHECAKOMLD_ = null;
-        if (kAHECAKOMLDBuilder_ != null) {
-          kAHECAKOMLDBuilder_.dispose();
-          kAHECAKOMLDBuilder_ = null;
+        BeyondEntity_ = null;
+        if (BeyondEntityBuilder_ != null) {
+          BeyondEntityBuilder_.dispose();
+          BeyondEntityBuilder_ = null;
         }
         abilityControlBlock_ = null;
         if (abilityControlBlockBuilder_ != null) {
@@ -651,9 +651,9 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.kAHECAKOMLD_ = kAHECAKOMLDBuilder_ == null
-              ? kAHECAKOMLD_
-              : kAHECAKOMLDBuilder_.build();
+          result.BeyondEntity_ = BeyondEntityBuilder_ == null
+              ? BeyondEntity_
+              : BeyondEntityBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -689,8 +689,8 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo other) {
         if (other == emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo.getDefaultInstance()) return this;
-        if (other.hasKAHECAKOMLD()) {
-          mergeKAHECAKOMLD(other.getKAHECAKOMLD());
+        if (other.hasBeyondEntity()) {
+          mergeBeyondEntity(other.getBeyondEntity());
         }
         if (other.hasAbilityControlBlock()) {
           mergeAbilityControlBlock(other.getAbilityControlBlock());
@@ -756,7 +756,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
                 break;
               case 34: {
                 input.readMessage(
-                    internalGetKAHECAKOMLDFieldBuilder().getBuilder(),
+                    internalGetBeyondEntityFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
@@ -815,123 +815,123 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA kAHECAKOMLD_;
+      private emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo BeyondEntity_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder> kAHECAKOMLDBuilder_;
+          emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder> BeyondEntityBuilder_;
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
-       * @return Whether the kAHECAKOMLD field is set.
+       * <code>._GraphEntityInfo _beyond_entity = 4;</code>
+       * @return Whether the beyondEntity field is set.
        */
-      public boolean hasKAHECAKOMLD() {
+      public boolean hasBeyondEntity() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
-       * @return The kAHECAKOMLD.
+       * <code>._GraphEntityInfo _beyond_entity = 4;</code>
+       * @return The beyondEntity.
        */
-      public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA getKAHECAKOMLD() {
-        if (kAHECAKOMLDBuilder_ == null) {
-          return kAHECAKOMLD_ == null ? emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.getDefaultInstance() : kAHECAKOMLD_;
+      public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo getBeyondEntity() {
+        if (BeyondEntityBuilder_ == null) {
+          return BeyondEntity_ == null ? emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance() : BeyondEntity_;
         } else {
-          return kAHECAKOMLDBuilder_.getMessage();
+          return BeyondEntityBuilder_.getMessage();
         }
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
+       * <code>._GraphEntityInfo _beyond_entity = 4;</code>
        */
-      public Builder setKAHECAKOMLD(emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA value) {
-        if (kAHECAKOMLDBuilder_ == null) {
+      public Builder setBeyondEntity(emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo value) {
+        if (BeyondEntityBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          kAHECAKOMLD_ = value;
+          BeyondEntity_ = value;
         } else {
-          kAHECAKOMLDBuilder_.setMessage(value);
+          BeyondEntityBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
+       * <code>._GraphEntityInfo _beyond_entity = 4;</code>
        */
-      public Builder setKAHECAKOMLD(
-          emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder builderForValue) {
-        if (kAHECAKOMLDBuilder_ == null) {
-          kAHECAKOMLD_ = builderForValue.build();
+      public Builder setBeyondEntity(
+          emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder builderForValue) {
+        if (BeyondEntityBuilder_ == null) {
+          BeyondEntity_ = builderForValue.build();
         } else {
-          kAHECAKOMLDBuilder_.setMessage(builderForValue.build());
+          BeyondEntityBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
+       * <code>._GraphEntityInfo _beyond_entity = 4;</code>
        */
-      public Builder mergeKAHECAKOMLD(emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA value) {
-        if (kAHECAKOMLDBuilder_ == null) {
+      public Builder mergeBeyondEntity(emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo value) {
+        if (BeyondEntityBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            kAHECAKOMLD_ != null &&
-            kAHECAKOMLD_ != emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.getDefaultInstance()) {
-            getKAHECAKOMLDBuilder().mergeFrom(value);
+            BeyondEntity_ != null &&
+            BeyondEntity_ != emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance()) {
+            getBeyondEntityBuilder().mergeFrom(value);
           } else {
-            kAHECAKOMLD_ = value;
+            BeyondEntity_ = value;
           }
         } else {
-          kAHECAKOMLDBuilder_.mergeFrom(value);
+          BeyondEntityBuilder_.mergeFrom(value);
         }
-        if (kAHECAKOMLD_ != null) {
+        if (BeyondEntity_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
+       * <code>._GraphEntityInfo _beyond_entity = 4;</code>
        */
-      public Builder clearKAHECAKOMLD() {
+      public Builder clearBeyondEntity() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        kAHECAKOMLD_ = null;
-        if (kAHECAKOMLDBuilder_ != null) {
-          kAHECAKOMLDBuilder_.dispose();
-          kAHECAKOMLDBuilder_ = null;
+        BeyondEntity_ = null;
+        if (BeyondEntityBuilder_ != null) {
+          BeyondEntityBuilder_.dispose();
+          BeyondEntityBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
+       * <code>._GraphEntityInfo _beyond_entity = 4;</code>
        */
-      public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder getKAHECAKOMLDBuilder() {
+      public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder getBeyondEntityBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetKAHECAKOMLDFieldBuilder().getBuilder();
+        return internalGetBeyondEntityFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
+       * <code>._GraphEntityInfo _beyond_entity = 4;</code>
        */
-      public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKAHECAKOMLDOrBuilder() {
-        if (kAHECAKOMLDBuilder_ != null) {
-          return kAHECAKOMLDBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder getBeyondEntityOrBuilder() {
+        if (BeyondEntityBuilder_ != null) {
+          return BeyondEntityBuilder_.getMessageOrBuilder();
         } else {
-          return kAHECAKOMLD_ == null ?
-              emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.getDefaultInstance() : kAHECAKOMLD_;
+          return BeyondEntity_ == null ?
+              emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.getDefaultInstance() : BeyondEntity_;
         }
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
+       * <code>._GraphEntityInfo _beyond_entity = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder> 
-          internalGetKAHECAKOMLDFieldBuilder() {
-        if (kAHECAKOMLDBuilder_ == null) {
-          kAHECAKOMLDBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder>(
-                  getKAHECAKOMLD(),
+          emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder> 
+          internalGetBeyondEntityFieldBuilder() {
+        if (BeyondEntityBuilder_ == null) {
+          BeyondEntityBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfo.Builder, emu.grasscutter.net.proto.BeyondGraph._GraphEntityInfoOrBuilder>(
+                  getBeyondEntity(),
                   getParentForChildren(),
                   isClean());
-          kAHECAKOMLD_ = null;
+          BeyondEntity_ = null;
         }
-        return kAHECAKOMLDBuilder_;
+        return BeyondEntityBuilder_;
       }
 
       private emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock abilityControlBlock_;
@@ -1537,15 +1537,15 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030TeamEnterSceneInfo.proto\032\031AbilityContr" +
       "olBlock.proto\032\032AbilitySyncStateInfo.prot" +
-      "o\032\021IDAKPKNODGC.proto\032\021ILFPMCGGMOA.proto\"" +
-      "\362\001\n\022TeamEnterSceneInfo\022!\n\013KAHECAKOMLD\030\004 " +
-      "\001(\0132\014.ILFPMCGGMOA\0223\n\025ability_control_blo" +
-      "ck\030\005 \001(\0132\024.AbilityControlBlock\022#\n\013JFAHOB" +
-      "MFLFE\030\241\234\001 \003(\0132\014.IDAKPKNODGC\0220\n\021team_abil" +
-      "ity_info\030\017 \001(\0132\025.AbilitySyncStateInfo\022\026\n" +
-      "\016team_entity_id\030\014 \001(\r\022\025\n\013FOMPMBNENPH\030\242\234\001" +
-      " \001(\002B\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "o\032\021IDAKPKNODGC.proto\032\022_BeyondGraph.proto" +
+      "\"\372\001\n\022TeamEnterSceneInfo\022)\n\016_beyond_entit" +
+      "y\030\004 \001(\0132\021._GraphEntityInfo\0223\n\025ability_co" +
+      "ntrol_block\030\005 \001(\0132\024.AbilityControlBlock\022" +
+      "#\n\013JFAHOBMFLFE\030\241\234\001 \003(\0132\014.IDAKPKNODGC\0220\n\021" +
+      "team_ability_info\030\017 \001(\0132\025.AbilitySyncSta" +
+      "teInfo\022\026\n\016team_entity_id\030\014 \001(\r\022\025\n\013FOMPMB" +
+      "NENPH\030\242\234\001 \001(\002B\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1553,19 +1553,19 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.IDAKPKNODGCOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondGraph.getDescriptor(),
         });
     internal_static_TeamEnterSceneInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_TeamEnterSceneInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TeamEnterSceneInfo_descriptor,
-        new java.lang.String[] { "KAHECAKOMLD", "AbilityControlBlock", "JFAHOBMFLFE", "TeamAbilityInfo", "TeamEntityId", "FOMPMBNENPH", });
+        new java.lang.String[] { "BeyondEntity", "AbilityControlBlock", "JFAHOBMFLFE", "TeamAbilityInfo", "TeamEntityId", "FOMPMBNENPH", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityControlBlockOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.IDAKPKNODGCOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondGraph.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

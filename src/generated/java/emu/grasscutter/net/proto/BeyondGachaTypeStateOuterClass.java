@@ -54,10 +54,10 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
     int getFECHBOOOGJM(int index);
 
     /**
-     * <code>uint32 MJCAEJEEANO = 20001;</code>
-     * @return The mJCAEJEEANO.
+     * <code>uint32 gift_target_uid = 12;</code>
+     * @return The giftTargetUid.
      */
-    int getMJCAEJEEANO();
+    int getGiftTargetUid();
 
     /**
      * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
@@ -172,15 +172,15 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
     }
     private int fECHBOOOGJMMemoizedSerializedSize = -1;
 
-    public static final int MJCAEJEEANO_FIELD_NUMBER = 20001;
-    private int mJCAEJEEANO_ = 0;
+    public static final int GIFT_TARGET_UID_FIELD_NUMBER = 12;
+    private int giftTargetUid_ = 0;
     /**
-     * <code>uint32 MJCAEJEEANO = 20001;</code>
-     * @return The mJCAEJEEANO.
+     * <code>uint32 gift_target_uid = 12;</code>
+     * @return The giftTargetUid.
      */
     @java.lang.Override
-    public int getMJCAEJEEANO() {
-      return mJCAEJEEANO_;
+    public int getGiftTargetUid() {
+      return giftTargetUid_;
     }
 
     public static final int IKBAHAHKOBG_FIELD_NUMBER = 10;
@@ -245,15 +245,15 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       for (int i = 0; i < iKBAHAHKOBG_.size(); i++) {
         output.writeMessage(10, iKBAHAHKOBG_.get(i));
       }
+      if (giftTargetUid_ != 0) {
+        output.writeUInt32(12, giftTargetUid_);
+      }
       if (getFECHBOOOGJMList().size() > 0) {
         output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(fECHBOOOGJMMemoizedSerializedSize);
       }
       for (int i = 0; i < fECHBOOOGJM_.size(); i++) {
         output.writeUInt32NoTag(fECHBOOOGJM_.getInt(i));
-      }
-      if (mJCAEJEEANO_ != 0) {
-        output.writeUInt32(20001, mJCAEJEEANO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -272,6 +272,10 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
             }
             size += 1 * count;
           }
+      if (giftTargetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, giftTargetUid_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < fECHBOOOGJM_.size(); i++) {
@@ -285,10 +289,6 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
               .computeInt32SizeNoTag(dataSize);
         }
         fECHBOOOGJMMemoizedSerializedSize = dataSize;
-      }
-      if (mJCAEJEEANO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, mJCAEJEEANO_);
       }
       return size;
     }
@@ -318,8 +318,8 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
           != other.getBeyondGachaType()) return false;
       if (!getFECHBOOOGJMList()
           .equals(other.getFECHBOOOGJMList())) return false;
-      if (getMJCAEJEEANO()
-          != other.getMJCAEJEEANO()) return false;
+      if (getGiftTargetUid()
+          != other.getGiftTargetUid()) return false;
       if (!getIKBAHAHKOBGList()
           .equals(other.getIKBAHAHKOBGList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -339,8 +339,8 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         hash = (37 * hash) + FECHBOOOGJM_FIELD_NUMBER;
         hash = (53 * hash) + getFECHBOOOGJMList().hashCode();
       }
-      hash = (37 * hash) + MJCAEJEEANO_FIELD_NUMBER;
-      hash = (53 * hash) + getMJCAEJEEANO();
+      hash = (37 * hash) + GIFT_TARGET_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getGiftTargetUid();
       if (getIKBAHAHKOBGCount() > 0) {
         hash = (37 * hash) + IKBAHAHKOBG_FIELD_NUMBER;
         hash = (53 * hash) + getIKBAHAHKOBGList().hashCode();
@@ -482,7 +482,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         BeyondGachaType_ = 0;
         fECHBOOOGJM_ = emptyIntList();
-        mJCAEJEEANO_ = 0;
+        giftTargetUid_ = 0;
         if (iKBAHAHKOBGBuilder_ == null) {
           iKBAHAHKOBG_ = java.util.Collections.emptyList();
         } else {
@@ -544,7 +544,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
           result.fECHBOOOGJM_ = fECHBOOOGJM_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mJCAEJEEANO_ = mJCAEJEEANO_;
+          result.giftTargetUid_ = giftTargetUid_;
         }
       }
 
@@ -574,8 +574,8 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
           }
           onChanged();
         }
-        if (other.getMJCAEJEEANO() != 0) {
-          setMJCAEJEEANO(other.getMJCAEJEEANO());
+        if (other.getGiftTargetUid() != 0) {
+          setGiftTargetUid(other.getGiftTargetUid());
         }
         if (iKBAHAHKOBGBuilder_ == null) {
           if (!other.iKBAHAHKOBG_.isEmpty()) {
@@ -645,6 +645,11 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
                 }
                 break;
               } // case 82
+              case 96: {
+                giftTargetUid_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
               case 120: {
                 int v = input.readUInt32();
                 ensureFECHBOOOGJMIsMutable();
@@ -661,11 +666,6 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
                 input.popLimit(limit);
                 break;
               } // case 122
-              case 160008: {
-                mJCAEJEEANO_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -799,34 +799,34 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private int mJCAEJEEANO_ ;
+      private int giftTargetUid_ ;
       /**
-       * <code>uint32 MJCAEJEEANO = 20001;</code>
-       * @return The mJCAEJEEANO.
+       * <code>uint32 gift_target_uid = 12;</code>
+       * @return The giftTargetUid.
        */
       @java.lang.Override
-      public int getMJCAEJEEANO() {
-        return mJCAEJEEANO_;
+      public int getGiftTargetUid() {
+        return giftTargetUid_;
       }
       /**
-       * <code>uint32 MJCAEJEEANO = 20001;</code>
-       * @param value The mJCAEJEEANO to set.
+       * <code>uint32 gift_target_uid = 12;</code>
+       * @param value The giftTargetUid to set.
        * @return This builder for chaining.
        */
-      public Builder setMJCAEJEEANO(int value) {
+      public Builder setGiftTargetUid(int value) {
 
-        mJCAEJEEANO_ = value;
+        giftTargetUid_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MJCAEJEEANO = 20001;</code>
+       * <code>uint32 gift_target_uid = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMJCAEJEEANO() {
+      public Builder clearGiftTargetUid() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        mJCAEJEEANO_ = 0;
+        giftTargetUid_ = 0;
         onChanged();
         return this;
       }
@@ -1131,11 +1131,11 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032BeyondGachaTypeState.proto\032\017ItemParam." +
-      "proto\"\177\n\024BeyondGachaTypeState\022\032\n\022_beyond" +
-      "_gacha_type\030\005 \001(\r\022\023\n\013FECHBOOOGJM\030\017 \003(\r\022\025" +
-      "\n\013MJCAEJEEANO\030\241\234\001 \001(\r\022\037\n\013IKBAHAHKOBG\030\n \003" +
-      "(\0132\n.ItemParamB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "proto\"\201\001\n\024BeyondGachaTypeState\022\032\n\022_beyon" +
+      "d_gacha_type\030\005 \001(\r\022\023\n\013FECHBOOOGJM\030\017 \003(\r\022" +
+      "\027\n\017gift_target_uid\030\014 \001(\r\022\037\n\013IKBAHAHKOBG\030" +
+      "\n \003(\0132\n.ItemParamB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1147,7 +1147,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
     internal_static_BeyondGachaTypeState_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BeyondGachaTypeState_descriptor,
-        new java.lang.String[] { "BeyondGachaType", "FECHBOOOGJM", "MJCAEJEEANO", "IKBAHAHKOBG", });
+        new java.lang.String[] { "BeyondGachaType", "FECHBOOOGJM", "GiftTargetUid", "IKBAHAHKOBG", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

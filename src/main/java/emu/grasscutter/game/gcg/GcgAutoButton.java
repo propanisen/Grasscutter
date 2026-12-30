@@ -65,6 +65,20 @@ public final class GcgAutoButton {
         return 0;
     }
 
+    /** The client's own name for its version, see {@code ClientVersion}. */
+    public static String versionOf(byte[] login) {
+        try {
+            var input = CodedInputStream.newInstance(login);
+            for (int tag = input.readTag(); tag != 0; tag = input.readTag()) {
+                if (tag == (14 << 3 | 2)) return input.readString();
+                input.skipField(tag);
+            }
+        } catch (IOException ignored) {
+            // then the server's own region data has to do
+        }
+        return "";
+    }
+
     /**
      * Whether a phone or tablet logs in. The script is compiled for the Windows client, so nobody
      * else may get it.

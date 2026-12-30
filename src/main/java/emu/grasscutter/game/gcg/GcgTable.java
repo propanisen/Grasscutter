@@ -85,6 +85,9 @@ final class GcgTable {
     /** What a move of the client became: an answer for the rules or the reason why not. */
     record Move(JsonObject answer, int error) {}
 
+    /** What the player did so far. */
+    final GcgScore score = new GcgScore();
+
     private final int side;
     private final Map<Integer, Integer> guids = new HashMap<>();
     private final Map<Integer, Integer> entities = new HashMap<>();
@@ -215,6 +218,8 @@ final class GcgTable {
         card.tokens.put(HP, number(character, "health"));
         card.tokens.put(MAX_HP, number(character, "maxHealth"));
         card.tokens.put(ENERGY, number(character, "energy"));
+        // Two characters collect something of their own instead of energy.
+        card.variable = text(character, "specialEnergyName");
         card.tokens.put(MAX_ENERGY, number(character, "maxEnergy"));
         aura(card.tokens, number(character, "aura"));
         return card;
@@ -223,6 +228,7 @@ final class GcgTable {
     /** Takes over the whole table, at the start of a game. */
     private void readState(JsonObject state) {
         this.round = number(state, "roundNumber");
+        this.score.round = this.round;
         this.turn = number(state, "currentTurn") + 1;
         var players = list(state, "player");
         for (int who = 0; who < 2; who++) {
@@ -678,6 +684,7 @@ final class GcgTable {
                 number(used, "who") + 1);
         int skill = skillOf(used);
         if (skill == 0) return;
+        if (chosen && number(used, "who") == this.side) this.score.useSkill(skill);
         packs.add(
                 m ->
                         m.setUseSkill(
@@ -692,6 +699,7 @@ final class GcgTable {
             case "changePhase" -> this.changePhase(packs, value);
             case "stepRound" -> {
                 this.round++;
+                this.score.round = this.round;
                 for (var field : this.fields) field.passed = false;
                 packs.add(
                         m -> m.setDuelDataChange(GCGMsgDuelDataChange.newBuilder().setRound(this.round)));
@@ -713,7 +721,11 @@ final class GcgTable {
             case "modifyEntityVar" -> this.modifyVariable(packs, value);
             case "transformDefinition" -> this.transform(packs, value);
             case "resetDice" -> this.resetDice(packs, value);
-            case "damage" -> this.damage(packs, value);
+            case "damage" -> {
+                this.countReaction(value);
+                this.damage(packs, value);
+            }
+            case "applyAura" -> this.countReaction(value);
             case "swapCharacterPosition" -> {
                 var characters = this.fields[who].characters;
                 Collections.swap(
@@ -774,6 +786,10 @@ final class GcgTable {
         this.phase(packs, next, allowed, null);
     }
 
+    private static List<Integer> sorted(List<Integer> dice) {
+        return dice.stream().filter(die -> die != 0).sorted().toList();
+    }
+
     /** The rules say who may do what; the client knows a phase for each of these. */
     private void changeStatus(Packs packs, int who, int status) {
         if (this.first != 0 && this.phase == GCGPhaseType.GCG_PHASE_TYPE_ON_STAGE) return;
@@ -790,6 +806,14 @@ final class GcgTable {
                     default -> this.phase;
                 };
         if (next == null) return;
+        boolean chooses =
+                next == GCGPhaseType.GCG_PHASE_TYPE_REDRAW || next == GCGPhaseType.GCG_PHASE_TYPE_REROLL;
+        boolean later =
+                this.phase == GCGPhaseType.GCG_PHASE_TYPE_MAIN
+                        || this.phase == GCGPhaseType.GCG_PHASE_TYPE_END;
+        // A card lets only the opponent throw again. The client would open that for the player, too, and
+        // never close it.
+        if (chooses && later && who != this.side) return;
         var allowed = new TreeSet<>(this.allowed);
         if (status == 0) allowed.remove(who + 1);
         else {
@@ -797,9 +821,7 @@ final class GcgTable {
             if (next == GCGPhaseType.GCG_PHASE_TYPE_MAIN) this.turn = who + 1;
             allowed.add(who + 1);
             // Both sides swap cards and dice at the same time, whoever the rules name first.
-            if (next != this.phase
-                    && (next == GCGPhaseType.GCG_PHASE_TYPE_REDRAW
-                            || next == GCGPhaseType.GCG_PHASE_TYPE_REROLL)) {
+            if (next != this.phase && chooses && !later) {
                 allowed.add(this.controller());
             }
         }
@@ -904,6 +926,9 @@ final class GcgTable {
                             ? GCGActionType.GCG_ACTION_TYPE_REBOOT
                             : GCGActionType.GCG_ACTION_TYPE_PLAY_CARD,
                     who + 1);
+            if (who == this.side && reasonId != 2) {
+                this.score.played.add(number(value.getAsJsonObject("entity"), "definitionId"));
+            }
             if (who != this.side && reasonId != 2) {
                 this.update(packs, this.read(who, value.getAsJsonObject("entity")));
             }
@@ -946,7 +971,10 @@ final class GcgTable {
 
         boolean played = source == Area.HAND && (reasonId == 6 || reasonId == 7);
         if (reasonId == 2) packs.begin(GCGActionType.GCG_ACTION_TYPE_DRAW, to + 1);
-        else if (played) packs.begin(GCGActionType.GCG_ACTION_TYPE_PLAY_CARD, to + 1);
+        else if (played) {
+            packs.begin(GCGActionType.GCG_ACTION_TYPE_PLAY_CARD, to + 1);
+            if (from == this.side) this.score.played.add(card.id);
+        }
         this.update(packs, card);
         if (owner != 0) {
             packs.add(
@@ -1020,6 +1048,8 @@ final class GcgTable {
             this.token(packs, card, tokenOf(card.id, name), number, GCGReason.GCG_REASON_EFFECT);
             return;
         }
+        // These characters have the usual energy as well, but nothing ever uses it.
+        if (!card.variable.isEmpty() && (name.equals("energy") || name.equals("maxEnergy"))) return;
         switch (name) {
             case "health" ->
                     this.token(
@@ -1045,6 +1075,7 @@ final class GcgTable {
             }
             case "alive" -> {
                 if (number != 0) return;
+                if (card.controller == this.controller()) this.score.defeated++;
                 packs.add(
                         m ->
                                 m.setCharDie(
@@ -1053,7 +1084,10 @@ final class GcgTable {
                                                 .setControllerId(card.controller)));
             }
             default -> {
-                // Counters the rules keep for themselves.
+                // The others are counters the rules keep for themselves.
+                if (!name.isEmpty() && name.equals(card.variable)) {
+                    this.token(packs, card, ENERGY, number, GCGReason.GCG_REASON_ATTACK);
+                }
             }
         }
     }
@@ -1067,6 +1101,13 @@ final class GcgTable {
         } else {
             this.update(packs, card);
         }
+    }
+
+    /** A reaction on a character of the other side counts for the player, whoever set it off. */
+    private void countReaction(JsonObject value) {
+        if (number(value, "reactionType") == 0) return;
+        var target = this.cards.get(this.guid(value, "targetId"));
+        if (target != null && target.controller != this.controller()) this.score.reactions++;
     }
 
     private void damage(Packs packs, JsonObject value) {
@@ -1222,10 +1263,6 @@ final class GcgTable {
                     }
                     m.setAddDice(add);
                 });
-    }
-
-    private static List<Integer> sorted(List<Integer> dice) {
-        return dice.stream().filter(die -> die != 0).sorted().toList();
     }
 
     // --- announced skills --------------------------------------------------------------------

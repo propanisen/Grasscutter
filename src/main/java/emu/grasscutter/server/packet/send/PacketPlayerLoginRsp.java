@@ -6,13 +6,14 @@ import com.google.protobuf.ByteString;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.Grasscutter.ServerRunMode;
 import emu.grasscutter.net.packet.*;
+import emu.grasscutter.net.proto.BeyondLevel._BeyondSandboxVersion;
 import emu.grasscutter.net.proto.PlayerLoginRspOuterClass.PlayerLoginRsp;
 import emu.grasscutter.net.proto.QueryCurrRegionHttpRspOuterClass;
 import emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo;
+import emu.grasscutter.server.game.ClientVersion;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.http.dispatch.RegionHandler;
 import emu.grasscutter.utils.Crypto;
-import java.util.Objects;
 
 public class PacketPlayerLoginRsp extends BasePacket {
 
@@ -21,9 +22,11 @@ public class PacketPlayerLoginRsp extends BasePacket {
     public PacketPlayerLoginRsp(GameSession session) {
         super(PacketOpcodes.PlayerLoginRsp, 1);
 
-        this.setUseDispatchKey(true);
+        // Not the dispatch key: the session's own key is in use since the token answer, and a client
+        // silently drops a message it cannot read.
 
         RegionInfo info;
+        var client = ClientVersion.parse(session.getClientVersion());
 
         if (Grasscutter.getRunMode() == ServerRunMode.GAME_ONLY) {
             if (regionCache == null) {
@@ -48,25 +51,28 @@ public class PacketPlayerLoginRsp extends BasePacket {
 
             info = regionCache.getRegionInfo();
         } else {
-            info = Objects.requireNonNull(RegionHandler.getCurrentRegion()).getRegionInfo();
+            info = RegionHandler.regionInfoOf(client.name());
         }
+
+        var resources = info.getResVersionConfig().toBuilder();
+        if (client.resources() != 0) resources.setVersion(client.resources());
 
         PlayerLoginRsp p =
                 PlayerLoginRsp.newBuilder()
-                        // .setIsUseAbilityHash(true) // true
-                        // .setAbilityHashCode(1844674) // 1844674
-                        // .setGameBiz("hk4e_global")
-                        // .setClientDataVersion(info.getClientDataVersion())
-                        // .setClientSilenceDataVersion(info.getClientSilenceDataVersion())
-                        // .setClientMd5(info.getClientDataMd5())
-                        // .setClientSilenceMd5(info.getClientSilenceDataMd5())
-                        .setResVersionConfig(info.getResVersionConfig())
-                        // .setClientVersionSuffix(info.getClientVersionSuffix())
-                        // .setClientSilenceVersionSuffix(info.getClientSilenceVersionSuffix())
-                        // .setIsScOpen(false)
-                        // .setScInfo(ByteString.copyFrom(new byte[] {}))
-                        // .setRegisterCps("mihoyo")
-                        // .setCountryCode("US")
+                        // The client compares these with its own. With other numbers it stops here
+                        // and never tells its account library who is playing.
+                        .setGameBiz("hk4e_global")
+                        .setClientDataVersion(client.data())
+                        .setClientSilenceDataVersion(client.silenceData())
+                        .setClientMd5(info.getClientDataMd5())
+                        .setClientSilenceMd5(info.getClientSilenceDataMd5())
+                        .setClientVersionSuffix(info.getClientVersionSuffix())
+                        .setClientSilenceVersionSuffix(info.getClientSilenceVersionSuffix())
+                        .setResVersionConfig(resources)
+                        // The editor of Miliastra Wonderland only starts a test play when the program
+                        // next to the game has exactly this version.
+                        .setBeyondSandboxVersion(
+                                _BeyondSandboxVersion.newBuilder().setVersion(ClientVersion.SANDBOX))
                         .build();
 
         this.setData(p.toByteArray());

@@ -48,7 +48,12 @@ public enum MaterialType {
     MATERIAL_ARANARA(41),
     MATERIAL_DESHRET_MANUAL(46),
     /** Read from the item data by name; its real number is not known, so this one is made up. */
-    MATERIAL_PHOTOGRAPH_POSE(-101);
+    MATERIAL_PHOTOGRAPH_POSE(-101),
+    /** These four too. */
+    MATERIAL_GCG_CARD(-102),
+    MATERIAL_GCG_CARD_FACE(-103),
+    MATERIAL_GCG_CARD_BACK(-104),
+    MATERIAL_GCG_FIELD(-105);
 
     private static final Int2ObjectMap<MaterialType> map = new Int2ObjectOpenHashMap<>();
     private static final Map<String, MaterialType> stringMap = new HashMap<>();

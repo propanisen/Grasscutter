@@ -17,7 +17,9 @@ public enum SceneType {
     SCENE_ROOM(3),
     SCENE_HOME_WORLD(4),
     SCENE_HOME_ROOM(5),
-    SCENE_ACTIVITY(6);
+    SCENE_ACTIVITY(6),
+    /** The scene of the game's own level editor. */
+    SCENE_BEYOND_EDIT(8);
 
     private static final Int2ObjectMap<SceneType> map = new Int2ObjectOpenHashMap<>();
     private static final Map<String, SceneType> stringMap = new HashMap<>();

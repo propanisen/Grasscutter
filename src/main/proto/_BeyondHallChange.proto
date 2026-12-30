@@ -1,0 +1,44 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+// 29175
+message _BeyondHallChangeBgmReq {
+  uint32 bgm_id = 2;
+}
+// 8504
+message _BeyondHallChangeBgmRsp {
+  uint32 bgm_id = 6;
+  int32 retcode = 13;
+}
+// 7961
+message _BeyondHallChangeBgmNotify {
+  uint64 hall_guid = 1;
+  uint32 bgm_id = 6;
+}
+// 3831
+message _BeyondHallChangeTagsReq {
+  repeated uint32 tag_list = 4;
+}
+// 21560
+message _BeyondHallChangeTagsRsp {
+  int32 retcode = 11;
+  repeated uint32 tag_list = 14;
+}
+// 24776
+message _BeyondHallChangeTagsNotify {
+  repeated uint32 tag_list = 14;
+  uint64 hall_guid = 15;
+}
+// 27341
+message _BeyondHallChangeDescriptionReq {
+  string description = 7;
+}
+// 29872
+message _BeyondHallChangeDescriptionRsp {
+  string description = 12;
+  int32 retcode = 14;
+}
+// 2072
+message _BeyondHallChangeDescriptionNotify {
+  uint64 hall_guid = 4;
+  string description = 14;
+}

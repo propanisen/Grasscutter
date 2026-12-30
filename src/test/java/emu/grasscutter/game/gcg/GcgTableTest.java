@@ -8,6 +8,8 @@ import emu.grasscutter.net.proto.GCGDuelMessages.*;
 import java.util.*;
 import java.util.concurrent.*;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 
 /** Plays games through the messages of the client. */
 final class GcgTableTest {
@@ -37,6 +39,8 @@ final class GcgTableTest {
         final Set<GCGPhaseType> phases = EnumSet.noneOf(GCGPhaseType.class);
         final Random random;
         int strayDamage;
+        int choices;
+        int opened;
 
         Client(int seed) {
             this.random = new Random(seed);
@@ -59,6 +63,12 @@ final class GcgTableTest {
                 assertFalse(using, "a skill does not end in its pack");
                 for (var message : pack.getMsgListList()) {
                     seen.add(message.getMessageCase());
+                    // The client opens these for the player, so they have to ask for something.
+                    if (message.hasPhaseChange()
+                            && Set.of(GCGPhaseType.GCG_PHASE_TYPE_REDRAW, GCGPhaseType.GCG_PHASE_TYPE_REROLL)
+                                    .contains(message.getPhaseChange().getAfterPhase())
+                            && message.getPhaseChange().getBeforePhase()
+                                    != message.getPhaseChange().getAfterPhase()) opened++;
                     if (message.hasPhaseChange()) phases.add(message.getPhaseChange().getAfterPhase());
                 }
             }
@@ -89,14 +99,23 @@ final class GcgTableTest {
             var duel = table.duel().build();
             var field = duel.getFieldList(0);
             var operation = GCGOperation.newBuilder();
-            switch (request.get("$case").getAsString()) {
+            var kind = request.get("$case").getAsString();
+            if (kind.equals("switchHands") || kind.equals("rerollDice")) choices++;
+            switch (kind) {
                 case "switchHands" ->
                         operation.setOpRedraw(
                                 GCGOperationRedraw.newBuilder()
                                         .addCardList(field.getHandZone().getCardList(1)));
-                case "rerollDice" ->
-                        operation.setOpReroll(
-                                GCGOperationReroll.newBuilder().addDiceIndexList(0).addDiceIndexList(3));
+                case "rerollDice" -> {
+                    // Some cards let you do this later in a round, when some dice are gone.
+                    var places = new ArrayList<Integer>();
+                    for (int i = 0; i < field.getDiceSideListCount(); i++) {
+                        if (field.getDiceSideListValue(i) != 0) places.add(i);
+                    }
+                    operation.setOpReroll(
+                            GCGOperationReroll.newBuilder()
+                                    .addAllDiceIndexList(places.subList(0, Math.min(random.nextInt(3), places.size()))));
+                }
                 case "chooseActive" -> {
                     var alive =
                             field.getCharacterZone().getCardListList().stream()
@@ -259,6 +278,61 @@ final class GcgTableTest {
                                 GCGMessage.MessageCase.ADD_DICE,
                                 GCGMessage.MessageCase.CHAR_DIE)),
                 seen.toString());
+    }
+
+    /** Decks that hold every character and every card a player can have, and all special rules. */
+    @ParameterizedTest
+    @ValueSource(ints = {0, 1, 2, 3})
+    void everyCardLooksTheSameAsInTheRules(int part) throws Exception {
+        List<GcgRules.Deck> decks;
+        try (var in = new java.io.InputStreamReader(getClass().getResourceAsStream("/gcg/all-cards.json"))) {
+            decks = emu.grasscutter.utils.JsonUtils.loadToList(in, GcgRules.Deck.class);
+        }
+        // The first throws are omni dice, so that expensive cards are played too.
+        var dice = Collections.nCopies(15, Collections.nCopies(8, 8));
+        var wrong = new ArrayList<String>();
+        for (int i = part; i < decks.size(); i += 4) {
+            var rule = List.of(GcgSpecialRulesTest.RULE_CARDS.get(i % GcgSpecialRulesTest.RULE_CARDS.size()));
+            var extra = new GcgRules.Extra(rule, null, 1, null, null, null);
+            var mode =
+                    new GcgRules.Mode(
+                            false, false, dice, i % 2 == 0 ? Arrays.asList(extra, null) : Arrays.asList(null, extra), 0);
+            var client = new Client(i);
+            client.match.complete(
+                    GcgRules.start(
+                                    decks.get(i),
+                                    decks.get((i + 7) % decks.size()),
+                                    i,
+                                    List.of(0),
+                                    GcgRules.Skill.EASY,
+                                    mode,
+                                    client)
+                            .get(60, TimeUnit.SECONDS));
+            try {
+                client.end.get(60, TimeUnit.SECONDS);
+            } catch (ExecutionException e) {
+                wrong.add("deck " + i + " with rule " + rule + ": " + e.getCause());
+            }
+        }
+        assertEquals(List.of(), wrong);
+    }
+
+    /** The opponent throws its dice again with a card; the player has nothing to choose then. */
+    @Test
+    void theOpponentThrowsAgainAlone() throws Exception {
+        var cards = new ArrayList<>(Collections.nCopies(15, 332003));
+        cards.addAll(Collections.nCopies(15, 332007));
+        var foe = new GcgRules.Deck(List.of(1102, 1601, 1303), cards, false);
+        for (int seed = 1; seed <= 3; seed++) {
+            var client = new Client(seed);
+            client.match.complete(
+                    GcgRules.start(
+                                    DECKS[0], foe, seed, List.of(0), GcgRules.Skill.NORMAL, GcgRules.Mode.DUEL, client)
+                            .get(60, TimeUnit.SECONDS));
+            client.end.get(60, TimeUnit.SECONDS);
+            assertTrue(client.opened > 1);
+            assertTrue(client.opened <= client.choices, client.opened + " of " + client.choices);
+        }
     }
 
     /** Swapped numbers let the client name the phases but never enter them. */

@@ -169,6 +169,13 @@ public final class GiveCommand implements CommandHandler {
                 }
             }
 
+            if (param.avatarData == null
+                    && BeyondInventorySystem.grant(targetPlayer, param.id, amount)) {
+                CommandOutput.sendTranslatedMessage(
+                        sender, "commands.give.given", amount, target, targetPlayer.getUid());
+                return;
+            }
+
             if (param.recipeId > 0) {
                 if (amount != 1) {
                     CommandOutput.sendMessage(

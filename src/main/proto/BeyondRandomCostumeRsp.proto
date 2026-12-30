@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 2202.
+message BeyondRandomCostumeRsp {
+  bool is_random = 14;
+  int32 retcode = 5;
+}

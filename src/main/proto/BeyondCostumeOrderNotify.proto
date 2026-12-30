@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+// 7.3 number 3156.
+message BeyondCostumeOrderNotify {
+  uint64 avatar_guid = 1;
+  repeated Uint32Pair style_order_list = 15;
+}

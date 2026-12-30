@@ -45,6 +45,7 @@ public final class EntryNotice {
 
         // One short mail per release; the full notes are on the announcements board.
         ReleaseNews.sendIfNew(player);
+        emu.grasscutter.game.beyond.WonderlandGift.sendIfNew(player);
 
         // The welcome banner is for new players only: on every login it just gets in the way.
         if (!firstEntry) return;

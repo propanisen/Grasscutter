@@ -16,8 +16,8 @@ public class HandlerGetBeyondPlayerSocialInfoReq extends PacketHandler {
         int sequence = header == null ? 0 : PacketHead.parseFrom(header).getClientSequenceId();
         var result = _GetBeyondPlayerSocialInfoRsp.newBuilder().setParam(request.getParam());
         for (int uid : request.getPlayerUidListList().stream().distinct().toList()) {
-            if (uid == emu.grasscutter.GameConstants.SERVER_CONSOLE_UID) {
-                result.addBeyondPlayerSocialInfoList(BeyondPlayerProfiles.serverAccount());
+            if (emu.grasscutter.GameConstants.isServerBotUid(uid)) {
+                result.addBeyondPlayerSocialInfoList(BeyondPlayerProfiles.serverAccount(uid));
                 continue;
             }
             var player = BeyondPlayerProfiles.resolve(session, uid);

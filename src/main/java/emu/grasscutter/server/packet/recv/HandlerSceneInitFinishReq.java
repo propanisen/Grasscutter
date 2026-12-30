@@ -1,5 +1,6 @@
 package emu.grasscutter.server.packet.recv;
 
+import emu.grasscutter.game.beyond.BeyondLevelSystem;
 import emu.grasscutter.game.home.HomeWorld;
 import emu.grasscutter.game.player.Player.SceneLoadState;
 import emu.grasscutter.game.player.WidgetPetHelper;
@@ -7,7 +8,6 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.SceneInitFinishReqOuterClass.SceneInitFinishReq;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.*;
-import emu.grasscutter.utils.LuaShell;
 import emu.grasscutter.utils.logging.SilentErrors;
 
 @Opcodes(PacketOpcodes.SceneInitFinishReq)
@@ -81,8 +81,7 @@ public class HandlerSceneInitFinishReq extends PacketHandler {
         WidgetPetHelper.syncEquippedWidget(player);
 
         session.send(new PacketSceneInitFinishRsp(player));
-        // The built-in LuaShell chunk rewrites only the "UID:" prefix, so the UID stays on screen.
-        session.send(new PacketWindSeedClientNotify(LuaShell.getLuaShell()));
+        BeyondLevelSystem.sendLabel(player);
 
         player.setSceneLoadState(SceneLoadState.INIT);
 

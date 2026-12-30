@@ -1,0 +1,861 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// The logic of a player-made Wonderland, as the editor writes it into the file of the level.
+
+message _GraphLevelFile {
+  uint64 guid = 1;
+  uint32 version = 2;
+  _GraphCollection logic = 6;
+  _GraphLevelData data = 7;
+}
+message _GraphCollection {
+  repeated _GraphOwnNode own_node_list = 1;
+  repeated _Graph graph_list = 2;
+}
+message _Graph {
+  uint32 id = 1;
+  repeated _GraphNode node_list = 4;
+  uint32 type = 5; // 0: entity, 1: unit status, 2: class, 3: item
+  repeated _GraphVariable variable_list = 6;
+}
+// A kind of node that only exists in this level
+message _GraphOwnNode {
+  uint32 kind = 2; // 4: sends a signal, 5: waits for a signal, 71002: sends a signal to the script of a player
+  uint32 id = 3;
+  repeated _GraphPin input_list = 5;
+  _GraphOwnNodeDetail detail = 10;
+}
+message _GraphPin {
+  _GraphType type = 4;
+}
+message _GraphOwnNodeDetail {
+  uint32 type = 1;
+  _GraphSignal signal = 11;
+}
+message _GraphSignal {
+  string name = 1;
+}
+message _GraphNode {
+  uint32 index = 1;
+  _GraphReference kind = 2;
+  repeated _GraphInput input_list = 3;
+  repeated _GraphFlow flow_list = 4;
+}
+// category 0: official, 1: made by the player
+message _GraphReference {
+  uint32 category = 1;
+  uint32 id = 2;
+}
+message _GraphInput {
+  uint32 pin = 1;
+  uint32 source_node = 2;
+  uint32 source_pin = 3;
+  _GraphValue value = 4;
+}
+message _GraphFlow {
+  uint32 pin = 1;
+  repeated _GraphTarget target_list = 2;
+}
+message _GraphTarget {
+  uint32 node = 1;
+  uint32 pin = 2;
+}
+message _GraphVariable {
+  uint32 config_id = 1;
+  string key = 2;
+  _GraphValue value = 4;
+  bool is_public = 5;
+  _GraphType type = 6;
+}
+message _GraphType {
+  uint32 type = 1;
+}
+
+message _GraphVector {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+}
+message _GraphNumber {
+  uint32 value = 1;
+}
+message _GraphInt {
+  int32 value = 1;
+}
+message _GraphBool {
+  bool value = 1;
+}
+message _GraphFloat {
+  float value = 1;
+}
+message _GraphString {
+  string value = 1;
+}
+message _GraphVectorValue {
+  _GraphVector value = 1;
+}
+message _GraphReferenceValue {
+  _GraphReference value = 1;
+}
+message _GraphNumberList {
+  repeated uint32 value_list = 1;
+}
+message _GraphIntList {
+  repeated int32 value_list = 1;
+}
+message _GraphBoolList {
+  repeated bool value_list = 1;
+}
+message _GraphFloatList {
+  repeated float value_list = 1;
+}
+message _GraphStringList {
+  repeated string value_list = 1;
+}
+message _GraphVectorList {
+  repeated _GraphVector value_list = 1;
+}
+message _GraphReferenceList {
+  repeated _GraphReference value_list = 1;
+}
+message _GraphValueList {
+  repeated _GraphValue value_list = 1;
+}
+message _GraphValue {
+  uint32 type = 1;
+  _GraphType type_info = 2;
+  oneof detail {
+    _GraphNumber entity = 11;
+    _GraphNumber guid = 12;
+    _GraphInt int = 13;
+    _GraphBool bool = 14;
+    _GraphFloat float = 15;
+    _GraphString string = 16;
+    _GraphNumberList guid_list = 17;
+    _GraphIntList int_list = 18;
+    _GraphBoolList bool_list = 19;
+    _GraphFloatList float_list = 20;
+    _GraphStringList string_list = 21;
+    _GraphVectorValue vector = 22;
+    _GraphNumberList entity_list = 23;
+    _GraphNumber enum = 24;
+    _GraphVectorList vector_list = 25;
+    _GraphNumber faction = 27;
+    _GraphNumber component = 28;
+    _GraphReferenceValue config = 30;
+    _GraphReferenceValue prefab = 31;
+    _GraphReferenceList config_list = 32;
+    _GraphReferenceList prefab_list = 33;
+    _GraphNumberList faction_list = 34;
+    _GraphValueList struct = 35;
+    _GraphValueList struct_list = 36;
+    _GraphValueList dict = 37;
+    _GraphNumberList enum_list = 39;
+    _GraphNumber uid = 40;
+    _GraphNumberList uid_list = 41;
+  }
+}
+
+message _GraphLevelData {
+  repeated _GraphTemplate template_list = 1;
+  repeated _GraphEntity entity_list = 4;
+  repeated _GraphGroup group_list = 6;
+  repeated _GraphPoint point_list = 10;
+  repeated _GraphGlobalTimer global_timer_list = 12;
+  repeated _GraphConfig config_list = 17;
+  repeated _GraphPath path_list = 18;
+  _GraphStarts starts = 13;
+  _GraphLayouts layouts = 16;
+}
+message _GraphConfig {
+  uint32 id = 1;
+  _GraphConfigData data = 2;
+}
+message _GraphConfigData {
+  uint32 type = 1; // 1: unit status
+  _GraphStatus status = 11;
+}
+message _GraphStatus {
+  float duration = 1;
+  bool is_infinite = 2;
+  bool shares_duration = 3; // all stacks end together
+  float added_duration = 4; // for every new stack
+  float max_duration = 5;
+  repeated _GraphReference yield_list = 6; // does not come when one of these is there
+  repeated _GraphReference replace_list = 7; // takes the place of these
+  bool shares_appliers = 8; // stacks from everybody go into the same slot
+  uint32 max_slots = 9;
+  uint32 strategy = 10; // for one slot too many, 0: no, 1: least time left, 2: oldest update, 3: oldest
+  uint32 max_stacks = 11;
+  bool replaces_stacks = 12; // new stacks push out the oldest when there are too many
+  bool records_applier = 13;
+  _GraphReference graph = 14;
+  bool has_max_duration = 18;
+  uint32 icon = 21;
+}
+message _GraphStatuses {
+  repeated _GraphStartStatus status_list = 1;
+}
+message _GraphStartStatus {
+  _GraphReference kind = 1;
+  uint32 count = 2;
+}
+message _GraphPath {
+  int32 id = 1;
+  uint32 type = 2; // 1000: once, 1001: there and back, 1002: again from the start
+  repeated _GraphPathPoint point_list = 3;
+}
+message _GraphPathPoint {
+  int32 id = 1;
+  _GraphVector position = 2;
+  _GraphVector rotation = 3;
+  float seconds = 4; // from the point before
+  uint32 type = 5; // the way to this point, 900: straight, 901: curve
+  bool is_reported = 6;
+  // Where the curve bends
+  _GraphVector arrive = 7;
+  _GraphVector leave = 8;
+}
+message _GraphStarts {
+  repeated _GraphStart start_list = 1;
+  int32 active = 2;
+}
+// Where these players begin
+message _GraphStart {
+  int32 id = 1;
+  repeated uint32 player_guid_list = 2;
+  int32 point = 3;
+}
+message _GraphGlobalTimer {
+  string name = 1;
+  float seconds = 2;
+  uint32 type = 3; // 1: counts down, otherwise up
+}
+message _GraphLayouts {
+  repeated _GraphLayout layout_list = 3; // the first one is shown from the start
+}
+message _GraphLayout {
+  int32 id = 1;
+  repeated _GraphControl control_list = 2;
+}
+message _GraphTemplate {
+  uint32 id = 1;
+  _GraphTemplateData data = 2;
+}
+message _GraphTemplateData {
+  uint32 entity_type = 1;
+  repeated _GraphComponent component_list = 2;
+  repeated _GraphProperty property_list = 3;
+  _GraphGadgetTemplate gadget = 22;
+}
+message _GraphGadgetTemplate {
+  _GraphGadgetBase base = 1;
+}
+message _GraphGadgetBase {
+  uint32 gadget = 1;
+}
+message _GraphEntity {
+  uint32 guid = 1;
+  _GraphReference template = 2;
+  repeated _GraphEntityComponent component_list = 11;
+  repeated _GraphProperty property_list = 12;
+}
+message _GraphEntityComponent {
+  uint32 type = 2;
+  _GraphComponent data = 3;
+}
+message _GraphComponent {
+  uint32 type = 1;
+  bool is_active = 2;
+  _GraphCustomValues custom_values = 11;
+  _GraphMotions motions = 14;
+  _GraphTriggers triggers = 15;
+  _GraphEffects effects = 16;
+  _GraphStatuses statuses = 24;
+  _GraphCountDowns count_downs = 26;
+  _GraphOptions options = 27;
+  _GraphNameplates nameplates = 38;
+  _GraphBubbles bubbles = 39;
+  _GraphSounds sounds = 40;
+}
+message _GraphEffects {
+  repeated _GraphStartEffect effect_list = 1;
+}
+message _GraphStartEffect {
+  int32 number = 1;
+  string mount_point = 2;
+  bool moves_along = 3;
+  bool turns_along = 4;
+  _GraphVector offset = 5;
+  _GraphVector rotation = 6;
+  float scale = 7;
+  _GraphReference reference_8 = 8;
+  repeated int32 number_list = 9;
+  _GraphReference asset = 10;
+  bool has_sound = 11;
+}
+message _GraphSounds {
+  repeated _GraphSound sound_list = 1;
+}
+message _GraphNameplates {
+  repeated _GraphLabel nameplate_list = 1;
+}
+message _GraphBubbles {
+  repeated _GraphLabel bubble_list = 1;
+}
+message _GraphLabel {
+  int32 index = 1;
+  bool is_active = 3;
+  _GraphReference kind = 4;
+}
+message _GraphMotions {
+  repeated _GraphMotionDevice device_list = 3;
+}
+message _GraphMotionDevice {
+  string name = 1;
+  bool is_active = 2;
+  repeated _GraphMotionKind kind_list = 3;
+}
+message _GraphMotionKind {
+  uint32 type = 1; // like in _GraphMover
+  _GraphStraightKind straight = 11;
+  _GraphRotateKind rotate = 12;
+  _GraphPathKind path = 13;
+  _GraphToRotationKind to_rotation = 14;
+  _GraphToPointKind to_point = 15;
+}
+message _GraphStraightKind {
+  float seconds = 1;
+  _GraphVector velocity = 2;
+}
+message _GraphRotateKind {
+  float seconds = 1;
+  float speed = 2;
+  _GraphVector axis = 3;
+}
+message _GraphPathKind {
+  int32 path = 1;
+}
+message _GraphToRotationKind {
+  float seconds = 1;
+  _GraphVector rotation = 2;
+}
+message _GraphToPointKind {
+  _GraphVector position = 1;
+  _GraphVector rotation = 2;
+  uint32 way = 3; // 5500: at once
+  float speed = 4;
+  bool keeps_rotation = 5;
+  uint32 given = 6; // 5601: the time, otherwise the speed
+  float seconds = 7;
+}
+message _GraphCustomValues {
+  repeated _GraphVariable value_list = 1;
+}
+message _GraphCountDowns {
+  repeated string name_list = 1;
+}
+message _GraphTriggers {
+  repeated _GraphTrigger trigger_list = 1;
+}
+message _GraphTrigger {
+  int32 index = 1;
+  bool is_active = 2;
+  repeated uint32 ignored_kind_list = 3; // 0: character, 1: object, 2: monster
+  repeated _GraphArea area_list = 4;
+}
+message _GraphArea {
+  uint32 shape = 1; // 0: box, 1: sphere, 2: capsule, 3: cylinder
+  _GraphBox box = 11;
+  _GraphSphere sphere = 12;
+  _GraphCapsule capsule = 13;
+  _GraphCylinder cylinder = 14;
+}
+message _GraphBox {
+  _GraphVector center = 1;
+  _GraphVector size = 2;
+  _GraphVector rotation = 3;
+}
+message _GraphSphere {
+  _GraphVector center = 1;
+  float radius = 2;
+}
+message _GraphCapsule {
+  _GraphVector center = 1;
+  _GraphVector rotation = 2;
+  float radius = 3;
+  float height = 4;
+}
+message _GraphCylinder {
+  _GraphVector center = 1;
+  float radius = 2;
+  float height = 3;
+  _GraphVector rotation = 4;
+}
+message _GraphOptions {
+  repeated _GraphArea area_list = 1;
+  repeated _GraphOption option_list = 2;
+}
+message _GraphOption {
+  int32 index = 1;
+  string text = 2;
+  bool is_active = 3;
+  uint32 icon = 4;
+}
+message _GraphProperty {
+  uint32 type = 1;
+  _GraphDeployment deployment = 11;
+  _GraphStates states = 12;
+  _GraphMounts mounts = 13;
+  _GraphBorn born = 14;
+  _GraphCollision collision = 15;
+  _GraphFaction faction = 16;
+  _GraphBattle battle = 17;
+  _GraphVisibility visibility = 18;
+  _GraphCreature creature = 19;
+  _GraphTags tags = 27;
+  _GraphLook look = 32;
+}
+message _GraphCollision {
+  bool is_active = 1;
+  bool is_climbable = 2;
+}
+message _GraphVisibility {
+  bool is_visible = 1;
+}
+message _GraphLook {
+  bool is_colored = 1;
+  bool covers_decorations = 2;
+  float opacity = 4;
+  int32 color = 5;
+  uint32 blend = 6;
+  bool has_material = 7;
+  uint32 material = 9;
+  float value_10 = 10;
+  float value_11 = 11;
+  bool is_12 = 12;
+  uint32 kind_14 = 14;
+}
+// Only there when it differs from the usual values
+message _GraphBattle {
+  float health = 1;
+  float attack = 2;
+  float defence = 3;
+  int32 level = 5;
+}
+message _GraphCreature {
+  uint32 kind = 6;
+}
+message _GraphDeployment {
+  _GraphVector position = 1;
+  _GraphVector rotation = 2;
+  _GraphVector scale = 3;
+}
+message _GraphStates {
+  repeated _GraphState state_list = 2;
+}
+message _GraphState {
+  int32 key = 1;
+  int32 value = 2;
+}
+message _GraphMounts {
+  repeated _GraphMount mount_list = 1;
+}
+message _GraphMount {
+  _GraphReference graph = 1; // index and id of the graph
+  repeated _GraphVariable variable_list = 2;
+}
+message _GraphBorn {
+  bool is_born = 1;
+}
+message _GraphFaction {
+  uint32 id = 1;
+}
+message _GraphTags {
+  repeated int32 tag_list = 1;
+}
+message _GraphGroup {
+  string name = 1;
+  repeated uint32 guid_list = 2;
+  bool is_active = 3;
+  int32 id = 4;
+}
+message _GraphPoint {
+  int32 id = 1;
+  _GraphVector position = 2;
+  _GraphVector rotation = 3;
+  repeated int32 tag_list = 4;
+}
+
+// ---- What the server tells the game while a level is played ----
+
+// 401: the level itself, which is no object of the scene
+message _GraphEntityListNotify {
+  repeated _GraphEntityInfo entity_list = 9;
+}
+// 820: a player has chosen an option
+message _GraphOptionReq {
+  uint32 entity_id = 5;
+  int32 option = 14;
+}
+
+// 26046: one option was switched on or off
+message _GraphOptionNotify {
+  _GraphOptionState option = 6;
+  uint32 entity_id = 7;
+}
+
+message _GraphHashedName {
+  oneof detail {
+    string text = 1;
+    uint32 hash = 2;
+  }
+}
+message _GraphCustomValue {
+  string key = 1;
+  _GraphValue value = 2;
+  _GraphHashedName name = 3;
+}
+// 178
+message _GraphCustomValueNotify {
+  _GraphCustomValue value = 8;
+  uint32 entity_id = 12;
+}
+// 8287
+message _GraphComponentActiveNotify {
+  uint32 type = 1;
+  uint32 entity_id = 10;
+  bool is_active = 13;
+}
+// 27574
+message _GraphSwitchNotify {
+  repeated _GraphSwitch switch_list = 6;
+  uint32 type = 7;
+  int32 entity_id = 15;
+}
+message _GraphSwitch {
+  int32 index = 1;
+  bool is_active = 2;
+}
+// 1926
+message _GraphInterfaceNotify {
+  _GraphInterface interface = 7;
+  uint32 entity_id = 13;
+}
+message _GraphInterface {
+  string name = 1;
+  repeated _GraphControl control_list = 2;
+  int32 layout = 3;
+}
+// 25348
+message _GraphControlNotify {
+  _GraphControl control = 1;
+  uint32 entity_id = 5;
+}
+message _GraphControl {
+  int32 index = 1;
+  uint32 status = 2; // 1900: off, 1901: on, 1902: hidden
+}
+
+// Part of SceneEntityInfo (field 24): what an entity is in a Wonderland.
+message _GraphEntityInfo {
+  uint32 entity_id = 1;
+  uint32 entity_type = 2;
+  repeated _GraphComponentInfo component_list = 3;
+  bool has_collision = 5;
+  bool is_climbable = 6;
+  uint32 prefab_id = 7;
+  uint32 guid = 8;
+  bool is_visible = 9;
+  _GraphReference template = 10;
+  _GraphGadgetInfo gadget = 11;
+  _GraphPlayerInfo player = 12;
+  _GraphCharacterInfo character = 13;
+  _GraphCreatureInfo creature = 14;
+  repeated int32 tag_list = 51;
+}
+message _GraphGadgetInfo {
+  uint32 gadget = 1;
+  repeated _GraphState state_list = 2;
+  _GraphVector scale = 3;
+  _GraphLookInfo look = 4;
+}
+message _GraphLookInfo {
+  bool is_colored = 1;
+  int32 color = 2;
+  float opacity = 3;
+  uint32 blend = 4;
+  bool has_material = 5;
+  uint32 material = 6;
+  float value_7 = 7;
+  float value_8 = 8;
+  bool is_9 = 9;
+  uint32 kind_10 = 10;
+}
+message _GraphEffectList {
+  repeated _GraphEffect effect_list = 1;
+}
+message _GraphText {
+  oneof detail {
+    string text = 1;
+    uint32 hash = 2;
+  }
+}
+message _GraphEffect {
+  int32 id = 1;
+  int32 number = 2;
+  string mount_point = 3;
+  bool moves_along = 4;
+  bool turns_along = 5;
+  _GraphVector offset = 6;
+  _GraphVector rotation = 7;
+  float scale = 8;
+  _GraphReference reference_9 = 9;
+  repeated int32 number_list = 10;
+  _GraphText mount_name = 11;
+  _GraphReference asset = 12;
+  bool has_sound = 13;
+}
+// 28542
+message _GraphEffectNotify {
+  _GraphEffect effect = 1;
+  bool is_added = 3;
+  uint32 entity_id = 10;
+}
+message _GraphSoundList {
+  repeated _GraphSoundInfo sound_list = 1;
+}
+message _GraphSoundInfo {
+  _GraphSound sound = 1;
+  bool is_paused = 2;
+}
+message _GraphSound {
+  int32 index = 1;
+  int32 asset = 2;
+  int32 volume = 3;
+  float speed = 4;
+  bool is_loop = 5;
+  float interval = 6;
+  bool is_3d = 7;
+  bool is_8 = 8;
+  float radius = 9;
+  string mount_point = 10;
+  uint32 attenuation = 11;
+  _GraphVector offset = 12;
+}
+// 1878
+message _GraphSoundNotify {
+  int32 index = 2;
+  _GraphSoundInfo sound = 6;
+  bool is_removed = 11;
+  uint32 entity_id = 12;
+}
+// 20876: a sound that is heard once
+message _GraphOneSoundNotify {
+  uint32 entity_id = 5;
+  _GraphSound sound = 7;
+}
+message _GraphStatusSlots {
+  repeated _GraphStatusInfo slot_list = 1;
+}
+message _GraphStatusStack {
+  uint64 start_time = 1;
+}
+message _GraphStatusInfo {
+  uint32 slot_id = 1;
+  _GraphReference kind = 2;
+  repeated _GraphStatusStack stack_list = 3;
+  uint32 applier_entity_id = 4;
+  uint32 stacks = 5;
+  float duration = 7;
+  bool is_infinite = 9;
+  uint64 start_time = 13;
+}
+// 26788
+message _GraphStatusNotify {
+  _GraphStatusInfo slot = 7;
+  uint32 entity_id = 13;
+  uint32 change = 15; // 0: new, 1: over, 2: changed
+}
+// 21008: somebody has read a text bubble to its end
+message _GraphBubbleReq {
+  int32 times = 1;
+  _GraphReference kind = 4;
+  uint32 entity_id = 7;
+}
+// 23017
+message _GraphMusicNotify {
+  uint32 entity_id = 1;
+  _GraphMusic music = 2;
+}
+message _GraphMusic {
+  bool is_playing = 1;
+  int32 track = 2;
+  int32 volume = 3;
+  bool is_loop = 4;
+}
+// 5207
+message _GraphVisibilityNotify {
+  bool is_visible = 11;
+  uint32 entity_id = 12;
+}
+// 27741
+message _GraphCollisionNotify {
+  bool is_climbable = 2;
+  bool has_collision = 12;
+  uint32 entity_id = 13;
+}
+// 25701
+message _GraphLookNotify {
+  uint32 entity_id = 8;
+  _GraphLookInfo look = 10;
+}
+// 21099
+message _GraphNameplateNotify {
+  repeated int32 index_list = 1;
+  repeated _GraphReference kind_list = 9;
+  uint32 entity_id = 10;
+}
+// 1035
+message _GraphBubbleNotify {
+  int32 index = 4;
+  uint32 entity_id = 10;
+  _GraphReference kind = 15;
+}
+message _GraphNameplateInfo {
+  repeated int32 index_list = 1;
+  repeated _GraphReference kind_list = 2;
+}
+message _GraphBubbleInfo {
+  int32 index = 1;
+  _GraphReference kind = 2;
+}
+// The game does not get past the loading screen when one of the parts is missing, an empty one is enough.
+message _GraphPlayerInfo {
+  uint32 uid = 1;
+  _GraphPart part_2 = 2;
+  _GraphInterface interface = 4;
+  _GraphPart part_5 = 5;
+  _GraphPart part_6 = 6;
+  _GraphPart part_7 = 7;
+  _GraphVector part_9 = 9;
+  _GraphPart part_11 = 11;
+  _GraphPart part_13 = 13;
+  _GraphPart part_14 = 14;
+}
+message _GraphPart {}
+message _GraphCreatureInfo {
+  uint32 kind = 1;
+  float scale = 3;
+  repeated _GraphState state_list = 4;
+  _GraphPart part_5 = 5; // has to be there, like those of the player
+}
+message _GraphCharacterInfo {
+  uint32 player_entity_id = 1;
+}
+message _GraphComponentInfo {
+  bool is_active = 1;
+  uint32 type = 2;
+  _GraphCustomValueInfo custom_values = 11;
+  _GraphMoveInfo move = 14;
+  _GraphTriggerInfo triggers = 15;
+  _GraphEffectList effects = 16;
+  _GraphStatusSlots statuses = 24;
+  _GraphClockInfo clocks = 26;
+  _GraphOptionInfo options = 27;
+  _GraphNameplateInfo nameplates = 32;
+  _GraphBubbleInfo bubble = 33;
+  _GraphSoundList sounds = 34;
+}
+message _GraphClockInfo {
+  repeated _GraphClock clock_list = 1;
+}
+message _GraphClock {
+  string key = 1;
+  float duration = 2;
+  uint64 start_time = 3;
+  uint64 pause_time = 4;
+  bool is_countdown = 5;
+  uint32 status = 6; // 1: runs, 2: paused, 3: stopped
+  float added = 7;
+  _GraphHashedName name = 8;
+}
+// 26198
+message _GraphClockNotify {
+  _GraphClock clock = 6;
+  uint32 entity_id = 14;
+}
+message _GraphCustomValueInfo {
+  repeated _GraphCustomValue value_list = 1;
+}
+message _GraphTriggerInfo {
+  repeated _GraphTriggerState trigger_list = 1;
+}
+message _GraphTriggerState {
+  int32 index = 1;
+  repeated uint32 entity_id_list = 2;
+}
+message _GraphOptionInfo {
+  repeated _GraphOptionState option_list = 1;
+}
+message _GraphOptionState {
+  string text = 1;
+  bool is_active = 2;
+  int32 index = 3;
+}
+
+message _GraphQuaternion {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+  float w = 4;
+}
+message _GraphMoveInfo {
+  repeated _GraphMover mover_list = 1;
+  uint64 time = 2;
+  _GraphVector vector_3 = 3;
+  _GraphVector vector_4 = 4;
+  _GraphVector start_position = 5;
+  _GraphVector vector_6 = 6;
+  _GraphQuaternion rotation_7 = 7;
+  _GraphQuaternion rotation_8 = 8;
+}
+message _GraphMover {
+  uint32 type = 1; // 0: straight, 1: turns, 2: path, 3: to a rotation, 4: to a point
+  string name = 2;
+  uint64 start_time = 4; // of the scene, like all times here in milliseconds
+  uint64 duration = 5;
+  uint32 status = 7; // 1: ready, 2: runs, 3: paused, 4: stopped
+  _GraphHashedName key = 8;
+  oneof detail {
+    _GraphStraight straight = 11;
+    _GraphRotate rotate = 12;
+    _GraphOnPath on_path = 13;
+    _GraphToPoint to_point = 14;
+  }
+}
+message _GraphStraight {
+  _GraphVector velocity = 1;
+}
+message _GraphOnPath {
+  _GraphQuaternion rotation = 1;
+  _GraphPathKind path = 2;
+}
+message _GraphRotate {
+  _GraphVector axis = 1;
+  float speed = 2; // degrees a second
+  _GraphQuaternion rotation = 3;
+}
+message _GraphToPoint {
+  _GraphVector velocity = 1;
+  _GraphVector axis = 2;
+  float speed = 3;
+  _GraphQuaternion rotation = 4;
+}
+// 27635
+message _GraphMoveNotify {
+  uint32 entity_id = 9;
+  _GraphMoveInfo move = 11;
+}

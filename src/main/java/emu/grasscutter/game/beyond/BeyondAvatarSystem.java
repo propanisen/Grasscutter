@@ -11,6 +11,7 @@ import emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo;
 import emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail;
 import emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
+import emu.grasscutter.server.packet.send.PacketBeyondCurAvatarNotify;
 import emu.grasscutter.utils.FileUtils;
 import java.io.IOException;
 import java.nio.file.Files;
@@ -147,22 +148,19 @@ public final class BeyondAvatarSystem {
         return builder.setCostumeSet(costumes).build();
     }
 
-    public static Retcode saveOutfit(Avatar avatar, _BeyondCostumeSetInfo value) {
-        return saveOutfit(avatar.getPlayer(), avatar, value);
-    }
-
-    public static Retcode saveOutfit(Player player, Avatar avatar, _BeyondCostumeSetInfo value) {
+    /** Whether every piece is a starter piece or owned, and fits the figure. */
+    static Retcode checkOutfit(Player player, Avatar avatar, _BeyondCostumeSetInfo value) {
         var definition = Definitions.DATA.get(avatar.getAvatarId());
-        if (definition == null
-                || value.getDataIndex() != 0
-                || !validPieces(value.getCostumeSet(), starterPieces(definition), player, avatar.getAvatarId())
-                || !validPieces(value.getMakeupSet(), starterPieces(definition), player, avatar.getAvatarId()))
+        if (definition == null || value.getCostumeSet().getPieceInfoCount() == 0)
             return Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
-        if (value.getCostumeSet().getPieceInfoCount() == 0)
-            return Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
-        avatar.setBeyondCostumeSet(value.toByteArray());
-        avatar.save();
-        return Retcode.RET_SUCC;
+        var allowed = starterPieces(definition);
+        // What the figure already wears was chosen on the creation screen or bought.
+        allowed.addAll(BeyondOutfitPlans.usedPieces(player, avatar));
+        int id = avatar.getAvatarId();
+        return validPieces(value.getCostumeSet(), allowed, player, id)
+                        && validPieces(value.getMakeupSet(), allowed, player, id)
+                ? Retcode.RET_SUCC
+                : Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
     }
 
     private static Set<Integer> starterPieces(Definition definition) {
@@ -244,6 +242,7 @@ public final class BeyondAvatarSystem {
             return Retcode.RET_BEYOND_COSTUME_SETTING_INVALID;
         avatar.setBeyondCostumeSet(value.toBuilder().setDataIndex(0).build().toByteArray());
         avatar.save();
+        BeyondOutfitPlans.created(player, avatar, value);
         return Retcode.RET_SUCC;
     }
 
@@ -285,10 +284,19 @@ public final class BeyondAvatarSystem {
         progress.tryUnlockOpenStates();
     }
 
+    /**
+     * In the halls and in the Wonderlands everybody plays with the figure. It cannot attack, so a
+     * Wonderland may also want the player's own team.
+     */
+    private static boolean usesFigure(Player player) {
+        int sceneId = player.getSceneId();
+        return BeyondHallSystem.isHallScene(sceneId) || BeyondLevelSystem.isFigureScene(sceneId);
+    }
+
     public static Retcode selectAvatar(Player player, long guid) {
         var avatar = player.getAvatars().getAvatarByGuid(guid);
         if (avatar == null) return Retcode.RET_CAN_NOT_FIND_AVATAR;
-        if (BeyondHallSystem.isHallScene(player.getSceneId())) {
+        if (usesFigure(player)) {
             if (avatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP) <= 0)
                 return Retcode.RET_AVATAR_NOT_ALIVE;
             var team = player.getTeamManager();
@@ -309,13 +317,14 @@ public final class BeyondAvatarSystem {
             throw error;
         }
         player.save();
+        player.sendPacket(new PacketBeyondCurAvatarNotify(guid));
         return Retcode.RET_SUCC;
     }
 
     public static void onSceneEntryDone(Player player) {
         var team = player.getTeamManager();
         if (team == null) return;
-        if (!BeyondHallSystem.isHallScene(player.getSceneId())) {
+        if (!usesFigure(player)) {
             if (player.isBeyondPartyActive()) {
                 team.setCurrentCharacterIndex(player.getBeyondPartyPreviousIndex());
                 team.cleanTemporaryTeam();

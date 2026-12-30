@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 27050.
+message BeyondMoveCostumeSetRsp {
+  uint64 avatar_guid = 13;
+  uint32 DIGALAFGCMB = 14;
+  uint32 FKMLAADIGIB = 8;
+  int32 retcode = 4;
+}

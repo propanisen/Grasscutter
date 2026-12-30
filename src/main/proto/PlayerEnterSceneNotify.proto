@@ -6,6 +6,7 @@ import "EnterType.proto";
 import "MKCENPDADHA.proto";
 import "PIJIEDJBGCN.proto";
 import "Vector.proto";
+import "_BeyondLevel.proto";
 import "_LimitedRegionInfo.proto";
 import "_MapLayerInfo.proto";
 import "_MirrorWorldSceneDetail.proto";
@@ -13,7 +14,9 @@ import "_MirrorWorldSceneDetail.proto";
 message PlayerEnterSceneNotify {
   _MirrorWorldSceneDetail _mirror_world_scene_detail = 160;
   Vector prev_pos = 15;
+  _BeyondLevelScene _beyond_level_scene = 119;
   _LimitedRegionInfo _limited_region_info = 1606;
+  _BeyondEditorScene _beyond_editor_scene = 1897;
   string scene_transaction = 332;
   _MapLayerInfo _map_layer_info = 601;
   PIJIEDJBGCN PCBFOAKLMKG = 20000;

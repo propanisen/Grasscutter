@@ -4,11 +4,11 @@ import "ItemParam.proto";
 // Pinned 7.2 reference; unresolved field names retained.
 message _BeyondDoGachaReq {
   uint32 gacha_times = 1;
-  ItemParam OAOMOMBCAFE = 20000;
-  ItemParam GIOPAIBKFCB = 20001;
+  ItemParam OAOMOMBCAFE = 14;
+  ItemParam GIOPAIBKFCB = 6;
   uint32 _beyond_gacha_type = 4;
   uint32 verify_code = 11;
-  ItemParam IGPFJLHLBJG = 20003;
+  ItemParam IGPFJLHLBJG = 15;
   uint32 schedule_id = 9;
-  uint32 MJCAEJEEANO = 20004;
+  uint32 gift_target_uid = 3;
 }

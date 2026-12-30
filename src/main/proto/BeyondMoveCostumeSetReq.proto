@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 25968 (move an outfit plan in the list).
+message BeyondMoveCostumeSetReq {
+  uint64 avatar_guid = 3;
+  uint32 DIGALAFGCMB = 14;
+  uint32 FKMLAADIGIB = 6;
+}

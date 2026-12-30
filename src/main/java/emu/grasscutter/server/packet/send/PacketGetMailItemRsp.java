@@ -1,6 +1,7 @@
 package emu.grasscutter.server.packet.send;
 
 import emu.grasscutter.data.GameData;
+import emu.grasscutter.game.beyond.BeyondInventorySystem;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.mail.Mail;
@@ -30,10 +31,16 @@ public class PacketGetMailItemRsp extends BasePacket {
 
                 // Validate the whole message before inventory can admit any of its attachments.
                 List<GameItem> attachments = new ArrayList<>();
+                // The Miliastra items have their own inventory.
+                List<Mail.MailItem> wonderland = new ArrayList<>();
                 try {
                     for (Mail.MailItem mailItem : message.itemList) {
                         if (mailItem == null)
                             throw new IllegalArgumentException("Missing attachment");
+                        if (BeyondInventorySystem.isMiliastraItem(mailItem.itemId)) {
+                            wonderland.add(mailItem);
+                            continue;
+                        }
                         attachments.addAll(
                                 InventoryGrantBuilder.create(
                                         GameData.getItemDataMap().get(mailItem.itemId),
@@ -46,8 +53,11 @@ public class PacketGetMailItemRsp extends BasePacket {
                 }
 
                 var received =
-                        player.getInventory().addItems(attachments, ActionReason.MailAttachment);
-                if (!received.allAccepted()) {
+                        attachments.isEmpty()
+                                ? null
+                                : player.getInventory()
+                                        .addItems(attachments, ActionReason.MailAttachment);
+                if (received != null && !received.allAccepted()) {
                     refusal =
                             received.entries().isEmpty()
                                     ? Retcode.RET_FAIL_VALUE
@@ -60,6 +70,12 @@ public class PacketGetMailItemRsp extends BasePacket {
                     continue;
                 }
 
+                if (!wonderland.isEmpty()) {
+                    var amounts = new LinkedHashMap<Integer, Integer>();
+                    for (var item : wonderland)
+                        amounts.merge(item.itemId, item.itemCount, Integer::sum);
+                    BeyondInventorySystem.grant(player, amounts);
+                }
                 message.isAttachmentGot = true;
                 player.replaceMailByIndex(mailId, message);
                 claimedMessages.add(message);

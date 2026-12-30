@@ -1,0 +1,9 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27509
+// Makes one outfit part or a whole set from an owned catalogue.
+message BeyondMakeCostumeReq {
+  uint32 outfit_id = 6; // a part or a set
+  uint32 drawing_id = 9;
+}

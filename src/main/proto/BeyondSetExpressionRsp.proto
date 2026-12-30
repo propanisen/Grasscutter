@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondExpressionInfo.proto";
+
+// 7.3 number 8847.
+message BeyondSetExpressionRsp {
+  uint64 avatar_guid = 8;
+  repeated _BeyondExpressionInfo expression_list = 1;
+  int32 retcode = 4;
+}

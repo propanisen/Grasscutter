@@ -36,11 +36,30 @@ public final class GcgRules {
      * @param adventure the opponent has no dice; it announces its skills before every round
      * @param fixedHand nobody swaps cards at the start
      * @param dice what the player throws in turn, in the numbers of the rules; then it is random
+     * @param extra what lies on the table at the start, for the player and the opponent; or empty
      * @param first the character that already stands in front for the player, or 0 for a free choice
      */
-    public record Mode(boolean adventure, boolean fixedHand, List<List<Integer>> dice, int first) {
-        public static final Mode DUEL = new Mode(false, false, List.of(), 0);
+    public record Mode(boolean adventure, boolean fixedHand, List<List<Integer>> dice, List<Extra> extra, int first) {
+        public static final Mode DUEL = new Mode(false, false, List.of(), List.of(), 0);
     }
+
+    /**
+     * What a special rule gives one side at the start.
+     *
+     * @param support cards in the support zone
+     * @param status what every character carries
+     * @param energy for every character
+     * @param charged energy for single characters: [character, energy]
+     * @param equip cards for single characters: [character, card]
+     * @param immune characters that cannot be frozen or stunned
+     */
+    public record Extra(
+            List<Integer> support,
+            List<Integer> status,
+            int energy,
+            List<List<Integer>> charged,
+            List<List<Integer>> equip,
+            List<Integer> immune) {}
 
     /** What a game tells the server. Every method runs on the rules' own thread. */
     public interface Listener {

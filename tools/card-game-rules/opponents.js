@@ -43,6 +43,7 @@ const infusion = (element) =>
 const summon = (id, ...parts) => define("summon", id, ...parts);
 const combatStatus = (id, ...parts) => define("combatStatus", id, ...parts);
 const team = part("listenTo", ["samePlayer"]);
+const everybody = part("listenTo", ["all"]);
 const usage = (count, ...parts) => part("usage", [count], ...parts);
 const byHand = part("autoDecrease", [false]);
 const once = (name) => usage(1, part("name", [name]));
@@ -358,6 +359,10 @@ const becomesWitch = (seal) => [
 ];
 const wait = () => {};
 
+/** What a whopperflower pretends to be: these look like real cards, but with wrong values. */
+const DISGUISES = Array.from({ length: 15 }, (_, i) => 133085 + i);
+for (const id of DISGUISES) define("eventCard", id, part("undiscoverable"), act(wait));
+
 /** What a skill does: a function for skills to use, a list of parts for passive ones. */
 const SPECIAL = {
   21026: becomesWitch(smallWitch),
@@ -468,6 +473,25 @@ const SPECIAL = {
   33064: startsWithEnergy(),
   33072: hits(Pyro, 1, gains(truncheon)),
   33074: shutsDown(OUSIA),
+  33094: [part("variable", ["asks", 0], part("visible", [false])), part("variable", ["fooled", 0], part("visible", [false])),
+    on("actionPhase", act((c) => {
+      const cards = c.state.data.entities;
+      const real = c.randomSubset(c.allCardDefinitions((card) => ["eventCard", "support", "equipment"].includes(card.type)), 2);
+      c.self.variables.asks = 1;
+      c.emitEvent("requestSelectCard", c.skillInfo, 1 - c.self.who,
+        { type: "createHandCard", cards: c.shuffle([...real, cards.get(c.random(DISGUISES))]) });
+    })),
+    on("handCardInserted", everybody,
+      when((c) => c.self.variables.asks && c.e.who !== c.self.who && DISGUISES.includes(c.e.entity.definition.id)),
+      act((c) => {
+        c.self.variables.fooled = 1;
+        c.gainEnergy(1, c.self);
+      })),
+    // Nothing says that the disguise stays in the hand, and it has no effect of its own.
+    on("selectCard", everybody, when((c) => c.self.variables.asks && c.e.who !== c.self.who), act((c) => {
+      c.self.variables.asks = 0;
+      if (c.self.variables.fooled) for (const card of c.oppPlayer.hands) if (DISGUISES.includes(card.definition.id)) c.dispose(card);
+    }))],
   33082: sweeps(1, Pyro, 1),
   33083: hits(Pyro, 2, gains(combinedFire)),
   33084: shutsDown(PNEUMA),
@@ -575,3 +599,135 @@ for (const { id, health, energy, tags, skills } of characters) {
     part("energy", [energy]), part("skills", [
       ...skills.map((skill) => skill.id), ...(skills.some((skill) => ONCE.has(skill.id)) ? [memory] : [])]));
 }
+
+// --- the special rules of duels --------------------------------------------------------------
+// Cards that lie on the table from the start, see levels.py. "own" is the side they lie on.
+
+// They are no cards to be drawn when a rule asks for a random one.
+const support = (id, ...parts) => define("support", id, part("undiscoverable"), ...parts);
+const each = (id, action) => support(id, on("actionPhase", act(action)));
+
+/** The active characters of both sides get wet, burn and so on. */
+const weather = (id, element) => each(id, (c) => {
+  c.apply(element, $.my.active);
+  c.apply(element, $.opp.active);
+});
+weather(421001, Hydro);
+weather(421006, Cryo);
+weather(421007, Dendro);
+weather(421008, Pyro);
+weather(421009, Electro);
+each(421003, (c) => c.apply(Hydro, $.my.active));
+each(422033, (c) => c.gainEnergy(1, $.my.character));
+
+support(421005, on("useSkill", team, oncePerRound("blown"), act((c) => c.switchActive($.my.next))));
+support(421012, on("declareEnd", everybody, oncePerRound("punished"),
+  act((c) => c.damage(Piercing, 1, c.e.who === c.self.who ? $.my.character : $.opp.character))));
+
+support(422002,
+  on("increaseSkillDamage", team, when((c) => c.e.source.isActive()), act((c) => c.e.increaseDamage(2))),
+  on("defeated", team, usage(2), act(() => {})));
+
+const lastingShield = status(402001, part("shield", [2, 4]));
+const fury = status(403008, part("variable", ["layer", 1], part("append", [2])),
+  on("increaseSkillDamage", act((c) => c.e.increaseDamage(c.getVariable("layer")))));
+support(422005, part("variable", ["down", 0], part("visible", [false])),
+  on("defeated", team, act((c) => c.addVariable("down", 1))),
+  on("endPhase", act((c) => {
+    for (let i = c.getVariable("down"); i > 0; i--) {
+      c.characterStatus(lastingShield, $.my.character);
+      c.characterStatus(fury, $.my.character);
+    }
+    c.setVariable("down", 0);
+  })));
+
+/** The abyss mages and what surrounds them: the skill that starts it, and the ward. */
+const WARDS = new Map([[31034, cryoWard], [32014, hydroWard], [33014, pyroWard], [34044, electroWard]]);
+const mages = new Map(characters.flatMap(({ id, skills }) =>
+  skills.filter((skill) => WARDS.has(skill.id)).map((skill) => [id, WARDS.get(skill.id)])));
+support(422006, on("useSkill", team, act((c) => {
+  const mage = c.e.skillCaller;
+  const lost = mages.get(mage.definition.id);
+  if (lost && !mage.hasStatus(lost)) c.characterStatus(lost, mage);
+})));
+
+const HILICHURLS = [303211, 303212, 303213, 303214];
+each(422070, (c) => {
+  const free = HILICHURLS.filter((id) => !c.query($.my.summon.def(id)));
+  c.summon(c.random(free.length ? free : HILICHURLS));
+});
+
+/** Counts down with every skill of its side; main.js ends the game when nothing is left. */
+const candle = (id, points) => support(id, part("variable", ["candle", points]),
+  on("useSkill", team, when((c) => c.getVariable("candle") > 0), act((c) => c.addVariable("candle", -1))));
+candle(422007, 4);
+candle(422008, 5);
+
+support(422010, on("dealReaction", team, act((c) => c.heal(2, $.my.character))));
+
+const protection = combatStatus(402027, part("shield", [2, 99]));
+support(422049, on("playCard", everybody, when((c) => c.e.who !== c.self.who), act((c) => c.combatStatus(protection))));
+support(422053, on("increaseSkillDamage", team, act((c) => c.e.increaseDamage(1))));
+
+status(403002, on("deductOmniDice", when((c) => c.e.isSkillOrTalentOf(master(c))), oncePerRound("easy"),
+  act((c) => c.e.deductOmniCost(1))));
+
+status(402002, on("increaseSkillDamage", team, when((c) => c.e.source.isActive()),
+  act((c) => c.e.increaseDamage(2))));
+/** Only says who starts with the stone; levels.py puts it on the character. */
+support(422011);
+
+support(422062, on("selectCard", everybody, when((c) => c.e.who !== c.self.who), act((c) => {
+  const flower = c.queryAll($.my.character).find((ch) => ch.variables.fooled);
+  if (!flower) return;
+  flower.variables.fooled = 0;
+  c.damage(Pyro, 2, $.opp.character);
+})));
+
+/** Everyone on the other side carries the element, and right after that once more. */
+const twice = (id, element) => each(id, (c) => {
+  c.apply(element, $.opp.character);
+  c.apply(element, $.opp.character);
+});
+twice(422071, Cryo);
+twice(422072, Electro);
+
+/** Counts reactions; main.js ends the game at the sixth. */
+support(422012, part("variable", ["entwined", 0], part("range", [6])),
+  on("damaged", everybody, when((c) => c.e.reactions.length), act((c) => c.addVariable("entwined", 1))));
+
+/** Takes the damage for its side; main.js ends the game when it is gone. */
+support(423005, part("variable", ["endurance", 20]),
+  on("decreaseDamaged", team, act((c) => {
+    const blocked = Math.min(c.e.value, c.getVariable("endurance"));
+    c.e.decreaseDamage(blocked);
+    c.addVariable("endurance", -blocked);
+    if (c.getVariable("endurance") <= 0) c.dispose();
+  })));
+
+support(423007, on("defeated", everybody, when((c) => c.e.target.who !== c.self.who), act((c) => {
+  c.generateDice(DiceType.Omni, 1);
+  c.drawCards(1);
+})));
+
+const shielded = $.my.combatStatus.tag("shield").union($.typeStatus.tag("shield").at($.my.active));
+support(423008,
+  on("actionPhase", when((c) => c.query(shielded)), act((c) => {
+    c.generateDice(DiceType.Omni, 2);
+    c.drawCards(2);
+  })),
+  on("deductOmniDiceCard", oncePerRound("cheaper"), act((c) => c.e.deductOmniCost(2))));
+
+support(423009,
+  on("deductOmniDiceSwitch", part("usage", ["perRound", 2], part("name", ["quick"])), act((c) => c.e.deductOmniCost(1))),
+  on("increaseSkillDamage", team, when((c) => c.isUsingPlungingSkill(c.e.via)), act((c) => c.e.increaseDamage(2))));
+
+support(423011, on("increaseSkillDamage", team, when((c) => c.e.source.health <= 6), act((c) => c.e.increaseDamage(2))));
+
+support(423012, part("variable", ["extension", 0]),
+  on("damaged", everybody, when((c) => c.e.target.who !== c.self.who && c.e.reactions.length), act((c) => {
+    c.addVariable("extension", 1);
+    if (c.getVariable("extension") < 3) return;
+    c.addVariable("extension", -3);
+    c.damage(Piercing, 4, $.opp.character);
+  })));

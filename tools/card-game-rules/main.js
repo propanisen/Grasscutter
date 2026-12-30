@@ -12,6 +12,54 @@ import { createFoe } from "./foe.js";
 setAsyncContext(false);
 
 const games = new Map();
+
+/**
+ * Lays the cards of a special rule on the table before the game starts.
+ *
+ * @param extra for each side {support: [ids], status: [ids for every character], energy,
+ *     charged: [[character id, energy]], equip: [[character id, card id]], immune: [character ids]}
+ */
+function layOut(state, extra) {
+  const kind = Object.getOwnPropertySymbols(state)[0];
+  let id = state.iterators.id;
+  const make = (number) => {
+    const definition = state.data.entities.get(number);
+    if (!definition) throw new Error(`Unknown card ${number}`);
+    return {
+      [kind]: "entity", id: id--, definition, entryStatus: state.players[0].characters[0].entryStatus,
+      variables: Object.fromEntries(Object.entries(definition.varConfigs).map(([name, { initialValue }]) => [name, initialValue])),
+      attachments: [],
+    };
+  };
+  extra.forEach((side, who) => {
+    if (!side) return;
+    const player = state.players[who];
+    for (const card of side.support ?? []) player.supports.push(make(card));
+    for (const character of player.characters) {
+      const own = character.definition;
+      const { variables, entities } = character;
+      for (const card of side.status ?? []) entities.push(make(card));
+      if (side.immune?.includes(own.id)) entities.push(make(100));
+      const energy = (side.energy ?? 0) + (side.charged?.find(([who]) => who === own.id)?.[1] ?? 0);
+      if (energy) variables.energy = Math.min(variables.maxEnergy, variables.energy + energy);
+    }
+    for (const [character, card] of side.equip ?? []) {
+      player.characters.find((c) => c.definition.id === character)?.entities.push(make(card));
+    }
+  });
+  state.iterators.id = id;
+}
+
+/** Who has won by a special rule, or -1. "guarded" are the sides that must not lose their fulcrum. */
+function wonByRule(state, guarded) {
+  for (const who of [0, 1]) {
+    const { supports } = state.players[who];
+    if (supports.some((card) => card.variables.candle === 0 || card.variables.entwined >= 6)) return who;
+    if (guarded[who] && !supports.some((card) => card.definition.id === FULCRUM)) return 1 - who;
+  }
+  return -1;
+}
+const FULCRUM = 423005;
 let events = [];
 
 globalThis.gcg = {
@@ -31,16 +79,23 @@ globalThis.gcg = {
    * @param decks JSON: two of {characters: [3 ids], cards: [30 ids], noShuffle}
    * @param watched JSON: the sides players sit on; the bot plays the others
    * @param skill "easy", "normal" or "hard"
-   * @param mode JSON: {adventure, fixedHand, dice}, see GcgRules.Mode
+   * @param mode JSON: {adventure, fixedHand, dice, extra}, see GcgRules.Mode
    */
   start(id, decks, seed, watched, skill, mode) {
     const sides = JSON.parse(watched);
-    const { adventure = false, dice = [], ...rest } = JSON.parse(mode ?? "{}");
+    const { adventure = false, dice = [], extra = [], ...rest } = JSON.parse(mode ?? "{}");
     // Without cards there is nothing to swap either.
     const fixedHand = rest.fixedHand || !JSON.parse(decks)[0].cards.length;
-    const game = new Game(Game.createInitialState({
+    const table = Game.createInitialState({
       data: getData(), decks: JSON.parse(decks), randomSeed: seed,
-    }));
+    });
+    layOut(table, extra);
+    const game = new Game(table);
+    const guarded = [0, 1].map((who) => !!extra[who]?.support?.includes(FULCRUM));
+    game.onPause = async (state) => {
+      const winner = wonByRule(state, guarded);
+      if (winner >= 0 && state.phase !== "gameEnd") game.giveUp(1 - winner);
+    };
     if (dice.length) {
       // A lesson talks about certain dice, so the player has to throw them.
       const throws = [...dice];
@@ -58,11 +113,11 @@ globalThis.gcg = {
     const entry = { game, auto: [!sides.includes(0), !sides.includes(1)], waiting: [null, null], started: [false, false] };
     const play = (who, request) => {
       // Who lets the server play does not want its mistakes.
-      if (who !== 1) return bot(WEIGHTS, who, request, states[who], 0);
-      if (!foe) return bot(WEIGHTS, who, request, states[who], SKILL[skill] ?? 0);
+      if (who !== 1) return bot(WEIGHTS, who, request, states[who], { tunes: true });
+      if (!foe) return bot(WEIGHTS, who, request, states[who], { mistakes: SKILL[skill] ?? 0 });
       const answer = foe.play(request, states[who]);
       if (answer) return answer.used ? (tell("intentionDone", 0, answer.used), answer.move) : answer.move;
-      return bot(WEIGHTS, who, request, states[who], 0);
+      return bot(WEIGHTS, who, request, states[who]);
     };
     // What the client of an adventure does not know: swapped cards and the dice of the opponent.
     const hidden = ({ $case, value: m }) => $case === "handleEvent"
@@ -76,6 +131,13 @@ globalThis.gcg = {
         // Most notifications only say that a rule was looked at. The table itself is big: it goes
         // along at the start and with every request.
         const mutation = data.mutation.filter((m) => !hidden(m.mutation ?? m));
+        // A card out of the opponent's hand is reported face down, but its new owner may see it.
+        for (const m of mutation) {
+          const { $case, value } = m.mutation ?? m;
+          if ($case !== "moveEntity" || value.fromWho === value.toWho || value.toWho !== who || value.entity.definitionId) continue;
+          const seen = data.state.player[who].handCard.find((card) => card.id === value.entity.id);
+          if (seen) value.entity = seen;
+        }
         if (foe && mutation.some((m) => (m = m.mutation ?? m).$case === "changePhase" && m.value.newPhase === 3 && m.value.hasChange)) {
           tell("intention", who, foe.plan(data.state.player[1]));
         }

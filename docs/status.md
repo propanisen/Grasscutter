@@ -117,21 +117,35 @@ the map follows is not tested yet.
 | ❔ | Stygian Onslaught | |
 | ✅ | Serenitea Pot | Played on 7.3: entering and leaving (over the map), building and saving outside and in the main house, companions with their Companionship EXP, Realm Currency, the Realm Depot, making and cancelling furnishings, the Trust Rank rewards up to rank 10, and changing the realm to Natlan and Nod-Krai, with building and saving there too. Gardening works: sowing, sprouts, ripe plants and harvesting. Paimon can be placed as a companion and talks. The travelling salesman sells his goods. The music of the main house can be changed, stays after leaving, and more songs can be unlocked. Not tested yet: clearing a bed, the music outside, visits by friends. |
 | 🟡 | Hangout Events | All 19 chapters are built in. A server-side test reaches all 102 endings; in the game only the start of Kaeya's chapter is tested. After giving up in the middle, story variables from earlier talks are not sent back to the game. |
-| 🟡 | Card game (Genius Invokation TCG) | Diona's four lessons, the first duel against Sucrose and duels against opponents in the world are won in the game, also with autoplay. Missing: own decks (every duel uses the starting deck), card shop, rewards, card levels, invitation duels, weekly guests, duels between players. Some opponents have no rules yet. Duels are tested on Android too. |
+| 🟡 | Card game (Genius Invokation TCG) | Tested in the game: Diona's four lessons, duels against opponents in the world, a tavern challenge, building and sharing decks, the TCG Player's Manual, the weekly guests in the Cat's Tail, Proficiency and Dynamic Skins, the card shop, invitation duels with Diona, Kaeya and Sucrose, the duel in a world quest, and autoplay. Outside the game, all 137 duels with special rules ran through and every action card was played once without an error; not every effect is compared with its text. Not tested yet: the regulars, most of the special rules in the game. Duels between players and the Arena of Champions are untested; nothing has been built for them yet. Duels are tested on Android too. |
 | 🟡 | Imaginarium Theater | All seasons from July 2024 to December 2026 are built in. Played with enemies defeated by command: July 2024 completely in the hard mode, acts 4 to 10 of December 2026 in the Lunar mode, a lost act, and a fight with a friend's guest character. The other seasons are not played. Missing: support from the audience, wish list and exchange of Lunar Arcana cards. The explanation of the extra challenges comes up every time. |
 | 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3. Fishing works: the world quest "Exploding Population" is played to its end on 7.3, with casting, the bite, the pull and the catch at both of its spots. The ordinary spots at Cider Lake and Luhua Pool work too; the game switches to the Traveler for it and back. The data has no spots from Fontaine on. Not tested yet: the other ordinary spots, most baits, the fish that return after a while. |
 
 **Miliastra Wonderland (7.3):**
-- Works in the game: making the Wonderland figure (it stays after a new login), the hall with
-  the figure, the Wonderland level in the profile, the Miliastra merchant with its tabs and
-  goods. Bought goods show "maximum quantity" and cannot be bought twice.
-- Goods are paid with Primogems for now. The Wonderland currencies (1,000,000 each, given once
-  per account) are held by the server but not shown by the game yet.
-- The game goes into the hall by itself only right after the figure is made. After that, use
-  `/gm wonderland` (and again to go back to Teyvat; not yet tested in the game).
-- Known bugs: the outfit screen (Look-Kombi) shows "no clothing" and cannot be left; a new
-  login gets out of it. "Popular Wonderlands" says the data could not be loaded. Bought bundles are not
-  unpacked. No levels, editor, tasks or rewards.
+- Works in the game: making the Wonderland figure, the hall and the way back to Teyvat, the hall menu
+  with the people in it, the Miliastra merchant, and the outfit screen with trying on, buying and up
+  to 50 outfit plans.
+- Wishes: the 20 event wishes and the standard wish, single and ten at once, with the published
+  chances, copies that become shards or materials, choosing the next outfit catalogue, and making
+  outfits from catalogues. Not tested in the game yet: whether the chosen catalogue really comes next,
+  and making single parts.
+- Own halls: name, description, password (also a wrong one) and invitations, tested with two players.
+- Playing Wonderlands from the list, with a finish, a time and a reward. They are files on the server:
+  [Build and share Wonderlands](wonderlands.md). The ones on the official servers cannot be loaded.
+- "My Miliastra Wonderland" opens the level editor of the game: building, saving, the test play,
+  uploading, taking back, and playing an uploaded level from the list. The test play needs the
+  Miliastra Sandbox on the PC, see [The level editor](level-editor.md). Deleting an uploaded
+  level is not tested. Uploaded levels are not reviewed, they are there at once.
+- Node graphs of the editor: this server runs about 300 of the 503 node kinds. Played in the game:
+  a quiz from start to end (tabs, custom variables, a text box, a timer, the end of a game), signals,
+  creatures, start points, and objects that move, turn or follow a path. Built but not tested in the
+  game: global timers, switching layouts, health and reviving, the inventory, classes, deployment
+  groups, unit status, effects and sounds. Missing are among others fights and skills of the figure,
+  shops, cameras and vehicles; the log names each node that a level uses and the server does not know.
+- At the end of a level from the editor the game shows whether it is won or lost, and players come
+  back to the hall by themselves. The table with the results is missing.
+- Not tested: playing together in one Wonderland. Missing: wishing for friends.
+- The way into the hall is `/gm wonderland`.
 
 **Domains:**
 - Dvalin's weekly boss domain works, with both phases and the reward.

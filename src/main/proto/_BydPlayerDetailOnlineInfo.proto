@@ -12,12 +12,12 @@ message _BydPlayerDetailOnlineInfo {
     HHKELHAFBIE_DUNGEON = 2;
     HHKELHAFBIE_EDIT = 3;
   }
-  DEDHCCHNKEO MKODMDPGDHK = 20001;
-  KFMCDDAIOML JGJNGLBJLJO = 20002;
-  uint64 JKBOBLJFKBP = 20003;
-  _BydPlayerDetailOnlineInfo.HHKELHAFBIE JCEIDIDBFHM = 20000;
+  DEDHCCHNKEO hall = 3;
+  KFMCDDAIOML level = 6;
+  uint64 JKBOBLJFKBP = 8;
+  _BydPlayerDetailOnlineInfo.HHKELHAFBIE player_state = 1;
   bool is_in_team = 2;
   bool LEGKLKCNKJB = 5;
-  uint64 LBFGNBPFNIH = 20004;
-  uint64 HPLGJAAJOGG = 20005;
+  uint64 LBFGNBPFNIH = 7;
+  uint64 HPLGJAAJOGG = 4;
 }

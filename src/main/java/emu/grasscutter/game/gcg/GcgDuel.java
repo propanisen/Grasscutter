@@ -135,6 +135,7 @@ final class GcgDuel implements GcgRules.Listener {
             this.match.thenAccept(game -> game.answer(SIDE, first));
             return;
         }
+        this.thinking = request.get("$case").getAsString().equals("action") ? THINKING : GLANCE;
         this.waiting = true;
         this.preview = this.table.preview();
         if (this.turn != null) {
@@ -297,6 +298,12 @@ final class GcgDuel implements GcgRules.Listener {
         this.match.thenAccept(game -> game.giveUp(SIDE));
     }
 
+    /** The other side gives up. */
+    synchronized void win() {
+        if (this.ended || this.gaveUp) return;
+        this.match.thenAccept(game -> game.giveUp(1 - SIDE));
+    }
+
     /** Lets the server play the player's cards, or gives them back. */
     synchronized void setAuto(boolean on) {
         this.auto = on;
@@ -304,6 +311,11 @@ final class GcgDuel implements GcgRules.Listener {
 
     /** What a player needs to look at a move and decide on the next one. */
     private static final long THINKING = 1500;
+
+    /** The same for swapping cards and throwing dice again, where nothing happened on the table. */
+    private static final long GLANCE = 300;
+
+    private long thinking = THINKING;
 
     /** About how long the client shows a step, measured in the game. */
     private static long shown(GCGMessagePack pack) {
@@ -324,10 +336,14 @@ final class GcgDuel implements GcgRules.Listener {
     /** Makes the player's move when the client has shown everything before it. */
     private void playOn(long now) {
         if (!this.auto || !this.open || !this.waiting || this.ended) return;
-        if (now < this.showing + THINKING) return;
+        if (now < this.showing + this.thinking) return;
         this.waiting = false;
         this.preview = null;
         this.match.thenAccept(game -> game.answer(SIDE, null));
+    }
+
+    synchronized GcgScore score() {
+        return this.table.score;
     }
 
     synchronized boolean isEnded() {

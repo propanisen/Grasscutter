@@ -31,7 +31,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 FFGDAOMOIML = 20000;</code>
+     * <code>uint32 FFGDAOMOIML = 9;</code>
      * @return The fFGDAOMOIML.
      */
     int getFFGDAOMOIML();
@@ -43,13 +43,13 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
     int getAuditState();
 
     /**
-     * <code>uint32 CKOMAKMKPCH = 20001;</code>
+     * <code>uint32 CKOMAKMKPCH = 5;</code>
      * @return The cKOMAKMKPCH.
      */
     int getCKOMAKMKPCH();
 
     /**
-     * <code>uint32 HPCIHIGCEBE = 20002;</code>
+     * <code>uint32 HPCIHIGCEBE = 10;</code>
      * @return The hPCIHIGCEBE.
      */
     int getHPCIHIGCEBE();
@@ -100,10 +100,10 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.class, emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.Builder.class);
     }
 
-    public static final int FFGDAOMOIML_FIELD_NUMBER = 20000;
+    public static final int FFGDAOMOIML_FIELD_NUMBER = 9;
     private int fFGDAOMOIML_ = 0;
     /**
-     * <code>uint32 FFGDAOMOIML = 20000;</code>
+     * <code>uint32 FFGDAOMOIML = 9;</code>
      * @return The fFGDAOMOIML.
      */
     @java.lang.Override
@@ -122,10 +122,10 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
       return auditState_;
     }
 
-    public static final int CKOMAKMKPCH_FIELD_NUMBER = 20001;
+    public static final int CKOMAKMKPCH_FIELD_NUMBER = 5;
     private int cKOMAKMKPCH_ = 0;
     /**
-     * <code>uint32 CKOMAKMKPCH = 20001;</code>
+     * <code>uint32 CKOMAKMKPCH = 5;</code>
      * @return The cKOMAKMKPCH.
      */
     @java.lang.Override
@@ -133,10 +133,10 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
       return cKOMAKMKPCH_;
     }
 
-    public static final int HPCIHIGCEBE_FIELD_NUMBER = 20002;
+    public static final int HPCIHIGCEBE_FIELD_NUMBER = 10;
     private int hPCIHIGCEBE_ = 0;
     /**
-     * <code>uint32 HPCIHIGCEBE = 20002;</code>
+     * <code>uint32 HPCIHIGCEBE = 10;</code>
      * @return The hPCIHIGCEBE.
      */
     @java.lang.Override
@@ -158,37 +158,37 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (cKOMAKMKPCH_ != 0) {
+        output.writeUInt32(5, cKOMAKMKPCH_);
+      }
       if (auditState_ != 0) {
         output.writeUInt32(7, auditState_);
       }
       if (fFGDAOMOIML_ != 0) {
-        output.writeUInt32(20000, fFGDAOMOIML_);
-      }
-      if (cKOMAKMKPCH_ != 0) {
-        output.writeUInt32(20001, cKOMAKMKPCH_);
+        output.writeUInt32(9, fFGDAOMOIML_);
       }
       if (hPCIHIGCEBE_ != 0) {
-        output.writeUInt32(20002, hPCIHIGCEBE_);
+        output.writeUInt32(10, hPCIHIGCEBE_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (cKOMAKMKPCH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, cKOMAKMKPCH_);
+      }
       if (auditState_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, auditState_);
       }
       if (fFGDAOMOIML_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, fFGDAOMOIML_);
-      }
-      if (cKOMAKMKPCH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, cKOMAKMKPCH_);
+          .computeUInt32Size(9, fFGDAOMOIML_);
       }
       if (hPCIHIGCEBE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, hPCIHIGCEBE_);
+          .computeUInt32Size(10, hPCIHIGCEBE_);
       }
       return size;
     }
@@ -475,26 +475,26 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
+              case 40: {
+                cKOMAKMKPCH_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
               case 56: {
                 auditState_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 56
-              case 160000: {
+              case 72: {
                 fFGDAOMOIML_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                cKOMAKMKPCH_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160008
-              case 160016: {
+              } // case 72
+              case 80: {
                 hPCIHIGCEBE_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160016
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -514,7 +514,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int fFGDAOMOIML_ ;
       /**
-       * <code>uint32 FFGDAOMOIML = 20000;</code>
+       * <code>uint32 FFGDAOMOIML = 9;</code>
        * @return The fFGDAOMOIML.
        */
       @java.lang.Override
@@ -522,7 +522,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
         return fFGDAOMOIML_;
       }
       /**
-       * <code>uint32 FFGDAOMOIML = 20000;</code>
+       * <code>uint32 FFGDAOMOIML = 9;</code>
        * @param value The fFGDAOMOIML to set.
        * @return This builder for chaining.
        */
@@ -534,7 +534,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 FFGDAOMOIML = 20000;</code>
+       * <code>uint32 FFGDAOMOIML = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearFFGDAOMOIML() {
@@ -578,7 +578,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cKOMAKMKPCH_ ;
       /**
-       * <code>uint32 CKOMAKMKPCH = 20001;</code>
+       * <code>uint32 CKOMAKMKPCH = 5;</code>
        * @return The cKOMAKMKPCH.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
         return cKOMAKMKPCH_;
       }
       /**
-       * <code>uint32 CKOMAKMKPCH = 20001;</code>
+       * <code>uint32 CKOMAKMKPCH = 5;</code>
        * @param value The cKOMAKMKPCH to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CKOMAKMKPCH = 20001;</code>
+       * <code>uint32 CKOMAKMKPCH = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCKOMAKMKPCH() {
@@ -610,7 +610,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hPCIHIGCEBE_ ;
       /**
-       * <code>uint32 HPCIHIGCEBE = 20002;</code>
+       * <code>uint32 HPCIHIGCEBE = 10;</code>
        * @return The hPCIHIGCEBE.
        */
       @java.lang.Override
@@ -618,7 +618,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
         return hPCIHIGCEBE_;
       }
       /**
-       * <code>uint32 HPCIHIGCEBE = 20002;</code>
+       * <code>uint32 HPCIHIGCEBE = 10;</code>
        * @param value The hPCIHIGCEBE to set.
        * @return This builder for chaining.
        */
@@ -630,7 +630,7 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HPCIHIGCEBE = 20002;</code>
+       * <code>uint32 HPCIHIGCEBE = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearHPCIHIGCEBE() {
@@ -705,11 +705,10 @@ public final class PKELGCNBKFJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021PKELGCNBKFJ.proto\"g\n\013PKELGCNBKFJ\022\025\n\013FF" +
-      "GDAOMOIML\030\240\234\001 \001(\r\022\023\n\013audit_state\030\007 \001(\r\022\025" +
-      "\n\013CKOMAKMKPCH\030\241\234\001 \001(\r\022\025\n\013HPCIHIGCEBE\030\242\234\001" +
-      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\n\021PKELGCNBKFJ.proto\"a\n\013PKELGCNBKFJ\022\023\n\013FF" +
+      "GDAOMOIML\030\t \001(\r\022\023\n\013audit_state\030\007 \001(\r\022\023\n\013" +
+      "CKOMAKMKPCH\030\005 \001(\r\022\023\n\013HPCIHIGCEBE\030\n \001(\rB\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

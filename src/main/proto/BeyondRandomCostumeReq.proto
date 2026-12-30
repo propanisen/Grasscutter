@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// 7.3 number 8373, seen in the game (random outfit switch).
+message BeyondRandomCostumeReq {
+  bool is_random = 1;
+}

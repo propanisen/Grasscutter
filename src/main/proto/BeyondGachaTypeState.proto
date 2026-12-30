@@ -5,6 +5,6 @@ import "ItemParam.proto";
 message BeyondGachaTypeState {
   uint32 _beyond_gacha_type = 5;
   repeated uint32 FECHBOOOGJM = 15;
-  uint32 MJCAEJEEANO = 20001;
+  uint32 gift_target_uid = 12;
   repeated ItemParam IKBAHAHKOBG = 10;
 }

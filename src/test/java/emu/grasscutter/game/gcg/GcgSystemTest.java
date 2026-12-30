@@ -118,6 +118,29 @@ final class GcgSystemTest {
     }
 
     @Test
+    void aStepThatIsOnlyADuelStartsIt() {
+        var games = GameData.getGcgGameDataMap();
+        var old = games.get(50101);
+        games.put(50101, new Gson().fromJson("{\"id\": 50101}", GcgGameData.class));
+        try {
+            var win = "\"type\": \"QUEST_CONTENT_GCG_LEVEL_WIN\", \"param\": [50101, 1]";
+            var level = GcgSystem.duelOf(step(7321969, win, null));
+            assertNotNull(level);
+            assertEquals(GCGLevelType.GCG_LEVEL_TYPE_QUEST, level.type());
+            assertEquals(7321969, level.configId());
+            assertEquals(50101, level.id());
+            // Here the talk with somebody leads to the duel, and this one only counts a loss.
+            assertNull(GcgSystem.duelOf(step(7321946, win, "20845")));
+            assertNull(GcgSystem.duelOf(step(7321947, win.replace(", 1]", ", 2]"), null)));
+            assertNull(GcgSystem.duelOf(BEFORE));
+        } finally {
+            if (old == null) games.remove(50101);
+            else games.put(50101, old);
+            for (int id : List.of(7321969, 7321946, 7321947)) GameData.getQuestDataMap().remove(id);
+        }
+    }
+
+    @Test
     void nothingStartsOnceTheLessonsAreOver() {
         assertNull(GcgSystem.duelAfter(talk(7066508, 1061, 7066505), List.of(BEFORE)));
     }

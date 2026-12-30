@@ -6,7 +6,7 @@ import emu.grasscutter.net.proto.GetBeyondGachaInfoReqOuterClass.GetBeyondGachaI
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.server.game.GameSession;
 
-/** Resource-backed local banner display; does not invent official draw weights. */
+/** The list of the Miliastra wishes. */
 @Opcodes(PacketOpcodes.GetBeyondGachaInfoReq)
 public final class HandlerGetBeyondGachaInfoReq extends PacketHandler {
     @Override
@@ -14,7 +14,10 @@ public final class HandlerGetBeyondGachaInfoReq extends PacketHandler {
         GetBeyondGachaInfoReq.parseFrom(payload);
         int sequence = header == null ? 0 : PacketHead.parseFrom(header).getClientSequenceId();
         var packet = new BasePacket(PacketOpcodes._GetBeyondGachaInfoRsp, sequence);
-        packet.setData(BeyondGachaCatalog.info());
+        packet.setData(
+                BeyondGachaCatalog.info(
+                        session.getPlayer().getBeyondInventory().getWishedCatalogue(),
+                        session.getPlayer().getBeyondAvatarId() == 10000117));
         session.send(packet);
     }
 }

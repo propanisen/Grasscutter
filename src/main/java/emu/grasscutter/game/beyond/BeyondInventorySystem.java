@@ -9,11 +9,17 @@ import emu.grasscutter.net.proto.BHPINMNMLDIOuterClass.BHPINMNMLDI;
 import emu.grasscutter.net.proto.BMMLJLLBLFAOuterClass.BMMLJLLBLFA;
 import emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo;
 import emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB;
+import emu.grasscutter.net.proto.ItemOuterClass.Item;
 import emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP;
 import emu.grasscutter.net.proto.PLAMDHLIDCCOuterClass.PLAMDHLIDCC;
+import emu.grasscutter.net.proto.BeyondMaterial._BeyondMaterial;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.packet.send.PacketBeyondHallTemplatesNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallUnlockNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondInventoryDataNotify;
+import emu.grasscutter.server.packet.send.PacketBeyondStoreItemNotify;
+import emu.grasscutter.server.packet.send.PacketBeyondWalletNotify;
+import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
 
@@ -26,43 +32,24 @@ public final class BeyondInventorySystem {
     public static final int MILIASTRA_MCOIN = 231;
     /** The Miliastra currency the other goods cost. */
     public static final int MILIASTRA_COIN = 232;
+    public static final int SPECTRAL_CRYSTAL = 241;
+    public static final int FESTIVE_CORE = 244;
 
     /** The currency a Miliastra goods row is paid with. */
     public static int currencyFor(String costType) {
         return "USE_BYD_MCOIN".equals(costType) ? MILIASTRA_MCOIN : MILIASTRA_COIN;
     }
 
-    /** Gives every player the configured start currency once, on login. */
-    public static void grantStartCurrency(Player player) {
-        int amount =
-                emu.grasscutter.Grasscutter.getConfig()
-                        .server
-                        .game
-                        .gameOptions
-                        .miliastraStartCurrency;
-        if (amount <= 0 || player.isMiliastraStartCurrencyGiven()) return;
-        synchronized (player) {
-            var materials = player.getBeyondInventory().getMaterials();
-            for (int id : new int[] {MILIASTRA_MCOIN, MILIASTRA_COIN})
-                materials.put(
-                        id, (int) Math.min(Integer.MAX_VALUE, (long) materials.getOrDefault(id, 0) + amount));
-            player.setMiliastraStartCurrencyGiven(true);
-        }
-        player.save();
-        emu.grasscutter.Grasscutter.getLogger()
-                .info("Miliastra start currency {} given to {}", amount, player.getUid());
-    }
-
     /**
      * Buys Miliastra goods: pays with the Miliastra currencies and puts the goods into the
      * Miliastra inventory (outfits, faces and poses are unlocked, materials stacked).
      */
-    public static emu.grasscutter.net.proto.RetcodeOuterClass.Retcode buy(
+    public static Retcode buy(
             Player player, emu.grasscutter.game.shop.ShopInfo goods, int buyCount) {
         var item = BeyondItemCatalog.data().items().get(goods.getGoodsItem().getId());
         boolean currency = BeyondItemCatalog.data().currencies().contains(goods.getGoodsItem().getId());
         if (item == null && !currency)
-            return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_SVR_ERROR;
+            return Retcode.RET_SVR_ERROR;
         long count = (long) buyCount * goods.getGoodsItem().getCount();
         synchronized (player) {
             var state = player.getBeyondInventory();
@@ -72,26 +59,163 @@ public final class BeyondInventorySystem {
             long total = (long) materials.getOrDefault(id, 0) + count;
             long limit = item == null ? Integer.MAX_VALUE : item.inventoryStackLimit();
             if (!unlock && total > limit)
-                return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_ITEM_EXCEED_LIMIT;
+                return Retcode.RET_ITEM_EXCEED_LIMIT;
             // Paid in Primogems from the normal inventory (see ShopInfo).
             var costs =
                     java.util.List.of(
                             new emu.grasscutter.data.common.ItemParamData(201, goods.getHcoin()));
-            if (goods.getHcoin() > 0 && !player.getInventory().payItems(costs, buyCount))
-                return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_SHOP_CONTENT_NOT_MATCH;
+            var exchange = new java.util.HashMap<Integer, Integer>();
+            if (goods.getCostItemList() != null)
+                goods.getCostItemList()
+                        .forEach(cost -> exchange.merge(cost.getId(), cost.getCount(), Integer::sum));
+            if (!canPay(state, exchange, buyCount)
+                    || (goods.getHcoin() > 0 && !player.getInventory().payItems(costs, buyCount)))
+                return Retcode.RET_SHOP_CONTENT_NOT_MATCH;
+            pay(state, exchange, buyCount);
             if (unlock) {
                 if (!applyUnlock(state, item, (int) (System.currentTimeMillis() / 1000))) {
                     // Unknown unlock: give the Primogems back.
                     if (goods.getHcoin() > 0)
                         player.getInventory()
                                 .addItem(201, goods.getHcoin() * buyCount, ActionReason.Shop);
-                    return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_SVR_ERROR;
+                    return Retcode.RET_SVR_ERROR;
                 }
-            } else materials.put(id, (int) total);
+            } else materials.merge(id, (int) count, Integer::sum);
         }
         player.save();
+        sync(player);
+        return Retcode.RET_SUCC;
+    }
+
+    /** Turns event cores into spectral crystals; what is missing is paid with festive cores. */
+    public static Retcode exchangeForCrystals(Player player, int crystals, int cores) {
+        if (crystals <= 0 || cores < 0 || cores > crystals) return Retcode.RET_SVR_ERROR;
+        return exchange(
+                player,
+                Map.of(MILIASTRA_MCOIN, cores, FESTIVE_CORE, crystals - cores),
+                SPECTRAL_CRYSTAL,
+                crystals);
+    }
+
+    public static Retcode exchangeForFestiveCores(Player player, int cores) {
+        if (cores <= 0) return Retcode.RET_SVR_ERROR;
+        return exchange(player, Map.of(MILIASTRA_MCOIN, cores), FESTIVE_CORE, cores);
+    }
+
+    private static Retcode exchange(Player player, Map<Integer, Integer> cost, int id, int count) {
+        synchronized (player) {
+            var materials = player.getBeyondInventory().getMaterials();
+            for (var part : cost.entrySet())
+                if (materials.getOrDefault(part.getKey(), 0) < part.getValue())
+                    return Retcode.RET_ITEM_COUNT_NOT_ENOUGH;
+            if ((long) materials.getOrDefault(id, 0) + count > Integer.MAX_VALUE)
+                return Retcode.RET_ITEM_EXCEED_LIMIT;
+            cost.forEach(
+                    (item, amount) -> {
+                        if (amount > 0) materials.merge(item, -amount, Integer::sum);
+                    });
+            materials.merge(id, count, Integer::sum);
+        }
+        player.save();
+        sync(player);
+        return Retcode.RET_SUCC;
+    }
+
+    /** Shows the player the changed inventory and currencies. */
+    public static void sync(Player player) {
         player.sendPacket(new PacketBeyondInventoryDataNotify(player));
-        return emu.grasscutter.net.proto.RetcodeOuterClass.Retcode.RET_SUCC;
+        player.sendPacket(new PacketBeyondWalletNotify(player));
+        var items = storeItems(player);
+        if (!items.isEmpty()) player.sendPacket(new PacketBeyondStoreItemNotify(items));
+        var used = usedUpItems(player);
+        if (!used.isEmpty()) player.sendPacket(PacketBeyondStoreItemNotify.removed(used));
+    }
+
+    /** The game looks for Miliastra materials in the ordinary inventory. */
+    public static List<Item> storeItems(Player player) {
+        synchronized (player) {
+            return sorted(player.getBeyondInventory().getMaterials()).entrySet().stream()
+                    .filter(entry -> entry.getValue() > 0)
+                    .filter(entry -> BeyondItemCatalog.data().items().containsKey(entry.getKey()))
+                    .map(entry ->
+                            Item.newBuilder()
+                                    .setItemId(entry.getKey())
+                                    .setGuid(storeGuid(player, entry.getKey()))
+                                    .setBeyondMaterial(
+                                            _BeyondMaterial.newBuilder().setCount(entry.getValue()))
+                                    .build())
+                    .toList();
+        }
+    }
+
+    private static List<Long> usedUpItems(Player player) {
+        synchronized (player) {
+            return player.getBeyondInventory().getMaterials().entrySet().stream()
+                    .filter(entry -> entry.getValue() <= 0)
+                    .filter(entry -> BeyondItemCatalog.data().items().containsKey(entry.getKey()))
+                    .map(entry -> storeGuid(player, entry.getKey()))
+                    .toList();
+        }
+    }
+
+    /** One fixed guid for each material, far above those of the ordinary items. */
+    private static long storeGuid(Player player, int id) {
+        return ((long) player.getUid() << 32) + 0x40000000L + id;
+    }
+
+    static boolean canPay(BeyondInventoryState state, Map<Integer, Integer> price, int times) {
+        return price.entrySet().stream()
+                .allMatch(cost ->
+                        state.getMaterials().getOrDefault(cost.getKey(), 0)
+                                >= (long) cost.getValue() * times);
+    }
+
+    /** Takes the price from the Miliastra inventory, or nothing when it is not enough. */
+    static boolean pay(BeyondInventoryState state, Map<Integer, Integer> price, int times) {
+        if (!canPay(state, price, times)) return false;
+        price.forEach((id, count) -> state.getMaterials().merge(id, -count * times, Integer::sum));
+        return true;
+    }
+
+    /** A set with its clothes; false when it was owned already. */
+    static boolean addSuit(BeyondInventoryState state, int suit, int now) {
+        boolean isNew = state.getSuits().putIfAbsent(suit, now) == null;
+        for (int piece : BeyondItemCatalog.data().suits().getOrDefault(suit, List.of()))
+            state.getCostumes().putIfAbsent(piece, now);
+        return isNew;
+    }
+
+    /** Whether an id belongs into the Miliastra inventory. */
+    public static boolean isMiliastraItem(int id) {
+        var catalog = BeyondItemCatalog.data();
+        return catalog.items().containsKey(id) || catalog.currencies().contains(id);
+    }
+
+    /** Adds one Miliastra item or currency; false when the id is neither. */
+    public static boolean grant(Player player, int id, int amount) {
+        if (amount <= 0 || !isMiliastraItem(id)) return false;
+        grant(player, Map.of(id, amount));
+        return true;
+    }
+
+    /** Adds several of them, saved and shown once. */
+    public static void grant(Player player, Map<Integer, Integer> amounts) {
+        amounts.forEach((id, amount) -> store(player, id, amount));
+        player.save();
+        sync(player);
+    }
+
+    private static void store(Player player, int id, int amount) {
+        var item = BeyondItemCatalog.data().items().get(id);
+        synchronized (player) {
+            var state = player.getBeyondInventory();
+            int now = (int) (System.currentTimeMillis() / 1000);
+            if (item == null || !item.useOnGain() || !applyUnlock(state, item, now)) {
+                long limit = item == null ? Integer.MAX_VALUE : item.inventoryStackLimit();
+                long total = (long) state.getMaterials().getOrDefault(id, 0) + amount;
+                state.getMaterials().put(id, (int) Math.min(limit, total));
+            }
+        }
     }
 
     public static GrantResult grantAll(Player player, int amount) {
@@ -145,7 +269,7 @@ public final class BeyondInventorySystem {
             } else rejected += amount;
         }
         player.save();
-        player.sendPacket(new PacketBeyondInventoryDataNotify(player));
+        sync(player);
         player.sendPacket(new PacketBeyondHallTemplatesNotify());
         player.sendPacket(new PacketBeyondHallUnlockNotify());
         return new GrantResult(
@@ -181,10 +305,8 @@ public final class BeyondInventorySystem {
                 }
                 case "BYD_MATERIAL_USE_GAIN_COSTUME_SUIT" -> {
                     for (int id : parameters) {
-                        var pieces = BeyondItemCatalog.data().suits().get(id);
-                        if (pieces == null) return false;
-                        state.getSuits().putIfAbsent(id, now);
-                        for (int piece : pieces) state.getCostumes().putIfAbsent(piece, now);
+                        if (!BeyondItemCatalog.data().suits().containsKey(id)) return false;
+                        addSuit(state, id, now);
                     }
                 }
                 case "BYD_MATERIAL_USE_GAIN_COSTUME_DRAWING" ->
@@ -223,8 +345,12 @@ public final class BeyondInventorySystem {
         synchronized (player) {
             var state = player.getBeyondInventory();
             var data = PLAMDHLIDCC.newBuilder().putAllNFDNIEOLBOE(state.getMaterials());
-            // Bool 1 is is_random (another server name), left unset. An earlier trial set it once a figure
-            // existed, against the repeated creation prompt; the open states fixed that prompt.
+            data.setIsRandom(state.isRandomOutfit());
+            // Sets bought before 2026-12-29 were stored without their clothes.
+            state.getSuits().forEach((suit, time) -> {
+                for (int piece : BeyondItemCatalog.data().suits().getOrDefault(suit, List.of()))
+                    state.getCostumes().putIfAbsent(piece, time);
+            });
             // Starting appearance remains available on accounts that have never run a grant
             // command.
             var costumes = new TreeMap<>(state.getCostumes());
@@ -255,7 +381,8 @@ public final class BeyondInventorySystem {
                             data.addDEJPKKGFBIB(
                                     BDCGCFADGKB
                                             .newBuilder()
-                                            .setKBIAOLBOADB(id)
+                                            .setDrawingId(id)
+                                            .setCount(state.getDrawingCopies().getOrDefault(id, 1))
                                             .setObtainTime(time)));
             sorted(state.getPoses())
                     .forEach((id, time) ->
@@ -277,8 +404,6 @@ public final class BeyondInventorySystem {
                                             .newBuilder()
                                             .setBIMBAFAEBNC(id)
                                             .setObtainTime(time)));
-            emu.grasscutter.game.shop.ShopProbe.apply(
-                    data, emu.grasscutter.game.shop.ShopProbe.INVENTORY_OMIT);
             return data.build();
         }
     }

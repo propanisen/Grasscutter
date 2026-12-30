@@ -49,7 +49,8 @@ jobs:
       - name: Build jar
         run: ./gradlew jar -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g
 
-      # The release notes are the changelog section for this tag, followed by download hints.
+      # The release notes are the changelog section for this tag, followed by download hints. A
+      # longer text in .github/release-notes/<tag>.md takes the place of the changelog section.
       - name: Release notes
         run: |
           set -eu
@@ -59,6 +60,9 @@ jobs:
             found { print }
             END { if (!found) exit 1 }
           ' CHANGELOG.md > notes.md || { echo "CHANGELOG.md has no section for $TAG" >&2; exit 1; }
+          if [ -f ".github/release-notes/$TAG.md" ]; then
+            cp ".github/release-notes/$TAG.md" notes.md
+          fi
           cat >> notes.md <<EOF
 
           ### Download

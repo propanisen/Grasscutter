@@ -61,6 +61,21 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPrevPosOrBuilder();
 
     /**
+     * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+     * @return Whether the beyondLevelScene field is set.
+     */
+    boolean hasBeyondLevelScene();
+    /**
+     * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+     * @return The beyondLevelScene.
+     */
+    emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene getBeyondLevelScene();
+    /**
+     * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+     */
+    emu.grasscutter.net.proto.BeyondLevel._BeyondLevelSceneOrBuilder getBeyondLevelSceneOrBuilder();
+
+    /**
      * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
      * @return Whether the limitedRegionInfo field is set.
      */
@@ -74,6 +89,21 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
      * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
      */
     emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder();
+
+    /**
+     * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+     * @return Whether the beyondEditorScene field is set.
+     */
+    boolean hasBeyondEditorScene();
+    /**
+     * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+     * @return The beyondEditorScene.
+     */
+    emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene getBeyondEditorScene();
+    /**
+     * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+     */
+    emu.grasscutter.net.proto.BeyondLevel._BeyondEditorSceneOrBuilder getBeyondEditorSceneOrBuilder();
 
     /**
      * <code>string scene_transaction = 332;</code>
@@ -378,6 +408,32 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       return prevPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : prevPos_;
     }
 
+    public static final int _BEYOND_LEVEL_SCENE_FIELD_NUMBER = 119;
+    private emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene BeyondLevelScene_;
+    /**
+     * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+     * @return Whether the beyondLevelScene field is set.
+     */
+    @java.lang.Override
+    public boolean hasBeyondLevelScene() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+     * @return The beyondLevelScene.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene getBeyondLevelScene() {
+      return BeyondLevelScene_ == null ? emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.getDefaultInstance() : BeyondLevelScene_;
+    }
+    /**
+     * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondLevel._BeyondLevelSceneOrBuilder getBeyondLevelSceneOrBuilder() {
+      return BeyondLevelScene_ == null ? emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.getDefaultInstance() : BeyondLevelScene_;
+    }
+
     public static final int _LIMITED_REGION_INFO_FIELD_NUMBER = 1606;
     private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
     /**
@@ -386,7 +442,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
      */
     @java.lang.Override
     public boolean hasLimitedRegionInfo() {
-      return ((bitField0_ & 0x00000004) != 0);
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
@@ -402,6 +458,32 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
       return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+    }
+
+    public static final int _BEYOND_EDITOR_SCENE_FIELD_NUMBER = 1897;
+    private emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene BeyondEditorScene_;
+    /**
+     * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+     * @return Whether the beyondEditorScene field is set.
+     */
+    @java.lang.Override
+    public boolean hasBeyondEditorScene() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+     * @return The beyondEditorScene.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene getBeyondEditorScene() {
+      return BeyondEditorScene_ == null ? emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.getDefaultInstance() : BeyondEditorScene_;
+    }
+    /**
+     * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondLevel._BeyondEditorSceneOrBuilder getBeyondEditorSceneOrBuilder() {
+      return BeyondEditorScene_ == null ? emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.getDefaultInstance() : BeyondEditorScene_;
     }
 
     public static final int SCENE_TRANSACTION_FIELD_NUMBER = 332;
@@ -451,7 +533,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
      */
     @java.lang.Override
     public boolean hasMapLayerInfo() {
-      return ((bitField0_ & 0x00000008) != 0);
+      return ((bitField0_ & 0x00000020) != 0);
     }
     /**
      * <code>._MapLayerInfo _map_layer_info = 601;</code>
@@ -477,7 +559,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
      */
     @java.lang.Override
     public boolean hasPCBFOAKLMKG() {
-      return ((bitField0_ & 0x00000010) != 0);
+      return ((bitField0_ & 0x00000040) != 0);
     }
     /**
      * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
@@ -503,7 +585,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
      */
     @java.lang.Override
     public boolean hasPos() {
-      return ((bitField0_ & 0x00000020) != 0);
+      return ((bitField0_ & 0x00000080) != 0);
     }
     /**
      * <code>.Vector pos = 2;</code>
@@ -559,7 +641,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
      */
     @java.lang.Override
     public boolean hasALLIIBMKFLN() {
-      return ((bitField0_ & 0x00000040) != 0);
+      return ((bitField0_ & 0x00000100) != 0);
     }
     /**
      * <code>.Vector ALLIIBMKFLN = 20001;</code>
@@ -585,7 +667,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
      */
     @java.lang.Override
     public boolean hasHBCAHGNHINM() {
-      return ((bitField0_ & 0x00000080) != 0);
+      return ((bitField0_ & 0x00000200) != 0);
     }
     /**
      * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
@@ -804,7 +886,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       if (prevSceneId_ != 0) {
         output.writeUInt32(1, prevSceneId_);
       }
-      if (((bitField0_ & 0x00000020) != 0)) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         output.writeMessage(2, getPos());
       }
       if (dungeonId_ != 0) {
@@ -844,13 +926,16 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       if (createPlayerUid_ != 0) {
         output.writeUInt32(73, createPlayerUid_);
       }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(119, getBeyondLevelScene());
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(160, getMirrorWorldSceneDetail());
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sceneTransaction_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 332, sceneTransaction_);
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         output.writeMessage(601, getMapLayerInfo());
       }
       if (TemplateLoadingId_ != 0) {
@@ -862,22 +947,25 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       if (DungeonDifficultyType_ != 0) {
         output.writeUInt32(1524, DungeonDifficultyType_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         output.writeMessage(1606, getLimitedRegionInfo());
       }
       if (dGILMKBJBMH_ != false) {
         output.writeBool(1623, dGILMKBJBMH_);
       }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeMessage(1897, getBeyondEditorScene());
+      }
       if (enterReason_ != 0) {
         output.writeUInt32(2039, enterReason_);
       }
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         output.writeMessage(20000, getPCBFOAKLMKG());
       }
-      if (((bitField0_ & 0x00000040) != 0)) {
+      if (((bitField0_ & 0x00000100) != 0)) {
         output.writeMessage(20001, getALLIIBMKFLN());
       }
-      if (((bitField0_ & 0x00000080) != 0)) {
+      if (((bitField0_ & 0x00000200) != 0)) {
         output.writeMessage(20002, getHBCAHGNHINM());
       }
       if (bGICEPHCGEO_ != 0) {
@@ -891,7 +979,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, prevSceneId_);
       }
-      if (((bitField0_ & 0x00000020) != 0)) {
+      if (((bitField0_ & 0x00000080) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getPos());
       }
@@ -949,6 +1037,10 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(73, createPlayerUid_);
       }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(119, getBeyondLevelScene());
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(160, getMirrorWorldSceneDetail());
@@ -956,7 +1048,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sceneTransaction_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(332, sceneTransaction_);
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(601, getMapLayerInfo());
       }
@@ -972,7 +1064,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1524, DungeonDifficultyType_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1606, getLimitedRegionInfo());
       }
@@ -980,19 +1072,23 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(1623, dGILMKBJBMH_);
       }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1897, getBeyondEditorScene());
+      }
       if (enterReason_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2039, enterReason_);
       }
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20000, getPCBFOAKLMKG());
       }
-      if (((bitField0_ & 0x00000040) != 0)) {
+      if (((bitField0_ & 0x00000100) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20001, getALLIIBMKFLN());
       }
-      if (((bitField0_ & 0x00000080) != 0)) {
+      if (((bitField0_ & 0x00000200) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20002, getHBCAHGNHINM());
       }
@@ -1034,10 +1130,20 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         if (!getPrevPos()
             .equals(other.getPrevPos())) return false;
       }
+      if (hasBeyondLevelScene() != other.hasBeyondLevelScene()) return false;
+      if (hasBeyondLevelScene()) {
+        if (!getBeyondLevelScene()
+            .equals(other.getBeyondLevelScene())) return false;
+      }
       if (hasLimitedRegionInfo() != other.hasLimitedRegionInfo()) return false;
       if (hasLimitedRegionInfo()) {
         if (!getLimitedRegionInfo()
             .equals(other.getLimitedRegionInfo())) return false;
+      }
+      if (hasBeyondEditorScene() != other.hasBeyondEditorScene()) return false;
+      if (hasBeyondEditorScene()) {
+        if (!getBeyondEditorScene()
+            .equals(other.getBeyondEditorScene())) return false;
       }
       if (!getSceneTransaction()
           .equals(other.getSceneTransaction())) return false;
@@ -1118,9 +1224,17 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         hash = (37 * hash) + PREV_POS_FIELD_NUMBER;
         hash = (53 * hash) + getPrevPos().hashCode();
       }
+      if (hasBeyondLevelScene()) {
+        hash = (37 * hash) + _BEYOND_LEVEL_SCENE_FIELD_NUMBER;
+        hash = (53 * hash) + getBeyondLevelScene().hashCode();
+      }
       if (hasLimitedRegionInfo()) {
         hash = (37 * hash) + _LIMITED_REGION_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getLimitedRegionInfo().hashCode();
+      }
+      if (hasBeyondEditorScene()) {
+        hash = (37 * hash) + _BEYOND_EDITOR_SCENE_FIELD_NUMBER;
+        hash = (53 * hash) + getBeyondEditorScene().hashCode();
       }
       hash = (37 * hash) + SCENE_TRANSACTION_FIELD_NUMBER;
       hash = (53 * hash) + getSceneTransaction().hashCode();
@@ -1315,7 +1429,9 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
                 .alwaysUseFieldBuilders) {
           internalGetMirrorWorldSceneDetailFieldBuilder();
           internalGetPrevPosFieldBuilder();
+          internalGetBeyondLevelSceneFieldBuilder();
           internalGetLimitedRegionInfoFieldBuilder();
+          internalGetBeyondEditorSceneFieldBuilder();
           internalGetMapLayerInfoFieldBuilder();
           internalGetPCBFOAKLMKGFieldBuilder();
           internalGetPosFieldBuilder();
@@ -1337,10 +1453,20 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           prevPosBuilder_.dispose();
           prevPosBuilder_ = null;
         }
+        BeyondLevelScene_ = null;
+        if (BeyondLevelSceneBuilder_ != null) {
+          BeyondLevelSceneBuilder_.dispose();
+          BeyondLevelSceneBuilder_ = null;
+        }
         LimitedRegionInfo_ = null;
         if (LimitedRegionInfoBuilder_ != null) {
           LimitedRegionInfoBuilder_.dispose();
           LimitedRegionInfoBuilder_ = null;
+        }
+        BeyondEditorScene_ = null;
+        if (BeyondEditorSceneBuilder_ != null) {
+          BeyondEditorSceneBuilder_.dispose();
+          BeyondEditorSceneBuilder_ = null;
         }
         sceneTransaction_ = "";
         MapLayerInfo_ = null;
@@ -1432,94 +1558,106 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.LimitedRegionInfo_ = LimitedRegionInfoBuilder_ == null
-              ? LimitedRegionInfo_
-              : LimitedRegionInfoBuilder_.build();
+          result.BeyondLevelScene_ = BeyondLevelSceneBuilder_ == null
+              ? BeyondLevelScene_
+              : BeyondLevelSceneBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.sceneTransaction_ = sceneTransaction_;
+          result.LimitedRegionInfo_ = LimitedRegionInfoBuilder_ == null
+              ? LimitedRegionInfo_
+              : LimitedRegionInfoBuilder_.build();
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.BeyondEditorScene_ = BeyondEditorSceneBuilder_ == null
+              ? BeyondEditorScene_
+              : BeyondEditorSceneBuilder_.build();
+          to_bitField0_ |= 0x00000010;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.sceneTransaction_ = sceneTransaction_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.MapLayerInfo_ = MapLayerInfoBuilder_ == null
               ? MapLayerInfo_
               : MapLayerInfoBuilder_.build();
-          to_bitField0_ |= 0x00000008;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.pCBFOAKLMKG_ = pCBFOAKLMKGBuilder_ == null
-              ? pCBFOAKLMKG_
-              : pCBFOAKLMKGBuilder_.build();
-          to_bitField0_ |= 0x00000010;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.pos_ = posBuilder_ == null
-              ? pos_
-              : posBuilder_.build();
           to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.pCBFOAKLMKG_ = pCBFOAKLMKGBuilder_ == null
+              ? pCBFOAKLMKG_
+              : pCBFOAKLMKGBuilder_.build();
+          to_bitField0_ |= 0x00000040;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.pos_ = posBuilder_ == null
+              ? pos_
+              : posBuilder_.build();
+          to_bitField0_ |= 0x00000080;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           sceneTagIdList_.makeImmutable();
           result.sceneTagIdList_ = sceneTagIdList_;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.aLLIIBMKFLN_ = aLLIIBMKFLNBuilder_ == null
               ? aLLIIBMKFLN_
               : aLLIIBMKFLNBuilder_.build();
-          to_bitField0_ |= 0x00000040;
+          to_bitField0_ |= 0x00000100;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000800) != 0)) {
           result.hBCAHGNHINM_ = hBCAHGNHINMBuilder_ == null
               ? hBCAHGNHINM_
               : hBCAHGNHINMBuilder_.build();
-          to_bitField0_ |= 0x00000080;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.prevSceneId_ = prevSceneId_;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.bGICEPHCGEO_ = bGICEPHCGEO_;
+          to_bitField0_ |= 0x00000200;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.enterSceneToken_ = enterSceneToken_;
+          result.prevSceneId_ = prevSceneId_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.createPlayerUid_ = createPlayerUid_;
+          result.bGICEPHCGEO_ = bGICEPHCGEO_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.TemplateLoadingId_ = TemplateLoadingId_;
+          result.enterSceneToken_ = enterSceneToken_;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.worldLevel_ = worldLevel_;
+          result.createPlayerUid_ = createPlayerUid_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.worldType_ = worldType_;
+          result.TemplateLoadingId_ = TemplateLoadingId_;
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.targetUid_ = targetUid_;
+          result.worldLevel_ = worldLevel_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.fKICGIHNPOI_ = fKICGIHNPOI_;
+          result.worldType_ = worldType_;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.dGILMKBJBMH_ = dGILMKBJBMH_;
+          result.targetUid_ = targetUid_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.DungeonDifficultyType_ = DungeonDifficultyType_;
+          result.fKICGIHNPOI_ = fKICGIHNPOI_;
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
-          result.type_ = type_;
+          result.dGILMKBJBMH_ = dGILMKBJBMH_;
         }
         if (((from_bitField0_ & 0x00400000) != 0)) {
-          result.sceneId_ = sceneId_;
+          result.DungeonDifficultyType_ = DungeonDifficultyType_;
         }
         if (((from_bitField0_ & 0x00800000) != 0)) {
-          result.dungeonId_ = dungeonId_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
-          result.enterReason_ = enterReason_;
+          result.sceneId_ = sceneId_;
         }
         if (((from_bitField0_ & 0x02000000) != 0)) {
+          result.dungeonId_ = dungeonId_;
+        }
+        if (((from_bitField0_ & 0x04000000) != 0)) {
+          result.enterReason_ = enterReason_;
+        }
+        if (((from_bitField0_ & 0x08000000) != 0)) {
           result.sceneBeginTime_ = sceneBeginTime_;
         }
         result.bitField0_ |= to_bitField0_;
@@ -1543,12 +1681,18 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         if (other.hasPrevPos()) {
           mergePrevPos(other.getPrevPos());
         }
+        if (other.hasBeyondLevelScene()) {
+          mergeBeyondLevelScene(other.getBeyondLevelScene());
+        }
         if (other.hasLimitedRegionInfo()) {
           mergeLimitedRegionInfo(other.getLimitedRegionInfo());
         }
+        if (other.hasBeyondEditorScene()) {
+          mergeBeyondEditorScene(other.getBeyondEditorScene());
+        }
         if (!other.getSceneTransaction().isEmpty()) {
           sceneTransaction_ = other.sceneTransaction_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (other.hasMapLayerInfo()) {
@@ -1564,7 +1708,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           if (sceneTagIdList_.isEmpty()) {
             sceneTagIdList_ = other.sceneTagIdList_;
             sceneTagIdList_.makeImmutable();
-            bitField0_ |= 0x00000080;
+            bitField0_ |= 0x00000200;
           } else {
             ensureSceneTagIdListIsMutable();
             sceneTagIdList_.addAll(other.sceneTagIdList_);
@@ -1651,54 +1795,54 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 prevSceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 18
               case 24: {
                 dungeonId_ = input.readUInt32();
-                bitField0_ |= 0x00800000;
+                bitField0_ |= 0x02000000;
                 break;
               } // case 24
               case 32: {
                 sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00400000;
+                bitField0_ |= 0x01000000;
                 break;
               } // case 32
               case 40: {
                 worldLevel_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00020000;
                 break;
               } // case 40
               case 48: {
                 targetUid_ = input.readUInt32();
-                bitField0_ |= 0x00020000;
+                bitField0_ |= 0x00080000;
                 break;
               } // case 48
               case 56: {
                 fKICGIHNPOI_ = input.readBool();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 56
               case 72: {
                 type_ = input.readEnum();
-                bitField0_ |= 0x00200000;
+                bitField0_ |= 0x00800000;
                 break;
               } // case 72
               case 80: {
                 enterSceneToken_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 80
               case 104: {
                 sceneBeginTime_ = input.readUInt64();
-                bitField0_ |= 0x02000000;
+                bitField0_ |= 0x08000000;
                 break;
               } // case 104
               case 112: {
@@ -1726,9 +1870,16 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
               } // case 122
               case 584: {
                 createPlayerUid_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 584
+              case 954: {
+                input.readMessage(
+                    internalGetBeyondLevelSceneFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 954
               case 1282: {
                 input.readMessage(
                     internalGetMirrorWorldSceneDetailFieldBuilder().getBuilder(),
@@ -1738,72 +1889,79 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
               } // case 1282
               case 2658: {
                 sceneTransaction_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 2658
               case 4810: {
                 input.readMessage(
                     internalGetMapLayerInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 4810
               case 6784: {
                 TemplateLoadingId_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 6784
               case 7152: {
                 worldType_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
+                bitField0_ |= 0x00040000;
                 break;
               } // case 7152
               case 12192: {
                 DungeonDifficultyType_ = input.readUInt32();
-                bitField0_ |= 0x00100000;
+                bitField0_ |= 0x00400000;
                 break;
               } // case 12192
               case 12850: {
                 input.readMessage(
                     internalGetLimitedRegionInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 12850
               case 12984: {
                 dGILMKBJBMH_ = input.readBool();
-                bitField0_ |= 0x00080000;
+                bitField0_ |= 0x00200000;
                 break;
               } // case 12984
+              case 15178: {
+                input.readMessage(
+                    internalGetBeyondEditorSceneFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 15178
               case 16312: {
                 enterReason_ = input.readUInt32();
-                bitField0_ |= 0x01000000;
+                bitField0_ |= 0x04000000;
                 break;
               } // case 16312
               case 160002: {
                 input.readMessage(
                     internalGetPCBFOAKLMKGFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 160002
               case 160010: {
                 input.readMessage(
                     internalGetALLIIBMKFLNFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 160010
               case 160018: {
                 input.readMessage(
                     internalGetHBCAHGNHINMFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 160018
               case 160024: {
                 bGICEPHCGEO_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 160024
               default: {
@@ -2061,6 +2219,125 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return prevPosBuilder_;
       }
 
+      private emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene BeyondLevelScene_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene, emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.Builder, emu.grasscutter.net.proto.BeyondLevel._BeyondLevelSceneOrBuilder> BeyondLevelSceneBuilder_;
+      /**
+       * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+       * @return Whether the beyondLevelScene field is set.
+       */
+      public boolean hasBeyondLevelScene() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+       * @return The beyondLevelScene.
+       */
+      public emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene getBeyondLevelScene() {
+        if (BeyondLevelSceneBuilder_ == null) {
+          return BeyondLevelScene_ == null ? emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.getDefaultInstance() : BeyondLevelScene_;
+        } else {
+          return BeyondLevelSceneBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+       */
+      public Builder setBeyondLevelScene(emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene value) {
+        if (BeyondLevelSceneBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          BeyondLevelScene_ = value;
+        } else {
+          BeyondLevelSceneBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+       */
+      public Builder setBeyondLevelScene(
+          emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.Builder builderForValue) {
+        if (BeyondLevelSceneBuilder_ == null) {
+          BeyondLevelScene_ = builderForValue.build();
+        } else {
+          BeyondLevelSceneBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+       */
+      public Builder mergeBeyondLevelScene(emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene value) {
+        if (BeyondLevelSceneBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            BeyondLevelScene_ != null &&
+            BeyondLevelScene_ != emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.getDefaultInstance()) {
+            getBeyondLevelSceneBuilder().mergeFrom(value);
+          } else {
+            BeyondLevelScene_ = value;
+          }
+        } else {
+          BeyondLevelSceneBuilder_.mergeFrom(value);
+        }
+        if (BeyondLevelScene_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+       */
+      public Builder clearBeyondLevelScene() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        BeyondLevelScene_ = null;
+        if (BeyondLevelSceneBuilder_ != null) {
+          BeyondLevelSceneBuilder_.dispose();
+          BeyondLevelSceneBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.Builder getBeyondLevelSceneBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetBeyondLevelSceneFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLevel._BeyondLevelSceneOrBuilder getBeyondLevelSceneOrBuilder() {
+        if (BeyondLevelSceneBuilder_ != null) {
+          return BeyondLevelSceneBuilder_.getMessageOrBuilder();
+        } else {
+          return BeyondLevelScene_ == null ?
+              emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.getDefaultInstance() : BeyondLevelScene_;
+        }
+      }
+      /**
+       * <code>._BeyondLevelScene _beyond_level_scene = 119;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene, emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.Builder, emu.grasscutter.net.proto.BeyondLevel._BeyondLevelSceneOrBuilder> 
+          internalGetBeyondLevelSceneFieldBuilder() {
+        if (BeyondLevelSceneBuilder_ == null) {
+          BeyondLevelSceneBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene, emu.grasscutter.net.proto.BeyondLevel._BeyondLevelScene.Builder, emu.grasscutter.net.proto.BeyondLevel._BeyondLevelSceneOrBuilder>(
+                  getBeyondLevelScene(),
+                  getParentForChildren(),
+                  isClean());
+          BeyondLevelScene_ = null;
+        }
+        return BeyondLevelSceneBuilder_;
+      }
+
       private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder> LimitedRegionInfoBuilder_;
@@ -2069,7 +2346,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return Whether the limitedRegionInfo field is set.
        */
       public boolean hasLimitedRegionInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
@@ -2092,7 +2369,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           LimitedRegionInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2106,7 +2383,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           LimitedRegionInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2115,7 +2392,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder mergeLimitedRegionInfo(emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo value) {
         if (LimitedRegionInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             LimitedRegionInfo_ != null &&
             LimitedRegionInfo_ != emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance()) {
             getLimitedRegionInfoBuilder().mergeFrom(value);
@@ -2126,7 +2403,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           LimitedRegionInfoBuilder_.mergeFrom(value);
         }
         if (LimitedRegionInfo_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
@@ -2135,7 +2412,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
       public Builder clearLimitedRegionInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         LimitedRegionInfo_ = null;
         if (LimitedRegionInfoBuilder_ != null) {
           LimitedRegionInfoBuilder_.dispose();
@@ -2148,7 +2425,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
       public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder getLimitedRegionInfoBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetLimitedRegionInfoFieldBuilder().getBuilder();
       }
@@ -2178,6 +2455,125 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           LimitedRegionInfo_ = null;
         }
         return LimitedRegionInfoBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene BeyondEditorScene_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene, emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.Builder, emu.grasscutter.net.proto.BeyondLevel._BeyondEditorSceneOrBuilder> BeyondEditorSceneBuilder_;
+      /**
+       * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+       * @return Whether the beyondEditorScene field is set.
+       */
+      public boolean hasBeyondEditorScene() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+       * @return The beyondEditorScene.
+       */
+      public emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene getBeyondEditorScene() {
+        if (BeyondEditorSceneBuilder_ == null) {
+          return BeyondEditorScene_ == null ? emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.getDefaultInstance() : BeyondEditorScene_;
+        } else {
+          return BeyondEditorSceneBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+       */
+      public Builder setBeyondEditorScene(emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene value) {
+        if (BeyondEditorSceneBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          BeyondEditorScene_ = value;
+        } else {
+          BeyondEditorSceneBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+       */
+      public Builder setBeyondEditorScene(
+          emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.Builder builderForValue) {
+        if (BeyondEditorSceneBuilder_ == null) {
+          BeyondEditorScene_ = builderForValue.build();
+        } else {
+          BeyondEditorSceneBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+       */
+      public Builder mergeBeyondEditorScene(emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene value) {
+        if (BeyondEditorSceneBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            BeyondEditorScene_ != null &&
+            BeyondEditorScene_ != emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.getDefaultInstance()) {
+            getBeyondEditorSceneBuilder().mergeFrom(value);
+          } else {
+            BeyondEditorScene_ = value;
+          }
+        } else {
+          BeyondEditorSceneBuilder_.mergeFrom(value);
+        }
+        if (BeyondEditorScene_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+       */
+      public Builder clearBeyondEditorScene() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        BeyondEditorScene_ = null;
+        if (BeyondEditorSceneBuilder_ != null) {
+          BeyondEditorSceneBuilder_.dispose();
+          BeyondEditorSceneBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.Builder getBeyondEditorSceneBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetBeyondEditorSceneFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLevel._BeyondEditorSceneOrBuilder getBeyondEditorSceneOrBuilder() {
+        if (BeyondEditorSceneBuilder_ != null) {
+          return BeyondEditorSceneBuilder_.getMessageOrBuilder();
+        } else {
+          return BeyondEditorScene_ == null ?
+              emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.getDefaultInstance() : BeyondEditorScene_;
+        }
+      }
+      /**
+       * <code>._BeyondEditorScene _beyond_editor_scene = 1897;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene, emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.Builder, emu.grasscutter.net.proto.BeyondLevel._BeyondEditorSceneOrBuilder> 
+          internalGetBeyondEditorSceneFieldBuilder() {
+        if (BeyondEditorSceneBuilder_ == null) {
+          BeyondEditorSceneBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene, emu.grasscutter.net.proto.BeyondLevel._BeyondEditorScene.Builder, emu.grasscutter.net.proto.BeyondLevel._BeyondEditorSceneOrBuilder>(
+                  getBeyondEditorScene(),
+                  getParentForChildren(),
+                  isClean());
+          BeyondEditorScene_ = null;
+        }
+        return BeyondEditorSceneBuilder_;
       }
 
       private java.lang.Object sceneTransaction_ = "";
@@ -2223,7 +2619,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         sceneTransaction_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -2233,7 +2629,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearSceneTransaction() {
         sceneTransaction_ = getDefaultInstance().getSceneTransaction();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -2247,7 +2643,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         sceneTransaction_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -2260,7 +2656,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return Whether the mapLayerInfo field is set.
        */
       public boolean hasMapLayerInfo() {
-        return ((bitField0_ & 0x00000010) != 0);
+        return ((bitField0_ & 0x00000040) != 0);
       }
       /**
        * <code>._MapLayerInfo _map_layer_info = 601;</code>
@@ -2283,7 +2679,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           MapLayerInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -2297,7 +2693,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           MapLayerInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -2306,7 +2702,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder mergeMapLayerInfo(emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo value) {
         if (MapLayerInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
+          if (((bitField0_ & 0x00000040) != 0) &&
             MapLayerInfo_ != null &&
             MapLayerInfo_ != emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance()) {
             getMapLayerInfoBuilder().mergeFrom(value);
@@ -2317,7 +2713,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           MapLayerInfoBuilder_.mergeFrom(value);
         }
         if (MapLayerInfo_ != null) {
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         return this;
@@ -2326,7 +2722,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>._MapLayerInfo _map_layer_info = 601;</code>
        */
       public Builder clearMapLayerInfo() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000040);
         MapLayerInfo_ = null;
         if (MapLayerInfoBuilder_ != null) {
           MapLayerInfoBuilder_.dispose();
@@ -2339,7 +2735,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>._MapLayerInfo _map_layer_info = 601;</code>
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder getMapLayerInfoBuilder() {
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000040;
         onChanged();
         return internalGetMapLayerInfoFieldBuilder().getBuilder();
       }
@@ -2379,7 +2775,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return Whether the pCBFOAKLMKG field is set.
        */
       public boolean hasPCBFOAKLMKG() {
-        return ((bitField0_ & 0x00000020) != 0);
+        return ((bitField0_ & 0x00000080) != 0);
       }
       /**
        * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
@@ -2402,7 +2798,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           pCBFOAKLMKGBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -2416,7 +2812,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           pCBFOAKLMKGBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -2425,7 +2821,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder mergePCBFOAKLMKG(emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN value) {
         if (pCBFOAKLMKGBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
+          if (((bitField0_ & 0x00000080) != 0) &&
             pCBFOAKLMKG_ != null &&
             pCBFOAKLMKG_ != emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.getDefaultInstance()) {
             getPCBFOAKLMKGBuilder().mergeFrom(value);
@@ -2436,7 +2832,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           pCBFOAKLMKGBuilder_.mergeFrom(value);
         }
         if (pCBFOAKLMKG_ != null) {
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         return this;
@@ -2445,7 +2841,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
        */
       public Builder clearPCBFOAKLMKG() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000080);
         pCBFOAKLMKG_ = null;
         if (pCBFOAKLMKGBuilder_ != null) {
           pCBFOAKLMKGBuilder_.dispose();
@@ -2458,7 +2854,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
        */
       public emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.Builder getPCBFOAKLMKGBuilder() {
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000080;
         onChanged();
         return internalGetPCBFOAKLMKGFieldBuilder().getBuilder();
       }
@@ -2498,7 +2894,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000040) != 0);
+        return ((bitField0_ & 0x00000100) != 0);
       }
       /**
        * <code>.Vector pos = 2;</code>
@@ -2521,7 +2917,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -2535,7 +2931,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -2544,7 +2940,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0) &&
+          if (((bitField0_ & 0x00000100) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -2555,7 +2951,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         return this;
@@ -2564,7 +2960,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.Vector pos = 2;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000100);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -2577,7 +2973,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.Vector pos = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000100;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -2614,7 +3010,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         if (!sceneTagIdList_.isModifiable()) {
           sceneTagIdList_ = makeMutableCopy(sceneTagIdList_);
         }
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000200;
       }
       /**
        * <code>repeated uint32 scene_tag_id_list = 14;</code>
@@ -2651,7 +3047,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
 
         ensureSceneTagIdListIsMutable();
         sceneTagIdList_.setInt(index, value);
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -2664,7 +3060,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
 
         ensureSceneTagIdListIsMutable();
         sceneTagIdList_.addInt(value);
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -2678,7 +3074,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         ensureSceneTagIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, sceneTagIdList_);
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -2688,7 +3084,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearSceneTagIdList() {
         sceneTagIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -2701,7 +3097,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return Whether the aLLIIBMKFLN field is set.
        */
       public boolean hasALLIIBMKFLN() {
-        return ((bitField0_ & 0x00000100) != 0);
+        return ((bitField0_ & 0x00000400) != 0);
       }
       /**
        * <code>.Vector ALLIIBMKFLN = 20001;</code>
@@ -2724,7 +3120,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           aLLIIBMKFLNBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -2738,7 +3134,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           aLLIIBMKFLNBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -2747,7 +3143,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder mergeALLIIBMKFLN(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (aLLIIBMKFLNBuilder_ == null) {
-          if (((bitField0_ & 0x00000100) != 0) &&
+          if (((bitField0_ & 0x00000400) != 0) &&
             aLLIIBMKFLN_ != null &&
             aLLIIBMKFLN_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getALLIIBMKFLNBuilder().mergeFrom(value);
@@ -2758,7 +3154,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           aLLIIBMKFLNBuilder_.mergeFrom(value);
         }
         if (aLLIIBMKFLN_ != null) {
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         return this;
@@ -2767,7 +3163,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.Vector ALLIIBMKFLN = 20001;</code>
        */
       public Builder clearALLIIBMKFLN() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000400);
         aLLIIBMKFLN_ = null;
         if (aLLIIBMKFLNBuilder_ != null) {
           aLLIIBMKFLNBuilder_.dispose();
@@ -2780,7 +3176,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.Vector ALLIIBMKFLN = 20001;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getALLIIBMKFLNBuilder() {
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000400;
         onChanged();
         return internalGetALLIIBMKFLNFieldBuilder().getBuilder();
       }
@@ -2820,7 +3216,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return Whether the hBCAHGNHINM field is set.
        */
       public boolean hasHBCAHGNHINM() {
-        return ((bitField0_ & 0x00000200) != 0);
+        return ((bitField0_ & 0x00000800) != 0);
       }
       /**
        * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
@@ -2843,7 +3239,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           hBCAHGNHINMBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -2857,7 +3253,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           hBCAHGNHINMBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -2866,7 +3262,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder mergeHBCAHGNHINM(emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA value) {
         if (hBCAHGNHINMBuilder_ == null) {
-          if (((bitField0_ & 0x00000200) != 0) &&
+          if (((bitField0_ & 0x00000800) != 0) &&
             hBCAHGNHINM_ != null &&
             hBCAHGNHINM_ != emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.getDefaultInstance()) {
             getHBCAHGNHINMBuilder().mergeFrom(value);
@@ -2877,7 +3273,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           hBCAHGNHINMBuilder_.mergeFrom(value);
         }
         if (hBCAHGNHINM_ != null) {
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         return this;
@@ -2886,7 +3282,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
        */
       public Builder clearHBCAHGNHINM() {
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000800);
         hBCAHGNHINM_ = null;
         if (hBCAHGNHINMBuilder_ != null) {
           hBCAHGNHINMBuilder_.dispose();
@@ -2899,7 +3295,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
        */
       public emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.Builder getHBCAHGNHINMBuilder() {
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000800;
         onChanged();
         return internalGetHBCAHGNHINMFieldBuilder().getBuilder();
       }
@@ -2948,7 +3344,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setPrevSceneId(int value) {
 
         prevSceneId_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -2957,7 +3353,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearPrevSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00001000);
         prevSceneId_ = 0;
         onChanged();
         return this;
@@ -2980,7 +3376,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setBGICEPHCGEO(int value) {
 
         bGICEPHCGEO_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -2989,7 +3385,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearBGICEPHCGEO() {
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00002000);
         bGICEPHCGEO_ = 0;
         onChanged();
         return this;
@@ -3012,7 +3408,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setEnterSceneToken(int value) {
 
         enterSceneToken_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -3021,7 +3417,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearEnterSceneToken() {
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         enterSceneToken_ = 0;
         onChanged();
         return this;
@@ -3044,7 +3440,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setCreatePlayerUid(int value) {
 
         createPlayerUid_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -3053,7 +3449,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearCreatePlayerUid() {
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         createPlayerUid_ = 0;
         onChanged();
         return this;
@@ -3076,7 +3472,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setTemplateLoadingId(int value) {
 
         TemplateLoadingId_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -3085,7 +3481,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearTemplateLoadingId() {
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         TemplateLoadingId_ = 0;
         onChanged();
         return this;
@@ -3108,7 +3504,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setWorldLevel(int value) {
 
         worldLevel_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -3117,7 +3513,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearWorldLevel() {
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00020000);
         worldLevel_ = 0;
         onChanged();
         return this;
@@ -3140,7 +3536,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setWorldType(int value) {
 
         worldType_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -3149,7 +3545,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearWorldType() {
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00040000);
         worldType_ = 0;
         onChanged();
         return this;
@@ -3172,7 +3568,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setTargetUid(int value) {
 
         targetUid_ = value;
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -3181,7 +3577,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
-        bitField0_ = (bitField0_ & ~0x00020000);
+        bitField0_ = (bitField0_ & ~0x00080000);
         targetUid_ = 0;
         onChanged();
         return this;
@@ -3204,7 +3600,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setFKICGIHNPOI(boolean value) {
 
         fKICGIHNPOI_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -3213,7 +3609,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearFKICGIHNPOI() {
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00100000);
         fKICGIHNPOI_ = false;
         onChanged();
         return this;
@@ -3236,7 +3632,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setDGILMKBJBMH(boolean value) {
 
         dGILMKBJBMH_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -3245,7 +3641,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearDGILMKBJBMH() {
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00200000);
         dGILMKBJBMH_ = false;
         onChanged();
         return this;
@@ -3268,7 +3664,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setDungeonDifficultyType(int value) {
 
         DungeonDifficultyType_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -3277,7 +3673,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearDungeonDifficultyType() {
-        bitField0_ = (bitField0_ & ~0x00100000);
+        bitField0_ = (bitField0_ & ~0x00400000);
         DungeonDifficultyType_ = 0;
         onChanged();
         return this;
@@ -3298,7 +3694,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder setTypeValue(int value) {
         type_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -3319,7 +3715,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder setType(emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00800000;
         type_ = value.getNumber();
         onChanged();
         return this;
@@ -3329,7 +3725,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00200000);
+        bitField0_ = (bitField0_ & ~0x00800000);
         type_ = 0;
         onChanged();
         return this;
@@ -3352,7 +3748,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setSceneId(int value) {
 
         sceneId_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -3361,7 +3757,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00400000);
+        bitField0_ = (bitField0_ & ~0x01000000);
         sceneId_ = 0;
         onChanged();
         return this;
@@ -3384,7 +3780,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setDungeonId(int value) {
 
         dungeonId_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x02000000;
         onChanged();
         return this;
       }
@@ -3393,7 +3789,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
-        bitField0_ = (bitField0_ & ~0x00800000);
+        bitField0_ = (bitField0_ & ~0x02000000);
         dungeonId_ = 0;
         onChanged();
         return this;
@@ -3416,7 +3812,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setEnterReason(int value) {
 
         enterReason_ = value;
-        bitField0_ |= 0x01000000;
+        bitField0_ |= 0x04000000;
         onChanged();
         return this;
       }
@@ -3425,7 +3821,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearEnterReason() {
-        bitField0_ = (bitField0_ & ~0x01000000);
+        bitField0_ = (bitField0_ & ~0x04000000);
         enterReason_ = 0;
         onChanged();
         return this;
@@ -3448,7 +3844,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       public Builder setSceneBeginTime(long value) {
 
         sceneBeginTime_ = value;
-        bitField0_ |= 0x02000000;
+        bitField0_ |= 0x08000000;
         onChanged();
         return this;
       }
@@ -3457,7 +3853,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearSceneBeginTime() {
-        bitField0_ = (bitField0_ & ~0x02000000);
+        bitField0_ = (bitField0_ & ~0x08000000);
         sceneBeginTime_ = 0L;
         onChanged();
         return this;
@@ -3530,29 +3926,32 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034PlayerEnterSceneNotify.proto\032\017EnterTyp" +
       "e.proto\032\021MKCENPDADHA.proto\032\021PIJIEDJBGCN." +
-      "proto\032\014Vector.proto\032\030_LimitedRegionInfo." +
-      "proto\032\023_MapLayerInfo.proto\032\035_MirrorWorld" +
-      "SceneDetail.proto\"\207\006\n\026PlayerEnterSceneNo" +
-      "tify\022=\n\032_mirror_world_scene_detail\030\240\001 \001(" +
-      "\0132\030._MirrorWorldSceneDetail\022\031\n\010prev_pos\030" +
-      "\017 \001(\0132\007.Vector\0222\n\024_limited_region_info\030\306" +
-      "\014 \001(\0132\023._LimitedRegionInfo\022\032\n\021scene_tran" +
-      "saction\030\314\002 \001(\t\022(\n\017_map_layer_info\030\331\004 \001(\013" +
-      "2\016._MapLayerInfo\022#\n\013PCBFOAKLMKG\030\240\234\001 \001(\0132" +
-      "\014.PIJIEDJBGCN\022\024\n\003pos\030\002 \001(\0132\007.Vector\022\031\n\021s" +
-      "cene_tag_id_list\030\016 \003(\r\022\036\n\013ALLIIBMKFLN\030\241\234" +
-      "\001 \001(\0132\007.Vector\022#\n\013HBCAHGNHINM\030\242\234\001 \001(\0132\014." +
-      "MKCENPDADHA\022\025\n\rprev_scene_id\030\001 \001(\r\022\025\n\013BG" +
-      "ICEPHCGEO\030\243\234\001 \001(\r\022\031\n\021enter_scene_token\030\n" +
-      " \001(\r\022\031\n\021create_player_uid\030I \001(\r\022\035\n\024_temp" +
-      "late_loading_id\030\320\006 \001(\r\022\023\n\013world_level\030\005 " +
-      "\001(\r\022\023\n\nworld_type\030\376\006 \001(\r\022\022\n\ntarget_uid\030\006" +
-      " \001(\r\022\023\n\013FKICGIHNPOI\030\007 \001(\010\022\024\n\013DGILMKBJBMH" +
-      "\030\327\014 \001(\010\022!\n\030_dungeon_difficulty_type\030\364\013 \001" +
-      "(\r\022\030\n\004type\030\t \001(\0162\n.EnterType\022\020\n\010scene_id" +
-      "\030\004 \001(\r\022\022\n\ndungeon_id\030\003 \001(\r\022\025\n\014enter_reas" +
-      "on\030\367\017 \001(\r\022\030\n\020scene_begin_time\030\r \001(\004B\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "proto\032\014Vector.proto\032\022_BeyondLevel.proto\032" +
+      "\030_LimitedRegionInfo.proto\032\023_MapLayerInfo" +
+      ".proto\032\035_MirrorWorldSceneDetail.proto\"\354\006" +
+      "\n\026PlayerEnterSceneNotify\022=\n\032_mirror_worl" +
+      "d_scene_detail\030\240\001 \001(\0132\030._MirrorWorldScen" +
+      "eDetail\022\031\n\010prev_pos\030\017 \001(\0132\007.Vector\022/\n\023_b" +
+      "eyond_level_scene\030w \001(\0132\022._BeyondLevelSc" +
+      "ene\0222\n\024_limited_region_info\030\306\014 \001(\0132\023._Li" +
+      "mitedRegionInfo\0222\n\024_beyond_editor_scene\030" +
+      "\351\016 \001(\0132\023._BeyondEditorScene\022\032\n\021scene_tra" +
+      "nsaction\030\314\002 \001(\t\022(\n\017_map_layer_info\030\331\004 \001(" +
+      "\0132\016._MapLayerInfo\022#\n\013PCBFOAKLMKG\030\240\234\001 \001(\013" +
+      "2\014.PIJIEDJBGCN\022\024\n\003pos\030\002 \001(\0132\007.Vector\022\031\n\021" +
+      "scene_tag_id_list\030\016 \003(\r\022\036\n\013ALLIIBMKFLN\030\241" +
+      "\234\001 \001(\0132\007.Vector\022#\n\013HBCAHGNHINM\030\242\234\001 \001(\0132\014" +
+      ".MKCENPDADHA\022\025\n\rprev_scene_id\030\001 \001(\r\022\025\n\013B" +
+      "GICEPHCGEO\030\243\234\001 \001(\r\022\031\n\021enter_scene_token\030" +
+      "\n \001(\r\022\031\n\021create_player_uid\030I \001(\r\022\035\n\024_tem" +
+      "plate_loading_id\030\320\006 \001(\r\022\023\n\013world_level\030\005" +
+      " \001(\r\022\023\n\nworld_type\030\376\006 \001(\r\022\022\n\ntarget_uid\030" +
+      "\006 \001(\r\022\023\n\013FKICGIHNPOI\030\007 \001(\010\022\024\n\013DGILMKBJBM" +
+      "H\030\327\014 \001(\010\022!\n\030_dungeon_difficulty_type\030\364\013 " +
+      "\001(\r\022\030\n\004type\030\t \001(\0162\n.EnterType\022\020\n\010scene_i" +
+      "d\030\004 \001(\r\022\022\n\ndungeon_id\030\003 \001(\r\022\025\n\014enter_rea" +
+      "son\030\367\017 \001(\r\022\030\n\020scene_begin_time\030\r \001(\004B\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3561,6 +3960,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           emu.grasscutter.net.proto.MKCENPDADHAOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.VectorOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondLevel.getDescriptor(),
           emu.grasscutter.net.proto.LimitedRegionInfo.getDescriptor(),
           emu.grasscutter.net.proto.MapLayerInfo.getDescriptor(),
           emu.grasscutter.net.proto.MirrorWorldSceneDetail.getDescriptor(),
@@ -3570,12 +3970,13 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     internal_static_PlayerEnterSceneNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerEnterSceneNotify_descriptor,
-        new java.lang.String[] { "MirrorWorldSceneDetail", "PrevPos", "LimitedRegionInfo", "SceneTransaction", "MapLayerInfo", "PCBFOAKLMKG", "Pos", "SceneTagIdList", "ALLIIBMKFLN", "HBCAHGNHINM", "PrevSceneId", "BGICEPHCGEO", "EnterSceneToken", "CreatePlayerUid", "TemplateLoadingId", "WorldLevel", "WorldType", "TargetUid", "FKICGIHNPOI", "DGILMKBJBMH", "DungeonDifficultyType", "Type", "SceneId", "DungeonId", "EnterReason", "SceneBeginTime", });
+        new java.lang.String[] { "MirrorWorldSceneDetail", "PrevPos", "BeyondLevelScene", "LimitedRegionInfo", "BeyondEditorScene", "SceneTransaction", "MapLayerInfo", "PCBFOAKLMKG", "Pos", "SceneTagIdList", "ALLIIBMKFLN", "HBCAHGNHINM", "PrevSceneId", "BGICEPHCGEO", "EnterSceneToken", "CreatePlayerUid", "TemplateLoadingId", "WorldLevel", "WorldType", "TargetUid", "FKICGIHNPOI", "DGILMKBJBMH", "DungeonDifficultyType", "Type", "SceneId", "DungeonId", "EnterReason", "SceneBeginTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.EnterTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MKCENPDADHAOuterClass.getDescriptor();
     emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondLevel.getDescriptor();
     emu.grasscutter.net.proto.LimitedRegionInfo.getDescriptor();
     emu.grasscutter.net.proto.MapLayerInfo.getDescriptor();
     emu.grasscutter.net.proto.MirrorWorldSceneDetail.getDescriptor();

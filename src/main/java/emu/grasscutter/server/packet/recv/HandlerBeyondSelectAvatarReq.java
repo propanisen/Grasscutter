@@ -3,8 +3,8 @@ package emu.grasscutter.server.packet.recv;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.game.beyond.BeyondAvatarSystem;
 import emu.grasscutter.net.packet.*;
-import emu.grasscutter.net.proto.HJAACFCDPDEOuterClass.HJAACFCDPDE;
-import emu.grasscutter.net.proto.NJCGFHDEGGOOuterClass.NJCGFHDEGGO;
+import emu.grasscutter.net.proto.BeyondSelectAvatarReqOuterClass.BeyondSelectAvatarReq;
+import emu.grasscutter.net.proto.BeyondSelectAvatarRspOuterClass.BeyondSelectAvatarRsp;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.game.GameSession;
@@ -13,11 +13,11 @@ import emu.grasscutter.server.game.GameSession;
 public final class HandlerBeyondSelectAvatarReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
-        var request = HJAACFCDPDE.parseFrom(payload);
+        var request = BeyondSelectAvatarReq.parseFrom(payload);
         int sequence = header == null ? 0 : PacketHead.parseFrom(header).getClientSequenceId();
         Retcode result;
         try {
-            result = BeyondAvatarSystem.selectAvatar(session.getPlayer(), request.getMLCOHNLKLIK());
+            result = BeyondAvatarSystem.selectAvatar(session.getPlayer(), request.getAvatarGuid());
         } catch (RuntimeException error) {
             Grasscutter.getLogger()
                     .error(
@@ -28,10 +28,9 @@ public final class HandlerBeyondSelectAvatarReq extends PacketHandler {
         }
         var packet = new BasePacket(PacketOpcodes.BeyondSelectAvatarRsp, sequence);
         packet.setData(
-                NJCGFHDEGGO
-                        .newBuilder()
+                BeyondSelectAvatarRsp.newBuilder()
                         .setRetcode(result.getNumber())
-                        .setMLCOHNLKLIK(session.getPlayer().getBeyondAvatarGuid()));
+                        .setAvatarGuid(session.getPlayer().getBeyondAvatarGuid()));
         session.send(packet);
     }
 }

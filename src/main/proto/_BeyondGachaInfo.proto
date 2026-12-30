@@ -1,27 +1,32 @@
 syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 import "_BeyondGachaUpInfo.proto";
+import "_BeyondGachaWishInfo.proto";
 // Pinned 7.2 reference; unresolved field names retained.
 message _BeyondGachaInfo {
-  uint32 JJLDHHACPLN = 20000;
-  uint32 PCENEBENCAG = 20001;
-  uint32 LHJOFHCIKPG = 20002;
+  uint32 discount_cost_item_num = 1;
+  uint32 PCENEBENCAG = 4;
+  uint32 LHJOFHCIKPG = 2;
   uint32 end_time = 14;
   uint32 schedule_id = 9;
-  uint32 MPAKKMCJCFM = 20003;
-  uint32 _beyond_gacha_type = 20004;
-  uint32 KBFFDHECBMD = 20005;
-  repeated _BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;
+  uint32 cost_item_num = 6;
+  uint32 _beyond_gacha_type = 13;
+  repeated _BeyondGachaUpInfo up_info_list = 12;
+  repeated _BeyondGachaUpInfo display_info_list = 11;
   uint32 begin_time = 15;
+  _BeyondGachaWishInfo wish_info = 7;
   uint32 daily_gacha_times = 3;
-  uint32 cost_item_id = 20006;
+  uint32 cost_item_id = 10;
+  uint32 discount_item_id = 5;
   string BPJGHNKKGOB = 20007;
   string NBNBHGFGEJH = 20008;
-  uint32 GIMDINGLDOD = 20009;
+  // Tabs with a higher value come first.
+  uint32 sort_id = 1728;
   string GGCAADCMPLG = 20010;
   string CEJAADICMCI = 20011;
   string BLAPADGNLGE = 20012;
   string HNHPPGAGPOJ = 20013;
-  uint32 ONBHPCGJGHD = 20014;
-  uint32 NPGMIFEJBGC = 20015;
+  // Wishes with the same value share a tab. Without one the game shows its general stage instead of the wish's own.
+  uint32 tab_id = 621;
+  uint32 preview_id = 901;
 }

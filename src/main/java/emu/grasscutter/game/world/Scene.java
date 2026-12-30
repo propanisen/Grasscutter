@@ -58,6 +58,29 @@ import javax.annotation.Nullable;
 import lombok.*;
 
 public class Scene {
+    /** The Wonderland whose objects stand in this scene. */
+    @Getter @Setter private volatile emu.grasscutter.game.beyond.WonderlandLevel wonderland;
+
+    /** What the Wonderland does by itself, for levels from the editor. */
+    @Getter @Setter
+    private volatile emu.grasscutter.game.beyond.WonderlandLogic wonderlandLogic;
+
+    @Getter @Setter
+    private volatile java.util.Map<
+                    emu.grasscutter.game.beyond.WonderlandLevel.Placed,
+                    emu.grasscutter.game.entity.EntityGadget>
+            wonderlandObjects = java.util.Map.of();
+
+    /** The floors of the Wonderland that somebody has stepped on. */
+    @Getter
+    private final java.util.Set<String> wonderlandVanishing =
+            java.util.concurrent.ConcurrentHashMap.newKeySet();
+
+    /** The signs of the Wonderland: checkpoints, treasures and enemies. */
+    @Getter @Setter
+    private java.util.Map<String, emu.grasscutter.game.entity.GameEntity> wonderlandExtras =
+            new java.util.HashMap<>();
+
     @Getter private final World world;
     @Getter private final SceneData sceneData;
     @Getter private final List<Player> players;
@@ -297,6 +320,7 @@ public class Scene {
         player.setScene(null);
 
         this.removePlayerAvatars(player);
+        emu.grasscutter.game.beyond.BeyondHallSystem.onPlayerLeft(this);
 
         for (EntityBaseGadget gadget : player.getTeamManager().getGadgets()) {
             this.removeEntity(gadget);

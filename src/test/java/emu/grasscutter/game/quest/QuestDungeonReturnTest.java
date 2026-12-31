@@ -95,6 +95,38 @@ class QuestDungeonReturnTest {
         assertEquals(Set.of(), QuestDungeonReturn.scenesLeft(List.of(hidden, chest), 3));
     }
 
+    @Test
+    void interruptedLyreStealthRepeatsTheRoomEntry() {
+        var lyre = new GameMainQuest(new Player(), 375);
+        var entry = lyreStep(lyre, 37502, QuestState.QUEST_STATE_FINISHED);
+        var stealth = lyreStep(lyre, 37503, QuestState.QUEST_STATE_UNFINISHED);
+        var caught = lyreStep(lyre, 37504, QuestState.QUEST_STATE_UNSTARTED);
+        assertSame(entry, QuestDungeonReturn.interruptedLyreEntry(lyre));
+
+        stealth.setState(QuestState.QUEST_STATE_FAILED);
+        caught.setState(QuestState.QUEST_STATE_UNFINISHED);
+        assertSame(entry, QuestDungeonReturn.interruptedLyreEntry(lyre));
+        stealth.setState(QuestState.QUEST_STATE_FINISHED);
+        assertNull(QuestDungeonReturn.interruptedLyreEntry(lyre));
+
+        entry.setState(QuestState.QUEST_STATE_UNFINISHED);
+        stealth.setState(QuestState.QUEST_STATE_UNFINISHED);
+        assertNull(QuestDungeonReturn.interruptedLyreEntry(lyre));
+        assertNull(QuestDungeonReturn.interruptedLyreEntry(main));
+        assertNull(QuestDungeonReturn.interruptedLyreEntry(null));
+    }
+
+    private GameQuest lyreStep(GameMainQuest lyre, int id, QuestState state) {
+        var data = GSON.fromJson(
+                "{\"subId\":%d,\"mainId\":375,\"acceptCond\":[],\"finishCond\":[],\"failCond\":[]}"
+                        .formatted(id),
+                QuestData.class);
+        var quest = new GameQuest(lyre, data);
+        quest.setState(state);
+        lyre.getChildQuests().put(id, quest);
+        return quest;
+    }
+
     private GameQuest step(int id, int order, String finish, int param, String fail) {
         var data =
                 GSON.fromJson(

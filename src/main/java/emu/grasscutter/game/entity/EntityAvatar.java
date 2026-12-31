@@ -570,6 +570,27 @@ public class EntityAvatar extends GameEntity {
                 emu.grasscutter.game.icecreature.IceCreatureAbilities.appendEmbryos(
                         this, abilityControlBlock, embryoId);
 
+        // The stealth level replaces the Traveler's skill with quest-only aim and throw abilities.
+        if (this.getAvatar().isMainCharacter()
+                && this.getScene() != null
+                && "Level_Sneak".equals(this.getScene().getSceneData().getLevelEntityConfig())) {
+            String[] throwAbilities = {
+                "Avatar_PlayerBoy_CrouchThrowTrigger", "Avatar_PlayerBoy_CrouchThrow"
+            };
+            for (String throwAbility : throwAbilities) {
+                int throwHash = Utils.abilityHash(throwAbility);
+                if (GameData.getAbilityData(throwAbility) == null
+                        || abilityControlBlock.getAbilityEmbryoListList().stream()
+                                .anyMatch(embryo -> embryo.getAbilityNameHash() == throwHash))
+                    continue;
+                abilityControlBlock.addAbilityEmbryoList(
+                        AbilityEmbryo.newBuilder()
+                                .setAbilityId(++embryoId)
+                                .setAbilityNameHash(throwHash)
+                                .setAbilityOverrideNameHash(GameConstants.DEFAULT_ABILITY_NAME));
+            }
+        }
+
         return abilityControlBlock.build();
     }
 

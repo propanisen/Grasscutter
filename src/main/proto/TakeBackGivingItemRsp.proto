@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message TakeBackGivingItemRsp {
+  uint32 giving_id = 2;
+  int32 retcode = 5;
+}

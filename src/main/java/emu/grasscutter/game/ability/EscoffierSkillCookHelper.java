@@ -12,6 +12,7 @@ import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.utils.ServerClock;
 import it.unimi.dsi.fastutil.ints.Int2BooleanMap;
 import it.unimi.dsi.fastutil.ints.Int2BooleanMaps;
 import it.unimi.dsi.fastutil.ints.Int2BooleanOpenHashMap;
@@ -29,7 +30,6 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.DayOfWeek;
-import java.time.ZoneId;
 import java.time.ZonedDateTime;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -71,7 +71,6 @@ public final class EscoffierSkillCookHelper {
     private static final long GRANT_ICD_MS = 2500L;
 
     private static final long UNLOCK_NOTIFY_THROTTLE_MS = 60_000L;
-    private static final ZoneId RESET_ZONE = ZoneId.of("Asia/Shanghai");
 
     /** Sangonomiya-style 5-star dish. */
     private static final int DISH_GOLD = 108824;
@@ -517,7 +516,7 @@ public final class EscoffierSkillCookHelper {
     }
 
     static long currentWeekId() {
-        ZonedDateTime now = ZonedDateTime.now(RESET_ZONE);
+        ZonedDateTime now = ZonedDateTime.now(ServerClock.zone());
         ZonedDateTime anchor =
                 now.with(DayOfWeek.MONDAY).withHour(4).withMinute(0).withSecond(0).withNano(0);
         if (now.isBefore(anchor)) {
@@ -527,7 +526,7 @@ public final class EscoffierSkillCookHelper {
     }
 
     static long nextResetEpochSec() {
-        ZonedDateTime now = ZonedDateTime.now(RESET_ZONE);
+        ZonedDateTime now = ZonedDateTime.now(ServerClock.zone());
         ZonedDateTime next =
                 now.with(DayOfWeek.MONDAY).withHour(4).withMinute(0).withSecond(0).withNano(0);
         if (!now.isBefore(next)) {

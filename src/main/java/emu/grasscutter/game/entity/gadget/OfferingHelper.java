@@ -719,18 +719,37 @@ public final class OfferingHelper {
         }
         variables.forEach(
                 (id, value) -> player.getQuestManager().triggerQuestGlobalVarAction(id, value));
-        if (!chains.isEmpty()) {
-            var change =
-                    GadgetChainLevelChangeNotify.newBuilder().putAllGadgetChainLevelMap(chains);
-            sendMessage(player, PacketOpcodes.GadgetChainLevelChangeNotify, change.build());
-            if (ownsScene) {
-                var packet = new BasePacket(PacketOpcodes._SceneOwnerGadgetChainLevelNotify);
-                packet.setData(
-                        SceneOwnerGadgetChainLevelNotify.newBuilder()
-                                .putAllGadgetChainLevelMap(chains));
-                world.broadcastPacket(packet);
-            }
+        if (!chains.isEmpty()) announceChainLevels(player, chains, ownsScene);
+    }
+
+    private static void announceChainLevels(
+            Player player, Map<Integer, Integer> chains, boolean ownsScene) {
+        var change = GadgetChainLevelChangeNotify.newBuilder().putAllGadgetChainLevelMap(chains);
+        sendMessage(player, PacketOpcodes.GadgetChainLevelChangeNotify, change.build());
+        if (ownsScene) {
+            var packet = new BasePacket(PacketOpcodes._SceneOwnerGadgetChainLevelNotify);
+            packet.setData(
+                    SceneOwnerGadgetChainLevelNotify.newBuilder()
+                            .putAllGadgetChainLevelMap(chains));
+            player.getWorld().broadcastPacket(packet);
         }
+    }
+
+    /**
+     * Lua SetChainLevel: a chain no offering improves, such as the clearance of King Deshret's
+     * mechanisms (100004), which rises with the desert quests.
+     */
+    public static boolean setChainLevel(Player player, int chainId, int level) {
+        ensureLevelConfigs();
+        var config = gadgetChains.get(chainId);
+        if (player == null || config == null || level < 0 || level > config.maximum) return false;
+        if (getGadgetChainLevels(player).getOrDefault(chainId, 0) == level) return true;
+        player.getPlayerProgress().setScriptChainLevel(chainId, level);
+        player.save();
+        var world = player.getWorld();
+        announceChainLevels(
+                player, Map.of(chainId, level), world != null && world.getHost() == player);
+        return true;
     }
 
     public static Map<Integer, Integer> getGadgetChainLevels(Player player) {
@@ -750,6 +769,7 @@ public final class OfferingHelper {
                             levels.put(action.first, action.second);
                     }
                 });
+        levels.putAll(player.getPlayerProgress().getScriptChainLevels());
         return levels;
     }
 

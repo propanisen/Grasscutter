@@ -19,7 +19,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
  * Writes what {@link UnplayableQuests} decides for the loaded resources to {@code
  * build/unplayable-quests.json}: every main quest with its type and steps, the steps that are
  * skipped and why, the world quests that are not offered or kept, and every domain with whether it
- * can be entered. The wiki list {@code Unplayable-quests} is made from this file.
+ * can be entered, and the steps that end at their marker. The wiki list {@code Unplayable-quests} is made from this file.
  */
 @Tag("integration")
 @EnabledIfEnvironmentVariable(named = "GRASSCUTTER_UNPLAYABLE_EXPORT", matches = "1")
@@ -71,9 +71,18 @@ class UnplayableQuestsExportTest {
             dungeons.add(out);
         }
 
+        // The steps that end at their marker, see ArrivalSteps.
+        var arrival =
+                ArrivalSteps.get().values().stream()
+                        .flatMap(List::stream)
+                        .map(ArrivalSteps.Goal::step)
+                        .sorted()
+                        .toList();
+
         var file = Path.of("build", "unplayable-quests.json");
         Files.createDirectories(file.getParent());
-        Files.writeString(file, JsonUtils.encode(Map.of("mains", mains, "dungeons", dungeons)));
+        Files.writeString(file, JsonUtils.encode(
+                        Map.of("mains", mains, "dungeons", dungeons, "arrivalSteps", arrival)));
         assertFalse(mains.isEmpty());
     }
 }

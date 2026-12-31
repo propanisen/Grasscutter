@@ -14,6 +14,7 @@ import emu.grasscutter.net.proto.CityReputationDataNotifyOuterClass.*;
 import emu.grasscutter.net.proto.CityReputationInfoOuterClass.*;
 import emu.grasscutter.net.proto.CityReputationLevelupNotifyOuterClass.CityReputationLevelupNotify;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
+import emu.grasscutter.utils.ServerClock;
 import java.time.*;
 import java.time.temporal.TemporalAdjusters;
 import java.util.*;
@@ -72,7 +73,7 @@ public final class CityReputationManager {
                 .setHuntInfo(CityReputationHuntInfo.newBuilder())
                 .setRequestInfo(requestInfo(cityId, data))
                 .setTotalAcceptRequestNum(acceptedThisWeek())
-                .setNextRefreshTime((int) nextWeek(ZonedDateTime.now()).toEpochSecond())
+                .setNextRefreshTime((int) nextWeek(ZonedDateTime.now(ServerClock.zone())).toEpochSecond())
                 .setExploreInfo(CityReputationExploreInfo.newBuilder())
                 .build();
     }
@@ -99,7 +100,7 @@ public final class CityReputationManager {
 
     /** Offers new requests once a week. Accepted ones stay until they are finished. */
     private void refreshRequests(int cityId, CityReputationData data) {
-        long week = nextWeek(ZonedDateTime.now()).minusWeeks(1).toEpochSecond();
+        long week = nextWeek(ZonedDateTime.now(ServerClock.zone())).minusWeeks(1).toEpochSecond();
         if (data.getRequestWeek() == week && !data.getRequests().isEmpty()) return;
         var level = GameData.getReputationLevelDataMap().get((cityId << 8) + data.getLevel());
         if (level == null) return;

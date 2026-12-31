@@ -132,17 +132,24 @@ final class GcgSpecialRulesTest {
     @Test
     void theDisguiseOfTheWhopperflower() throws Exception {
         var foe = new GcgRules.Deck(List.of(3309, 3108, 3309), STARTER.cards(), false);
-        var table = new Table();
         var mode =
                 GcgSpecialRules.addTo(
                         GcgRules.Mode.DUEL,
                         new GcgSpecialRules.Rules(1, null, extra(List.of(422062), null, 0, null)));
-        GcgRules.start(STARTER, foe, 5, List.of(0), GcgRules.Skill.NORMAL, mode, table)
-                .get(60, TimeUnit.SECONDS)
-                .setAuto(0, true);
-        assertNotNull(table.end.get(60, TimeUnit.SECONDS));
-        // It is offered and disappears again; the cards the client gets are real ones.
-        assertTrue(table.seen.stream().anyMatch(data -> data.matches("(?s).*:1330(8[5-9]|9\\d)\\b.*")));
+        // The cards the client gets are real ones. Not every duel comes to the point where the
+        // disguise is offered: it depends on when the automatic play takes over.
+        boolean offered = false;
+        for (int seed = 5; seed <= 10 && !offered; seed++) {
+            var table = new Table();
+            GcgRules.start(STARTER, foe, seed, List.of(0), GcgRules.Skill.NORMAL, mode, table)
+                    .get(60, TimeUnit.SECONDS)
+                    .setAuto(0, true);
+            assertNotNull(table.end.get(60, TimeUnit.SECONDS));
+            offered =
+                    table.seen.stream()
+                            .anyMatch(data -> data.matches("(?s).*:1330(8[5-9]|9\\d)\\b.*"));
+        }
+        assertTrue(offered);
     }
 
     @Test

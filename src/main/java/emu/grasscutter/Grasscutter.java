@@ -208,6 +208,7 @@ public final class Grasscutter {
             // Which quest steps and domains lack scene scripts; reads every script once, so do it
             // now rather than when the first player starts a quest.
             emu.grasscutter.game.quest.UnplayableQuests.get();
+            emu.grasscutter.game.quest.ArrivalSteps.load();
 
             // GachaSystem is constructed before resources load as well. Build its item-derived
             // 4-star pools and resolve the banner fallback pools now that item data exists.
@@ -402,7 +403,7 @@ public final class Grasscutter {
      */
 
     public static void updateDayOfWeek() {
-        Calendar calendar = Calendar.getInstance();
+        Calendar calendar = emu.grasscutter.utils.ServerClock.calendar();
         Grasscutter.currentDayOfWeek = calendar.get(Calendar.DAY_OF_WEEK);
         logger.debug("Set day of week to " + currentDayOfWeek);
     }

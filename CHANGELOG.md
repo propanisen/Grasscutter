@@ -8,6 +8,38 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 7.2.0. The other releases and the history before are in
 [Grasscutter-old](https://github.com/propanisen/Grasscutter-old).
 
+## Unreleased
+
+### Added
+- **Server time zone:** `serverTimeZone`, for example `UTC+1` for Europe. Commissions, shops,
+  bosses, the Spiral Abyss, theater, card game, fishing and teapot now all change at 4:00 there.
+  Some of them followed the clock of the computer before. See [setup.md](docs/setup.md).
+- **Archive:** shows how often an enemy was defeated. Every variant of an enemy counts for its entry;
+  most did not before. Hunted animals, and picked up critters and landed fish (these two not tested
+  in the game yet), are added to the archive too.
+- **Devices that take an item or offer a talk** answer now, for the scripts that use them (not tested
+  in the game yet).
+
+### Fixed
+- **Domains:** Fane of Panjvahe, Somalata Inland Sea and Purification Spring can be completed; all
+  36 one-time domains now have their challenge. Needs the current resource pack.
+- **Domains:** the device that starts the challenge is back on the next visit. It stayed away
+  forever in more than 20 domains.
+- **King Deshret's mechanisms:** the clearance rises with the desert quests. It always stayed at 0.
+- **Quests:** 755 steps in the quest log waited for a script that does not exist, and the quest stood
+  still. They now go on when you reach the marker; enemies that belong to the step have to be
+  defeated first (this part not tested in the game yet). What the script would have shown there is
+  still missing.
+- **Scenery:** existing accounts get the starting versions of places that came with a newer game
+  version. Without them the ground could have holes; only new accounts had them.
+- **World quests:** about a dozen steps went no further after their talk, for example in the hidden
+  Natlan and Snezhnaya quests.
+- **Challenges in the open world:** scripts can add time, successes and failures. Some challenges
+  in Inazuma could not be won, and the time in the Aranara dreams did not change (not tested in the
+  game yet).
+- **Sumeru:** solved seed puzzles are remembered (not tested in the game yet).
+- **Server start:** faster after a reboot of the computer, the scripts are read once instead of twice.
+
 ## v7.3.0-17 (2026-12-30)
 
 > [!IMPORTANT]

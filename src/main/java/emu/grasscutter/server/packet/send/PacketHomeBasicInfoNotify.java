@@ -6,7 +6,7 @@ import emu.grasscutter.game.home.HomeSceneItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.*;
-import java.time.ZoneId;
+import emu.grasscutter.utils.ServerClock;
 import java.time.ZonedDateTime;
 
 public class PacketHomeBasicInfoNotify extends BasePacket {
@@ -59,7 +59,7 @@ public class PacketHomeBasicInfoNotify extends BasePacket {
         } else if (homeScene != null && homeScene.getDjinnPos() != null) {
             builder.setDjinnPos(homeScene.getDjinnPos().toProto());
         }
-        var times = HomeLimitedShop.times(ZonedDateTime.now(ZoneId.systemDefault()));
+        var times = HomeLimitedShop.times(ZonedDateTime.now(ServerClock.zone()));
         return builder.setNextOpenTime((int) times[0])
                 .setNextGuestOpenTime((int) times[0])
                 .setNextCloseTime((int) times[1])

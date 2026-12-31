@@ -8,7 +8,6 @@ import emu.grasscutter.data.GameDepot;
 import emu.grasscutter.data.binout.SceneNpcBornEntry;
 import emu.grasscutter.data.binout.routes.Route;
 import emu.grasscutter.data.excels.ItemData;
-import emu.grasscutter.data.excels.codex.CodexAnimalData;
 import emu.grasscutter.data.excels.monster.MonsterData;
 import emu.grasscutter.data.excels.scene.SceneData;
 import emu.grasscutter.data.excels.world.WorldLevelData;
@@ -779,21 +778,17 @@ public class Scene {
         }
 
         if (attacker != null) {
-
+            Player killer = null;
             if (attacker instanceof EntityClientGadget gadgetAttacker) {
                 var clientGadgetOwner = getEntityById(gadgetAttacker.getOwnerEntityId());
                 if (clientGadgetOwner instanceof EntityAvatar) {
-                    ((EntityClientGadget) attacker)
-                            .getOwner()
-                            .getCodex()
-                            .checkAnimal(target, CodexAnimalData.CountType.CODEX_COUNT_TYPE_KILL);
+                    killer = gadgetAttacker.getOwner();
                 }
             } else if (attacker instanceof EntityAvatar avatarAttacker) {
-                avatarAttacker
-                        .getPlayer()
-                        .getCodex()
-                        .checkAnimal(target, CodexAnimalData.CountType.CODEX_COUNT_TYPE_KILL);
+                killer = avatarAttacker.getPlayer();
             }
+            if (killer != null && target instanceof EntityMonster monster)
+                killer.getCodex().countCreature(monster.getMonsterData());
         }
 
         this.broadcastPacket(

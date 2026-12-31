@@ -7,6 +7,7 @@ import emu.grasscutter.data.excels.giving.GivingData.GiveType;
 import emu.grasscutter.game.inventory.Inventory;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.game.quest.GadgetGivings;
 import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.ItemGivingReqOuterClass.ItemGivingReq;
@@ -34,6 +35,14 @@ public final class HandlerItemGivingReq extends PacketHandler {
             var data = GameData.getGivingDataMap().get(givingId);
             var quests = player.getQuestManager();
             var inventory = player.getInventory();
+            if (data != null && data.getGiveType() == GiveType.GADGET) {
+                int group = GadgetGivings.give(player, data, req);
+                session.send(
+                        group < 0
+                                ? new PacketItemGivingRsp()
+                                : new PacketItemGivingRsp(givingId, group));
+                return;
+            }
             if (givingId <= 0 || data == null || data.getGiveType() != GiveType.QUEST
                     || data.getGivingMethod() == null) {
                 session.send(new PacketItemGivingRsp());
@@ -68,7 +77,8 @@ public final class HandlerItemGivingReq extends PacketHandler {
         });
     }
 
-    private static boolean submitExactItems(
+    /** Takes the exact items of a hand-in, or only checks for them if they stay with the player. */
+    public static boolean submitExactItems(
             Inventory inventory, GivingData data, ItemGivingReq req) {
         var costs = data.getExactItems();
         if (costs == null) return false;
@@ -142,7 +152,7 @@ public final class HandlerItemGivingReq extends PacketHandler {
      * both; with both, they must agree. Null when the request is empty or names items the player
      * does not have.
      */
-    private static Map<Integer, Integer> requestedItems(Inventory inventory, ItemGivingReq req) {
+    public static Map<Integer, Integer> requestedItems(Inventory inventory, ItemGivingReq req) {
         boolean hasItemIds = req.getItemParamListCount() > 0;
         boolean hasGuids = req.getItemGuidCountMapCount() > 0;
         if (!hasItemIds && !hasGuids) return null;

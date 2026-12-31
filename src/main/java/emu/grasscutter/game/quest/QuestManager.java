@@ -153,9 +153,12 @@ public final class QuestManager extends BasePlayerManager {
         var givings = progress.getItemGivings();
 
         // Check if the action is not present.
-        if (!givings.containsKey(givingId)) {
-            givings.put(givingId, ItemGiveRecord.resolve(givingId));
-            player.save();
+        // Several groups open their devices at the same time, so the records are guarded.
+        synchronized (givings) {
+            if (!givings.containsKey(givingId)) {
+                givings.put(givingId, ItemGiveRecord.resolve(givingId));
+                player.save();
+            }
         }
 
         this.sendGivingRecords();
@@ -301,7 +304,9 @@ public final class QuestManager extends BasePlayerManager {
         }
 
         // Remove the action.
-        givings.remove(givingId);
+        synchronized (givings) {
+            givings.remove(givingId);
+        }
         // Save the givings.
         player.save();
 
@@ -312,9 +317,10 @@ public final class QuestManager extends BasePlayerManager {
      * @return Serialized giving records to be used in a packet.
      */
     public Collection<GivingRecord> getGivingRecords() {
-        return this.getPlayer().getPlayerProgress().getItemGivings().values().stream()
-                .map(ItemGiveRecord::toProto)
-                .toList();
+        var givings = this.getPlayer().getPlayerProgress().getItemGivings();
+        synchronized (givings) {
+            return givings.values().stream().map(ItemGiveRecord::toProto).toList();
+        }
     }
 
     /**

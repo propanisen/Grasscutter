@@ -12,6 +12,7 @@ import emu.grasscutter.net.proto.FishPoolInfoOuterClass.FishPoolInfo;
 import emu.grasscutter.net.proto.GadgetInteractReqOuterClass.GadgetInteractReq;
 import emu.grasscutter.net.proto.SceneGadgetInfoOuterClass.SceneGadgetInfo;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
+import emu.grasscutter.utils.GameDay;
 import emu.grasscutter.utils.Utils;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -81,7 +82,7 @@ public final class GadgetFishPool extends GadgetContent {
     public int caughtToday() {
         var record = this.record();
         int now = Utils.getCurrentSeconds();
-        return record == null ? 0 : record.since(now - now % 86400);
+        return record == null ? 0 : record.since((int) GameDay.startOfDay(now));
     }
 
     private int capacity(FishPoolData data) {
@@ -159,7 +160,7 @@ public final class GadgetFishPool extends GadgetContent {
     private boolean isOrnamentalDay(FishPoolData data) {
         if (data.getStockGuarantee() == null || data.getStockGuarantee().isEmpty()) return false;
         int days = Math.max(1, data.getStockGuarantee().values().iterator().next());
-        return (Utils.getCurrentSeconds() / 86400 + this.poolId) % days == 0;
+        return (GameDay.date(Utils.getCurrentSeconds()).toEpochDay() + this.poolId) % days == 0;
     }
 
     @Nullable static FishData pick(FishPoolData pool, boolean night, boolean ornamental) {

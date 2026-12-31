@@ -149,6 +149,13 @@ equipment are not multiplied, and neither are purchases, crafting, mail or `give
 Pass tracks can have their own factor: `rates.battlePassFree` and `rates.battlePassPaid`, for
 example `4` and `8`; `0` uses `rates.rewards`.
 
+### Server time zone
+
+Daily, weekly and monthly changes (commissions, shops, bosses, Spiral Abyss, Imaginarium Theater,
+card game, teapot) happen at 4:00. `server.game.gameOptions.serverTimeZone` says in which time zone
+(default `Asia/Shanghai`): for example `UTC+1` for Europe, `UTC-5` for America, or a name with
+daylight saving time such as `Europe/Berlin`. Countdowns in the game follow it.
+
 ### Story Keys
 
 Story Keys open character Story Quests and Hangout Events. Every player always has at least

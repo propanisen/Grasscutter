@@ -26,6 +26,11 @@ public class InTimeTrigger extends ChallengeTrigger {
     }
 
     @Override
+    public void onTimeChanged(WorldChallenge challenge) {
+        onBegin(challenge);
+    }
+
+    @Override
     public void onCheckTimeout(WorldChallenge challenge) {
         var current = challenge.getScene().getSceneTimeSeconds();
         if (current - challenge.getStartedAt() > challenge.getTimeLimit()) {

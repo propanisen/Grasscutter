@@ -415,6 +415,7 @@ public final class FishingManager extends BasePlayerManager {
         }
         player.sendPacket(packet(PacketOpcodes.FishBattleEndRsp, rsp));
         if (caught) {
+            player.getCodex().countCreature(fish.getMonsterData());
             player.getScene().removeEntity(fish, VisionType.VisionType_VISION_FISH_QTE_SUCC);
             player.getScene()
                     .broadcastPacket(

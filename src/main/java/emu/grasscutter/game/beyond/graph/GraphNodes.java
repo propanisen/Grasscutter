@@ -1,6 +1,7 @@
 package emu.grasscutter.game.beyond.graph;
 
 import emu.grasscutter.game.beyond.graph.GraphValues.*;
+import emu.grasscutter.utils.ServerClock;
 import java.time.*;
 import java.util.*;
 import java.util.concurrent.ThreadLocalRandom;
@@ -321,7 +322,7 @@ final class GraphNodes {
         value(
                 "QueryServerTimeZone",
                 c ->
-                        ZoneId.systemDefault().getRules().getOffset(Instant.now()).getTotalSeconds()
+                        ServerClock.zone().getRules().getOffset(Instant.now()).getTotalSeconds()
                                 / 3600);
         data(
                 "CalculateFormattedTimeFromTimestamp",

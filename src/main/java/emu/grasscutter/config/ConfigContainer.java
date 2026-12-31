@@ -535,6 +535,13 @@ public class ConfigContainer {
          */
         public int storyKeys = 8;
 
+        /**
+         * Time zone of the server's day, such as "UTC+1", "UTC-5" or "Europe/Berlin". Daily,
+         * weekly and monthly changes (commissions, shops, bosses, Spiral Abyss, theater, card game,
+         * teapot) all happen at 4:00 there.
+         */
+        public String serverTimeZone = "Asia/Shanghai";
+
         /** Sandbox-only: unlock all supported OpenStates on login. Disabled by default. */
         public boolean unlockAllOpenStatesOnLogin = false;
 

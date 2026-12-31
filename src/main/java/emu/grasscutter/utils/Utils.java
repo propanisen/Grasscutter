@@ -182,8 +182,8 @@ public final class Utils {
         DataLoader.checkAllFiles();
     }
 
-    public static int getNextTimestampOfThisHour(int hour, String timeZone, int param) {
-        ZonedDateTime zonedDateTime = ZonedDateTime.now(ZoneId.of(timeZone));
+    public static int getNextTimestampOfThisHour(int hour, ZoneId timeZone, int param) {
+        ZonedDateTime zonedDateTime = ZonedDateTime.now(timeZone);
         for (int i = 0; i < param; i++) {
             if (zonedDateTime.getHour() < hour) {
                 zonedDateTime = zonedDateTime.withHour(hour).withMinute(0).withSecond(0);
@@ -195,13 +195,13 @@ public final class Utils {
         return (int) zonedDateTime.toInstant().atZone(ZoneOffset.UTC).toEpochSecond();
     }
 
-    public static int getNextTimestampOfThisHourInNextWeek(int hour, String timeZone, int param) {
-        ZonedDateTime zonedDateTime = ZonedDateTime.now(ZoneId.of(timeZone));
+    public static int getNextTimestampOfThisHourInNextWeek(int hour, ZoneId timeZone, int param) {
+        ZonedDateTime zonedDateTime = ZonedDateTime.now(timeZone);
         for (int i = 0; i < param; i++) {
             if (zonedDateTime.getDayOfWeek() == DayOfWeek.MONDAY
                     && zonedDateTime.getHour() < hour) {
                 zonedDateTime =
-                        ZonedDateTime.now(ZoneId.of(timeZone))
+                        ZonedDateTime.now(timeZone)
                                 .withHour(hour)
                                 .withMinute(0)
                                 .withSecond(0);
@@ -217,12 +217,12 @@ public final class Utils {
         return (int) zonedDateTime.toInstant().atZone(ZoneOffset.UTC).toEpochSecond();
     }
 
-    public static int getNextTimestampOfThisHourInNextMonth(int hour, String timeZone, int param) {
-        ZonedDateTime zonedDateTime = ZonedDateTime.now(ZoneId.of(timeZone));
+    public static int getNextTimestampOfThisHourInNextMonth(int hour, ZoneId timeZone, int param) {
+        ZonedDateTime zonedDateTime = ZonedDateTime.now(timeZone);
         for (int i = 0; i < param; i++) {
             if (zonedDateTime.getDayOfMonth() == 1 && zonedDateTime.getHour() < hour) {
                 zonedDateTime =
-                        ZonedDateTime.now(ZoneId.of(timeZone))
+                        ZonedDateTime.now(timeZone)
                                 .withHour(hour)
                                 .withMinute(0)
                                 .withSecond(0);

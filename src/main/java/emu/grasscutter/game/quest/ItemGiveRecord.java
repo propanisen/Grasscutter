@@ -53,6 +53,8 @@ public final class ItemGiveRecord {
     private int lastGroupId;
 
     private boolean finished;
+    /** Given to a device: then groupId and configId name it, and lastGroupId the giving group. */
+    private boolean gadget;
     private Map<Integer, Integer> givenItems;
 
     /**
@@ -65,7 +67,7 @@ public final class ItemGiveRecord {
                 .setGroupId(this.getGroupId())
                 .setLastGroupId(this.getLastGroupId())
                 .setIsFinished(this.isFinished())
-                .setIsGadgetGiving(false)
+                .setIsGadgetGiving(this.isGadget())
                 .putAllMaterialCntMap(this.getGivenItems())
                 .build();
     }

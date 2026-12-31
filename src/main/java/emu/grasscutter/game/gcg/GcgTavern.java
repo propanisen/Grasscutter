@@ -18,6 +18,7 @@ import emu.grasscutter.net.proto.GCGDuelMessages.*;
 import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.event.player.PlayerTeleportEvent.TeleportType;
+import emu.grasscutter.utils.ServerClock;
 import java.time.*;
 import java.time.temporal.TemporalAdjusters;
 import java.util.*;
@@ -30,9 +31,6 @@ final class GcgTavern {
 
     /** The hour of the reset; below this level one guest comes a day, later all on Monday. */
     private static final int GUESTS = 4, RESET_HOUR = 4, ALL_ON_MONDAY = 4;
-
-    /** The same as for the shops. */
-    private static final ZoneId ZONE = ZoneId.of("Asia/Shanghai");
 
     /** The seat in the room for invited characters. */
     private static final int INVITED_PLACE = 10;
@@ -72,11 +70,11 @@ final class GcgTavern {
     }
 
     private static int secondsOf(LocalDate day) {
-        return (int) day.atTime(RESET_HOUR, 0).atZone(ZONE).toEpochSecond();
+        return (int) day.atTime(RESET_HOUR, 0).atZone(ServerClock.zone()).toEpochSecond();
     }
 
     private static int secondsOf(LocalDateTime time) {
-        return (int) time.atZone(ZONE).toEpochSecond();
+        return (int) time.atZone(ServerClock.zone()).toEpochSecond();
     }
 
     /** Whether the record is from an earlier week; then new guests come. */
@@ -129,7 +127,7 @@ final class GcgTavern {
                 return npc == null ? 0 : npc.getLevelId();
             }
             case GCG_LEVEL_TYPE_WEEK -> {
-                return present(record, LocalDateTime.now(ZONE)).stream()
+                return present(record, LocalDateTime.now(ServerClock.zone())).stream()
                         .filter(guest -> guest.id == configId)
                         .map(guest -> GameData.getGcgWeekLevelDataMap().get(guest.id))
                         .filter(Objects::nonNull)
@@ -420,7 +418,7 @@ final class GcgTavern {
 
     /** Looks whether the client has to hear something new; usually it does not. */
     static void onTick(Player player) {
-        var now = LocalDateTime.now(ZONE);
+        var now = LocalDateTime.now(ServerClock.zone());
         var record = GcgCollection.of(player);
         if (record.week != mondayOf(now).toEpochDay()) {
             GcgCollection.change(
@@ -517,7 +515,7 @@ final class GcgTavern {
     }
 
     private static void sendNpcs(Player player) {
-        var message = seats(GcgCollection.of(player), LocalDateTime.now(ZONE));
+        var message = seats(GcgCollection.of(player), LocalDateTime.now(ServerClock.zone()));
         var invited = INVITED.get(player);
         if (invited != null)
             message.setCharacterNpc(npc(invited.character, invited.level, INVITED_PLACE));

@@ -4,7 +4,7 @@ import dev.morphia.annotations.*;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.codex.CodexAnimalData;
-import emu.grasscutter.game.entity.*;
+import emu.grasscutter.data.excels.monster.MonsterData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.server.packet.send.PacketCodexDataUpdateNotify;
 import java.util.*;
@@ -129,32 +129,22 @@ public class PlayerCodex {
         }
     }
 
-    public void checkAnimal(GameEntity target, CodexAnimalData.CountType countType) {
-        if (target instanceof EntityMonster) {
-            val monsterId = ((EntityMonster) target).getMonsterData().getId();
-            val codexAnimal = GameData.getCodexAnimalDataMap().get(monsterId);
-            if (codexAnimal == null) return;
+    /** Counts a defeated or picked up creature under its archive entry. */
+    public void countCreature(MonsterData monster) {
+        var entry = CodexAnimalData.of(monster);
+        if (entry == null) return;
+        int id = entry.getId();
 
-            val animalCountType = codexAnimal.getCountType();
-            if (animalCountType != countType && animalCountType != null) return;
+        boolean firstSighting = this.getUnlockedAnimal().merge(id, 1, Integer::sum) == 1;
+        this.player.save();
+        if (!firstSighting) return;
 
-            boolean firstSighting = !this.getUnlockedAnimal().containsKey(monsterId);
-            this.getUnlockedAnimal().merge(monsterId, 1, (i, j) -> i + 1);
-
-            player.save();
-            this.player.sendPacket(new PacketCodexDataUpdateNotify(3, monsterId));
-
-            if (firstSighting) {
-                try {
-                    PushTipsManager.of(this.player).onNewMonster(monsterId);
-                } catch (Throwable t) {
-                    Grasscutter.getLogger()
-                            .warn(
-                                    "[PushTips] new monster {} hook failed: {}",
-                                    monsterId,
-                                    t.toString());
-                }
-            }
+        this.player.sendPacket(new PacketCodexDataUpdateNotify(3, id));
+        try {
+            PushTipsManager.of(this.player).onNewMonster(id);
+        } catch (Throwable t) {
+            Grasscutter.getLogger()
+                    .warn("[PushTips] new monster {} hook failed: {}", id, t.toString());
         }
     }
 

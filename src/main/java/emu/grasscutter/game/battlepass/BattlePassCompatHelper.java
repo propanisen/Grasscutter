@@ -43,10 +43,10 @@ import emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass;
 import emu.grasscutter.net.proto.BattlePassScheduleOuterClass;
 import emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass;
 import emu.grasscutter.server.packet.send.PacketBattlePassCurScheduleUpdateNotify;
+import emu.grasscutter.utils.ServerClock;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
-import java.time.ZoneId;
 import java.time.temporal.TemporalAdjusters;
 import java.util.ArrayList;
 import java.util.List;
@@ -210,11 +210,11 @@ public final class BattlePassCompatHelper {
                 battlePassManager != null && battlePassManager.getPlayer() != null
                         ? BattlePassCompatHelper.getSelectedPlan(battlePassManager.getPlayer())
                         : 1;
-        LocalDate localDate = LocalDate.now();
+        LocalDate localDate = LocalDate.now(ServerClock.zone());
         LocalDate localDate2 =
                 localDate.getDayOfWeek() == DayOfWeek.SUNDAY
                         ? localDate
-                        : LocalDate.now().with(TemporalAdjusters.next(DayOfWeek.SUNDAY));
+                        : LocalDate.now(ServerClock.zone()).with(TemporalAdjusters.next(DayOfWeek.SUNDAY));
         LocalDateTime localDateTime =
                 LocalDateTime.of(
                         localDate2.getYear(),
@@ -223,7 +223,7 @@ public final class BattlePassCompatHelper {
                         23,
                         59,
                         59);
-        int n8 = (int) localDateTime.atZone(ZoneId.systemDefault()).toEpochSecond();
+        int n8 = (int) localDateTime.atZone(ServerClock.zone()).toEpochSecond();
         BattlePassProductOuterClass.BattlePassProduct battlePassProduct =
                 BattlePassProductOuterClass.BattlePassProduct.newBuilder()
                         .setNormalProductId("201")

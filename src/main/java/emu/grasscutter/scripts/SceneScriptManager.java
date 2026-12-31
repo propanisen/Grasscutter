@@ -955,6 +955,7 @@ public class SceneScriptManager {
             SceneGroupInstance groupInstance, SceneSuite suite) {
         var group = groupInstance.getLuaGroup();
         boolean stage = TheaterManager.isStage(scene.getId());
+        boolean dungeon = scene.getSceneType() == SceneType.SCENE_DUNGEON;
         return suite.sceneGadgets.stream()
                 .filter(m -> !stage || TheaterManager.isOnStage(m))
                 .filter(m -> {
@@ -970,7 +971,8 @@ public class SceneScriptManager {
                                     scene, group.id, m.config_id)) return false;
                     return shouldSpawnGadget(
                             entity != null && entity.getGroupId() == group.id,
-                            groupInstance.isScriptGadgetDestroyed(m.config_id),
+                            groupInstance.staysDestroyed(
+                                    m.config_id, dungeon, m.persistent || m.isOneoff),
                             m.isOneoff,
                             m.persistent || oculus,
                             groupInstance.getDeadEntities().contains(m.config_id));

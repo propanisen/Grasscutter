@@ -1,5 +1,7 @@
 package emu.grasscutter.server.packet.send;
 
+import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.excels.codex.CodexAnimalData.CountType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.QueryCodexMonsterBeKilledNumRspOuterClass.QueryCodexMonsterBeKilledNumRsp;
@@ -12,13 +14,16 @@ public class PacketQueryCodexMonsterBeKilledNumRsp extends BasePacket {
         QueryCodexMonsterBeKilledNumRsp.Builder proto =
                 QueryCodexMonsterBeKilledNumRsp.newBuilder();
 
-        codexList.forEach(animal -> {
-            if (player.getCodex().getUnlockedAnimal().containsKey(animal)) {
-                proto.addCodexIdList(animal);
-                // .addBeKilledNumList(player.getCodex().getUnlockedAnimal().get(animal))
-                // .addBeCapturedNumList(0);
-            }
-        });
+        var counts = player.getCodex().getUnlockedAnimal();
+        for (int id : codexList) {
+            var entry = GameData.getCodexAnimalDataMap().get(id);
+            Integer count = counts.get(id);
+            if (entry == null || count == null) continue;
+            boolean killed = entry.getCountType() == CountType.CODEX_COUNT_TYPE_KILL;
+            proto.addCodexIdList(id)
+                    .addBeKilledNumList(killed ? count : 0)
+                    .addBeCapturedNumList(killed ? 0 : count);
+        }
 
         this.setData(proto);
     }

@@ -56,4 +56,28 @@ final class SceneGroupScriptGadgetDeathTest {
         assertTrue(group.forgetScriptCreatedGadgets());
         assertTrue(group.getScriptCreatedGadgets().isEmpty());
     }
+
+    /** 240066001: 1019 starts the challenge, 1024 is the chest. */
+    @Test
+    void aDungeonBringsItsStartDeviceBackOnTheNextVisitButNotAnOpenedChest() throws Exception {
+        var visit = new SceneGroupInstance();
+        visit.markScriptGadgetDestroyed(1019);
+        visit.markScriptGadgetDestroyed(1024);
+        assertTrue(visit.staysDestroyed(1019, true, false));
+        assertTrue(visit.staysDestroyed(1024, true, true));
+
+        // The next visit loads the saved document into a new instance.
+        var next = new SceneGroupInstance();
+        var field = SceneGroupInstance.class.getDeclaredField("scriptDestroyedGadgets");
+        field.setAccessible(true);
+        field.set(next, new java.util.HashSet<>(java.util.Set.of(1019, 1024)));
+        assertFalse(next.staysDestroyed(1019, true, false));
+        assertTrue(next.staysDestroyed(1024, true, true));
+        // Outside dungeons a scripted removal is permanent.
+        assertTrue(next.staysDestroyed(1019, false, false));
+
+        // Started again: gone for the rest of this visit, although it was on record already.
+        assertFalse(next.markScriptGadgetDestroyed(1019));
+        assertTrue(next.staysDestroyed(1019, true, false));
+    }
 }

@@ -17,6 +17,7 @@ import emu.grasscutter.game.entity.gadget.GadgetWorktop;
 import emu.grasscutter.game.entity.gadget.platform.*;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.*;
+import emu.grasscutter.game.quest.GadgetGivings;
 import emu.grasscutter.game.quest.LiyueCloudDungeonSupport;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.world.*;
@@ -30,6 +31,7 @@ import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityDisappearNotify;
 import emu.grasscutter.server.packet.send.PacketScenePlayerLocationNotify;
+import emu.grasscutter.utils.ServerClock;
 import emu.grasscutter.utils.logging.SilentErrors;
 import io.netty.util.concurrent.FastThreadLocal;
 import java.util.*;
@@ -1249,6 +1251,33 @@ public class ScriptLib {
         return posToLua(entity != null ? entity.getRotation() : null);
     }
 
+    /** Opens a device for handing in items. */
+    public int ActiveGadgetItemGiving(int givingId, int groupId, int configId) {
+        logger.debug("[LUA] Call ActiveGadgetItemGiving with {},{},{}", givingId, groupId, configId);
+        var host = getSceneScriptManager().getScene().getWorld().getHost();
+        return GadgetGivings.open(host, givingId, ownGroup(groupId), configId) ? 0 : 1;
+    }
+
+    /** The ids of the items inside a device; an empty list when there are none. */
+    public LuaTable GetGivingItemList(int givingId) {
+        logger.debug("[LUA] Call GetGivingItemList with {}", givingId);
+        var host = getSceneScriptManager().getScene().getWorld().getHost();
+        var result = new LuaTable();
+        int index = 1;
+        for (int item : GadgetGivings.items(host, givingId).keySet())
+            result.set(index++, LuaValue.valueOf(item));
+        return result;
+    }
+
+    public int SetGadgetTalkByConfigId(int groupId, int configId, int talkState) {
+        logger.debug("[LUA] Call SetGadgetTalkByConfigId with {},{},{}", groupId, configId, talkState);
+        var entity =
+                getSceneScriptManager().getScene().getEntityByConfigId(configId, ownGroup(groupId));
+        if (!(entity instanceof EntityGadget gadget)) return 1;
+        gadget.setTalkState(talkState);
+        return 0;
+    }
+
     public LuaTable GetSceneUidList() {
         logger.debug("[LUA] Call GetSceneUidList");
         var result = new LuaTable();
@@ -1409,13 +1438,10 @@ public class ScriptLib {
     }
 
     public int ModifyFatherChallengeProperty(int challengeId, int propertyTypeIndex, int value) {
-        val propertyType = FatherChallengeProperty.values()[propertyTypeIndex];
-        logger.warn(
-                "[LUA] Call unimplemented ModifyFatherChallengeProperty with {} {} {}",
-                challengeId,
-                propertyType.name(),
-                value);
-
+        if (!(runningChallenge(challengeId)
+                instanceof emu.grasscutter.game.dungeons.challenge.FatherChallenge father))
+            return 1;
+        father.modify(FatherChallengeProperty.values()[propertyTypeIndex], value);
         return 0;
     }
 
@@ -2474,7 +2500,7 @@ public class ScriptLib {
 
     public long GetServerTimeByWeek() {
         logger.debug("[LUA] Call GetServerTimeByWeek");
-        return Calendar.getInstance().get(Calendar.DAY_OF_WEEK);
+        return ServerClock.calendar().get(Calendar.DAY_OF_WEEK);
     }
 
     public int LockForce(int force) {
@@ -3154,5 +3180,117 @@ public class ScriptLib {
 
     public int ExecuteActiveGroupLua(int groupId, String function, LuaTable values) {
         return ExecuteGroupLua(groupId, function, values);
+    }
+
+    /** Raises a mechanism of the player, such as the clearance of King Deshret's devices. */
+    public int SetChainLevel(int chainId, int level, boolean unused) {
+        var player = playerHere(GetSceneOwnerUid());
+        return emu.grasscutter.game.entity.gadget.OfferingHelper.setChainLevel(
+                        player, chainId, level)
+                ? 0
+                : 1;
+    }
+
+    /** The scripts name a record by key when they write it and by id when they read it. */
+    private static final Map<Integer, String> PLAY_RECORDS =
+            Map.of(
+                    11601101, "Permanent_SumeruNurseryPlay_LevelCount",
+                    11601102, "Permanent_SumeruNurseryPlay_FarmCount");
+
+    public int GetExhibitionReplaceableData(int uid, int exhibitionId) {
+        var player = playerHere(uid);
+        var key = PLAY_RECORDS.get(exhibitionId);
+        return player == null || key == null ? 0 : player.getPlayerProgress().getPlayRecord(key);
+    }
+
+    /** Adds to a record. Those of events are not kept. */
+    public int AddExhibitionReplaceableData(int uid, String key, int change) {
+        return changePlayRecord(uid, key, change, false);
+    }
+
+    public int ClearExhibitionReplaceableData(int uid, String key) {
+        return changePlayRecord(uid, key, 0, true);
+    }
+
+    private int changePlayRecord(int uid, String key, int change, boolean clear) {
+        var player = playerHere(uid);
+        if (player == null) return 1;
+        if (!PLAY_RECORDS.containsValue(key)) return 0;
+        var progress = player.getPlayerProgress();
+        progress.setPlayRecord(key, clear ? 0 : progress.getPlayRecord(key) + change);
+        player.save();
+        return 0;
+    }
+
+    @Nullable private emu.grasscutter.game.dungeons.challenge.WorldChallenge runningChallenge(int index) {
+        var running = getSceneScriptManager().getScene().getChallenge();
+        if (running == null) return null;
+        if (running.getChallengeIndex() == index) return running;
+        if (running instanceof emu.grasscutter.game.dungeons.challenge.FatherChallenge father)
+            for (var child : List.copyOf(father.getChildren()))
+                if (child.getChallengeIndex() == index && child.inProgress()) return child;
+        return null;
+    }
+
+    /** The challenge has this many seconds left from now on. */
+    public int SetChallengeDuration(int challengeIndex, int seconds) {
+        var challenge = runningChallenge(challengeIndex);
+        if (challenge == null) return 1;
+        challenge.changeTime(seconds, false);
+        return 0;
+    }
+
+    public int AddChallengeDuration(int challengeIndex, int seconds, boolean unused) {
+        var challenge = runningChallenge(challengeIndex);
+        if (challenge == null) return 1;
+        challenge.changeTime(seconds, true);
+        return 0;
+    }
+
+    public boolean IsWidgetEquipped(int uid, int materialId) {
+        var player = playerHere(uid);
+        return player != null && player.getWidgetId() == materialId;
+    }
+
+    /** Whether a script may move the player: here and not defeated. */
+    public boolean IsPlayerTransmittable(int uid) {
+        var player = playerHere(uid);
+        var avatar = player == null ? null : player.getTeamManager().getCurrentAvatarEntity();
+        return avatar != null && avatar.isAlive();
+    }
+
+    /** What the player rides: 2 a Waverider, 3 Sorush, 0 nothing the scripts ask about. */
+    public int GetPlayerVehicleType(int uid) {
+        for (var entity : getSceneScriptManager().getScene().getEntities().values()) {
+            if (entity instanceof emu.grasscutter.game.entity.EntityVehicle vehicle
+                    && vehicle.getVehicleMembers().stream().anyMatch(m -> m.getUid() == uid))
+                return vehicleType(vehicle.getGadgetId());
+        }
+        return 0;
+    }
+
+    static int vehicleType(int gadgetId) {
+        return switch (gadgetId / 1000) {
+            case 45001 -> 2;
+            case 45002 -> 3;
+            default -> 0;
+        };
+    }
+
+    public int GetUidByTeamEntityId(int entityId) {
+        for (var player : getSceneScriptManager().getScene().getPlayers()) {
+            var team = player.getTeamManager().getEntity();
+            if (team != null && team.getId() == entityId) return player.getUid();
+        }
+        return 0;
+    }
+
+    public int GetConfigIdByEntityId(int entityId) {
+        var entity = getSceneScriptManager().getScene().getEntityById(entityId);
+        return entity == null ? 0 : entity.getConfigId();
+    }
+
+    public int GetSceneTimeSeconds() {
+        return getSceneScriptManager().getScene().getSceneTimeSeconds();
     }
 }

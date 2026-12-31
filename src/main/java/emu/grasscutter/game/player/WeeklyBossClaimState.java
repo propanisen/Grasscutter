@@ -1,6 +1,7 @@
 package emu.grasscutter.game.player;
 
 import dev.morphia.annotations.Entity;
+import emu.grasscutter.utils.ServerClock;
 import java.time.DayOfWeek;
 import java.time.Instant;
 import java.time.ZoneId;
@@ -15,8 +16,6 @@ public final class WeeklyBossClaimState {
     public static final int DISCOUNT_LIMIT = 3;
     // 7.1 周本 boss_chest.resin 为 60；原版按首领每周限领一次。
     public static final int ORIGINAL_RESIN_COST = 60;
-    // 与 ShopSystem 的每周刷新采用同一服务器时区和 4 点切换。
-    public static final ZoneId SERVER_ZONE = ZoneId.of("Asia/Shanghai");
 
     private long weekStart;
     private int discountedClaims;
@@ -97,7 +96,7 @@ public final class WeeklyBossClaimState {
     }
 
     private void resetIfNeeded(Instant now) {
-        long currentWeek = weekStart(now, SERVER_ZONE);
+        long currentWeek = weekStart(now, ServerClock.zone());
         if (weekStart != currentWeek || claimedBosses == null) {
             weekStart = currentWeek;
             discountedClaims = 0;

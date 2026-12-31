@@ -40,6 +40,14 @@ public class PlayerProgress {
     @Getter(AccessLevel.NONE)
     private volatile Set<Integer> activeLevelTagIds = Set.of();
 
+    /** Gadget chain levels set by scripts, such as the clearance of King Deshret's mechanisms. */
+    @Getter(AccessLevel.NONE)
+    private volatile Map<Integer, Integer> scriptChainLevels = Map.of();
+
+    /** Permanent play records of the scripts, such as the solved levels of the seed puzzles. */
+    @Getter(AccessLevel.NONE)
+    private volatile Map<String, Integer> playRecords = Map.of();
+
     // keep track of EXEC_ADD_QUEST_PROGRESS count, will be used in CONTENT_ADD_QUEST_PROGRESS
     // not sure where to put this, this should be saved to DB but not to individual quest, since
     // it will be hard to loop and compare
@@ -62,6 +70,27 @@ public class PlayerProgress {
 
     /** rankLevel -> historical obtain count for handbook relic tasks. */
     private Map<Integer, Integer> handbookReliquaryHistoryCount;
+
+    public Map<Integer, Integer> getScriptChainLevels() {
+        return scriptChainLevels == null ? Map.of() : scriptChainLevels;
+    }
+
+    public synchronized void setScriptChainLevel(int chainId, int level) {
+        var next = new HashMap<>(getScriptChainLevels());
+        next.put(chainId, level);
+        scriptChainLevels = Map.copyOf(next);
+    }
+
+    public int getPlayRecord(String key) {
+        return playRecords == null ? 0 : playRecords.getOrDefault(key, 0);
+    }
+
+    public synchronized void setPlayRecord(String key, int value) {
+        var next = new HashMap<>(playRecords == null ? Map.<String, Integer>of() : playRecords);
+        if (value == 0) next.remove(key);
+        else next.put(key, value);
+        playRecords = Map.copyOf(next);
+    }
 
     public PlayerProgress() {
         this.questProgressCountMap = new ConcurrentHashMap<>();

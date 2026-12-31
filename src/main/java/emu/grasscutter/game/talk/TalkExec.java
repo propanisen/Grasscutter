@@ -21,7 +21,9 @@ public enum TalkExec {
     TALK_EXEC_INC_QUEST_GLOBAL_VAR(11),
     TALK_EXEC_DEC_QUEST_GLOBAL_VAR(12),
     TALK_EXEC_TRANS_SCENE_DUMMY_POINT(13),
-    TALK_EXEC_SAVE_TALK_ID(14);
+    TALK_EXEC_SAVE_TALK_ID(14),
+    // The data names it by its text; the number is our own.
+    TALK_EXEC_NOTIFY_GROUP_LUA_TALK_FINISH(1001);
 
     private static final Int2ObjectMap<TalkExec> execMap = new Int2ObjectOpenHashMap<>();
     private static final Map<String, TalkExec> execStringMap = new HashMap<>();

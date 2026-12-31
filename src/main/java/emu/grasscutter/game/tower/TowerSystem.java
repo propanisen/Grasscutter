@@ -7,6 +7,7 @@ import emu.grasscutter.data.*;
 import emu.grasscutter.data.excels.tower.TowerScheduleData;
 import emu.grasscutter.server.game.*;
 import emu.grasscutter.utils.FileUtils;
+import emu.grasscutter.utils.ServerClock;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.util.*;
@@ -164,7 +165,7 @@ public class TowerSystem extends BaseGameSystem {
 
     /** Start of the daily rotation period holding {@code now}, at {@link #ROTATION_HOUR}. */
     private static Calendar periodStart(Date now) {
-        var calendar = Calendar.getInstance();
+        var calendar = ServerClock.calendar();
         calendar.setTime(now);
 
         // Hours before the rollover still belong to yesterday's rotation.
@@ -232,7 +233,7 @@ public class TowerSystem extends BaseGameSystem {
 
     /** Start of the monthly period holding {@code now}: the last 16th at 04:00. */
     private static Calendar monthStart(Date now) {
-        var calendar = Calendar.getInstance();
+        var calendar = ServerClock.calendar();
         calendar.setTime(now);
         var start = (Calendar) calendar.clone();
         start.set(Calendar.DAY_OF_MONTH, MONTHLY_RESET_DAY);

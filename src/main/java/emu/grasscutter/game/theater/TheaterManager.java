@@ -39,8 +39,8 @@ import emu.grasscutter.server.packet.send.PacketRoleCombatScheduleDetailNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityDisappearNotify;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
+import emu.grasscutter.utils.ServerClock;
 import java.time.LocalDateTime;
-import java.time.ZoneId;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
@@ -145,7 +145,7 @@ public final class TheaterManager extends BasePlayerManager {
     public static Season season() {
         var options = GAME_OPTIONS.theater;
         return TheaterSeasons.at(
-                LocalDateTime.now(),
+                LocalDateTime.now(ServerClock.zone()),
                 GameData.getRoleCombatScheduleDataMap().keySet(),
                 options.season,
                 options.monthly);
@@ -636,7 +636,7 @@ public final class TheaterManager extends BasePlayerManager {
     }
 
     private static int unixTime(LocalDateTime time) {
-        return (int) time.atZone(ZoneId.systemDefault()).toEpochSecond();
+        return (int) time.atZone(ServerClock.zone()).toEpochSecond();
     }
 
     /** Lets the offered character at this place, from 0, join; returns its guid or 0. */

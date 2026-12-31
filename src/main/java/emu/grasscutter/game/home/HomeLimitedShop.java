@@ -11,6 +11,7 @@ import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods;
 import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
+import emu.grasscutter.utils.ServerClock;
 import java.time.*;
 import java.time.temporal.TemporalAdjusters;
 import java.util.*;
@@ -103,13 +104,13 @@ public final class HomeLimitedShop {
     }
 
     public static List<HomeLimitedShopGoods> list(GameHome home, Player buyer) {
-        long open = times(ZonedDateTime.now(ZoneId.systemDefault()))[0];
+        long open = times(ZonedDateTime.now(ServerClock.zone()))[0];
         return offers(home, open).stream().map(goods -> toProto(goods, buyer, open)).toList();
     }
 
     /** Buys goods and returns the retcode; nothing is paid unless the item fits. */
     public static int buy(GameHome home, Player buyer, int goodsId, int count) {
-        long[] times = times(ZonedDateTime.now(ZoneId.systemDefault()));
+        long[] times = times(ZonedDateTime.now(ServerClock.zone()));
         var goods =
                 offers(home, times[0]).stream()
                         .filter(offer -> offer.getGoodsId() == goodsId)

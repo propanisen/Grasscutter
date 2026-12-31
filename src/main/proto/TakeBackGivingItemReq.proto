@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message TakeBackGivingItemReq {
+  uint32 giving_id = 6;
+}

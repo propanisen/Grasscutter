@@ -47,7 +47,8 @@ public class PacketGetShopRsp extends BasePacket {
                 // One-time skins (SHOP_REFRESH_NONE) must stay at 0 or the costume UI hangs.
                 if (refreshes && nextRefreshTime <= 0 && info.getBuyLimit() > 0) {
                     nextRefreshTime =
-                            Utils.getNextTimestampOfThisHourInNextMonth(4, "Asia/Shanghai", 1);
+                            Utils.getNextTimestampOfThisHourInNextMonth(
+                                    4, emu.grasscutter.utils.ServerClock.zone(), 1);
                 }
                 if (!refreshes) {
                     nextRefreshTime = 0;
@@ -65,6 +66,9 @@ public class PacketGetShopRsp extends BasePacket {
                     } else if (refreshes
                             && currentShopLimit.getNextRefreshTime() <= 0
                             && nextRefreshTime > 0) {
+                        currentShopLimit.setNextRefreshTime(nextRefreshTime);
+                    } else if (refreshes
+                            && isShifted(currentShopLimit.getNextRefreshTime(), nextRefreshTime)) {
                         currentShopLimit.setNextRefreshTime(nextRefreshTime);
                     } else if (!refreshes && currentShopLimit.getNextRefreshTime() != 0) {
                         // Clear stale countdown left by older shop logic.
@@ -105,6 +109,11 @@ public class PacketGetShopRsp extends BasePacket {
         }
 
         return shop;
+    }
+
+    /** The same change at another hour: the server's time zone was changed since it was saved. */
+    static boolean isShifted(int saved, int next) {
+        return saved != next && Math.abs((long) saved - next) < 24 * 3600;
     }
 
     /** Returns buyLimit when the player already owns this costume item; otherwise 0. */

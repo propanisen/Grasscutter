@@ -28,6 +28,7 @@ import emu.grasscutter.net.proto.SceneGadgetInfoOuterClass.SceneGadgetInfo;
 import emu.grasscutter.net.proto.VectorOuterClass.Vector;
 import emu.grasscutter.scripts.EntityControllerScriptManager;
 import emu.grasscutter.scripts.constants.EventType;
+import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.scripts.data.*;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.helpers.ProtoHelper;
@@ -71,6 +72,9 @@ public class EntityGadget extends EntityBaseGadget {
     @Getter @Setter private SceneGadget metaGadget;
     @Nullable @Getter ConfigEntityGadget configGadget;
     @Getter @Setter private BaseRoute routeConfig;
+
+    /** Which talk the device offers, set by its group script; 0 is none. */
+    @Getter private int talkState;
 
     /** SceneGadgetInfo field 27: where a curve-move gadget (the Snezhnaya trains) runs. */
     @Getter @Setter
@@ -279,6 +283,26 @@ public class EntityGadget extends EntityBaseGadget {
                                 .setParam3(oldState)
                                 // A trigger can wait for one gadget by naming it as the source.
                                 .setEventSource(configId));
+    }
+
+    /** Changes the talk the device offers. */
+    public void setTalkState(int talkState) {
+        this.talkState = talkState;
+        this.getScene().broadcastPacket(new PacketGadgetTalkChangeNotify(this));
+    }
+
+    /** A player has finished a talk with the device. */
+    public void onTalkDone(int talkId) {
+        if (this.getGroupId() == 0) return;
+        this.getScene()
+                .getScriptManager()
+                .callEvent(
+                        new ScriptArgs(
+                                        this.getGroupId(),
+                                        EventType.EVENT_GADGETTALK_DONE,
+                                        this.getConfigId(),
+                                        talkId)
+                                .setEventSource(talkId));
     }
 
     /** Replace gadget content even if {@link #buildContent()} already assigned one. */
@@ -875,7 +899,9 @@ public class EntityGadget extends EntityBaseGadget {
     /** Where a gadget on its way through a point array is now; otherwise its position. */
     public synchronized Position currentPlatformPosition() {
         if (routeConfig instanceof PointArrayRoute route && route.isStarted()) {
-            return route.positionAt(getScene().getSceneTime() - route.getStartSceneTime());
+            var way = route.positionAt(getScene().getSceneTime() - route.getStartSceneTime());
+            // Started by the client before a script gave it any points: it still stands there.
+            if (way != null) return way;
         }
         return position.clone();
     }
@@ -1086,6 +1112,7 @@ public class EntityGadget extends EntityBaseGadget {
                                                 .safeClientInteractEnabled(this))
                         .setAuthorityPeerId(this.getScene().getWorld().getHostPeerId());
 
+        gadgetInfo.setGadgetTalkState(this.talkState);
         if (this.metaGadget != null) {
             gadgetInfo.setDraftId(this.metaGadget.draft_id);
             // Boss flower / chests with showcutscene=true: client plays appear transition.

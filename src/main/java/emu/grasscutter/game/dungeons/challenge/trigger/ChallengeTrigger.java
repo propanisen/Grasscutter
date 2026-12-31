@@ -15,6 +15,9 @@ public abstract class ChallengeTrigger {
 
     public void onCheckTimeout(WorldChallenge challenge) {}
 
+    /** A script changed the time that is left. */
+    public void onTimeChanged(WorldChallenge challenge) {}
+
     public void onGadgetDamage(WorldChallenge challenge, EntityGadget gadget) {}
 
     /** An avatar in the scene was frozen. */

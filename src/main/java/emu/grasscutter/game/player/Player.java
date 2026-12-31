@@ -70,7 +70,6 @@ import emu.grasscutter.server.game.*;
 import emu.grasscutter.server.game.GameSession.SessionState;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.*;
-import emu.grasscutter.utils.helpers.DateHelper;
 import emu.grasscutter.utils.logging.SilentErrors;
 import emu.grasscutter.utils.objects.FieldFetch;
 import it.unimi.dsi.fastutil.ints.*;
@@ -125,6 +124,8 @@ public class Player implements PlayerHook, FieldFetch {
     @Transient @Getter @Setter private int beyondPartyPreviousIndex;
     @Getter private int profileFrameId = 100011;
     @Getter private Map<Integer, Set<Integer>> sceneTags;
+    /** The starting scene tags this account was given so far; null before v18. */
+    @Getter @Setter private Set<Integer> knownSceneTags;
     /** The scene tags a running quest only borrows; it takes them away again. */
     @Getter private Map<Integer, Set<Integer>> temporarySceneTags = new HashMap<>();
     @Getter private int nameCardId = 210001;
@@ -534,7 +535,7 @@ public class Player implements PlayerHook, FieldFetch {
         this.codex = new PlayerCodex(this);
 
         this.applyProperties();
-        this.applyStartingSceneTags();
+        StartingSceneTags.applyAll(this);
         this.getFlyCloakList().add(140001);
         for (int __nc = 210001; __nc <= 210100; __nc++) {
             this.getNameCardList().add(__nc);
@@ -992,17 +993,6 @@ public class Player implements PlayerHook, FieldFetch {
                 MAX_PHLOGISTON);
     }
 
-    private void applyStartingSceneTags() {
-        GameData.getSceneTagDataMap().values().stream()
-                .filter(sceneTag -> sceneTag.isDefaultValid())
-                .forEach(sceneTag -> {
-                    if (this.getSceneTags().get(sceneTag.getSceneId()) == null) {
-                        this.getSceneTags().put(sceneTag.getSceneId(), new HashSet<>());
-                    }
-                    this.getSceneTags().get(sceneTag.getSceneId()).add(sceneTag.getId());
-                });
-    }
-
     private void setOrFetch(PlayerProperty property, int defaultValue) {
         var exists = this.properties.containsKey(property.getId());
         if (exists) exists = this.getProperty(property) != 0;
@@ -1296,14 +1286,21 @@ public class Player implements PlayerHook, FieldFetch {
 
     private int moonCardDaysRemaining(Date now) {
         if (!moonCard || moonCardStartTime == null || moonCardDuration <= 0) return 0;
-        var zone = ZoneId.systemDefault();
-        var start = moonCardStartTime.toInstant().atZone(zone).toLocalDate();
-        var today = now.toInstant().atZone(zone).toLocalDate();
+        // Older saves hold midnight in the machine's time zone; four hours keep that on its day.
+        var start = GameDay.date(moonCardStartTime.toInstant().plusSeconds(4 * 3600).getEpochSecond());
+        var today = GameDay.date(now.toInstant().getEpochSecond());
         return (int)
                 Math.max(
                         0,
                         java.time.temporal.ChronoUnit.DAYS.between(
                                 today, start.plusDays(moonCardDuration)));
+    }
+
+    /** When the day of a Blessing began. */
+    private static Date moonCardDay(Date now) {
+        return Date.from(
+                java.time.Instant.ofEpochSecond(
+                        GameDay.startOfDay(now.toInstant().getEpochSecond())));
     }
 
     public boolean rechargeMoonCard() {
@@ -1316,7 +1313,7 @@ public class Player implements PlayerHook, FieldFetch {
             }
             if (remaining == 0) {
                 moonCard = true;
-                moonCardStartTime = DateHelper.onlyYearMonthDay(now);
+                moonCardStartTime = moonCardDay(now);
                 moonCardDuration = 30;
             } else {
                 addMoonCardDays(30);
@@ -1341,7 +1338,7 @@ public class Player implements PlayerHook, FieldFetch {
                 this.save();
                 return;
             }
-            Date today = DateHelper.onlyYearMonthDay(now);
+            Date today = moonCardDay(now);
             if (moonCardGetTimes == null) moonCardGetTimes = new HashSet<>();
             if (moonCardGetTimes.contains(today)
                     || !bag.addItem(201, 90, ActionReason.BlessingRedeemReward)) {
@@ -1826,6 +1823,7 @@ public class Player implements PlayerHook, FieldFetch {
         SheerCold.onTick(this);
         SnezhnayaFrigid.onTick(this);
         AreaWeather.onTick(this);
+        emu.grasscutter.game.quest.ArrivalSteps.onTick(this);
         emu.grasscutter.game.gcg.GcgSystem.onTick(this);
 
         // Settles an Arlecchino burst whose damage frame never arrived - a cast that hit
@@ -2146,9 +2144,9 @@ public class Player implements PlayerHook, FieldFetch {
         // The login data below carries the count.
         this.refillLegendaryKeys(false);
 
-        if (this.getSceneTags().isEmpty() || this.getSceneTags() == null) {
-            this.applyStartingSceneTags();
-        }
+        if (this.sceneTags == null) this.sceneTags = new HashMap<>();
+        if (this.sceneTags.isEmpty()) StartingSceneTags.applyAll(this);
+        else StartingSceneTags.applyMissing(this);
 
         // A TPS dungeon is not saved: logging back into one finds no dungeon running, an empty
         // scene and a client that never finishes loading. Start in Teyvat instead.

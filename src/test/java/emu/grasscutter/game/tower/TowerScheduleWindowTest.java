@@ -5,8 +5,8 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.config.ConfigContainer.GameOptions.TowerOptions;
+import emu.grasscutter.utils.ServerClock;
 import java.time.LocalDateTime;
-import java.time.ZoneId;
 import java.util.Date;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
@@ -168,7 +168,7 @@ class TowerScheduleWindowTest {
     private static Date date(int year, int month, int day, int hour, int minute) {
         return Date.from(
                 LocalDateTime.of(year, month, day, hour, minute)
-                        .atZone(ZoneId.systemDefault())
+                        .atZone(ServerClock.zone())
                         .toInstant());
     }
 }

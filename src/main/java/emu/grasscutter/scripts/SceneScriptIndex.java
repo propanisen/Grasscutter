@@ -11,8 +11,9 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
@@ -37,12 +38,16 @@ public final class SceneScriptIndex {
     private static final Pattern BUILT_NAMES =
             Pattern.compile("\\.\\.|\\brequire\\b|AddQuestProgress\\(\\s*context\\s*,\\s*[^\"\\s]");
 
+    private static final Pattern DELETED_SCENE_TAG =
+            Pattern.compile("DelSceneTag\\(\\s*context\\s*,\\s*\\d+\\s*,\\s*(\\d+)\\s*\\)");
+
     private final IntSet scenesWithBlocks;
     private final IntSet groups;
     private final Path scriptRoot;
     private final Int2ObjectMap<Path> groupFiles;
     private volatile Set<String> numericLiterals;
     private volatile Set<String> stringLiterals;
+    private volatile Set<Integer> deletedSceneTags = Set.of();
 
     private static volatile SceneScriptIndex current;
 
@@ -155,16 +160,8 @@ public final class SceneScriptIndex {
      * Read once, on first use.
      */
     public Boolean sendsNotify(String name) {
+        readLiterals();
         var literals = this.numericLiterals;
-        if (literals == null) {
-            synchronized (this) {
-                literals = this.numericLiterals;
-                if (literals == null) {
-                    literals = readNumericLiterals(this.scriptRoot);
-                    this.numericLiterals = literals;
-                }
-            }
-        }
         if (literals.isEmpty()) return null;
         return literals.contains(name);
     }
@@ -185,46 +182,78 @@ public final class SceneScriptIndex {
         }
     }
 
+    /** Whether the group has no script, or one that only places things: it cannot react at all. */
+    public boolean isSilent(int groupId) {
+        var file = this.groupFiles.get(groupId);
+        if (file == null) return true;
+        try {
+            var text = Files.readString(file, StandardCharsets.ISO_8859_1);
+            // A required common script may bring the triggers.
+            return !text.contains("function ") && !text.contains("require");
+        } catch (IOException | RuntimeException e) {
+            return false;
+        }
+    }
+
     /**
      * Whether any script under {@code Scripts/} writes this string as a literal: {@code TRUE} or
      * {@code FALSE}, {@code null} if the scripts cannot be read. Read once, on first use.
      */
     public Boolean mentions(String text) {
+        readLiterals();
         var literals = this.stringLiterals;
-        if (literals == null) {
-            synchronized (this) {
-                literals = this.stringLiterals;
-                if (literals == null) {
-                    literals = readLiterals(this.scriptRoot, STRING_LITERAL);
-                    this.stringLiterals = literals;
-                }
-            }
-        }
         if (literals.isEmpty()) return null;
         return literals.contains(text);
     }
 
-    private static Set<String> readNumericLiterals(Path root) {
-        return readLiterals(root, NUMERIC_LITERAL);
+    /** The scene tags that some script switches off. */
+    public Set<Integer> deletedSceneTags() {
+        readLiterals();
+        return this.deletedSceneTags;
     }
 
-    private static Set<String> readLiterals(Path root, Pattern pattern) {
-        var out = new HashSet<String>();
-        if (root == null || !Files.isDirectory(root)) return out;
+    /**
+     * Reads every script once for both kinds of literals and the scene tags, several files at a time: there are more
+     * than 50,000, and right after a reboot they all come from the disk.
+     */
+    private void readLiterals() {
+        if (this.stringLiterals != null) return;
+        synchronized (this) {
+            if (this.stringLiterals != null) return;
+            Set<String> numeric = ConcurrentHashMap.newKeySet();
+            Set<String> strings = ConcurrentHashMap.newKeySet();
+            Set<Integer> tags = ConcurrentHashMap.newKeySet();
+            listScripts(this.scriptRoot)
+                    .parallelStream()
+                    .forEach(file -> addLiterals(file, numeric, strings, tags));
+            this.numericLiterals = numeric;
+            this.deletedSceneTags = tags;
+            // Last: the unlocked check above looks at this one.
+            this.stringLiterals = strings;
+        }
+    }
+
+    private static List<Path> listScripts(Path root) {
+        if (root == null || !Files.isDirectory(root)) return List.of();
         try (Stream<Path> files = Files.walk(root)) {
-            files.filter(file -> file.getFileName().toString().endsWith(".lua"))
-                    .forEach(file -> addLiterals(file, pattern, out));
+            return files.filter(file -> file.getFileName().toString().endsWith(".lua")).toList();
         } catch (IOException | RuntimeException e) {
             Grasscutter.getLogger().warn("Cannot read scripts: {}", e.toString());
-            return new HashSet<>();
+            return List.of();
         }
-        return out;
     }
 
-    private static void addLiterals(Path file, Pattern pattern, Set<String> out) {
+    private static void addLiterals(
+            Path file, Set<String> numeric, Set<String> strings, Set<Integer> tags) {
         try {
-            var literal = pattern.matcher(Files.readString(file, StandardCharsets.ISO_8859_1));
-            while (literal.find()) out.add(literal.group(1));
+            var text = Files.readString(file, StandardCharsets.ISO_8859_1);
+            var number = NUMERIC_LITERAL.matcher(text);
+            while (number.find()) numeric.add(number.group(1));
+            var string = STRING_LITERAL.matcher(text);
+            while (string.find()) strings.add(string.group(1));
+            if (!text.contains("DelSceneTag")) return;
+            var tag = DELETED_SCENE_TAG.matcher(text);
+            while (tag.find()) tags.add(Integer.parseInt(tag.group(1)));
         } catch (IOException | RuntimeException ignored) {
             // An unreadable script names nothing.
         }

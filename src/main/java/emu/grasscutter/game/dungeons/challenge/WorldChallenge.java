@@ -78,6 +78,15 @@ public class WorldChallenge {
         challengeTriggers.forEach(t -> t.onCheckTimeout(this));
     }
 
+    /** Gives the challenge this many seconds from now, or adds to what is left (may be negative). */
+    public void changeTime(int seconds, boolean add) {
+        if (!inProgress() || timeLimit <= 0) return;
+        int elapsed = scene.getSceneTimeSeconds() - startedAt;
+        // The limit has to stay above 0: a challenge with 0 has none at all.
+        timeLimit = Math.max(1, add ? timeLimit + seconds : elapsed + seconds);
+        challengeTriggers.forEach(t -> t.onTimeChanged(this));
+    }
+
     public void start() {
         if (inProgress()) {
             Grasscutter.getLogger().debug("Could not start a in progress challenge.");

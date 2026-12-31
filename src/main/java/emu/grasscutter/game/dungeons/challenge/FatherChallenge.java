@@ -1,7 +1,7 @@
 package emu.grasscutter.game.dungeons.challenge;
 
 import emu.grasscutter.data.GameData;
-import emu.grasscutter.game.dungeons.challenge.enums.ChallengeType;
+import emu.grasscutter.game.dungeons.challenge.enums.*;
 import emu.grasscutter.game.dungeons.challenge.factory.ChallengeFactory;
 import emu.grasscutter.game.dungeons.challenge.trigger.*;
 import emu.grasscutter.game.entity.*;
@@ -116,7 +116,22 @@ public final class FatherChallenge extends WorldChallenge {
         if (!this.inProgress()) return;
         if (success) this.successSum += child.getSuccessWeight();
         else this.failSum += child.getFailWeight();
+        this.decide();
+    }
 
+    /** Lua ModifyFatherChallengeProperty: adds seconds, or to the success or fail sum. */
+    public synchronized void modify(FatherChallengeProperty property, int change) {
+        if (!this.inProgress()) return;
+        switch (property) {
+            case DURATION -> this.changeTime(change, true);
+            case CUR_SUCC -> this.successSum += change;
+            case CUR_FAIL -> this.failSum += change;
+            default -> {}
+        }
+        this.decide();
+    }
+
+    private void decide() {
         if (this.failCount > 0 && this.failSum >= this.failCount) this.fail();
         else if (this.successCount > 0 && this.successSum >= this.successCount) this.done();
     }

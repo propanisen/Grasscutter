@@ -6,6 +6,7 @@ import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.dungeon.DungeonChallengeConfigData;
 import emu.grasscutter.game.dungeons.challenge.FatherChallenge;
+import emu.grasscutter.game.dungeons.challenge.enums.FatherChallengeProperty;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.systems.TestPlayers;
@@ -58,6 +59,45 @@ final class FatherChallengeTest {
                     assertTrue(father.isSuccess());
                     assertEquals(3, father.getSuccessSum());
                     father.getChildren().forEach(c -> assertFalse(c.inProgress()));
+                });
+    }
+
+    /** 111101095: every solved crystal adds 100 of the 400 the whole needs. */
+    @Test
+    void scriptsAddToTheSuccessSumUntilTheWholeIsWon() {
+        withChallengeData(
+                () -> {
+                    var father = father(400, 100);
+                    scene.now = 10;
+                    father.start();
+                    for (int i = 0; i < 3; i++) father.modify(FatherChallengeProperty.CUR_SUCC, 100);
+                    assertTrue(father.inProgress());
+                    father.modify(FatherChallengeProperty.CUR_SUCC, 100);
+                    assertFalse(father.inProgress());
+                    assertTrue(father.isSuccess());
+                });
+    }
+
+    @Test
+    void scriptsChangeTheTimeThatIsLeft() {
+        withChallengeData(
+                () -> {
+                    var father = father(1, 1);
+                    var part = father.attach(268, SURVIVE_ID, new int[] {90, 0, 0, 0}, 0, 1);
+                    int whole = father.getTimeLimit();
+                    scene.now = 10;
+                    father.start();
+                    father.modify(FatherChallengeProperty.DURATION, 5);
+                    assertEquals(whole + 5, father.getTimeLimit());
+
+                    // Dreamland: 90 seconds from the pickup on, 30 less for a hit.
+                    scene.now = 60;
+                    part.changeTime(90, false);
+                    assertEquals(140, part.getTimeLimit());
+                    part.changeTime(-30, true);
+                    assertEquals(110, part.getTimeLimit());
+                    part.changeTime(-500, true);
+                    assertEquals(1, part.getTimeLimit());
                 });
     }
 

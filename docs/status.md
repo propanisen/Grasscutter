@@ -152,8 +152,8 @@ the map follows is not tested yet.
 - 1220 of 2050 domain scenes have no scene scripts and cannot be entered; the chat says why.
 - Of the 300 Artifact, Talent and Weapon levels, 124 are not playable: 28 cannot be entered, 96
   open but have no starter key.
-- The one-time domains give the reward for their first completion. Three of the 36 (dungeons 4061,
-  4063 and 4064) cannot be finished: nothing in the data starts their challenge.
+- The one-time domains give the reward for their first completion. They can be played again without
+  another reward; a chest that was opened stays away.
 - Domains opened by a puzzle work. Most others with scripts are not tested yet.
 - When the whole team falls in a domain, the death screen shows the revives left, and Revive,
   Restart and Leave work (tested 2026-12-20).

@@ -7,14 +7,14 @@ import emu.grasscutter.data.*;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.ShopGoodsData;
 import emu.grasscutter.server.game.*;
+import emu.grasscutter.utils.ServerClock;
 import emu.grasscutter.utils.Utils;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
 import lombok.Getter;
 
 public class ShopSystem extends BaseGameSystem {
-    private static final int REFRESH_HOUR = 4; // In GMT+8 server
-    private static final String TIME_ZONE = "Asia/Shanghai"; // GMT+8 Timezone
+    private static final int REFRESH_HOUR = 4;
     private final Int2ObjectMap<List<ShopInfo>> shopData;
     private final Int2ObjectMap<List<ItemParamData>> shopChestData;
 
@@ -31,13 +31,13 @@ public class ShopSystem extends BaseGameSystem {
         return switch (shopInfo.getShopRefreshType()) {
             case SHOP_REFRESH_DAILY ->
                     Utils.getNextTimestampOfThisHour(
-                            REFRESH_HOUR, TIME_ZONE, shopInfo.getShopRefreshParam());
+                            REFRESH_HOUR, ServerClock.zone(), shopInfo.getShopRefreshParam());
             case SHOP_REFRESH_WEEKLY ->
                     Utils.getNextTimestampOfThisHourInNextWeek(
-                            REFRESH_HOUR, TIME_ZONE, shopInfo.getShopRefreshParam());
+                            REFRESH_HOUR, ServerClock.zone(), shopInfo.getShopRefreshParam());
             case SHOP_REFRESH_MONTHLY ->
                     Utils.getNextTimestampOfThisHourInNextMonth(
-                            REFRESH_HOUR, TIME_ZONE, shopInfo.getShopRefreshParam());
+                            REFRESH_HOUR, ServerClock.zone(), shopInfo.getShopRefreshParam());
             default -> 0;
         };
     }

@@ -23,6 +23,8 @@ public final class SceneGroupInstance {
     // Explicit Lua gadget removal must survive later group loads. Ordinary
     // combat kills retain their pre-existing oneoff/persistent spawn policy.
     private Set<Integer> scriptDestroyedGadgets = new HashSet<>();
+    // The part of it that happened since this instance was loaded. Never saved.
+    private final transient Set<Integer> scriptDestroyedThisVisit = new HashSet<>();
     // Persistent gadgets Lua created on its own (CreateGadget), outside any suite: the beams over
     // the solved crane statues in 133103010. They come back when the group loads again.
     private Set<Integer> scriptCreatedGadgets = new HashSet<>();
@@ -106,9 +108,20 @@ public final class SceneGroupInstance {
         return scriptDestroyedGadgets != null && scriptDestroyedGadgets.contains(configId);
     }
 
+    /**
+     * Whether a gadget a script removed stays away. A dungeon starts over with every visit, so the
+     * device that started its challenge is back the next time; a persistent gadget, such as an
+     * opened chest, is not.
+     */
+    public synchronized boolean staysDestroyed(int configId, boolean dungeon, boolean persistent) {
+        return isScriptGadgetDestroyed(configId)
+                && (!dungeon || persistent || scriptDestroyedThisVisit.contains(configId));
+    }
+
     /** Mark even unloaded gadgets so the next group spawn cannot revive them. */
     public synchronized boolean markScriptGadgetDestroyed(int configId) {
         if (configId <= 0) return false;
+        scriptDestroyedThisVisit.add(configId);
         if (scriptDestroyedGadgets == null) scriptDestroyedGadgets = new HashSet<>();
         return scriptDestroyedGadgets.add(configId);
     }

@@ -303,6 +303,7 @@ public class EntityMonster extends GameEntity {
             return;
         }
         this.envGatherRewarded = true;
+        player.getCodex().countCreature(this.getMonsterData());
         player.onGadgetInteracted(interactReq.getGadgetId());
 
         this.getScene().killEntity(this);

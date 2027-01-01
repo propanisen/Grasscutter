@@ -355,4 +355,36 @@ class UnplayableQuestsTest {
             UnplayableQuests.talkKnown = previous;
         }
     }
+
+    @Test
+    void whatPlaysInsideADomainThatCannotBeEnteredIsLeftOut() {
+        String after = "\"acceptCond\":[{\"type\":\"QUEST_COND_STATE_EQUAL\",\"param\":[%d,3]}]";
+        var steps =
+                List.of(
+                        step(
+                                7612205,
+                                76122,
+                                "\"finishCond\":[{\"type\":\"QUEST_CONTENT_ENTER_DUNGEON\",\"param\":[1175,0]}]"),
+                        step(7612204, 76122, after.formatted(7612205)),
+                        step(7612202, 76122, after.formatted(7612204)),
+                        // Its marker leads back to the open world.
+                        step(
+                                7612206,
+                                76122,
+                                after.formatted(7612202)
+                                        + ",\"guide\":{\"param\":[\"[3_1:1,2,3]\"],\"guideScene\":3}"));
+        var types = new Int2ObjectOpenHashMap<QuestType>();
+        types.put(76122, QuestType.WQ);
+        var table =
+                UnplayableQuests.build(
+                        INDEX, steps, types, UnplayableQuestsTest::dungeonScene, m -> false);
+        assertNotNull(table.reason(7612204));
+        assertNotNull(table.reason(7612202));
+        assertNull(table.reason(7612206));
+        types.put(76122, QuestType.AQ);
+        table =
+                UnplayableQuests.build(
+                        INDEX, steps, types, UnplayableQuestsTest::dungeonScene, m -> false);
+        assertNull(table.reason(7612204));
+    }
 }

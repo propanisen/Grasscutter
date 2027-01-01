@@ -22,7 +22,8 @@ import java.util.regex.Pattern;
  *
  * <p>Only the missing notify is replaced; every other condition of the step stays. Enemies of the
  * step's own groups have to be defeated first. Steps that stand for a failure or reset the quest
- * are never touched, nor are hidden steps, steps without a marker and event quests.
+ * are never touched, nor are steps without a marker and event quests. A hidden step counts when a
+ * step with a marker in the same quest waits for the same notify.
  */
 public final class ArrivalSteps {
     /** A step's marker and what is sent there. */
@@ -121,6 +122,7 @@ public final class ArrivalSteps {
                     || solved.contains(step.getSubId())
                     || !TYPES.contains(orEvent(typeOf.apply(step.getMainId())))) continue;
             var goal = goalOf(step, index);
+            if (goal == null) goal = sharedGoal(step, steps, index);
             if (goal != null)
                 table.computeIfAbsent(goal.scene(), scene -> new ArrayList<>()).add(goal);
         }
@@ -147,6 +149,36 @@ public final class ArrivalSteps {
             }
         }
         return needed;
+    }
+
+    /**
+     * The marker of a hidden step, taken from a step of its quest that waits for the same notify: a
+     * game of hide and seek counts each hiding place in a hidden step first, then in the shown one.
+     */
+    static Goal sharedGoal(QuestData step, Collection<QuestData> steps, SceneScriptIndex index) {
+        if (!step.isHidden() || resets(step)) return null;
+        var missing = ExecNotifyGroupLuaTalkFinish.missingNotifies(step, index);
+        if (missing.isEmpty() || missing.stream().anyMatch(name -> FAILURE.matcher(name).find()))
+            return null;
+        for (var other : steps) {
+            if (other.getMainId() != step.getMainId() || other == step) continue;
+            var goal = goalOf(other, index);
+            if (goal == null || !goal.notifies().keySet().containsAll(missing)) continue;
+            var notifies = new LinkedHashMap<String, Integer>();
+            for (var cond : step.getFinishCond())
+                if (missing.contains(cond.getParamStr()))
+                    notifies.put(cond.getParamStr(), Math.max(1, cond.getCount()));
+            return new Goal(
+                    step.getSubId(),
+                    goal.scene(),
+                    goal.x(),
+                    goal.y(),
+                    goal.z(),
+                    goal.radius(),
+                    notifies,
+                    goal.groups());
+        }
+        return null;
     }
 
     /** The marker of a step that can only end there, or null. */

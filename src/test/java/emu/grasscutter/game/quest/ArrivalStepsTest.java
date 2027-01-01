@@ -102,4 +102,16 @@ class ArrivalStepsTest {
                 ArrivalSteps.build(List.of(waiting), index, id -> QuestType.WQ, Set.of())
                         .isEmpty());
     }
+
+    @Test
+    void aHiddenStepUsesTheMarkerOfTheStepWithTheSameNotify() {
+        var shown = step("Q70110401", MARKER, "15", "");
+        var hidden = step("Q70110401", "", "", ",\"showType\":\"QUEST_HIDDEN\"");
+        var other = step("Q70110499", "", "", ",\"showType\":\"QUEST_HIDDEN\"");
+        var goal = ArrivalSteps.sharedGoal(hidden, List.of(hidden, shown), this.index);
+        assertNotNull(goal);
+        assertTrue(goal.reached(new Position(100, 25, -300)));
+        assertNull(ArrivalSteps.sharedGoal(other, List.of(other, shown), this.index));
+        assertNull(ArrivalSteps.sharedGoal(hidden, List.of(hidden), this.index));
+    }
 }

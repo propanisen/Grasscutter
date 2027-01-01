@@ -438,7 +438,7 @@ public final class TribalBounties {
     /** The place stays accepted and can be tried again. */
     private void fail(Hunt hunt, HuntingV2FailReason reason) {
         if (!HUNTS.remove(player.getUid(), hunt)) return;
-        cleanUp(hunt, 1);
+        cleanUp(hunt, 0);
         send(
                 PacketOpcodes.HuntingV2FailNotify,
                 HuntingV2FailNotify.newBuilder()
@@ -456,23 +456,26 @@ public final class TribalBounties {
         sendAccepted();
     }
 
+    /** Right away when the hunt is lost: the scheduler waits while a player has a page open. */
     private void cleanUp(Hunt hunt, int seconds) {
         var scene = player.getScene();
         if (scene == null || scene.getId() != SCENE) return;
-        scene.getScheduler()
-                .scheduleDelayedTask(
-                        () -> {
-                            for (int id : hunt.all()) {
-                                var enemy = scene.getEntityById(id);
-                                if (enemy != null) scene.removeEntity(enemy);
-                            }
-                        },
-                        seconds);
+        Runnable remove = () -> removeEnemies(scene, hunt.all());
+        if (seconds == 0) remove.run();
+        else scene.getScheduler().scheduleDelayedTask(remove, seconds);
+    }
+
+    /** The client leaves an enemy standing when it is told that it died with health left. */
+    static void removeEnemies(Scene scene, List<Integer> ids) {
+        for (int id : ids) {
+            var enemy = scene.getEntityById(id);
+            if (enemy != null) scene.removeEntity(enemy, VisionType.VisionType_VISION_REMOVE);
+        }
     }
 
     public static void onLogout(Player player) {
         var hunt = HUNTS.remove(player.getUid());
-        if (hunt != null) new TribalBounties(player).cleanUp(hunt, 1);
+        if (hunt != null) new TribalBounties(player).cleanUp(hunt, 0);
     }
 
     private void send(int opcode, GeneratedMessage message) {

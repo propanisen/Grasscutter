@@ -118,6 +118,7 @@ public class GameQuest {
         QuestTraceLog.started(this);
         RequiredStoryChapterSupport.onQuestStarted(this);
         UnplayableQuests.onQuestStarted(this);
+        StepGivings.onQuestStarted(this);
         QuestRecipes.giveMissing(this);
         emu.grasscutter.game.gcg.GcgSystem.onQuestStep(this.getOwner(), this.questData);
         if (this.mainQuestId == 1012 && this.subQuestId == 101210)

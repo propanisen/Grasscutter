@@ -109,8 +109,9 @@ final class BirthdayMailDailyResetTest {
     void repeatedDailyResetOnTheSameDayDoesNotSendAgain() throws Exception {
         var player = playerWithBirthday(today);
 
-        doDailyReset(player);
-        doDailyReset(player);
+        // True only once: the Blessing of a player who is online is paid with it.
+        assertTrue(doDailyReset(player));
+        assertFalse(doDailyReset(player));
 
         assertEquals(1, player.mail.messages.size());
         assertEquals(1, player.saves);
@@ -224,10 +225,10 @@ final class BirthdayMailDailyResetTest {
         return (int) date.atTime(4, 0).atZone(RESET_ZONE).toEpochSecond();
     }
 
-    private static void doDailyReset(Player player) throws Exception {
+    private static boolean doDailyReset(Player player) throws Exception {
         Method method = Player.class.getDeclaredMethod("doDailyReset");
         method.setAccessible(true);
-        method.invoke(player);
+        return (boolean) method.invoke(player);
     }
 
     private static <T> T allocate(Class<T> type) throws Exception {

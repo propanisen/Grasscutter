@@ -1871,7 +1871,7 @@ public class Player implements PlayerHook, FieldFetch {
             }
         }
 
-        this.doDailyReset();
+        if (this.doDailyReset()) this.getTodayMoonCard();
 
         synchronized (this) {
             if (ExpeditionHelper.refreshFinishedStates(this)) {
@@ -1891,7 +1891,8 @@ public class Player implements PlayerHook, FieldFetch {
         this.getQuestManager().onTick();
     }
 
-    private synchronized void doDailyReset() {
+    /** Returns true when a new day began. */
+    private synchronized boolean doDailyReset() {
 
         int currentTime = Utils.getCurrentSeconds();
 
@@ -1899,7 +1900,7 @@ public class Player implements PlayerHook, FieldFetch {
         var lastResetDate = GameDay.date(this.getLastDailyReset());
 
         if (!currentDate.isAfter(lastResetDate)) {
-            return;
+            return false;
         }
 
         this.setForgePoints(300_000);
@@ -1928,6 +1929,7 @@ public class Player implements PlayerHook, FieldFetch {
         if (this.scene != null && this.scene.getBlossomManager() != null) {
             this.scene.getBlossomManager().notifyIcon();
         }
+        return true;
     }
 
     public void resetSendPlayerLocTime() {

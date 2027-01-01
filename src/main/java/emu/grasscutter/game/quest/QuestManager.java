@@ -552,6 +552,7 @@ public final class QuestManager extends BasePlayerManager {
             eventExecutor.submit(() -> ArchonActStartSupport.resumeOnLogin(this));
             eventExecutor.submit(() -> FontaineDivingSupport.resumeOnLogin(this));
             eventExecutor.submit(() -> UnplayableQuests.resumeOnLogin(this));
+            eventExecutor.submit(() -> StepGivings.resumeOnLogin(this));
             eventExecutor.submit(() -> WorldQuestStarts.resumeOnLogin(this));
             queueAvatarEnhanceQuests();
             // The next chapter after Liyue Act IV waits for onActivitiesReady.

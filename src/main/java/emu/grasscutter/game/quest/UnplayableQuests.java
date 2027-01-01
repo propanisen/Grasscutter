@@ -4,6 +4,7 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.MainQuestData;
 import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.game.city.WeeklyStories;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.inventory.MaterialType;
 import emu.grasscutter.game.quest.enums.*;
@@ -119,7 +120,8 @@ public final class UnplayableQuests {
                         GameData.getQuestDataMap().values(),
                         types,
                         UnplayableQuests::dungeonScene,
-                        UnplayableQuests::hasSpecialReward);
+                        // The weekly quests follow each other: one left out would end the series.
+                        main -> hasSpecialReward(main) || WeeklyStories.concerns(main));
         Grasscutter.getLogger()
                 .info(
                         "Quests without scene scripts: {} steps in {} main quests; {} unimportant"
@@ -245,6 +247,29 @@ public final class UnplayableQuests {
                         quest.getSubId(),
                         "its cutscene leads into " + place + ", which has no scene scripts");
                 broken.add(quest.getMainId());
+            }
+        }
+
+        // What follows the way into such a domain without a marker of its own plays inside it (Come
+        // Play With the Moon 7612204, 7612202 and 7612203: domain 1298). World quests only.
+        var inside = new ArrayDeque<QuestData>();
+        for (var quest : quests)
+            if (reasons.containsKey(quest.getSubId())
+                    && types.get(quest.getMainId()) == QuestType.WQ
+                    && onlyEntersDomain(quest)) inside.add(quest);
+        while (!inside.isEmpty()) {
+            var entry = inside.poll();
+            for (int id : followers.getOrDefault(entry.getSubId(), IntList.of())) {
+                var step = steps.get(id);
+                if (step == null
+                        || step.getMainId() != entry.getMainId()
+                        || reasons.containsKey(id)
+                        || step.getAcceptCond().size() != 1
+                        || step.isHidden()
+                        || step.isFinishParent()
+                        || hasMarker(step)) continue;
+                reasons.put(id, "it plays in a domain that cannot be entered");
+                inside.add(step);
             }
         }
 
@@ -453,6 +478,24 @@ public final class UnplayableQuests {
                 return false;
         }
         return true;
+    }
+
+    private static boolean onlyEntersDomain(QuestData quest) {
+        var conds = nonNull(quest.getFinishCond());
+        return !conds.isEmpty()
+                && conds.stream()
+                        .allMatch(
+                                c ->
+                                        c != null
+                                                && c.getType()
+                                                        == QuestContent.QUEST_CONTENT_ENTER_DUNGEON);
+    }
+
+    private static boolean hasMarker(QuestData quest) {
+        var guide = quest.getGuide();
+        return guide != null
+                && guide.getParam() != null
+                && guide.getParam().stream().anyMatch(p -> p != null && !p.isBlank());
     }
 
     /** Whether the condition waits for a step that is only started once this step is finished. */

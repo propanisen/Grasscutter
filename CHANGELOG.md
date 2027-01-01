@@ -34,11 +34,10 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   current resource pack. The rewards are tested in Mondstadt, the percentage on the map in Mondstadt,
   Fontaine, Natlan and Nod-Krai.
 - **Tribes of Natlan:** each tribe has its own bounties, deliveries of goods and exploration
-  rewards, next to its quests and levels. Tested with one tribe; the ten minutes of a bounty running
-  out and the change of the week are not tested yet.
+  rewards, next to its quests and levels. Tested with two tribes, the change of the week too.
 - **Reputation in Nod-Krai and Snezhnaya:** the Selenic Chronicles and the Secret Tsarist Assignment
-  open one quest a week and pay their rewards. The first quest of both is played in the game, the
-  later ones and the change of the week are not.
+  open one quest a week and pay their rewards. The first quests and the change of the week are
+  tested in the game, most of the later quests are not.
 - **Merchants' discount:** general goods and souvenirs cost 10 % less with enough reputation. Tested
   in Mondstadt, not yet in Natlan, Nod-Krai and Snezhnaya.
 - **New world quests in Snezhnaya:** "Looming Shadows" goes on after "A Special Selection", parts I to
@@ -61,6 +60,19 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   still missing.
 - **Scenery:** existing accounts get the starting versions of places that came with a newer game
   version. Without them the ground could have holes; only new accounts had them.
+- **Hand-ins:** 144 places in quests and commissions never offered to hand over the item, and in 44
+  places nobody gave the quest item, so the quest stood still there. The step gives the item
+  now (needs the current resource pack). Tested with one weekly quest
+  each in Nod-Krai and Snezhnaya.
+- **Scenery:** the chairs and other furniture of the Tsaritsa's palace and the restaurant
+  Podvorye are there; people sat in the air (needs the current resource pack; only the dining hall
+  looked at in the game).
+- **Tribes of Natlan:** when a bounty fails, its enemy is gone at once. It stayed there and could not
+  be hit.
+- **Quests:** hidden steps that wait for the same thing as the step in the quest log go on at its
+  marker, and steps that play in a domain missing from the resource pack are skipped.
+- **Blessing of the Welkin Moon:** the daily Primogems also arrive at 4:00 for players who are online
+  at that time (not tested in the game yet, only at login). It was midnight of the server before.
 - **World quests:** about a dozen steps went no further after their talk, for example in the hidden
   Natlan and Snezhnaya quests.
 - **Challenges in the open world:** scripts can add time, successes and failures. Some challenges

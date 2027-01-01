@@ -8,7 +8,7 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 7.2.0. The other releases and the history before are in
 [Grasscutter-old](https://github.com/propanisen/Grasscutter-old).
 
-## Unreleased
+## v7.3.0-18 (2027-01-01)
 
 ### Added
 - **Wonderland figures fight in Teyvat:** Manekin and Manekina have their Elemental Skill and Burst
@@ -55,6 +55,9 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 - **Quest domains of 7.3:** both trainings (quests 7036 and 77262) can be played to their end. In the
   second one the shots to dodge are missing, it ends after 30 seconds. Needs the current resource
   pack.
+- **Archon Quest in the cathedral of Mondstadt (the Holy Lyre):** both Travelers can throw stones again
+  to distract the guards, and after a new login you are back in front of the room instead of stuck in
+  it. Fixed by @snidlin in #5.
 - **Abilities of 7.3:** the abilities of objects, monsters and characters are those of the released
   game version; part of them was older or missing. Needs the current resource pack.
 - **Domains:** Fane of Panjvahe, Somalata Inland Sea and Purification Spring can be completed; all

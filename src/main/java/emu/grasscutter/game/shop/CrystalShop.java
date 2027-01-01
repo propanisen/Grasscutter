@@ -145,7 +145,7 @@ public final class CrystalShop {
         var result = Retcode.RET_PRODUCT_NOT_EXIST;
         int crystals = BLESSING_CRYSTALS;
         if (BLESSING.equals(productId)) {
-            if (options.enabled) result = buyBlessing(player);
+            if (options.enabled) result = buyBlessing(player, null);
         } else if (options.crystals) {
             for (var pack : PACKS) {
                 if (!pack.id().equals(productId)) continue;
@@ -172,19 +172,25 @@ public final class CrystalShop {
             if ((long) player.getCrystals() + crystals > Integer.MAX_VALUE)
                 return Retcode.RET_ITEM_EXCEED_LIMIT;
             if (mora > 0 && !bag.payItem(202, mora)) return Retcode.RET_SHOP_CONTENT_NOT_MATCH;
-            bag.addItem(CRYSTALS, crystals, ActionReason.Shop);
+            // Without a reason: PacketOrderFinishNotify shows what was bought. With a second window on
+            // top of it a controller cannot close either.
+            bag.addItem(CRYSTALS, crystals);
             return Retcode.RET_SUCC;
         }
     }
 
     /** Pays for and starts (or extends) the Blessing. Nothing is paid when it cannot be extended. */
     public static Retcode buyBlessing(Player player) {
+        return buyBlessing(player, ActionReason.BlessingRedeemReward);
+    }
+
+    private static Retcode buyBlessing(Player player, ActionReason shownAs) {
         int mora = GAME_OPTIONS.giftShop.blessingCostMora;
         var bag = player.getInventory();
         synchronized (bag) {
             if (!player.canExtendMoonCard()) return Retcode.RET_SHOP_BATCH_BUY_COUNT_LIMIT;
             if (mora > 0 && !bag.payItem(202, mora)) return Retcode.RET_SHOP_CONTENT_NOT_MATCH;
-            if (player.rechargeMoonCard()) return Retcode.RET_SUCC;
+            if (player.rechargeMoonCard(shownAs)) return Retcode.RET_SUCC;
             if (mora > 0) player.setMora(player.getMora() + mora);
             return Retcode.RET_SVR_ERROR;
         }

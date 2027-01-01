@@ -15,6 +15,8 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   training could not be finished. Needs the current resource pack.
 - **Quest domains of 7.3:** when the quest goes on outside, you are brought out after a few seconds
   (not tested in the game yet).
+- **Crystals and Blessing for Mora:** the window after a purchase opened twice, and with a controller
+  it could not be closed (not tested in the game yet).
 - **Domains:** 20 doors led back to Mondstadt, most of them of quests of 7.3. You are in front of the
   door again now (not tested in the game yet).
 

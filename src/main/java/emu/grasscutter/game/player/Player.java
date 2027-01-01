@@ -1320,11 +1320,16 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public boolean rechargeMoonCard() {
+        return rechargeMoonCard(ActionReason.BlessingRedeemReward);
+    }
+
+    /** Without a reason the client gets no window for the crystals, for when it shows its own. */
+    public boolean rechargeMoonCard(ActionReason shownAs) {
         var bag = this.getInventory();
         synchronized (bag) {
             Date now = new Date();
             int remaining = moonCardDaysRemaining(now);
-            if (!canExtendMoonCard() || !bag.addItem(203, 300, ActionReason.BlessingRedeemReward)) {
+            if (!canExtendMoonCard() || !bag.addItem(203, 300, shownAs)) {
                 return false;
             }
             if (remaining == 0) {

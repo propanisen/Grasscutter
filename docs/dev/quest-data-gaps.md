@@ -59,8 +59,12 @@ The server counts a quest step as unplayable when it must enter or finish a doma
 has no block script, when its guide points into a scene other than the open world without block
 scripts, when it must clear the monsters of a group without a script, when it waits for a signal
 from a group of its own quest that has no script or that no script sends at all, or when its
-actions address a group without a script. When one of several finish conditions is enough, the
-step only counts if none of them can be met; waiting for a step that only starts after this one
+actions address a group without a script that the step needs. Three kinds of steps do not need it
+(since v7.3.0-19): a talk, because the client places the people of a quest and starts the talk
+itself; a step whose own script exists, when the missing group only follows after it; and a step
+with a marker, because the server sends the missing signal when the player arrives there. The
+marker can be a position, a named point of the scene or a thing with its position. When one of
+several finish conditions is enough, the step only counts if none of them can be met; waiting for a step that only starts after this one
 does not count as a way to finish. A step that only waits for a cutscene counts too when every
 step after it is set in a scene or domain without scripts: the cutscene leads there (Caribert
 800909 and 801018 lead into the empty house, 801214 into the cavern). Numbers for the 7.2 data with

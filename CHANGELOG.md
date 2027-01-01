@@ -17,6 +17,11 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   (not tested in the game yet).
 - **Crystals and Blessing for Mora:** the window after a purchase opened twice, could not be closed
   with a controller, and did not open any more after the first purchase.
+- **Archon Quests:** many scenes of the newer chapters play now instead of being skipped. Steps that
+  ask for a fight or a device end when you have done that, no longer when you get there. Needs the
+  current resource pack.
+- **Archon Quests of 7.x:** the copy of the world that several chapters are set in could not be
+  entered (dungeon 1345 and three more). Needs the current resource pack.
 - **Domains:** 20 doors led back to Mondstadt, most of them of quests of 7.3. You are in front of the
   door again now (not tested in the game yet).
 

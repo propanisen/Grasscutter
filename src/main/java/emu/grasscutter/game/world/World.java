@@ -453,8 +453,10 @@ public class World implements Iterable<Player> {
         val sceneData = GameData.getSceneDataMap().get(sceneId);
         if (sceneData == null) return false;
         if (dungeonData != null) {
+            var start = dungeonData.getStartPosition();
+            var arrival = player.getQuestManager().arrivalIn(sceneId, start);
             teleportProps
-                    .teleportTo(dungeonData.getStartPosition())
+                    .teleportTo(arrival == null ? start : arrival)
                     .teleportRot(dungeonData.getStartRotation());
             teleportProps
                     .enterType(EnterType.EnterType_ENTER_DUNGEON)

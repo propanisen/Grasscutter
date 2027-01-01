@@ -67,6 +67,63 @@ class ArrivalStepsTest {
         assertFalse(goal.reached(new Position(100, 80, -300))); // far above
     }
 
+    /** Caribert 801010: the marker of the waterfall is a named point of the scene. */
+    @Test
+    void aMarkerCanNameAPointOfTheScene() {
+        var before = ArrivalSteps.points;
+        ArrivalSteps.points =
+                (scene, name) ->
+                        scene == 3 && name.equals("Q801010_guide") ? new Position(1, 2, 3) : null;
+        try {
+            var goal = ArrivalSteps.goalOf(step("Q70110401", "Q801010_guide", "15", ""), this.index);
+            assertNotNull(goal);
+            assertEquals(3, goal.z());
+            assertNull(ArrivalSteps.goalOf(step("Q70110401", "Q1_guide", "15", ""), this.index));
+            assertNull(ArrivalSteps.goalOf(step("Q70110401", "1005", "15", ""), this.index));
+        } finally {
+            ArrivalSteps.points = before;
+        }
+    }
+
+    /** Snezhnaya 701122: the marker of a thing has its group, its number and its position. */
+    @Test
+    void aMarkerCanPointAtAThing() {
+        var goal =
+                ArrivalSteps.goalOf(
+                        step("Q700113", "133700014", "14001\",\"7603.89:236.1132:8269.463", ""),
+                        this.index);
+        assertNotNull(goal);
+        assertEquals(3, goal.scene());
+        assertEquals(7603.89f, goal.x(), 0.01f);
+        assertEquals(5, goal.radius());
+    }
+
+    /** The step only lacks its signal, and the player can end it by going there: no skipping. */
+    @Test
+    void aStepWithAMarkerIsNotSkipped() {
+        assertNull(
+                UnplayableQuests.whyUnplayable(
+                        step("Q70110401", MARKER, "15", ""), this.index, id -> 0));
+        assertNotNull(
+                UnplayableQuests.whyUnplayable(
+                        step("Q70110401", "", "15", ""), this.index, id -> 0));
+    }
+
+    /** Gurabad 303519: the fight has its script, only a group that follows it is missing. */
+    @Test
+    void aStepIsPlayableWhenOnlyAGroupAfterItIsMissing() {
+        var text =
+                """
+                {"subId":303519,"mainId":3035,"acceptCond":[],"failCond":[],"%s":[],
+                 "%s":[{"type":"QUEST_EXEC_NOTIFY_GROUP_LUA","param":["3","133999999"]}],
+                 "finishCond":[{"type":"QUEST_CONTENT_LUA_NOTIFY","param":[0,0],"param_str":"Q11111101"}]}
+                """;
+        var after = JsonUtils.decode(text.formatted("beginExec", "finishExec"), QuestData.class);
+        var during = JsonUtils.decode(text.formatted("finishExec", "beginExec"), QuestData.class);
+        assertNull(UnplayableQuests.whyUnplayable(after, this.index, id -> 0));
+        assertNotNull(UnplayableQuests.whyUnplayable(during, this.index, id -> 0));
+    }
+
     @Test
     void aSearchAreaDoesNotCountAsReachedAtItsEdge() {
         assertEquals(

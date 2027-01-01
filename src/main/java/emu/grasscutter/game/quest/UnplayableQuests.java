@@ -8,12 +8,15 @@ import emu.grasscutter.game.city.WeeklyStories;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.inventory.MaterialType;
 import emu.grasscutter.game.quest.enums.*;
+import emu.grasscutter.game.talk.exec.ExecNotifyGroupLuaTalkFinish;
 import emu.grasscutter.scripts.SceneScriptIndex;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
+import java.util.function.BiPredicate;
 import java.util.function.IntFunction;
 import java.util.function.IntPredicate;
 import java.util.function.IntUnaryOperator;
+import java.util.function.Supplier;
 
 /**
  * Quest steps that cannot work because their scene scripts are missing from the resources.
@@ -29,8 +32,9 @@ import java.util.function.IntUnaryOperator;
  *   <li>it waits for a Lua notify named after a group of its own quest that has no script, or that
  *       no script sends at all (Caribert 800922 waits for "13330272802", which the older script of
  *       group 133302728 does not have), or
- *   <li>its begin or finish actions address a group without a script (the talk partner or gadget of
- *       the step lives in that group, as with Caribert's sphere step 800911).
+ *   <li>its begin or finish actions address a group without a script that it needs (the gadget of
+ *       the step lives in that group, as with Caribert's sphere step 800911). A talk that the
+ *       client starts itself does not need it.
  * </ul>
  *
  * <p>A step that only waits for a cutscene also counts when every step after it is set in a scene
@@ -71,6 +75,23 @@ public final class UnplayableQuests {
     private static final Set<QuestType> SKIPPED_TYPES =
             EnumSet.of(QuestType.AQ, QuestType.LQ, QuestType.WQ);
     private static final int OPEN_WORLD = 3;
+    private static final int PAIMON = 1005;
+
+    /** The steps that the end of a talk finishes. */
+    static Supplier<Set<Integer>> answeredByTalks =
+            () ->
+                    ExecNotifyGroupLuaTalkFinish.answeredSteps(
+                            GameData.getTalkConfigDataMap().values());
+
+    /** Conditions that a player meets without anything from a group. */
+    private static final Set<QuestContent> WITHOUT_GROUPS =
+            EnumSet.of(
+                    QuestContent.QUEST_CONTENT_QUEST_STATE_EQUAL,
+                    QuestContent.QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE,
+                    QuestContent.QUEST_CONTENT_LEAVE_SCENE,
+                    QuestContent.QUEST_CONTENT_LEAVE_SCENE_RANGE,
+                    QuestContent.QUEST_CONTENT_UNLOCK_TRANS_POINT,
+                    QuestContent.QUEST_CONTENT_GAME_TIME_TICK);
 
     private static volatile UnplayableQuests current;
 
@@ -209,6 +230,22 @@ public final class UnplayableQuests {
                             .computeIfAbsent(other, k -> new IntOpenHashSet())
                             .add(quest.getMainId());
             }
+        }
+
+        // An Archon Quest step that the next one waits for, while nothing sends its signal: no
+        // script, no talk and no marker. The player would be stuck there for good.
+        var needed = ArrivalSteps.neededSteps(quests);
+        var answered = answeredByTalks.get();
+        for (var quest : quests) {
+            int id = quest.getSubId();
+            if (types.get(quest.getMainId()) != QuestType.AQ
+                    || reasons.containsKey(id)
+                    || !needed.contains(id)
+                    || answered.contains(id)) continue;
+            var reason = nobodySends(quest, quests, index);
+            if (reason == null) continue;
+            reasons.put(id, reason);
+            broken.add(quest.getMainId());
         }
 
         // A step that only waits for a cutscene, when every step after it is set in a scene without
@@ -417,6 +454,9 @@ public final class UnplayableQuests {
             IntSet questGroups,
             IntFunction<QuestData> steps) {
         var conds = nonNull(quest.getFinishCond());
+        // The server sends a signal that is missing when the player reaches the marker.
+        var sentAtMarker = ArrivalSteps.goalOf(quest, index) == null ? Set.<String>of()
+                : Set.copyOf(ExecNotifyGroupLuaTalkFinish.missingNotifies(quest, index));
         if (!conds.isEmpty()) {
             // A condition that can never be met counts 0, every other one 1; the step cannot
             // finish when its combinator fails even with all the others met.
@@ -425,6 +465,7 @@ public final class UnplayableQuests {
             for (int i = 0; i < conds.size(); i++) {
                 var reason = whyImpossible(conds.get(i), index, dungeonScene, questGroups);
                 if (reason == null) reason = notifyFromStubOnly(quest, conds.get(i), index);
+                if (isNotify(conds.get(i), sentAtMarker)) reason = null;
                 // Waiting for a step that only starts after this one never helps (Caribert 800917
                 // waits for 800922, which waits for 800917); it alone does not make a step
                 // unplayable, only together with a missing script.
@@ -441,6 +482,7 @@ public final class UnplayableQuests {
             if (scene > 0 && scene != OPEN_WORLD && !index.canPlayScene(scene))
                 return "scene " + scene + " has no scene scripts";
         }
+        var missing = new IntLinkedOpenHashSet();
         for (var list : List.of(nonNull(quest.getBeginExec()), nonNull(quest.getFinishExec()))) {
             for (var exec : list) {
                 if (exec == null
@@ -453,13 +495,88 @@ public final class UnplayableQuests {
                         if (value.length() != 9 || !value.chars().allMatch(Character::isDigit))
                             continue;
                         int group = Integer.parseInt(value);
-                        if (!index.hasGroup(group)) return "group " + group + " has no script";
+                        if (!index.hasGroup(group)) missing.add(group);
                     }
                 }
             }
         }
-        return null;
+        return missing.isEmpty() || finishesWithoutGroups(quest, missing, steps, sentAtMarker, index)
+                ? null
+                : "group " + missing.firstInt() + " has no script";
     }
+
+    private static boolean namesAny(List<QuestData.QuestExecParam> execs, IntSet groups) {
+        for (var exec : nonNull(execs)) {
+            if (exec == null || exec.getParam() == null) continue;
+            for (var param : exec.getParam())
+                for (int group : groups)
+                    if (param != null && param.contains(Integer.toString(group))) return true;
+        }
+        return false;
+    }
+
+    private static boolean isNotify(
+            QuestData.QuestContentCondition cond, Set<String> names) {
+        return cond != null
+                && cond.getType() == QuestContent.QUEST_CONTENT_LUA_NOTIFY
+                && cond.getParamStr() != null
+                && names.contains(cond.getParamStr());
+    }
+
+    /** Whether the step can end although these groups, which its actions name, have no script. */
+    private static boolean finishesWithoutGroups(
+            QuestData quest,
+            IntSet missing,
+            IntFunction<QuestData> steps,
+            Set<String> sentAtMarker,
+            SceneScriptIndex index) {
+        var conds = nonNull(quest.getFinishCond());
+        if (conds.isEmpty()) return false;
+        var possible = new int[conds.size()];
+        for (int i = 0; i < conds.size(); i++) {
+            var cond = conds.get(i);
+            if (cond == null || cond.getType() == null) continue;
+            boolean talk =
+                    cond.getType() == QuestContent.QUEST_CONTENT_COMPLETE_TALK
+                            && cond.getParam() != null
+                            && cond.getParam().length > 0
+                            && startsWithoutGroups.test(cond.getParam()[0], missing);
+            boolean other =
+                    WITHOUT_GROUPS.contains(cond.getType())
+                            && !waitsForLaterStep(quest, cond, steps);
+            // The missing groups only follow when the step is over: the signal comes from a group
+            // that is there, and the client plays the cutscene.
+            boolean signal =
+                    !namesAny(quest.getBeginExec(), missing)
+                            && (cond.getType() == QuestContent.QUEST_CONTENT_FINISH_PLOT
+                                    || cond.getType() == QuestContent.QUEST_CONTENT_LUA_NOTIFY
+                                            && cond.getParamStr() != null
+                                            && Boolean.TRUE.equals(
+                                                    index.mentions(cond.getParamStr())));
+            possible[i] =
+                    talk || other || signal || isNotify(cond, sentAtMarker) ? 1 : 0;
+        }
+        return LogicType.calculate(quest.getFinishCondComb(), possible);
+    }
+
+    /**
+     * Whether the client can start the talk without the scripts of these groups. It places the
+     * people of a quest itself; only those of older quests stand in a group. A talk at a gadget
+     * needs the gadget, and one with nobody but Paimon is started by a gadget or a place.
+     */
+    static BiPredicate<Integer, IntSet> startsWithoutGroups =
+            (id, groups) -> {
+                var talk = GameData.getTalkConfigDataMap().get((int) id);
+                if (talk == null || talk.needsGadget() || talk.marksAny(groups)) return false;
+                var people = talk.getNpcId() == null ? List.<Integer>of() : talk.getNpcId();
+                if (people.equals(List.of(PAIMON))) return false;
+                return GameData.getSceneNpcBornData().values().stream()
+                        .flatMap(scene -> scene.getBornPosList().stream())
+                        .noneMatch(
+                                npc ->
+                                        groups.contains(npc.getGroupId())
+                                                && people.contains(npc.getConfigId()));
+            };
 
     /** "scene 20180" or "domain 1176" when a step's reason is an empty scene or domain. */
     private static String placeOf(String reason) {
@@ -549,6 +666,25 @@ public final class UnplayableQuests {
         for (int group : groups)
             if (index.hasGroup(group) && !index.isStub(group)) return null;
         return "no script sends notify " + name + " (groups " + groups + " are only stubs)";
+    }
+
+    /** Why the signals of a step come from nowhere, or null if one of them or another way is left. */
+    private static String nobodySends(
+            QuestData quest, Collection<QuestData> quests, SceneScriptIndex index) {
+        var missing = ExecNotifyGroupLuaTalkFinish.missingNotifies(quest, index);
+        if (missing.isEmpty() || missing.stream().anyMatch(ArrivalSteps::isFailure)) return null;
+        if (quest.getFinishCondComb() == LogicType.LOGIC_OR
+                && missing.size() < quest.getFinishCond().size()) return null;
+        for (var name : missing) {
+            if (name.length() < 9 || !name.substring(0, 9).chars().allMatch(Character::isDigit))
+                continue;
+            int group = Integer.parseInt(name.substring(0, 9));
+            // The script puts its names together: it may well send this one.
+            if (index.hasGroup(group) && index.buildsNotifyNames(group)) return null;
+        }
+        if (ArrivalSteps.goalOf(quest, index) != null
+                || ArrivalSteps.sharedGoal(quest, quests, index) != null) return null;
+        return "nothing sends notify " + String.join(", ", missing);
     }
 
     /** Why one finish condition can never be met, or null. */

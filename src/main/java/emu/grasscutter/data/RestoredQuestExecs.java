@@ -46,6 +46,9 @@ public final class RestoredQuestExecs {
      * comes from the scripts table, but one list has to be in one table. 7615901
      * (Nicole) shows the floating island 7615902 hides again, 7615905 opens the entry to her room with a stand-in door
      * and 7615907 puts the chest there. Mona's and Nicole's are tested.
+     *
+     * <p>Irminsul (dungeon 1311) is crossed and the first fight there is fought with the Traveler
+     * and the Wanderer, who flies over the gaps; the data hands them out only from 603605 on.
      */
     static final String MANUAL = "/quests/restored_execs_manual.json";
 

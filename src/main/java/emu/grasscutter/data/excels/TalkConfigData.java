@@ -3,7 +3,7 @@ package emu.grasscutter.data.excels;
 import com.google.gson.annotations.SerializedName;
 import emu.grasscutter.data.*;
 import emu.grasscutter.game.talk.TalkExec;
-import java.util.List;
+import java.util.*;
 import lombok.*;
 
 @ResourceType(name = "TalkExcelConfigData.json")
@@ -37,6 +37,11 @@ public final class TalkConfigData extends GameResource {
 
     private List<Condition> beginCond;
 
+    private String loadType;
+
+    /** Marks in groups that the client waits for, as pairs of the mark and its group. */
+    private List<Integer> extraLoadMarkId;
+
     /** The quest steps this talk waits for. */
     private transient List<Integer> steps = List.of();
 
@@ -62,6 +67,15 @@ public final class TalkConfigData extends GameResource {
             this.questId =
                     Integer.parseInt(id.length() < 5 ? "0" : id.substring(0, id.length() - 2));
         }
+    }
+
+    public boolean needsGadget() {
+        return "TALK_GADGET".equals(this.loadType);
+    }
+
+    public boolean marksAny(Collection<Integer> groups) {
+        return this.extraLoadMarkId != null
+                && this.extraLoadMarkId.stream().anyMatch(groups::contains);
     }
 
     private static class Condition {

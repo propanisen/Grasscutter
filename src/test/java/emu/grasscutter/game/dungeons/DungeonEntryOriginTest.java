@@ -36,6 +36,9 @@ final class DungeonEntryOriginTest {
     private static final int CHAMBER = 991847;
     private static final int DUNGEON = 991848;
     private static final int OTHER_DUNGEON = 991849;
+    private static final int NEXT_CHAMBER = 991850;
+    private static final int NEXT_DUNGEON = 991851;
+    private static final int ROOM = 991852;
     private static final int HOST_POINT = 42;
     private static final int GUEST_POINT = 56;
     private static final Position GUEST_POSITION = new Position(6, 7, 8);
@@ -50,7 +53,7 @@ final class DungeonEntryOriginTest {
     @BeforeAll
     static void initScripts() throws Exception {
         ScriptLoader.init();
-        SceneScriptIndexTestAccess.allowScenes(CHAMBER);
+        SceneScriptIndexTestAccess.allowScenes(CHAMBER, NEXT_CHAMBER);
     }
 
     @AfterAll
@@ -86,6 +89,14 @@ final class DungeonEntryOriginTest {
                             "{id:%d,sceneId:%d}".formatted(id, CHAMBER), EntryDungeonData.class);
             previousDungeons.put(id, GameData.getDungeonDataMap().put(id, data));
         }
+        createScene(world, NEXT_CHAMBER, SceneType.SCENE_DUNGEON);
+        createScene(world, ROOM, SceneType.SCENE_ROOM);
+        var next =
+                JsonUtils.decode(
+                        "{id:%d,sceneId:%d}".formatted(NEXT_DUNGEON, NEXT_CHAMBER),
+                        EntryDungeonData.class);
+        previousDungeons.put(
+                NEXT_DUNGEON, GameData.getDungeonDataMap().put(NEXT_DUNGEON, next));
         dungeons = new DungeonSystem(null);
     }
 
@@ -128,6 +139,29 @@ final class DungeonEntryOriginTest {
         assertEquals(OTHER_DUNGEON, chamber.getDungeonManager().getDungeonData().getId());
         assertEquals(GUEST_ORIGIN, chamber.getPrevScene());
         assertEquals(GUEST_POINT, chamber.getPrevScenePoint());
+    }
+
+    @Test
+    void aDomainEnteredFromAnotherKeepsTheFirstDoorAsTheWayOut() {
+        assertTrue(dungeons.enterDungeon(host, HOST_POINT, DUNGEON, true));
+        // The point belongs to the first domain and means another place in the open world.
+        assertTrue(dungeons.enterDungeon(host, 1, NEXT_DUNGEON, true));
+
+        assertEquals(NEXT_CHAMBER, host.getScene().getId());
+        assertEquals(HOST_ORIGIN, host.getScene().getPrevScene());
+        assertEquals(HOST_POINT, host.getScene().getPrevScenePoint());
+    }
+
+    @Test
+    void aDomainEnteredFromARoomLeadsBackToTheRoom() {
+        var room = host.getWorld().getSceneById(ROOM);
+        host.getScene().removePlayer(host);
+        room.addPlayer(host);
+
+        assertTrue(dungeons.enterDungeon(host, 8, DUNGEON, true));
+
+        assertEquals(ROOM, host.getScene().getPrevScene());
+        assertEquals(8, host.getScene().getPrevScenePoint());
     }
 
     private Scene createScene(TestWorld world, int id, SceneType type) {

@@ -62,4 +62,31 @@ class QuestDungeonChainEntryTest {
             else dungeons.put(1019, previous);
         }
     }
+
+    @Test
+    void aStepSetInTheDungeonAllowsIt() {
+        // 603620: a talk in scene 20341 (dungeon 1311), reached from inside dungeon 1314.
+        var gson = new com.google.gson.Gson();
+        var dungeons = emu.grasscutter.data.GameData.getDungeonDataMap();
+        var previous =
+                dungeons.put(
+                        1311,
+                        gson.fromJson(
+                                "{\"id\":1311,\"sceneId\":20341}",
+                                emu.grasscutter.data.excels.dungeon.DungeonData.class));
+        try {
+            var inside =
+                    gson.fromJson(
+                            "{\"subId\":603620,\"guide\":{\"guideScene\":20341}}", QuestData.class);
+            var elsewhere =
+                    gson.fromJson("{\"subId\":1,\"guide\":{\"guideScene\":3}}", QuestData.class);
+            assertTrue(DomainDungeonHelper.isSetIn(inside, 1311));
+            assertFalse(DomainDungeonHelper.isSetIn(elsewhere, 1311), "other scene");
+            assertFalse(DomainDungeonHelper.isSetIn(new QuestData(), 1311), "no marker");
+            assertFalse(DomainDungeonHelper.isSetIn(inside, 999999), "unknown dungeon");
+        } finally {
+            if (previous == null) dungeons.remove(1311);
+            else dungeons.put(1311, previous);
+        }
+    }
 }

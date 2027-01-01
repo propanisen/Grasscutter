@@ -8,11 +8,14 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.talk.exec.ExecNotifyGroupLuaTalkFinish;
 import emu.grasscutter.game.world.Position;
+import emu.grasscutter.game.world.SceneDummyPoints;
 import emu.grasscutter.scripts.SceneScriptIndex;
 import emu.grasscutter.utils.Utils;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
+import java.util.function.BiFunction;
 import java.util.function.IntFunction;
+import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
@@ -47,6 +50,9 @@ public final class ArrivalSteps {
     // "[20343_539:-1836.734,26.370,5710.213]", with or without a rotation behind the position.
     private static final Pattern MARKER =
             Pattern.compile("\\[(\\d+)(?:_\\d+)?:([-\\d.]+),([-\\d.]+),([-\\d.]+)[,\\]].*");
+    // "7603.89:236.1132:8269.463"
+    private static final Pattern THING =
+            Pattern.compile("(-?\\d+(?:\\.\\d+)?):(-?\\d+(?:\\.\\d+)?):(-?\\d+(?:\\.\\d+)?)");
     private static final Pattern FAILURE = Pattern.compile("fail", Pattern.CASE_INSENSITIVE);
     private static final Pattern GROUP = Pattern.compile("(?<!\\d)\\d{9}(?!\\d)");
     private static final Set<QuestType> TYPES =
@@ -54,12 +60,16 @@ public final class ArrivalSteps {
     // The marker's own radius can be the whole search area; the step ends near its middle.
     private static final float MIN_RADIUS = 10;
     private static final float MAX_RADIUS = 25;
+    private static final float THING_RADIUS = 5;
     private static final float MAX_HEIGHT = 15;
     private static final float ENEMY_RANGE = 60;
     // Long enough to read the step, and so that several steps at one place do not rush by.
     static final int MIN_SECONDS = 6;
 
     private static volatile Int2ObjectMap<List<Goal>> goals;
+
+    /** Finds a named point of a scene. */
+    static BiFunction<Integer, String, Position> points = new SceneDummyPoints()::resolve;
 
     private ArrivalSteps() {}
 
@@ -133,10 +143,16 @@ public final class ArrivalSteps {
         return type == null ? QuestType.EQ : type;
     }
 
-    /** The steps whose end another step cannot start without. */
-    private static IntSet neededSteps(Collection<QuestData> steps) {
+    /** Whether the signal stands for a lost game, which nobody may send by itself. */
+    static boolean isFailure(String notify) {
+        return FAILURE.matcher(notify).find();
+    }
+
+    /** The steps whose end another step cannot start without, and those that end their quest. */
+    static IntSet neededSteps(Collection<QuestData> steps) {
         var needed = new IntOpenHashSet();
         for (var step : steps) {
+            if (step.isFinishParent()) needed.add(step.getSubId());
             if (step.getAcceptCond() == null
                     || step.getAcceptCondComb() == LogicType.LOGIC_OR) continue;
             for (var cond : step.getAcceptCond()) {
@@ -158,7 +174,7 @@ public final class ArrivalSteps {
     static Goal sharedGoal(QuestData step, Collection<QuestData> steps, SceneScriptIndex index) {
         if (!step.isHidden() || resets(step)) return null;
         var missing = ExecNotifyGroupLuaTalkFinish.missingNotifies(step, index);
-        if (missing.isEmpty() || missing.stream().anyMatch(name -> FAILURE.matcher(name).find()))
+        if (missing.isEmpty() || missing.stream().anyMatch(ArrivalSteps::isFailure))
             return null;
         for (var other : steps) {
             if (other.getMainId() != step.getMainId() || other == step) continue;
@@ -185,15 +201,15 @@ public final class ArrivalSteps {
     static Goal goalOf(QuestData step, SceneScriptIndex index) {
         if (step.isHidden() || step.getGuide() == null || resets(step)) return null;
         var missing = ExecNotifyGroupLuaTalkFinish.missingNotifies(step, index);
-        if (missing.isEmpty() || missing.stream().anyMatch(name -> FAILURE.matcher(name).find()))
+        if (missing.isEmpty() || missing.stream().anyMatch(ArrivalSteps::isFailure))
             return null;
         // One of several ways, and another one works.
         if (step.getFinishCondComb() == LogicType.LOGIC_OR
                 && missing.size() < step.getFinishCond().size()) return null;
         var params = step.getGuide().getParam();
         if (params == null || params.isEmpty() || params.get(0) == null) return null;
-        var marker = MARKER.matcher(params.get(0));
-        if (!marker.matches()) return null;
+        var place = placeOf(params, step.getGuide().getGuideScene());
+        if (place == null) return null;
 
         var groups = ownGroups(step);
         for (var name : missing) {
@@ -208,23 +224,57 @@ public final class ArrivalSteps {
         for (var cond : step.getFinishCond())
             if (missing.contains(cond.getParamStr()))
                 notifies.put(cond.getParamStr(), Math.max(1, cond.getCount()));
+        return new Goal(
+                step.getSubId(),
+                place.scene(),
+                place.position().getX(),
+                place.position().getY(),
+                place.position().getZ(),
+                radius(params),
+                notifies,
+                groups);
+    }
+
+    private record Place(int scene, Position position) {}
+
+    /**
+     * Newer quests write the position into the marker, older ones name a point of the scene. The
+     * marker of a thing has its group, its number there and its position.
+     */
+    private static Place placeOf(List<String> params, int scene) {
+        var text = params.get(0);
+        if (isThing(params)) {
+            var thing = THING.matcher(params.get(2));
+            return thing.matches() && scene > 0 ? new Place(scene, position(thing, 1)) : null;
+        }
+        var marker = MARKER.matcher(text);
+        if (!marker.matches()) {
+            var point = text.matches("Q\\d+_\\w+") ? points.apply(scene, text) : null;
+            return point == null ? null : new Place(scene, point);
+        }
         try {
-            return new Goal(
-                    step.getSubId(),
-                    Integer.parseInt(marker.group(1)),
-                    Float.parseFloat(marker.group(2)),
-                    Float.parseFloat(marker.group(3)),
-                    Float.parseFloat(marker.group(4)),
-                    radius(params),
-                    notifies,
-                    groups);
+            return new Place(Integer.parseInt(marker.group(1)), position(marker, 2));
         } catch (NumberFormatException e) {
             return null;
         }
     }
 
+    private static boolean isThing(List<String> params) {
+        return params.size() > 2
+                && params.get(2) != null
+                && THING.matcher(params.get(2)).matches();
+    }
+
+    private static Position position(Matcher numbers, int first) {
+        return new Position(
+                Float.parseFloat(numbers.group(first)),
+                Float.parseFloat(numbers.group(first + 1)),
+                Float.parseFloat(numbers.group(first + 2)));
+    }
+
     private static float radius(List<String> params) {
         float radius = 0;
+        if (isThing(params)) return THING_RADIUS;
         if (params.size() > 1 && params.get(1) != null) {
             try {
                 radius = Float.parseFloat(params.get(1).split(",")[0].trim());

@@ -334,6 +334,7 @@ public class GameQuest {
         AmberFlightExamSupport.stopWithQuest(this);
         RazorWolfQuestSupport.onQuestFinished(this);
         QuestDungeonReturn.onStepFinished(this);
+        QuestArrival.onStepFinished(this);
 
         this.notifyQuestListUpdate();
 

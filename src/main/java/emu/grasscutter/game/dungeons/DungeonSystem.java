@@ -144,13 +144,12 @@ public final class DungeonSystem extends BaseGameSystem {
                             && currentRun.getDungeonData().getId() == dungeonId
                             && scene.getPlayerCount() > 1;
             if (savePrevious && !joinsExistingRun) {
+                // From one domain straight into the next: the way out is still the first door.
+                boolean hasOwnDoor = origin == null || hasDoors(origin.getSceneType());
                 if (origin != null) {
-                    scene.setPrevScene(
-                            origin.getSceneType() == SceneType.SCENE_WORLD
-                                    ? origin.getId()
-                                    : origin.getPrevScene());
+                    scene.setPrevScene(hasOwnDoor ? origin.getId() : origin.getPrevScene());
                 }
-                scene.setPrevScenePoint(pointId);
+                scene.setPrevScenePoint(hasOwnDoor ? pointId : origin.getPrevScenePoint());
             }
             if (!joinsExistingRun) {
                 scene.setDungeonManager(new DungeonManager(scene, data));
@@ -308,6 +307,11 @@ public final class DungeonSystem extends BaseGameSystem {
         return entry;
     }
 
+    /** The open world and the rooms in it, unlike a domain, whose own exit is somewhere else. */
+    static boolean hasDoors(SceneType type) {
+        return type == SceneType.SCENE_WORLD || type == SceneType.SCENE_ROOM;
+    }
+
     public void exitDungeon(Player player) {
         exitDungeon(player, null, null);
     }
@@ -358,6 +362,11 @@ public final class DungeonSystem extends BaseGameSystem {
                 // Twenty doors have no place to arrive at: then it is in front of the door.
                 if (entry != null && entry.getPointData().getTeleportDestination() != null) {
                     prevPos.set(entry.getPointData().getTeleportDestination());
+                } else if (entryPos == null
+                        && player.getPrevPosForDungeon() != null
+                        && player.getPrevSceneForDungeon() == prevScene) {
+                    // No door is known: back to where the player stood before.
+                    prevPos.set(player.getPrevPosForDungeon());
                 }
             }
             if (!dungeonManager.isEnded() && !dungeonManager.isFinishedSuccessfully()) {

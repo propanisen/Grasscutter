@@ -27,6 +27,7 @@ import java.util.function.IntSupplier;
 import java.util.function.ToIntFunction;
 import java.util.stream.Collectors;
 import javax.annotation.Nonnull;
+import javax.annotation.Nullable;
 import lombok.*;
 
 public final class QuestManager extends BasePlayerManager {
@@ -112,6 +113,12 @@ public final class QuestManager extends BasePlayerManager {
                             // Used for debugging giving items.
                             ));
         }
+    }
+
+    /** Where a talk of a running quest waits in the room, {@code null} when its own start is fine. */
+    @Nullable
+    public Position arrivalIn(int sceneId, @Nullable Position start) {
+        return QuestArrival.entering(this.getPlayer(), sceneId, start);
     }
 
     /**

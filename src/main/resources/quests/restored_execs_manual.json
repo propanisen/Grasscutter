@@ -40,5 +40,7 @@
 {"subId":7612205,"beginExec":[{"type":"QUEST_EXEC_UNLOCK_POINT","param":["3","1823"],"param_str":""}]},
 {"subId":7612202,"beginExec":[{"type":"QUEST_EXEC_LOCK_DUNGEON_MIRROR_AVATAR_TEAM","param":["10527;10528","1","1","1","1298"],"param_str":""}]},
 {"subId":7469503,"beginExec":[{"type":"QUEST_EXEC_LOCK_DUNGEON_MIRROR_AVATAR_TEAM","param":["1087,1031","1","1","1","1018"],"param_str":""}]},
-{"subId":7726205,"beginExec":[{"type":"QUEST_EXEC_LOCK_DUNGEON_MIRROR_AVATAR_TEAM","param":["237","1","1","1","1372"],"param_str":""}]}
+{"subId":7726205,"beginExec":[{"type":"QUEST_EXEC_LOCK_DUNGEON_MIRROR_AVATAR_TEAM","param":["237","1","1","1","1372"],"param_str":""}]},
+{"subId":603619,"beginExec":[{"type":"QUEST_EXEC_LOCK_DUNGEON_MIRROR_AVATAR_TEAM","param":["10060,10062;10061,10062","1","1","1","1311"],"param_str":""}]},
+{"subId":603604,"beginExec":[{"type":"QUEST_EXEC_LOCK_DUNGEON_MIRROR_AVATAR_TEAM","param":["10060,10062;10061,10062","1","1","1","1311"],"param_str":""}]}
 ]

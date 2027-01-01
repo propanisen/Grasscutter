@@ -353,7 +353,11 @@ public final class DomainDungeonHelper {
         }
     }
 
-    /** Whether a running quest step waits for the player to enter this dungeon at this point. */
+    /**
+     * Whether a running quest step waits for the player to enter this dungeon at this point, or is
+     * set inside it: Irminsul's quest goes on with step 603620 in dungeon 1311 while the player is
+     * still in dungeon 1314, without a step for entering.
+     */
     static boolean questEntersDungeon(Player player, int pointId, int dungeonId) {
         var manager = player.getQuestManager();
         if (manager == null) return false;
@@ -361,13 +365,22 @@ public final class DomainDungeonHelper {
             if (main.getChildQuests() == null) continue;
             for (var quest : main.getChildQuests().values()) {
                 if (quest.getState() != QuestState.QUEST_STATE_UNFINISHED
-                        || quest.getQuestData() == null
-                        || quest.getQuestData().getFinishCond() == null) continue;
+                        || quest.getQuestData() == null) continue;
+                if (isSetIn(quest.getQuestData(), dungeonId)) return true;
+                if (quest.getQuestData().getFinishCond() == null) continue;
                 for (var cond : quest.getQuestData().getFinishCond())
                     if (entersDungeon(cond, pointId, dungeonId)) return true;
             }
         }
         return false;
+    }
+
+    static boolean isSetIn(QuestData step, int dungeonId) {
+        var dungeon = GameData.getDungeonDataMap().get(dungeonId);
+        return dungeon != null
+                && dungeon.getSceneId() > 0
+                && step.getGuide() != null
+                && step.getGuide().getGuideScene() == dungeon.getSceneId();
     }
 
     static boolean entersDungeon(QuestData.QuestContentCondition cond, int pointId, int dungeonId) {

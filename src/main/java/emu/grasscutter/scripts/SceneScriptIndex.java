@@ -15,6 +15,7 @@ import java.util.List;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.regex.Pattern;
+import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
 /**
@@ -27,6 +28,7 @@ import java.util.stream.Stream;
  * before they send a player into something that cannot work.
  */
 public final class SceneScriptIndex {
+    private static final String GUIDE_TRAIL = "require \"Inferred/GuideTrail\"";
     private static final Pattern BLOCK = Pattern.compile("scene(\\d+)_block\\d+\\.lua");
     private static final Pattern GROUP = Pattern.compile("scene\\d+_group(\\d+)\\.lua");
     private static final Pattern NUMERIC_LITERAL = Pattern.compile("\"(\\d{10,})\"");
@@ -48,6 +50,7 @@ public final class SceneScriptIndex {
     private volatile Set<String> numericLiterals;
     private volatile Set<String> stringLiterals;
     private volatile Set<Integer> deletedSceneTags = Set.of();
+    private volatile Set<String> scenesWithGroups;
 
     private static volatile SceneScriptIndex current;
 
@@ -134,6 +137,19 @@ public final class SceneScriptIndex {
         return hasBlocks(sceneId) || MissingDomainFallbackManager.hasFallback(sceneId);
     }
 
+    /** Whether the scene can be entered, but has nothing in it: a room for a talk of a quest. */
+    public boolean isTalkRoom(int sceneId) {
+        if (!hasBlocks(sceneId) || MissingDomainFallbackManager.hasFallback(sceneId)) return false;
+        var filled = this.scenesWithGroups;
+        if (filled == null)
+            this.scenesWithGroups =
+                    filled =
+                            this.groupFiles.values().stream()
+                                    .map(file -> file.getParent().getFileName().toString())
+                                    .collect(Collectors.toUnmodifiableSet());
+        return !filled.contains(Integer.toString(sceneId));
+    }
+
     /** Whether the group has a script in any scene. */
     public boolean hasGroup(int groupId) {
         return this.groups.contains(groupId);
@@ -188,8 +204,9 @@ public final class SceneScriptIndex {
         if (file == null) return true;
         try {
             var text = Files.readString(file, StandardCharsets.ISO_8859_1);
-            // A required common script may bring the triggers.
-            return !text.contains("function ") && !text.contains("require");
+            // A required common script may bring the triggers; the guide points answer nobody.
+            return !text.contains("function ")
+                    && !text.replace(GUIDE_TRAIL, "").contains("require");
         } catch (IOException | RuntimeException e) {
             return false;
         }

@@ -54,6 +54,20 @@ class SceneScriptIndexTest {
     }
 
     @Test
+    void guidePointsDoNotAnswerATalk(@TempDir Path root) throws Exception {
+        var folder = Files.createDirectories(root.resolve("20341"));
+        Files.writeString(
+                folder.resolve("scene20341_group220341008.lua"),
+                "inferred_trail = { 8001, 8003 }\nrequire \"Inferred/GuideTrail\"\n");
+        Files.writeString(
+                folder.resolve("scene20341_group220341001.lua"),
+                "require \"Inferred/GuideTrail\"\nrequire \"Inferred/StoryStep\"\n");
+        var index = SceneScriptIndex.scan(root);
+        assertTrue(index.isSilent(220341008));
+        assertFalse(index.isSilent(220341001));
+    }
+
+    @Test
     void namesMadeAtRunTimeAreUnknown(@TempDir Path root) throws Exception {
         var scenes = root.resolve("Scene");
         Files.createDirectories(scenes.resolve("3"));

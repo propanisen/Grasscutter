@@ -86,6 +86,69 @@ class UnplayableQuestsTest {
     }
 
     @Test
+    void aTalkOfTheClientNeedsNoScript() {
+        // Snezhnaya 703606: the talk starts in the client, group 133302739 stands for a missing one.
+        var before = UnplayableQuests.startsWithoutGroups;
+        UnplayableQuests.startsWithoutGroups = (talk, groups) -> talk == 703606;
+        try {
+            var text =
+                    "\"finishCond\":[{\"type\":\"QUEST_CONTENT_COMPLETE_TALK\",\"param\":[%d,0]}],\"finishExec\":[{\"type\":\"QUEST_EXEC_REFRESH_GROUP_SUITE\",\"param\":[\"3\",\"133302739,1\"]}]";
+            assertNull(why(step(703606, 7036, text.formatted(703606))));
+            assertEquals(
+                    "group 133302739 has no script",
+                    why(step(703607, 7036, text.formatted(703607))));
+        } finally {
+            UnplayableQuests.startsWithoutGroups = before;
+        }
+    }
+
+    @Test
+    void anArchonStepWhoseSignalNobodySendsDoesNotHoldThePlayer(
+            @org.junit.jupiter.api.io.TempDir java.nio.file.Path root) throws Exception {
+        var folder = java.nio.file.Files.createDirectories(root.resolve("Scene/3"));
+        java.nio.file.Files.writeString(
+                folder.resolve("scene3_group133002202.lua"),
+                "ScriptLib.AddQuestProgress(context, \"Q601621\")");
+        var index = SceneScriptIndexTestAccess.scan(root.resolve("Scene"));
+        // 601618: the fight's enemy is missing from scene 20289, and so is its script.
+        var wait =
+                "\"finishCond\":[{\"type\":\"QUEST_CONTENT_LUA_NOTIFY\",\"param\":[0,0],\"param_str\":\"%s\",\"count\":1}]";
+        var after =
+                "\"acceptCond\":[{\"type\":\"QUEST_COND_STATE_EQUAL\",\"param\":[%d,3]}]";
+        var quests =
+                List.of(
+                        step(601618, 6016, wait.formatted("Q601618")),
+                        step(601628, 6016, after.formatted(601618)),
+                        step(601621, 6016, wait.formatted("Q601621")),
+                        step(601622, 6016, after.formatted(601621)),
+                        step(600128, 6001, wait.formatted("600115fail")),
+                        step(600129, 6001, after.formatted(600128)),
+                        step(401222, 4012, wait.formatted("4015work22222")),
+                        step(700501, 7005, wait.formatted("Q700501")),
+                        step(700502, 7005, after.formatted(700501)),
+                        step(500501, 5005, wait.formatted("Q500501")),
+                        step(500502, 5005, after.formatted(500501)));
+        var types = new Int2ObjectOpenHashMap<QuestType>();
+        for (int main : new int[] {6016, 6001, 4012, 5005}) types.put(main, QuestType.AQ);
+        types.put(7005, QuestType.WQ);
+        var before = UnplayableQuests.answeredByTalks;
+        UnplayableQuests.answeredByTalks = () -> java.util.Set.of(500501);
+        try {
+            var table =
+                    UnplayableQuests.build(
+                            index, quests, types, UnplayableQuestsTest::dungeonScene, m -> false);
+            assertEquals("nothing sends notify Q601618", table.reason(601618));
+            assertNull(table.reason(601621), "a script sends it");
+            assertNull(table.reason(600128), "a lost game");
+            assertNull(table.reason(401222), "no step waits for it");
+            assertNull(table.reason(700501), "world quest");
+            assertNull(table.reason(500501), "a talk sends it");
+        } finally {
+            UnplayableQuests.answeredByTalks = before;
+        }
+    }
+
+    @Test
     void notifyFromAMissingGroupOfTheSameQuestCannotBePlayed() {
         // Caribert 800921 waits for "13330272801" from group 133302728, which 800918 drops.
         var wait =

@@ -10,6 +10,7 @@ import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.SceneDummyPoints;
+import emu.grasscutter.scripts.SceneScriptIndex;
 import java.util.Collection;
 import java.util.Comparator;
 import java.util.Objects;
@@ -72,8 +73,8 @@ public final class QuestDungeonReturn {
     }
 
     /**
-     * A copy of the open world made for a quest has no end of its own: when the quest goes on
-     * somewhere else, the player is brought out after a moment.
+     * A copy of the open world made for a quest and a room for a talk have no end of their own: when
+     * the quest goes on somewhere else, the player is brought out after a moment.
      */
     static void onStepFinished(GameQuest step) {
         var main = step.getMainQuest();
@@ -102,7 +103,8 @@ public final class QuestDungeonReturn {
         var dungeon = scene.getDungeonManager();
         return dungeon != null
                 && dungeon.getDungeonData() != null
-                && dungeon.getDungeonData().getType() == DungeonType.DUNGEON_BIGWORLD_MIRROR;
+                && (dungeon.getDungeonData().getType() == DungeonType.DUNGEON_BIGWORLD_MIRROR
+                        || SceneScriptIndex.get().isTalkRoom(scene.getId()));
     }
 
     /** Whether the quest has running steps, all with a marker elsewhere, and no other needs the scene. */

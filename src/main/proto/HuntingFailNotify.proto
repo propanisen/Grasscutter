@@ -1,0 +1,10 @@
+// 7.3 CmdId 29889
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HuntingPair.proto";
+
+message HuntingFailNotify {
+  HuntingPair hunting_pair = 3;
+}

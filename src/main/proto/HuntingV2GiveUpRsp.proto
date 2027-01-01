@@ -1,0 +1,10 @@
+// 7.3 CmdId 21877
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HuntingV2GiveUpRsp {
+  uint32 region_id = 15;
+  uint32 city_id = 3;
+  int32 retcode = 14;
+}

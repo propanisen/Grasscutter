@@ -14,7 +14,8 @@ message Shop {
   uint32 next_refresh_time = 3;
   OLFKDMCHEDP FAEEGIJKFJP = 13;
   repeated ShopCardProduct card_product_list = 2;
-  uint32 city_reputation_level = 7;
+  uint32 BBLLKNIPHFJ = 7;
+  uint32 city_reputation_level = 8;
   repeated _ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;
   repeated ShopGoods goods_list = 11;
   uint32 hogdkcckgap = 20002;

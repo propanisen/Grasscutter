@@ -445,6 +445,13 @@ public class BlossomManager {
                         .getHost()
                         .setBlossomRewardReady(
                                 refreshId(activity.source()), activity.blossom().slot);
+                for (var player : scene.getPlayers())
+                    emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                            player,
+                            emu.grasscutter.game.props.WatcherTriggerType
+                                    .TRIGGER_FINISH_BLOSSOM_PROGRESS,
+                            refreshId(activity.source()),
+                            1);
                 Grasscutter.getLogger()
                         .info(
                                 "Ley-line completed scene={} group={} kills={}/{}",

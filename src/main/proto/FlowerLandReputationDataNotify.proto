@@ -1,0 +1,24 @@
+// 7.3 CmdId 20346
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message FlowerLandReputationInfo {
+  enum State {
+    NONE = 0;
+    DAMESELETTE_LEAVE = 1;
+    NO_AVAILABLE_TASK = 2;
+  }
+
+  // The names of these four are taken from their use, the protocol data has none.
+  repeated uint32 finished_task_list = 13;
+  uint32 cur_group_id = 12;
+  State state = 15;
+  uint32 cur_task_id = 9;
+  uint32 uid = 5;
+  uint32 next_refresh_time = 1;
+}
+
+message FlowerLandReputationDataNotify {
+  FlowerLandReputationInfo info = 1;
+}

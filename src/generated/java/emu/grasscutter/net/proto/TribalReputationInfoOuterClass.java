@@ -93,6 +93,21 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
     emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationQuestInfoOrBuilder getQuestInfoOrBuilder();
 
     /**
+     * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+     * @return Whether the donationInfo field is set.
+     */
+    boolean hasDonationInfo();
+    /**
+     * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+     * @return The donationInfo.
+     */
+    emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo getDonationInfo();
+    /**
+     * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+     */
+    emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfoOrBuilder getDonationInfoOrBuilder();
+
+    /**
      * <code>uint32 level = 10;</code>
      * @return The level.
      */
@@ -280,6 +295,32 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       return questInfo_ == null ? emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationQuestInfo.getDefaultInstance() : questInfo_;
     }
 
+    public static final int DONATION_INFO_FIELD_NUMBER = 1305;
+    private emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo donationInfo_;
+    /**
+     * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+     * @return Whether the donationInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasDonationInfo() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+     * @return The donationInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo getDonationInfo() {
+      return donationInfo_ == null ? emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.getDefaultInstance() : donationInfo_;
+    }
+    /**
+     * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfoOrBuilder getDonationInfoOrBuilder() {
+      return donationInfo_ == null ? emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.getDefaultInstance() : donationInfo_;
+    }
+
     public static final int LEVEL_FIELD_NUMBER = 10;
     private int level_ = 0;
     /**
@@ -389,6 +430,9 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(405, getQuestInfo());
       }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(1305, getDonationInfo());
+      }
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(1549, getHuntInfo());
       }
@@ -441,6 +485,10 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(405, getQuestInfo());
       }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1305, getDonationInfo());
+      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1549, getHuntInfo());
@@ -490,6 +538,11 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
         if (!getQuestInfo()
             .equals(other.getQuestInfo())) return false;
       }
+      if (hasDonationInfo() != other.hasDonationInfo()) return false;
+      if (hasDonationInfo()) {
+        if (!getDonationInfo()
+            .equals(other.getDonationInfo())) return false;
+      }
       if (getLevel()
           != other.getLevel()) return false;
       if (getExp()
@@ -528,6 +581,10 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       if (hasQuestInfo()) {
         hash = (37 * hash) + QUEST_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getQuestInfo().hashCode();
+      }
+      if (hasDonationInfo()) {
+        hash = (37 * hash) + DONATION_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getDonationInfo().hashCode();
       }
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getLevel();
@@ -674,6 +731,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
           internalGetExploreInfoFieldBuilder();
           internalGetHuntInfoFieldBuilder();
           internalGetQuestInfoFieldBuilder();
+          internalGetDonationInfoFieldBuilder();
         }
       }
       @java.lang.Override
@@ -695,6 +753,11 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
         if (questInfoBuilder_ != null) {
           questInfoBuilder_.dispose();
           questInfoBuilder_ = null;
+        }
+        donationInfo_ = null;
+        if (donationInfoBuilder_ != null) {
+          donationInfoBuilder_.dispose();
+          donationInfoBuilder_ = null;
         }
         level_ = 0;
         exp_ = 0;
@@ -759,21 +822,27 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
           to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.level_ = level_;
+          result.donationInfo_ = donationInfoBuilder_ == null
+              ? donationInfo_
+              : donationInfoBuilder_.build();
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.exp_ = exp_;
+          result.level_ = level_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.nextRefreshTime_ = nextRefreshTime_;
+          result.exp_ = exp_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.totalAcceptRequestNum_ = totalAcceptRequestNum_;
+          result.nextRefreshTime_ = nextRefreshTime_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.tribeId_ = tribeId_;
+          result.totalAcceptRequestNum_ = totalAcceptRequestNum_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.tribeId_ = tribeId_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.maxLevel_ = maxLevel_;
         }
         result.bitField0_ |= to_bitField0_;
@@ -810,6 +879,9 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
         }
         if (other.hasQuestInfo()) {
           mergeQuestInfo(other.getQuestInfo());
+        }
+        if (other.hasDonationInfo()) {
+          mergeDonationInfo(other.getDonationInfo());
         }
         if (other.getLevel() != 0) {
           setLevel(other.getLevel());
@@ -855,12 +927,12 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 exp_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 8
               case 24: {
                 maxLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 24
               case 56: {
@@ -881,22 +953,22 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
               } // case 58
               case 72: {
                 tribeId_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 72
               case 80: {
                 level_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 80
               case 88: {
                 totalAcceptRequestNum_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 88
               case 112: {
                 nextRefreshTime_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 112
               case 3242: {
@@ -906,6 +978,13 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
                 bitField0_ |= 0x00000008;
                 break;
               } // case 3242
+              case 10442: {
+                input.readMessage(
+                    internalGetDonationInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 10442
               case 12394: {
                 input.readMessage(
                     internalGetHuntInfoFieldBuilder().getBuilder(),
@@ -1378,6 +1457,125 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
         return questInfoBuilder_;
       }
 
+      private emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo donationInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo, emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.Builder, emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfoOrBuilder> donationInfoBuilder_;
+      /**
+       * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+       * @return Whether the donationInfo field is set.
+       */
+      public boolean hasDonationInfo() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+       * @return The donationInfo.
+       */
+      public emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo getDonationInfo() {
+        if (donationInfoBuilder_ == null) {
+          return donationInfo_ == null ? emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.getDefaultInstance() : donationInfo_;
+        } else {
+          return donationInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+       */
+      public Builder setDonationInfo(emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo value) {
+        if (donationInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          donationInfo_ = value;
+        } else {
+          donationInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+       */
+      public Builder setDonationInfo(
+          emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.Builder builderForValue) {
+        if (donationInfoBuilder_ == null) {
+          donationInfo_ = builderForValue.build();
+        } else {
+          donationInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+       */
+      public Builder mergeDonationInfo(emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo value) {
+        if (donationInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            donationInfo_ != null &&
+            donationInfo_ != emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.getDefaultInstance()) {
+            getDonationInfoBuilder().mergeFrom(value);
+          } else {
+            donationInfo_ = value;
+          }
+        } else {
+          donationInfoBuilder_.mergeFrom(value);
+        }
+        if (donationInfo_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+       */
+      public Builder clearDonationInfo() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        donationInfo_ = null;
+        if (donationInfoBuilder_ != null) {
+          donationInfoBuilder_.dispose();
+          donationInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+       */
+      public emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.Builder getDonationInfoBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetDonationInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+       */
+      public emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfoOrBuilder getDonationInfoOrBuilder() {
+        if (donationInfoBuilder_ != null) {
+          return donationInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return donationInfo_ == null ?
+              emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.getDefaultInstance() : donationInfo_;
+        }
+      }
+      /**
+       * <code>.TribalReputationDonationInfo donation_info = 1305;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo, emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.Builder, emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfoOrBuilder> 
+          internalGetDonationInfoFieldBuilder() {
+        if (donationInfoBuilder_ == null) {
+          donationInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo, emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.Builder, emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfoOrBuilder>(
+                  getDonationInfo(),
+                  getParentForChildren(),
+                  isClean());
+          donationInfo_ = null;
+        }
+        return donationInfoBuilder_;
+      }
+
       private int level_ ;
       /**
        * <code>uint32 level = 10;</code>
@@ -1395,7 +1593,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       public Builder setLevel(int value) {
 
         level_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1404,7 +1602,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         level_ = 0;
         onChanged();
         return this;
@@ -1427,7 +1625,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       public Builder setExp(int value) {
 
         exp_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1436,7 +1634,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearExp() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         exp_ = 0;
         onChanged();
         return this;
@@ -1459,7 +1657,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       public Builder setNextRefreshTime(int value) {
 
         nextRefreshTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1468,7 +1666,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearNextRefreshTime() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         nextRefreshTime_ = 0;
         onChanged();
         return this;
@@ -1491,7 +1689,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       public Builder setTotalAcceptRequestNum(int value) {
 
         totalAcceptRequestNum_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1500,7 +1698,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearTotalAcceptRequestNum() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         totalAcceptRequestNum_ = 0;
         onChanged();
         return this;
@@ -1523,7 +1721,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       public Builder setTribeId(int value) {
 
         tribeId_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1532,7 +1730,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearTribeId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         tribeId_ = 0;
         onChanged();
         return this;
@@ -1555,7 +1753,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       public Builder setMaxLevel(int value) {
 
         maxLevel_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -1564,7 +1762,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearMaxLevel() {
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         maxLevel_ = 0;
         onChanged();
         return this;
@@ -2327,9 +2525,529 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
 
   }
 
+  public interface TribalReputationDonationInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:TribalReputationDonationInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>uint32 total_donation_num = 13;</code>
+     * @return The totalDonationNum.
+     */
+    int getTotalDonationNum();
+
+    /**
+     * <code>bool is_open = 12;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+  }
+  /**
+   * Protobuf type {@code TribalReputationDonationInfo}
+   */
+  public static final class TribalReputationDonationInfo extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:TribalReputationDonationInfo)
+      TribalReputationDonationInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 36,
+        /* patch= */ 2,
+        /* suffix= */ "",
+        "TribalReputationDonationInfo");
+    }
+    // Use TribalReputationDonationInfo.newBuilder() to construct.
+    private TribalReputationDonationInfo(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private TribalReputationDonationInfo() {
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return emu.grasscutter.net.proto.TribalReputationInfoOuterClass.internal_static_TribalReputationDonationInfo_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return emu.grasscutter.net.proto.TribalReputationInfoOuterClass.internal_static_TribalReputationDonationInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return emu.grasscutter.net.proto.TribalReputationInfoOuterClass.internal_static_TribalReputationDonationInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.class, emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.Builder.class);
+    }
+
+    public static final int TOTAL_DONATION_NUM_FIELD_NUMBER = 13;
+    private int totalDonationNum_ = 0;
+    /**
+     * <code>uint32 total_donation_num = 13;</code>
+     * @return The totalDonationNum.
+     */
+    @java.lang.Override
+    public int getTotalDonationNum() {
+      return totalDonationNum_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 12;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 12;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (isOpen_ != false) {
+        output.writeBool(12, isOpen_);
+      }
+      if (totalDonationNum_ != 0) {
+        output.writeUInt32(13, totalDonationNum_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, isOpen_);
+      }
+      if (totalDonationNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, totalDonationNum_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo)) {
+        return super.equals(obj);
+      }
+      emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo other = (emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo) obj;
+
+      if (getTotalDonationNum()
+          != other.getTotalDonationNum()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TOTAL_DONATION_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalDonationNum();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code TribalReputationDonationInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:TribalReputationDonationInfo)
+        emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.TribalReputationInfoOuterClass.internal_static_TribalReputationDonationInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.TribalReputationInfoOuterClass.internal_static_TribalReputationDonationInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.class, emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.Builder.class);
+      }
+
+      // Construct using emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        totalDonationNum_ = 0;
+        isOpen_ = false;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return emu.grasscutter.net.proto.TribalReputationInfoOuterClass.internal_static_TribalReputationDonationInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo getDefaultInstanceForType() {
+        return emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo build() {
+        emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo buildPartial() {
+        emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo result = new emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.totalDonationNum_ = totalDonationNum_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isOpen_ = isOpen_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo) {
+          return mergeFrom((emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo other) {
+        if (other == emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo.getDefaultInstance()) return this;
+        if (other.getTotalDonationNum() != 0) {
+          setTotalDonationNum(other.getTotalDonationNum());
+        }
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        java.util.Objects.requireNonNull(extensionRegistry);
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 96: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
+              case 104: {
+                totalDonationNum_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 104
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int totalDonationNum_ ;
+      /**
+       * <code>uint32 total_donation_num = 13;</code>
+       * @return The totalDonationNum.
+       */
+      @java.lang.Override
+      public int getTotalDonationNum() {
+        return totalDonationNum_;
+      }
+      /**
+       * <code>uint32 total_donation_num = 13;</code>
+       * @param value The totalDonationNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalDonationNum(int value) {
+
+        totalDonationNum_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 total_donation_num = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalDonationNum() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        totalDonationNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 12;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 12;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:TribalReputationDonationInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:TribalReputationDonationInfo)
+    private static final emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo();
+    }
+
+    public static emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<TribalReputationDonationInfo>
+        PARSER = new com.google.protobuf.AbstractParser<TribalReputationDonationInfo>() {
+      @java.lang.Override
+      public TribalReputationDonationInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<TribalReputationDonationInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<TribalReputationDonationInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationDonationInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface TribalReputationHuntInfoOrBuilder extends
       // @@protoc_insertion_point(interface_extends:TribalReputationHuntInfo)
       com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>uint32 cur_week_finish_num = 7;</code>
+     * @return The curWeekFinishNum.
+     */
+    int getCurWeekFinishNum();
 
     /**
      * <code>bool is_open = 1;</code>
@@ -2379,6 +3097,17 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationHuntInfo.class, emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationHuntInfo.Builder.class);
     }
 
+    public static final int CUR_WEEK_FINISH_NUM_FIELD_NUMBER = 7;
+    private int curWeekFinishNum_ = 0;
+    /**
+     * <code>uint32 cur_week_finish_num = 7;</code>
+     * @return The curWeekFinishNum.
+     */
+    @java.lang.Override
+    public int getCurWeekFinishNum() {
+      return curWeekFinishNum_;
+    }
+
     public static final int IS_OPEN_FIELD_NUMBER = 1;
     private boolean isOpen_ = false;
     /**
@@ -2407,6 +3136,9 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       if (isOpen_ != false) {
         output.writeBool(1, isOpen_);
       }
+      if (curWeekFinishNum_ != 0) {
+        output.writeUInt32(7, curWeekFinishNum_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -2414,6 +3146,10 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(1, isOpen_);
+      }
+      if (curWeekFinishNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, curWeekFinishNum_);
       }
       return size;
     }
@@ -2439,6 +3175,8 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationHuntInfo other = (emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationHuntInfo) obj;
 
+      if (getCurWeekFinishNum()
+          != other.getCurWeekFinishNum()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -2452,6 +3190,8 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CUR_WEEK_FINISH_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getCurWeekFinishNum();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
@@ -2586,6 +3326,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        curWeekFinishNum_ = 0;
         isOpen_ = false;
         return this;
       }
@@ -2621,6 +3362,9 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationHuntInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.curWeekFinishNum_ = curWeekFinishNum_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
         }
       }
@@ -2637,6 +3381,9 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationHuntInfo other) {
         if (other == emu.grasscutter.net.proto.TribalReputationInfoOuterClass.TribalReputationHuntInfo.getDefaultInstance()) return this;
+        if (other.getCurWeekFinishNum() != 0) {
+          setCurWeekFinishNum(other.getCurWeekFinishNum());
+        }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
@@ -2666,9 +3413,14 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 8
+              case 56: {
+                curWeekFinishNum_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2685,6 +3437,38 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       private int bitField0_;
+
+      private int curWeekFinishNum_ ;
+      /**
+       * <code>uint32 cur_week_finish_num = 7;</code>
+       * @return The curWeekFinishNum.
+       */
+      @java.lang.Override
+      public int getCurWeekFinishNum() {
+        return curWeekFinishNum_;
+      }
+      /**
+       * <code>uint32 cur_week_finish_num = 7;</code>
+       * @param value The curWeekFinishNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurWeekFinishNum(int value) {
+
+        curWeekFinishNum_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_week_finish_num = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurWeekFinishNum() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        curWeekFinishNum_ = 0;
+        onChanged();
+        return this;
+      }
 
       private boolean isOpen_ ;
       /**
@@ -2703,7 +3487,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2712,7 +3496,7 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
         onChanged();
         return this;
@@ -4315,6 +5099,11 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_TribalReputationExploreInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_TribalReputationDonationInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_TribalReputationDonationInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_TribalReputationHuntInfo_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -4338,26 +5127,30 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032TribalReputationInfo.proto\"\312\002\n\024TribalR" +
+      "\n\032TribalReputationInfo.proto\"\201\003\n\024TribalR" +
       "eputationInfo\022\037\n\027taken_level_reward_list" +
       "\030\007 \003(\r\0223\n\014explore_info\030\303\r \001(\0132\034.TribalRe" +
       "putationExploreInfo\022-\n\thunt_info\030\215\014 \001(\0132" +
       "\031.TribalReputationHuntInfo\022/\n\nquest_info" +
-      "\030\225\003 \001(\0132\032.TribalReputationQuestInfo\022\r\n\005l" +
-      "evel\030\n \001(\r\022\013\n\003exp\030\001 \001(\r\022\031\n\021next_refresh_" +
-      "time\030\016 \001(\r\022 \n\030total_accept_request_num\030\013" +
-      " \001(\r\022\020\n\010tribe_id\030\t \001(\r\022\021\n\tmax_level\030\003 \001(" +
-      "\r\"j\n\033TribalReputationExploreInfo\022!\n\031take" +
-      "n_explore_reward_list\030\004 \003(\r\022\027\n\017explore_p" +
-      "ercent\030\006 \001(\r\022\017\n\007is_open\030\014 \001(\010\"+\n\030TribalR" +
-      "eputationHuntInfo\022\017\n\007is_open\030\001 \001(\010\"x\n\031Tr" +
-      "ibalReputationQuestInfo\022\"\n\032finished_pare" +
-      "nt_quest_list\030\007 \003(\r\022&\n\036taken_parent_ques" +
-      "t_reward_list\030\017 \003(\r\022\017\n\007is_open\030\001 \001(\010\"a\n\032" +
-      "TribalReputationSimpleInfo\022\r\n\005level\030\003 \001(" +
-      "\r\022\017\n\007is_open\030\r \001(\010\022\021\n\tmax_level\030\005 \001(\r\022\020\n" +
-      "\010tribe_id\030\002 \001(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\030\225\003 \001(\0132\032.TribalReputationQuestInfo\0225\n\rd" +
+      "onation_info\030\231\n \001(\0132\035.TribalReputationDo" +
+      "nationInfo\022\r\n\005level\030\n \001(\r\022\013\n\003exp\030\001 \001(\r\022\031" +
+      "\n\021next_refresh_time\030\016 \001(\r\022 \n\030total_accep" +
+      "t_request_num\030\013 \001(\r\022\020\n\010tribe_id\030\t \001(\r\022\021\n" +
+      "\tmax_level\030\003 \001(\r\"j\n\033TribalReputationExpl" +
+      "oreInfo\022!\n\031taken_explore_reward_list\030\004 \003" +
+      "(\r\022\027\n\017explore_percent\030\006 \001(\r\022\017\n\007is_open\030\014" +
+      " \001(\010\"K\n\034TribalReputationDonationInfo\022\032\n\022" +
+      "total_donation_num\030\r \001(\r\022\017\n\007is_open\030\014 \001(" +
+      "\010\"H\n\030TribalReputationHuntInfo\022\033\n\023cur_wee" +
+      "k_finish_num\030\007 \001(\r\022\017\n\007is_open\030\001 \001(\010\"x\n\031T" +
+      "ribalReputationQuestInfo\022\"\n\032finished_par" +
+      "ent_quest_list\030\007 \003(\r\022&\n\036taken_parent_que" +
+      "st_reward_list\030\017 \003(\r\022\017\n\007is_open\030\001 \001(\010\"a\n" +
+      "\032TribalReputationSimpleInfo\022\r\n\005level\030\003 \001" +
+      "(\r\022\017\n\007is_open\030\r \001(\010\022\021\n\tmax_level\030\005 \001(\r\022\020" +
+      "\n\010tribe_id\030\002 \001(\rB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4368,27 +5161,33 @@ public final class TribalReputationInfoOuterClass extends com.google.protobuf.Ge
     internal_static_TribalReputationInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TribalReputationInfo_descriptor,
-        new java.lang.String[] { "TakenLevelRewardList", "ExploreInfo", "HuntInfo", "QuestInfo", "Level", "Exp", "NextRefreshTime", "TotalAcceptRequestNum", "TribeId", "MaxLevel", });
+        new java.lang.String[] { "TakenLevelRewardList", "ExploreInfo", "HuntInfo", "QuestInfo", "DonationInfo", "Level", "Exp", "NextRefreshTime", "TotalAcceptRequestNum", "TribeId", "MaxLevel", });
     internal_static_TribalReputationExploreInfo_descriptor =
       getDescriptor().getMessageType(1);
     internal_static_TribalReputationExploreInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TribalReputationExploreInfo_descriptor,
         new java.lang.String[] { "TakenExploreRewardList", "ExplorePercent", "IsOpen", });
-    internal_static_TribalReputationHuntInfo_descriptor =
+    internal_static_TribalReputationDonationInfo_descriptor =
       getDescriptor().getMessageType(2);
+    internal_static_TribalReputationDonationInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_TribalReputationDonationInfo_descriptor,
+        new java.lang.String[] { "TotalDonationNum", "IsOpen", });
+    internal_static_TribalReputationHuntInfo_descriptor =
+      getDescriptor().getMessageType(3);
     internal_static_TribalReputationHuntInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TribalReputationHuntInfo_descriptor,
-        new java.lang.String[] { "IsOpen", });
+        new java.lang.String[] { "CurWeekFinishNum", "IsOpen", });
     internal_static_TribalReputationQuestInfo_descriptor =
-      getDescriptor().getMessageType(3);
+      getDescriptor().getMessageType(4);
     internal_static_TribalReputationQuestInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TribalReputationQuestInfo_descriptor,
         new java.lang.String[] { "FinishedParentQuestList", "TakenParentQuestRewardList", "IsOpen", });
     internal_static_TribalReputationSimpleInfo_descriptor =
-      getDescriptor().getMessageType(4);
+      getDescriptor().getMessageType(5);
     internal_static_TribalReputationSimpleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TribalReputationSimpleInfo_descriptor,

@@ -6,7 +6,7 @@ public enum DungeonType {
     DUNGEON_NONE(false),
     DUNGEON_PLOT(true),
     DUNGEON_FIGHT(true),
-    DUNGEON_DAILY_FIGHT(false),
+    DUNGEON_DAILY_FIGHT(true),
     DUNGEON_WEEKLY_FIGHT(true),
     DUNGEON_DISCARDED(false),
     DUNGEON_TOWER(false),

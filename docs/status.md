@@ -84,7 +84,8 @@ the map follows is not tested yet.
 | 🟡 | Adventure Rank, World Level | Ascension Quests up to Adventure Rank 55 finished in the game; the one at Adventure Rank 58 is not tested yet. |
 | 🟡 | Achievements | Quests, regions, waypoints, chests and oculi; other kinds not checked. Ley Line blossoms and the Mondstadt/Liyue chest counts are fixed but not yet tested. |
 | ✅ | Characters above level 90 | Raised to 95 and 100 in the menu. A 5-star character drawn again at C6 brings one Masterless Stella Fortuna, the material for it (tested in the game). |
-| 🟡 | City reputation | Levels, the rewards for quests and levels, and the residents' requests work in Mondstadt; the other cities use the same code and are not tested. Bounties and exploration are missing. |
+| 🟡 | City reputation | Levels, the rewards for quests and levels, the residents' requests, bounties and exploration work in Mondstadt; the other cities use the same code and are not tested. The exploration percentage also counts up in Fontaine, Natlan and Nod-Krai; there it is calculated and can differ from the original. Bounty clues hidden in plants are left out. The discount of the merchants is tested in Mondstadt. |
+| 🟡 | Reputation: tribes of Natlan, Nod-Krai, Snezhnaya | Tribes: levels, quests, bounties, deliveries, exploration rewards and level rewards work, tested with one tribe. Selenic Chronicles and Secret Tsarist Assignment: one quest a week, the first of each is played, the rewards of part I arrive; the later quests are not tested. A bounty running out of time and the change of the week are not tested. Snezhnaya has no exploration progress yet. |
 | ❔ | Adventurer Handbook | The domain list works, the rest is not tested. |
 | ❔ | Offerings | |
 
@@ -93,17 +94,20 @@ the map follows is not tested yet.
 | | Part | Notes |
 | --- | --- | --- |
 | ✅ | Wishes | Tested in the game on 7.3: the Chronicle banner (choosing, cancelling the course, animation, skipping), buying Fates in the wish screen, and the weekly rotation with the Chronicle banner as an extra tab. |
-| ✅ | Shops | No real money; Genesis Crystals come by welcome mail. With 7.3 every purchase was blocked by "maximum Masterless Stella Fortuna reached"; fixed and tested. |
+| 🟡 | Top-up and gift shop | Tested in the game: crystals, the Blessing of the Welkin Moon and a glider. The other items use the same purchase; what the toys do was not tried. Android shows no crystal packs. |
+| ✅ | Shops | No real money: everything costs Mora or currencies of the game. With 7.3 every purchase was blocked by "maximum Masterless Stella Fortuna reached"; fixed and tested. |
 | 🟡 | Battle Pass | See below. |
 
 **Battle Pass:**
-- Free and paid rewards can be claimed. Levels can be bought by command.
-- The daily login mission counts and gives its points.
+- All free and paid rewards up to level 50 can be claimed, also at once and with the chests to choose
+  from. Levels can be bought by command.
+- Tasks count, and their points and items can be claimed. Original Resin counts with `resinUsage` off
+  too. Only tested outside the game: the tasks for the theater, the tavern guests and the salesman in
+  a friend's teapot.
 - A season lasts six weeks, then the pass starts over by itself (not yet seen in the game).
 - A reward plan can be chosen when the pass is unlocked. The game asks once per season.
-- Known bug: the "unlock" button stays visible although the pass is unlocked.
-- No progress yet for missions about weekly bosses, Ley Line blossoms, furniture, Realm
-  Currency, reputation, bounties and most season events.
+- The "unlock" button is hidden when the pass is paid (PC only; on phones it stays visible).
+- Tasks for bounties count, not tested in the game yet. No progress for limited-time events.
 
 ## Activities
 
@@ -111,7 +115,7 @@ the map follows is not tested yet.
 | --- | --- | --- |
 | ✅ | Cooking | |
 | 🟡 | Domains | See below. |
-| 🟡 | Spiral Abyss | Floor 1, chamber 1 cleared. The rest is not tested yet. |
+| 🟡 | Spiral Abyss | Floor 1, chamber 1 and floor 2, chamber 1 cleared. The rest is not tested yet. |
 | 🟡 | Miliastra Wonderland | See below. |
 | ✅ | Ley Line Outcrops | Both kinds give their rewards. Resin is only taken with `resinUsage` on. |
 | ❔ | Stygian Onslaught | |
@@ -129,6 +133,8 @@ the map follows is not tested yet.
   chances, copies that become shards or materials, choosing the next outfit catalogue, and making
   outfits from catalogues. Not tested in the game yet: whether the chosen catalogue really comes next,
   and making single parts.
+- The Wonderland figures fight in Teyvat: normal attacks, Elemental Skill and Burst in all seven
+  elements, and changing the weapon (tested with Manekina).
 - Own halls: name, description, password (also a wrong one) and invitations, tested with two players.
 - Playing Wonderlands from the list, with a finish, a time and a reward. They are files on the server:
   [Build and share Wonderlands](wonderlands.md). The ones on the official servers cannot be loaded.
@@ -137,9 +143,10 @@ the map follows is not tested yet.
   Miliastra Sandbox on the PC, see [The level editor](level-editor.md). Deleting an uploaded
   level is not tested. Uploaded levels are not reviewed, they are there at once.
 - Node graphs of the editor: this server runs about 300 of the 503 node kinds. Played in the game:
-  a quiz from start to end (tabs, custom variables, a text box, a timer, the end of a game), signals,
+  a quiz and an obstacle run from start to end (tabs, custom variables, a text box, a timer, the end
+  of a game, moving, turning and vanishing platforms, things to collect, checkpoints), signals,
   creatures, start points, and objects that move, turn or follow a path. Built but not tested in the
-  game: global timers, switching layouts, health and reviving, the inventory, classes, deployment
+  game: global timers, the time of day (a level set to evening stayed bright), switching layouts, health and reviving, the inventory, classes, deployment
   groups, unit status, effects and sounds. Missing are among others fights and skills of the figure,
   shops, cameras and vehicles; the log names each node that a level uses and the server does not know.
 - At the end of a level from the editor the game shows whether it is won or lost, and players come

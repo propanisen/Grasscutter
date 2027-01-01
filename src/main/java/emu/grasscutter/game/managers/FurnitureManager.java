@@ -325,6 +325,11 @@ public class FurnitureManager extends BasePlayerManager {
 
         slots.remove(slotItem);
         home.save();
+        emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                player,
+                emu.grasscutter.game.props.WatcherTriggerType.TRIGGER_FURNITURE_MAKE,
+                0,
+                makeData.getCount());
         return Retcode.RET_SUCC_VALUE;
     }
 }

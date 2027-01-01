@@ -1,0 +1,13 @@
+// 7.3 CmdId 550
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+message TakeCityReputationExploreRewardRsp {
+  repeated uint32 explore_id_list = 8;
+  repeated ItemParam item_list = 15;
+  uint32 city_id = 1;
+  int32 retcode = 9;
+}

@@ -1,0 +1,21 @@
+// 7.3 CmdId 7941
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HuntingOfferState.proto";
+
+message HuntingV2OfferData {
+  uint32 bundle_id = 5;
+  uint32 region_id = 8;
+  uint32 tribe_id = 10;
+  HuntingOfferState state = 12;
+}
+
+message GetHuntingV2OfferRsp {
+  repeated HuntingV2OfferData offer_list = 4;
+  uint32 cur_week_finished_count = 6;
+  uint32 next_refresh_time = 13;
+  int32 retcode = 5;
+  uint32 city_id = 2;
+}

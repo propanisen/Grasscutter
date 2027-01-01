@@ -49,6 +49,9 @@ be bought right in the wish screen with Primogems or Genesis Crystals.
 | What | Official game | Here | Setting |
 | --- | --- | --- | --- |
 | Artifacts | Only from domains, bosses and chests. | The general store (shop 1004) sells 5-star pieces of every artifact set for 20,000 Mora each, with random substats. | |
+| Genesis Crystals | Cost money. | The six packs cost 2,000 to 200,000 Mora, one click each (PC only). | `giftShop.crystals`, `giftShop.crystalCostMora` |
+| Blessing of the Welkin Moon | Costs money, 90 Primogems a day. | 10,000 Mora for 30 days. The Primogems per day can be changed. | `giftShop.blessingCostMora`, `giftShop.blessingDailyPrimogems` |
+| Gift shop | A few bundles. | Also about 140 rare items of past events for 1,000 Primogems each, each once: gliders, weapon looks, instruments, name cards, small companions. | `giftShop.enabled`, `giftShop.pricePrimogems` |
 | Travelling salesman in the Serenitea Pot | Only at the weekend. | All week, with new goods every Monday at 04:00. | |
 
 ## Menus and pages

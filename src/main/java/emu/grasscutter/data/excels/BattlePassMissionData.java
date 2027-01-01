@@ -17,6 +17,9 @@ public class BattlePassMissionData extends GameResource {
 
     private int addPoint;
     private int scheduleId;
+    /** Items on top of the points, for the tasks with several stages. */
+    private int rewardId;
+    private boolean isDisuse;
     private int progress;
     private TriggerConfig triggerConfig;
     private BattlePassMissionRefreshType refreshType;
@@ -39,6 +42,7 @@ public class BattlePassMissionData extends GameResource {
     }
 
     public boolean isValidRefreshType() {
+        if (this.isDisuse) return false;
         return isCycleRefresh() || getScheduleId() == SafeBattlePassSchedule.getScheduleId();
     }
 

@@ -46,19 +46,19 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getPosOrBuilder();
 
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
-     * @return Whether the gJKJDIEKAOM field is set.
+     * <code>.Vector3Int world_pos = 9;</code>
+     * @return Whether the worldPos field is set.
      */
-    boolean hasGJKJDIEKAOM();
+    boolean hasWorldPos();
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
-     * @return The gJKJDIEKAOM.
+     * <code>.Vector3Int world_pos = 9;</code>
+     * @return The worldPos.
      */
-    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getGJKJDIEKAOM();
+    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getWorldPos();
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
+     * <code>.Vector3Int world_pos = 9;</code>
      */
-    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGJKJDIEKAOMOrBuilder();
+    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getWorldPosOrBuilder();
 
     /**
      * <code>repeated int32 params = 8;</code>
@@ -78,19 +78,19 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     int getParams(int index);
 
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
-     * @return Whether the kIDEJAAFALA field is set.
+     * <code>.Vector3Int world_rot = 10;</code>
+     * @return Whether the worldRot field is set.
      */
-    boolean hasKIDEJAAFALA();
+    boolean hasWorldRot();
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
-     * @return The kIDEJAAFALA.
+     * <code>.Vector3Int world_rot = 10;</code>
+     * @return The worldRot.
      */
-    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getKIDEJAAFALA();
+    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getWorldRot();
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
+     * <code>.Vector3Int world_rot = 10;</code>
      */
-    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getKIDEJAAFALAOrBuilder();
+    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getWorldRotOrBuilder();
 
     /**
      * <code>.Vector3Int rot = 3;</code>
@@ -213,30 +213,30 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       return pos_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : pos_;
     }
 
-    public static final int GJKJDIEKAOM_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int gJKJDIEKAOM_;
+    public static final int WORLD_POS_FIELD_NUMBER = 9;
+    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int worldPos_;
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
-     * @return Whether the gJKJDIEKAOM field is set.
+     * <code>.Vector3Int world_pos = 9;</code>
+     * @return Whether the worldPos field is set.
      */
     @java.lang.Override
-    public boolean hasGJKJDIEKAOM() {
+    public boolean hasWorldPos() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
-     * @return The gJKJDIEKAOM.
+     * <code>.Vector3Int world_pos = 9;</code>
+     * @return The worldPos.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getGJKJDIEKAOM() {
-      return gJKJDIEKAOM_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gJKJDIEKAOM_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getWorldPos() {
+      return worldPos_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : worldPos_;
     }
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
+     * <code>.Vector3Int world_pos = 9;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGJKJDIEKAOMOrBuilder() {
-      return gJKJDIEKAOM_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gJKJDIEKAOM_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getWorldPosOrBuilder() {
+      return worldPos_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : worldPos_;
     }
 
     public static final int PARAMS_FIELD_NUMBER = 8;
@@ -269,30 +269,30 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     }
     private int paramsMemoizedSerializedSize = -1;
 
-    public static final int KIDEJAAFALA_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int kIDEJAAFALA_;
+    public static final int WORLD_ROT_FIELD_NUMBER = 10;
+    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int worldRot_;
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
-     * @return Whether the kIDEJAAFALA field is set.
+     * <code>.Vector3Int world_rot = 10;</code>
+     * @return Whether the worldRot field is set.
      */
     @java.lang.Override
-    public boolean hasKIDEJAAFALA() {
+    public boolean hasWorldRot() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
-     * @return The kIDEJAAFALA.
+     * <code>.Vector3Int world_rot = 10;</code>
+     * @return The worldRot.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getKIDEJAAFALA() {
-      return kIDEJAAFALA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : kIDEJAAFALA_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getWorldRot() {
+      return worldRot_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : worldRot_;
     }
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
+     * <code>.Vector3Int world_rot = 10;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getKIDEJAAFALAOrBuilder() {
-      return kIDEJAAFALA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : kIDEJAAFALA_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getWorldRotOrBuilder() {
+      return worldRot_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : worldRot_;
     }
 
     public static final int ROT_FIELD_NUMBER = 3;
@@ -427,10 +427,10 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         output.writeInt32NoTag(params_.getInt(i));
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20000, getGJKJDIEKAOM());
+        output.writeMessage(9, getWorldPos());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(20001, getKIDEJAAFALA());
+        output.writeMessage(10, getWorldRot());
       }
       getUnknownFields().writeTo(output);
     }
@@ -480,11 +480,11 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getGJKJDIEKAOM());
+          .computeMessageSize(9, getWorldPos());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getKIDEJAAFALA());
+          .computeMessageSize(10, getWorldRot());
       }
       return size;
     }
@@ -515,17 +515,17 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (hasGJKJDIEKAOM() != other.hasGJKJDIEKAOM()) return false;
-      if (hasGJKJDIEKAOM()) {
-        if (!getGJKJDIEKAOM()
-            .equals(other.getGJKJDIEKAOM())) return false;
+      if (hasWorldPos() != other.hasWorldPos()) return false;
+      if (hasWorldPos()) {
+        if (!getWorldPos()
+            .equals(other.getWorldPos())) return false;
       }
       if (!getParamsList()
           .equals(other.getParamsList())) return false;
-      if (hasKIDEJAAFALA() != other.hasKIDEJAAFALA()) return false;
-      if (hasKIDEJAAFALA()) {
-        if (!getKIDEJAAFALA()
-            .equals(other.getKIDEJAAFALA())) return false;
+      if (hasWorldRot() != other.hasWorldRot()) return false;
+      if (hasWorldRot()) {
+        if (!getWorldRot()
+            .equals(other.getWorldRot())) return false;
       }
       if (hasRot() != other.hasRot()) return false;
       if (hasRot()) {
@@ -556,17 +556,17 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
-      if (hasGJKJDIEKAOM()) {
-        hash = (37 * hash) + GJKJDIEKAOM_FIELD_NUMBER;
-        hash = (53 * hash) + getGJKJDIEKAOM().hashCode();
+      if (hasWorldPos()) {
+        hash = (37 * hash) + WORLD_POS_FIELD_NUMBER;
+        hash = (53 * hash) + getWorldPos().hashCode();
       }
       if (getParamsCount() > 0) {
         hash = (37 * hash) + PARAMS_FIELD_NUMBER;
         hash = (53 * hash) + getParamsList().hashCode();
       }
-      if (hasKIDEJAAFALA()) {
-        hash = (37 * hash) + KIDEJAAFALA_FIELD_NUMBER;
-        hash = (53 * hash) + getKIDEJAAFALA().hashCode();
+      if (hasWorldRot()) {
+        hash = (37 * hash) + WORLD_ROT_FIELD_NUMBER;
+        hash = (53 * hash) + getWorldRot().hashCode();
       }
       if (hasRot()) {
         hash = (37 * hash) + ROT_FIELD_NUMBER;
@@ -713,8 +713,8 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
           internalGetPosFieldBuilder();
-          internalGetGJKJDIEKAOMFieldBuilder();
-          internalGetKIDEJAAFALAFieldBuilder();
+          internalGetWorldPosFieldBuilder();
+          internalGetWorldRotFieldBuilder();
           internalGetRotFieldBuilder();
         }
       }
@@ -727,16 +727,16 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        gJKJDIEKAOM_ = null;
-        if (gJKJDIEKAOMBuilder_ != null) {
-          gJKJDIEKAOMBuilder_.dispose();
-          gJKJDIEKAOMBuilder_ = null;
+        worldPos_ = null;
+        if (worldPosBuilder_ != null) {
+          worldPosBuilder_.dispose();
+          worldPosBuilder_ = null;
         }
         params_ = emptyIntList();
-        kIDEJAAFALA_ = null;
-        if (kIDEJAAFALABuilder_ != null) {
-          kIDEJAAFALABuilder_.dispose();
-          kIDEJAAFALABuilder_ = null;
+        worldRot_ = null;
+        if (worldRotBuilder_ != null) {
+          worldRotBuilder_.dispose();
+          worldRotBuilder_ = null;
         }
         rot_ = null;
         if (rotBuilder_ != null) {
@@ -789,9 +789,9 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gJKJDIEKAOM_ = gJKJDIEKAOMBuilder_ == null
-              ? gJKJDIEKAOM_
-              : gJKJDIEKAOMBuilder_.build();
+          result.worldPos_ = worldPosBuilder_ == null
+              ? worldPos_
+              : worldPosBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -799,9 +799,9 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
           result.params_ = params_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.kIDEJAAFALA_ = kIDEJAAFALABuilder_ == null
-              ? kIDEJAAFALA_
-              : kIDEJAAFALABuilder_.build();
+          result.worldRot_ = worldRotBuilder_ == null
+              ? worldRot_
+              : worldRotBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -843,8 +843,8 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         if (other.hasPos()) {
           mergePos(other.getPos());
         }
-        if (other.hasGJKJDIEKAOM()) {
-          mergeGJKJDIEKAOM(other.getGJKJDIEKAOM());
+        if (other.hasWorldPos()) {
+          mergeWorldPos(other.getWorldPos());
         }
         if (!other.params_.isEmpty()) {
           if (params_.isEmpty()) {
@@ -857,8 +857,8 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
           }
           onChanged();
         }
-        if (other.hasKIDEJAAFALA()) {
-          mergeKIDEJAAFALA(other.getKIDEJAAFALA());
+        if (other.hasWorldRot()) {
+          mergeWorldRot(other.getWorldRot());
         }
         if (other.hasRot()) {
           mergeRot(other.getRot());
@@ -957,20 +957,20 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
                 input.popLimit(limit);
                 break;
               } // case 66
-              case 160002: {
+              case 74: {
                 input.readMessage(
-                    internalGetGJKJDIEKAOMFieldBuilder().getBuilder(),
+                    internalGetWorldPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160002
-              case 160010: {
+              } // case 74
+              case 82: {
                 input.readMessage(
-                    internalGetKIDEJAAFALAFieldBuilder().getBuilder(),
+                    internalGetWorldRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160010
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1107,123 +1107,123 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return posBuilder_;
       }
 
-      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int gJKJDIEKAOM_;
+      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int worldPos_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> gJKJDIEKAOMBuilder_;
+          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> worldPosBuilder_;
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
-       * @return Whether the gJKJDIEKAOM field is set.
+       * <code>.Vector3Int world_pos = 9;</code>
+       * @return Whether the worldPos field is set.
        */
-      public boolean hasGJKJDIEKAOM() {
+      public boolean hasWorldPos() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
-       * @return The gJKJDIEKAOM.
+       * <code>.Vector3Int world_pos = 9;</code>
+       * @return The worldPos.
        */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getGJKJDIEKAOM() {
-        if (gJKJDIEKAOMBuilder_ == null) {
-          return gJKJDIEKAOM_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gJKJDIEKAOM_;
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getWorldPos() {
+        if (worldPosBuilder_ == null) {
+          return worldPos_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : worldPos_;
         } else {
-          return gJKJDIEKAOMBuilder_.getMessage();
+          return worldPosBuilder_.getMessage();
         }
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
+       * <code>.Vector3Int world_pos = 9;</code>
        */
-      public Builder setGJKJDIEKAOM(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (gJKJDIEKAOMBuilder_ == null) {
+      public Builder setWorldPos(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (worldPosBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          gJKJDIEKAOM_ = value;
+          worldPos_ = value;
         } else {
-          gJKJDIEKAOMBuilder_.setMessage(value);
+          worldPosBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
+       * <code>.Vector3Int world_pos = 9;</code>
        */
-      public Builder setGJKJDIEKAOM(
+      public Builder setWorldPos(
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder builderForValue) {
-        if (gJKJDIEKAOMBuilder_ == null) {
-          gJKJDIEKAOM_ = builderForValue.build();
+        if (worldPosBuilder_ == null) {
+          worldPos_ = builderForValue.build();
         } else {
-          gJKJDIEKAOMBuilder_.setMessage(builderForValue.build());
+          worldPosBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
+       * <code>.Vector3Int world_pos = 9;</code>
        */
-      public Builder mergeGJKJDIEKAOM(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (gJKJDIEKAOMBuilder_ == null) {
+      public Builder mergeWorldPos(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (worldPosBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
-            gJKJDIEKAOM_ != null &&
-            gJKJDIEKAOM_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
-            getGJKJDIEKAOMBuilder().mergeFrom(value);
+            worldPos_ != null &&
+            worldPos_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
+            getWorldPosBuilder().mergeFrom(value);
           } else {
-            gJKJDIEKAOM_ = value;
+            worldPos_ = value;
           }
         } else {
-          gJKJDIEKAOMBuilder_.mergeFrom(value);
+          worldPosBuilder_.mergeFrom(value);
         }
-        if (gJKJDIEKAOM_ != null) {
+        if (worldPos_ != null) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
+       * <code>.Vector3Int world_pos = 9;</code>
        */
-      public Builder clearGJKJDIEKAOM() {
+      public Builder clearWorldPos() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        gJKJDIEKAOM_ = null;
-        if (gJKJDIEKAOMBuilder_ != null) {
-          gJKJDIEKAOMBuilder_.dispose();
-          gJKJDIEKAOMBuilder_ = null;
+        worldPos_ = null;
+        if (worldPosBuilder_ != null) {
+          worldPosBuilder_.dispose();
+          worldPosBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
+       * <code>.Vector3Int world_pos = 9;</code>
        */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getGJKJDIEKAOMBuilder() {
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getWorldPosBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
-        return internalGetGJKJDIEKAOMFieldBuilder().getBuilder();
+        return internalGetWorldPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
+       * <code>.Vector3Int world_pos = 9;</code>
        */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGJKJDIEKAOMOrBuilder() {
-        if (gJKJDIEKAOMBuilder_ != null) {
-          return gJKJDIEKAOMBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getWorldPosOrBuilder() {
+        if (worldPosBuilder_ != null) {
+          return worldPosBuilder_.getMessageOrBuilder();
         } else {
-          return gJKJDIEKAOM_ == null ?
-              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gJKJDIEKAOM_;
+          return worldPos_ == null ?
+              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : worldPos_;
         }
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
+       * <code>.Vector3Int world_pos = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> 
-          internalGetGJKJDIEKAOMFieldBuilder() {
-        if (gJKJDIEKAOMBuilder_ == null) {
-          gJKJDIEKAOMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+          internalGetWorldPosFieldBuilder() {
+        if (worldPosBuilder_ == null) {
+          worldPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
               emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder>(
-                  getGJKJDIEKAOM(),
+                  getWorldPos(),
                   getParentForChildren(),
                   isClean());
-          gJKJDIEKAOM_ = null;
+          worldPos_ = null;
         }
-        return gJKJDIEKAOMBuilder_;
+        return worldPosBuilder_;
       }
 
       private com.google.protobuf.Internal.IntList params_ = emptyIntList();
@@ -1310,123 +1310,123 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int kIDEJAAFALA_;
+      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int worldRot_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> kIDEJAAFALABuilder_;
+          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> worldRotBuilder_;
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
-       * @return Whether the kIDEJAAFALA field is set.
+       * <code>.Vector3Int world_rot = 10;</code>
+       * @return Whether the worldRot field is set.
        */
-      public boolean hasKIDEJAAFALA() {
+      public boolean hasWorldRot() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
-       * @return The kIDEJAAFALA.
+       * <code>.Vector3Int world_rot = 10;</code>
+       * @return The worldRot.
        */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getKIDEJAAFALA() {
-        if (kIDEJAAFALABuilder_ == null) {
-          return kIDEJAAFALA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : kIDEJAAFALA_;
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getWorldRot() {
+        if (worldRotBuilder_ == null) {
+          return worldRot_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : worldRot_;
         } else {
-          return kIDEJAAFALABuilder_.getMessage();
+          return worldRotBuilder_.getMessage();
         }
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
+       * <code>.Vector3Int world_rot = 10;</code>
        */
-      public Builder setKIDEJAAFALA(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (kIDEJAAFALABuilder_ == null) {
+      public Builder setWorldRot(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (worldRotBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          kIDEJAAFALA_ = value;
+          worldRot_ = value;
         } else {
-          kIDEJAAFALABuilder_.setMessage(value);
+          worldRotBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
+       * <code>.Vector3Int world_rot = 10;</code>
        */
-      public Builder setKIDEJAAFALA(
+      public Builder setWorldRot(
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder builderForValue) {
-        if (kIDEJAAFALABuilder_ == null) {
-          kIDEJAAFALA_ = builderForValue.build();
+        if (worldRotBuilder_ == null) {
+          worldRot_ = builderForValue.build();
         } else {
-          kIDEJAAFALABuilder_.setMessage(builderForValue.build());
+          worldRotBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
+       * <code>.Vector3Int world_rot = 10;</code>
        */
-      public Builder mergeKIDEJAAFALA(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (kIDEJAAFALABuilder_ == null) {
+      public Builder mergeWorldRot(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (worldRotBuilder_ == null) {
           if (((bitField0_ & 0x00000008) != 0) &&
-            kIDEJAAFALA_ != null &&
-            kIDEJAAFALA_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
-            getKIDEJAAFALABuilder().mergeFrom(value);
+            worldRot_ != null &&
+            worldRot_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
+            getWorldRotBuilder().mergeFrom(value);
           } else {
-            kIDEJAAFALA_ = value;
+            worldRot_ = value;
           }
         } else {
-          kIDEJAAFALABuilder_.mergeFrom(value);
+          worldRotBuilder_.mergeFrom(value);
         }
-        if (kIDEJAAFALA_ != null) {
+        if (worldRot_ != null) {
           bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
+       * <code>.Vector3Int world_rot = 10;</code>
        */
-      public Builder clearKIDEJAAFALA() {
+      public Builder clearWorldRot() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        kIDEJAAFALA_ = null;
-        if (kIDEJAAFALABuilder_ != null) {
-          kIDEJAAFALABuilder_.dispose();
-          kIDEJAAFALABuilder_ = null;
+        worldRot_ = null;
+        if (worldRotBuilder_ != null) {
+          worldRotBuilder_.dispose();
+          worldRotBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
+       * <code>.Vector3Int world_rot = 10;</code>
        */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getKIDEJAAFALABuilder() {
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getWorldRotBuilder() {
         bitField0_ |= 0x00000008;
         onChanged();
-        return internalGetKIDEJAAFALAFieldBuilder().getBuilder();
+        return internalGetWorldRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
+       * <code>.Vector3Int world_rot = 10;</code>
        */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getKIDEJAAFALAOrBuilder() {
-        if (kIDEJAAFALABuilder_ != null) {
-          return kIDEJAAFALABuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getWorldRotOrBuilder() {
+        if (worldRotBuilder_ != null) {
+          return worldRotBuilder_.getMessageOrBuilder();
         } else {
-          return kIDEJAAFALA_ == null ?
-              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : kIDEJAAFALA_;
+          return worldRot_ == null ?
+              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : worldRot_;
         }
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
+       * <code>.Vector3Int world_rot = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> 
-          internalGetKIDEJAAFALAFieldBuilder() {
-        if (kIDEJAAFALABuilder_ == null) {
-          kIDEJAAFALABuilder_ = new com.google.protobuf.SingleFieldBuilder<
+          internalGetWorldRotFieldBuilder() {
+        if (worldRotBuilder_ == null) {
+          worldRotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
               emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder>(
-                  getKIDEJAAFALA(),
+                  getWorldRot(),
                   getParentForChildren(),
                   isClean());
-          kIDEJAAFALA_ = null;
+          worldRot_ = null;
         }
-        return kIDEJAAFALABuilder_;
+        return worldRotBuilder_;
       }
 
       private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int rot_;
@@ -1794,15 +1794,15 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_InterpolateMoveInfo.proto\032\021MotionStat" +
-      "e.proto\032\020Vector3Int.proto\"\213\002\n\024_Interpola" +
-      "teMoveInfo\022\030\n\003pos\030\002 \001(\0132\013.Vector3Int\022\"\n\013" +
-      "GJKJDIEKAOM\030\240\234\001 \001(\0132\013.Vector3Int\022\016\n\006para" +
-      "ms\030\010 \003(\005\022\"\n\013KIDEJAAFALA\030\241\234\001 \001(\0132\013.Vector" +
-      "3Int\022\030\n\003rot\030\003 \001(\0132\013.Vector3Int\022\016\n\006ref_id" +
-      "\030\006 \001(\r\022\033\n\005state\030\004 \001(\0162\014.MotionState\022\022\n\ns" +
-      "cene_time\030\005 \001(\r\022\021\n\tentity_id\030\001 \001(\r\022\023\n\013CL" +
-      "ALDLOODKP\030\007 \001(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "e.proto\032\020Vector3Int.proto\"\203\002\n\024_Interpola" +
+      "teMoveInfo\022\030\n\003pos\030\002 \001(\0132\013.Vector3Int\022\036\n\t" +
+      "world_pos\030\t \001(\0132\013.Vector3Int\022\016\n\006params\030\010" +
+      " \003(\005\022\036\n\tworld_rot\030\n \001(\0132\013.Vector3Int\022\030\n\003" +
+      "rot\030\003 \001(\0132\013.Vector3Int\022\016\n\006ref_id\030\006 \001(\r\022\033" +
+      "\n\005state\030\004 \001(\0162\014.MotionState\022\022\n\nscene_tim" +
+      "e\030\005 \001(\r\022\021\n\tentity_id\030\001 \001(\r\022\023\n\013CLALDLOODK" +
+      "P\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1815,7 +1815,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     internal_static__InterpolateMoveInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__InterpolateMoveInfo_descriptor,
-        new java.lang.String[] { "Pos", "GJKJDIEKAOM", "Params", "KIDEJAAFALA", "Rot", "RefId", "State", "SceneTime", "EntityId", "CLALDLOODKP", });
+        new java.lang.String[] { "Pos", "WorldPos", "Params", "WorldRot", "Rot", "RefId", "State", "SceneTime", "EntityId", "CLALDLOODKP", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MotionStateOuterClass.getDescriptor();
     emu.grasscutter.net.proto.Vector3IntOuterClass.getDescriptor();

@@ -29,6 +29,8 @@ public class ResinManager extends BasePlayerManager {
     public synchronized boolean useResin(int amount) {
         // Check if resin enabled.
         if (!GAME_OPTIONS.resinOptions.resinUsage) {
+            // Nothing is taken, but the missions would never end if it did not count.
+            countSpent(amount);
             return true;
         }
 
@@ -54,23 +56,14 @@ public class ResinManager extends BasePlayerManager {
         // Send packets.
         this.player.sendPacket(new PacketResinChangeNotify(this.player));
 
-        // Battle Pass trigger
-        // An optional battle-pass failure must not make an already-paid claim retryable.
-        try {
-            var battlePass = this.player.getBattlePassManager();
-            int spent = currentResin - newResin;
-            if (battlePass != null && spent > 0) {
-                battlePass.triggerMission(WatcherTriggerType.TRIGGER_COST_MATERIAL, 106, spent);
-            }
-        } catch (RuntimeException e) {
-            emu.grasscutter.Grasscutter.getLogger()
-                    .warn(
-                            "Resin payment succeeded but battle-pass bookkeeping failed uid={}",
-                            player.getUid(),
-                            e);
-        }
+        countSpent(currentResin - newResin);
 
         return true;
+    }
+
+    private void countSpent(int amount) {
+        emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                this.player, WatcherTriggerType.TRIGGER_COST_MATERIAL, 106, amount);
     }
 
     public synchronized boolean useCondensedResin(int amount) {

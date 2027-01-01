@@ -311,7 +311,12 @@ public enum WatcherTriggerType {
     TRIGGER_CRYSTAL_LINK_LEVEL_SCORE_REACH(1138),
     TRIGGER_CRYSTAL_LINK_TOTAL_MAX_SCORE_REACH(1139),
     TRIGGER_LEY_LINE_CHALLENGE_FINISH_DIFFICULTY(1140),
-    TRIGGER_LEY_LINE_CHALLENGE_CONSUME_RESIN(1141);
+    TRIGGER_LEY_LINE_CHALLENGE_CONSUME_RESIN(1141),
+    // Only known by name; the game data never uses their numbers.
+    TRIGGER_GCG_FINISH_OPTIONAL_WEEK_CHALLENGE(-1),
+    TRIGGER_ANY_RANK_LEVEL_RELIQUARY_UPGRADE_LEVEL(-2),
+    TRIGGER_ROLE_COMBAT_FINISH_ROUND(-3),
+    TRIGGER_TOWER_STARS_NUM_CROSS_BP_SCHEDULE(-4);
 
     private static final Int2ObjectMap<WatcherTriggerType> map = new Int2ObjectOpenHashMap<>();
     private static final Map<String, WatcherTriggerType> stringMap = new HashMap<>();

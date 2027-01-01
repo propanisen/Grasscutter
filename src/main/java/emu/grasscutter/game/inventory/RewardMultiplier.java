@@ -11,7 +11,8 @@ import java.util.*;
  * other reward grants. Only plain stackable resources are scaled (Mora, Primogems, experience,
  * materials); quest items, keys, unlocks (also recipes and blueprints), characters and equipment
  * keep their count, so quest conditions that count items and one-time unlocks still work.
- * Purchases, crafting, mail, wishes and GM grants are never scaled.
+ * Purchases, crafting, mail, wishes and GM grants are never scaled, nor is the Blessing of the Welkin
+ * Moon: its shop page names the amount, which has a setting of its own.
  */
 public final class RewardMultiplier {
     private static final Set<ActionReason> REWARD_REASONS =
@@ -27,7 +28,6 @@ public final class RewardMultiplier {
                     ActionReason.PlayerUpgradeReward,
                     ActionReason.CityLevelupReward,
                     ActionReason.UnlockPointReward,
-                    ActionReason.BlessingRedeemReward,
                     ActionReason.InvestigationReward,
                     ActionReason.InvestigationTargetReward,
                     ActionReason.DailyTaskScore,

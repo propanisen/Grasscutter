@@ -149,6 +149,13 @@ public final class HomeLimitedShop {
             var limit = buyer.getGoodsLimit(goodsId);
             if (limit != null && bought == 0) limit.setHasBoughtInPeriod(0);
             buyer.addShopLimit(goodsId, count, (int) times[1]);
+            // The mission asks for the salesman in somebody else's teapot.
+            if (home.getOwnerUid() != buyer.getUid())
+                emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                        buyer,
+                        emu.grasscutter.game.props.WatcherTriggerType.TRIGGER_HOME_LIMITED_SHOP_BUY,
+                        0,
+                        count);
             return Retcode.RET_SUCC_VALUE;
         }
     }

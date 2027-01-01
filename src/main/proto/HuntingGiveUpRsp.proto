@@ -1,0 +1,11 @@
+// 7.3 CmdId 26055
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HuntingPair.proto";
+
+message HuntingGiveUpRsp {
+  HuntingPair hunting_pair = 15;
+  int32 retcode = 12;
+}

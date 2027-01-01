@@ -2,7 +2,7 @@
 
 A Wonderland is one JSON file in `resources/Server/Wonderlands`, with an optional picture next to
 it. Every file in this folder is on the list in the game (Paimon menu, Miliastra Wonderland, hall).
-The resource pack comes with one, "Who Is It?".
+The resource pack comes with two, "Who Is It?" and "Starfall Run".
 
 There are two ways to build one: with `/build` in the chat, as described here, or with the level
 editor of the game, see [The level editor](level-editor.md).

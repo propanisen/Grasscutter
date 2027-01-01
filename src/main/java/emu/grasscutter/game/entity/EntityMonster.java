@@ -39,6 +39,11 @@ import javax.annotation.Nullable;
 import lombok.*;
 
 public class EntityMonster extends GameEntity {
+    /** The Dominator of Wolves in the open world, as mission 73020 names it. */
+    private static final int ANDRIUS_GROUP = 133002259;
+
+    private static final int ANDRIUS_CONFIG = 954;
+
     @Getter(onMethod_ = @Override)
     private final Int2FloatOpenHashMap fightProperties;
 
@@ -422,6 +427,8 @@ public class EntityMonster extends GameEntity {
                             getEntityTypeId(),
                             t);
         }
+        emu.grasscutter.game.city.Bounties.onMonsterDeath(this);
+        emu.grasscutter.game.city.TribalBounties.onMonsterDeath(this);
         var challenge = Optional.ofNullable(scene.getChallenge());
         var scriptManager = scene.getScriptManager();
 
@@ -477,6 +484,11 @@ public class EntityMonster extends GameEntity {
             host.getDailyTaskManager().onMonsterDeath(scene, getGroupId(), getPosition());
         }
         // Battle Pass trigger
+        if (this.getGroupId() == ANDRIUS_GROUP && this.getConfigId() == ANDRIUS_CONFIG)
+            scene.getPlayers()
+                    .forEach(p ->
+                            emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                                    p, WatcherTriggerType.TRIGGER_WEEKLY_BOSS_KILL, 0, 1));
         scene.getPlayers()
                 .forEach(p ->
                         p.getBattlePassManager()

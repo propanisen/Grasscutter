@@ -234,6 +234,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                 player.getSession().send(new PacketOpenStateChangeNotify(openState, value));
             }
             if (openState == 53 && sendNotify) notifyBlossom(3);
+            if (sendNotify && emu.grasscutter.game.city.WeeklyStories.isOpenedBy(openState))
+                this.player.getQuestManager().queueWeeklyStories();
         }
     }
 

@@ -31,4 +31,13 @@ class ExploreClaimsTest {
         assertTrue(open().contains(4, 17));
         assertFalse(open().add(2, 17));
     }
+
+    @Test
+    void theClaimsOfAPlayerHoldTheSharedOnesToo() throws Exception {
+        Files.writeString(folder.resolve("old.json"), "{\"17\":1}");
+        var claims = open();
+        claims.add(2, 20001);
+        assertEquals(java.util.Set.of(17, 20001), claims.of(2));
+        assertEquals(java.util.Set.of(17), claims.of(4));
+    }
 }

@@ -40,6 +40,7 @@ public final class QuestManager extends BasePlayerManager {
     private long lastTimeVarCheck = -1;
     private long lastGameTimeWindowHour = Long.MIN_VALUE;
     private transient long nextRangeCheckTime;
+    private transient long nextRealTimeCheck;
     private int lastReadySceneId;
     private final transient Object deferredQuestLock = new Object();
     // Serializes skip ownership without blocking the event worker's packet buffer.
@@ -507,6 +508,7 @@ public final class QuestManager extends BasePlayerManager {
         if (!isQuestingActive()) return;
         eventExecutor.submit(() -> LiyueActFourEntrySupport.resumeNextChapter(this));
         eventExecutor.submit(() -> TribalChronicles.refresh(this.player));
+        queueWeeklyStories();
     }
 
     public void onLogin() {
@@ -566,6 +568,10 @@ public final class QuestManager extends BasePlayerManager {
         this.checkTimeVars(world.getTotalGameTimeMinutes());
         checkGameTimeWindow(world.getTotalGameTimeHours());
         long now = System.currentTimeMillis();
+        if (now >= nextRealTimeCheck) {
+            nextRealTimeCheck = now + 60_000;
+            queueEvent(QuestContent.QUEST_CONTENT_TIME_VAR_PASS_REFRESH_POLICY);
+        }
         var scene = this.getPlayer().getScene();
         if (scene != null && now >= nextRangeCheckTime) {
             nextRangeCheckTime = now + 1000;
@@ -579,6 +585,13 @@ public final class QuestManager extends BasePlayerManager {
         if (currentHour == lastGameTimeWindowHour) return;
         lastGameTimeWindowHour = currentHour;
         queueEvent(QuestContent.QUEST_CONTENT_GAME_TIME_TICK);
+    }
+
+    /** The quests Nod-Krai and Snezhnaya hand out once a week. */
+    public void queueWeeklyStories() {
+        submitEvent(
+                "weekly quests",
+                () -> emu.grasscutter.game.city.WeeklyStories.refresh(this.player));
     }
 
     public void retryPendingCompletionRewards() {
@@ -1235,6 +1248,7 @@ public final class QuestManager extends BasePlayerManager {
             case QUEST_CONTENT_QUEST_STATE_EQUAL,
                     QUEST_CONTENT_QUEST_STATE_NOT_EQUAL,
                     QUEST_CONTENT_GAME_TIME_TICK,
+                    QUEST_CONTENT_TIME_VAR_PASS_REFRESH_POLICY,
                     QUEST_CONTENT_UNLOCK_ANY_TRANS_POINT ->
                     true;
             default -> emu.grasscutter.game.quest.content.ContentCurrentState.checkOnStart(type);

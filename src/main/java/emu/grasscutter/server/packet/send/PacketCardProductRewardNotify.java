@@ -5,13 +5,13 @@ import emu.grasscutter.net.proto.CardProductRewardNotifyOuterClass.CardProductRe
 
 public class PacketCardProductRewardNotify extends BasePacket {
 
-    public PacketCardProductRewardNotify(int remainsDay) {
+    public PacketCardProductRewardNotify(int remainsDay, int primogems) {
         super(PacketOpcodes.CardProductRewardNotify);
 
         CardProductRewardNotify proto =
                 CardProductRewardNotify.newBuilder()
                         .setProductId("ys_chn_blessofmoon_tier5")
-                        .setHcoin(90)
+                        .setHcoin(primogems)
                         .setRemainDays(remainsDay)
                         .build();
 

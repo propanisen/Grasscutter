@@ -1,0 +1,9 @@
+// 7.3 CmdId 22954
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HuntingV2SelectDifficultyReq {
+  uint32 group_id = 10;
+  uint32 difficulty_level = 3;
+}

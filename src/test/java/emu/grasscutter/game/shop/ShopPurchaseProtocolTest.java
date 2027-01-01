@@ -79,7 +79,7 @@ final class ShopPurchaseProtocolTest {
             var updated = accepted.getGoodsList(0);
             assertEquals(30, updated.getBuyLimit());
             assertEquals(30, updated.getBoughtNum());
-            assertEquals(0, updated.getSingleLimit());
+            assertEquals(30, updated.getSingleLimit());
         } finally {
             if (oldMaterial == null) items.remove(MATERIAL_ID);
             if (oldStardust == null) items.remove(STARDUST_ID);
@@ -143,7 +143,7 @@ final class ShopPurchaseProtocolTest {
             var reply = exchange(session, goods, 1);
             assertEquals(Retcode.RET_SUCC.getNumber(), reply.getRetcode());
             assertEquals(1, reply.getGoodsList(0).getBoughtNum());
-            assertEquals(9, reply.getGoodsList(0).getSingleLimit());
+            assertEquals(10, reply.getGoodsList(0).getSingleLimit());
             assertTrue(reply.getGoodsList(0).getNextRefreshTime() > Utils.getCurrentSeconds());
             assertEquals(11, player.getGoodsLimit(goods.getGoodsId()).getHasBought());
         } finally {

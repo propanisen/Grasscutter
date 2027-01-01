@@ -38,7 +38,8 @@ public final class ShopGoodsBuilder {
                         .setHcoin(info.getHcoin())
                         .setMcoin(info.getMcoin())
                         .setBuyLimit(buyLimit)
-                        .setSingleLimit(buyLimit > 0 ? buyLimit - bought : 0)
+                        // The whole limit: the client takes bought_num off by itself.
+                        .setSingleLimit(Math.max(0, buyLimit))
                         .setBeginTime(info.getBeginTime())
                         .setEndTime(info.getEndTime())
                         .setMinLevel(info.getMinLevel())

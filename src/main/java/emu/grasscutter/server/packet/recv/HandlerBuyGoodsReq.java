@@ -68,6 +68,18 @@ public class HandlerBuyGoodsReq extends PacketHandler {
             Player player, ArtifactShop artifactShop, ShopInfo goods, int shopType, int buyCount) {
         int goodsId = goods.getGoodsId();
         int itemId = goods.getGoodsItem().getId();
+        if (GiftShop.isListed(goodsId)) {
+            if (itemId == GiftShop.BLESSING) {
+                if (buyCount != 1)
+                    return new PacketBuyGoodsRsp(Retcode.RET_SHOP_BATCH_BUY_COUNT_LIMIT);
+                var result = CrystalShop.buyBlessing(player);
+                return result == Retcode.RET_SUCC
+                        ? new PacketBuyGoodsRsp(shopType, 1, 0, goods, 0)
+                        : new PacketBuyGoodsRsp(result);
+            }
+            if (GiftShop.owns(player, itemId))
+                return new PacketBuyGoodsRsp(Retcode.RET_SHOP_BATCH_BUY_COUNT_LIMIT);
+        }
         var costume = GameData.getAvatarCostumeDataItemIdMap().get(itemId);
         var limit = player.getGoodsLimit(goodsId);
         if (costume != null && player.getCostumeList() == null) {
@@ -93,7 +105,8 @@ public class HandlerBuyGoodsReq extends PacketHandler {
             limit.setNextRefreshTime(nextRefresh);
             player.save();
         }
-        int bought = limit == null ? 0 : limit.getHasBoughtInPeriod();
+        int bought =
+                limit == null || GiftShop.isListed(goodsId) ? 0 : limit.getHasBoughtInPeriod();
         int totalBought = limit == null ? 0 : limit.getHasBought();
         if ((long) bought + buyCount > Integer.MAX_VALUE
                 || (long) totalBought + buyCount > Integer.MAX_VALUE
@@ -103,7 +116,8 @@ public class HandlerBuyGoodsReq extends PacketHandler {
 
         var costs = new ArrayList<ItemParamData>();
         if (goods.getCostItemList() != null) costs.addAll(goods.getCostItemList());
-        costs.add(new ItemParamData(202, goods.getScoin()));
+        int scoin = ReputationDiscount.price(player, shopType, goods.getScoin());
+        costs.add(new ItemParamData(202, scoin));
         costs.add(new ItemParamData(201, goods.getHcoin()));
         costs.add(new ItemParamData(203, goods.getMcoin()));
 
@@ -171,7 +185,7 @@ public class HandlerBuyGoodsReq extends PacketHandler {
 
         player.addShopLimit(goodsId, buyCount, nextRefresh);
         // Return the server's full goods and updated stock.
-        return new PacketBuyGoodsRsp(shopType, buyCount, bought + buyCount, goods, nextRefresh);
+        return new PacketBuyGoodsRsp(shopType, buyCount, bought + buyCount, goods, nextRefresh, scoin);
     }
 
     /** The Miliastra merchant: its goods and currencies live in the Miliastra inventory. */

@@ -1,5 +1,6 @@
 package emu.grasscutter.game.battlepass;
 
+import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.BattlePassMissionData;
 import emu.grasscutter.game.player.Player;
@@ -44,6 +45,21 @@ public class BattlePassSystem extends BaseGameSystem {
 
     private Map<WatcherTriggerType, List<BattlePassMissionData>> getTriggers() {
         return cachedTriggers;
+    }
+
+    /**
+     * Counts something the player did towards the missions. The Battle Pass is bookkeeping: a
+     * failure here must not undo or repeat what the player did.
+     */
+    public static void count(Player player, WatcherTriggerType type, int param, int progress) {
+        if (player == null || progress <= 0) return;
+        try {
+            var pass = player.getBattlePassManager();
+            if (pass != null) pass.triggerMission(type, param, progress);
+        } catch (RuntimeException e) {
+            Grasscutter.getLogger()
+                    .warn("Battle Pass did not count {} of uid {}.", type, player.getUid(), e);
+        }
     }
 
     public void triggerMission(Player player, WatcherTriggerType triggerType) {

@@ -8,6 +8,7 @@ import emu.grasscutter.command.ConstellationsHandler;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.avatar.AvatarSkillDepotData;
 import emu.grasscutter.game.avatar.Avatar;
+import emu.grasscutter.game.beyond.BeyondAvatarSystem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
@@ -126,6 +127,9 @@ public final class seCommand implements CommandHandler {
         avatar.setSkillDepotData(skillDepot);
         avatar.setCurrentEnergy(1000);
         avatar.save();
+        // Kept for the next login, and for the Wonderland figures, which have the same element.
+        player.setMainCharacterElement(skillDepot.getElementType());
+        BeyondAvatarSystem.followElement(player, skillDepot.getElementType(), true);
         return null;
     }
 }

@@ -115,6 +115,7 @@ final class InventoryRewardAdmission {
                             case MATERIAL_AVATAR -> ItemUseOp.ITEM_USE_GAIN_AVATAR;
                             case MATERIAL_FLYCLOAK -> ItemUseOp.ITEM_USE_GAIN_FLYCLOAK;
                             case MATERIAL_COSTUME -> ItemUseOp.ITEM_USE_GAIN_COSTUME;
+                            case MATERIAL_AVATAR_TRACE -> ItemUseOp.ITEM_USE_UNLOCK_AVATAR_TRACE;
                             case MATERIAL_NAMECARD -> ItemUseOp.ITEM_USE_GAIN_NAME_CARD;
                             case MATERIAL_PHOTOGRAPH_POSE ->
                                     ItemUseOp.ITEM_USE_UNLOCK_PHOTOGRAPH_POSE;

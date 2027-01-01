@@ -1,10 +1,14 @@
 package emu.grasscutter.server.packet.recv;
 
+import static emu.grasscutter.config.Configuration.GAME_OPTIONS;
+
+import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.game.inventory.GameItem;
-import emu.grasscutter.game.props.ItemUseAction.ItemUseSelectItems;
+import emu.grasscutter.game.props.ItemUseAction.*;
 import emu.grasscutter.game.systems.ArtifactTransmuterSystem;
 import emu.grasscutter.game.systems.MusicGameBookSystem;
 import emu.grasscutter.net.packet.*;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.UseItemReqOuterClass.UseItemReq;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketUseItemRsp;
@@ -63,8 +67,19 @@ public class HandlerUseItemReq extends PacketHandler {
                                 req.getIsEnterMpDungeonTeam());
         if (useItem != null) {
             session.send(new PacketUseItemRsp(req.getTargetGuid(), useItem));
+        } else if (item != null && isUselessResin(item.getItemData())) {
+            session.send(new PacketUseItemRsp(Retcode.RET_RESIN_EXCEED_LIMIT));
         } else {
             session.send(new PacketUseItemRsp());
         }
+    }
+
+    /** With {@code resinUsage} off the resin is always full; the item is kept for later. */
+    static boolean isUselessResin(ItemData item) {
+        return !GAME_OPTIONS.resinOptions.resinUsage
+                && item != null
+                && item.getItemUseActions() != null
+                && item.getItemUseActions().stream()
+                        .anyMatch(use -> use instanceof ItemUseAddItem add && add.getI() == 106);
     }
 }

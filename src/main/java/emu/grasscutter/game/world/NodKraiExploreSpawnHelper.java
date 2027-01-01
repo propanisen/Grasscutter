@@ -47,6 +47,11 @@ public final class NodKraiExploreSpawnHelper {
 
     private NodKraiExploreSpawnHelper() {}
 
+    /** The groups of the map points this player has used up, as Server/exploration.json names them. */
+    public static List<Integer> claimedGroups(int uid) {
+        return claims.of(uid).stream().map(id -> SYNTH_GROUP_BASE + id).toList();
+    }
+
     public static final class ExplorePoint {
         public final int id;
         public final String kind;

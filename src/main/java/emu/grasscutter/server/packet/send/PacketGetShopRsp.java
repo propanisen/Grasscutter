@@ -30,8 +30,9 @@ public class PacketGetShopRsp extends BasePacket {
                 Shop.newBuilder()
                         .setShopType(shopType)
                         .setCityId(1); // mock
-        // No city reputation: in 7.3 field 7 makes every goods show "Höchstmenge an Stellae
-        // Fortunae erreicht" and blocks buying when it is 10.
+        // Field 7 stays empty: with it every goods shows "Höchstmenge an Stellae Fortunae
+        // erreicht", and 10 blocks buying.
+        ReputationDiscount.describe(player, shopType, shop);
 
         ShopSystem manager = Grasscutter.getGameServer().getShopSystem();
         if (manager.getShopData().get(shopType) != null) {
@@ -41,6 +42,9 @@ public class PacketGetShopRsp extends BasePacket {
             int currentTs = Utils.getCurrentSeconds();
 
             for (ShopInfo info : list) {
+                // The client keeps a rare item buyable even when it is sold out, so an owned one is left out.
+                if (GiftShop.isListed(info.getGoodsId())
+                        && GiftShop.owns(player, info.getGoodsItem().getId())) continue;
                 boolean refreshes = info.getShopRefreshType() != ShopInfo.ShopRefreshType.NONE;
                 int nextRefreshTime = ShopSystem.getShopNextRefreshTime(info);
                 // Only invent a countdown for goods that actually refresh.
@@ -87,12 +91,16 @@ public class PacketGetShopRsp extends BasePacket {
                 // Already-owned costumes: mark sold out so the client shows them as owned and they
                 // cannot be bought again.
                 boughtNum = Math.max(boughtNum, ownedCostumeBoughtNum(player, info));
+                // Counts what the player has, so an item that was removed can be bought again.
+                if (GiftShop.isListed(info.getGoodsId())) boughtNum = 0;
                 if (info.getBuyLimit() > 0 && boughtNum >= info.getBuyLimit()) {
                     syncSoldOutLimit(player, info.getGoodsId(), boughtNum, nextRefreshTime);
                 }
 
                 ShopGoods goods =
-                        ShopGoodsBuilder.fromShopInfo(info, boughtNum, nextRefreshTime).build();
+                        ShopGoodsBuilder.fromShopInfo(info, boughtNum, nextRefreshTime)
+                                .setScoin(ReputationDiscount.price(player, shopType, info.getScoin()))
+                                .build();
                 goodsList.add(goods);
 
                 if (refreshes
@@ -108,6 +116,7 @@ public class PacketGetShopRsp extends BasePacket {
             }
         }
 
+        CrystalShop.fill(shop, player, shopType);
         return shop;
     }
 

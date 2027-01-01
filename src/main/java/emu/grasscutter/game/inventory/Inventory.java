@@ -721,8 +721,11 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         switch (itemId) {
             case 201 -> // Primogem
                     player.setPrimogems(player.getPrimogems() - count);
-            case 202 -> // Mora
-                    player.setMora(player.getMora() - count);
+            case 202 -> { // Mora
+                player.setMora(player.getMora() - count);
+                emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                        player, WatcherTriggerType.TRIGGER_COST_MATERIAL, 202, count);
+            }
             case 203 -> // Genesis Crystals
                     player.setCrystals(player.getCrystals() - count);
             case 106 -> // Resin

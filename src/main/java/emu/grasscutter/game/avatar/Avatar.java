@@ -21,6 +21,7 @@ import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.ability.AbilityMaxHpRatioHelper;
 import emu.grasscutter.game.ability.SymphonistWeaponHelper;
 import emu.grasscutter.game.ability.WaterResonanceHelper;
+import emu.grasscutter.game.beyond.BeyondAvatarSystem;
 import emu.grasscutter.game.entity.*;
 import emu.grasscutter.game.inventory.*;
 import emu.grasscutter.game.player.Player;
@@ -338,10 +339,16 @@ public class Avatar {
      */
     public boolean changeElement(@Nonnull ElementType elementTypeToChange, boolean notify) {
         var candSkillDepotIdsList = this.getAvatarData().getCandSkillDepotIds();
-        var candSkillDepotIndex = elementTypeToChange.getDepotIndex();
+        // The Wonderland figures list their elements in another order than the Traveler.
+        var candSkillDepotIndex =
+                BeyondAvatarSystem.isFigure(this.getAvatarId())
+                        ? BeyondAvatarSystem.depotIndex(candSkillDepotIdsList, elementTypeToChange)
+                        : elementTypeToChange.getDepotIndex();
 
         // if no candidate skill to change or index out of bound
-        if (candSkillDepotIdsList == null || candSkillDepotIndex >= candSkillDepotIdsList.size()) {
+        if (candSkillDepotIdsList == null
+                || candSkillDepotIndex < 0
+                || candSkillDepotIndex >= candSkillDepotIdsList.size()) {
             return false;
         }
 
@@ -356,8 +363,10 @@ public class Avatar {
         // Set skill depot
         this.setSkillDepotData(skillDepot, notify);
         this.recalcStats(true);
-        // Set element.
+        // The Wonderland figures only borrow the element, the Traveler sets it.
+        if (BeyondAvatarSystem.isFigure(this.getAvatarId())) return true;
         this.getPlayer().setMainCharacterElement(elementTypeToChange);
+        BeyondAvatarSystem.followElement(this.getPlayer(), elementTypeToChange, notify);
         return true;
     }
 

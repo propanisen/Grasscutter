@@ -4,6 +4,7 @@ import static emu.grasscutter.config.Configuration.*;
 
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.DataLoader;
+import emu.grasscutter.game.shop.CrystalShop;
 import emu.grasscutter.server.http.Router;
 import emu.grasscutter.server.http.objects.HttpJsonResponse;
 import emu.grasscutter.utils.FileUtils;
@@ -118,8 +119,10 @@ public final class AnnouncementsHandler implements Router {
         this.allRoutes(
                 routes,
                 "/hk4e_global/mdk/shopwindow/shopwindow/listPriceTier",
-                new HttpJsonResponse(
-                        "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"suggest_currency\":\"USD\",\"tiers\":[]}}"));
+                ctx -> {
+                    LogHandler.drainRequestBody(ctx);
+                    ctx.json(CrystalShop.priceList());
+                });
 
         routes.get("/hk4e/announcement/*", AnnouncementsHandler::getPageResources);
     }

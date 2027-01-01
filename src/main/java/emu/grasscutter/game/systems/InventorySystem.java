@@ -305,6 +305,12 @@ public class InventorySystem extends BaseGameSystem {
         player.sendPacket(new PacketStoreItemChangeNotify(relic));
         player.sendPacket(
                 new PacketReliquaryUpgradeRsp(relic, rate, oldLevel, oldAppendPropIdList));
+        emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                player,
+                emu.grasscutter.game.props.WatcherTriggerType
+                        .TRIGGER_ANY_RANK_LEVEL_RELIQUARY_UPGRADE_LEVEL,
+                relic.getItemData().getRankLevel(),
+                level - oldLevel);
 
         try {
             emu.grasscutter.game.player.InvestigationHandbookHelper.refreshAndNotify(player);
@@ -529,7 +535,7 @@ public class InventorySystem extends BaseGameSystem {
                     new PacketWeaponAwakenRsp(targetGuid, Retcode.RET_ITEM_INVALID_TARGET));
             return;
         }
-        player.setMora(player.getMora() - moraCost);
+        inventory.payItem(202, moraCost);
 
         // Get
         weapon.setRefinement(targetRefineLevel);

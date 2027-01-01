@@ -4,7 +4,7 @@ import com.google.gson.annotations.SerializedName;
 import emu.grasscutter.data.*;
 import lombok.Getter;
 
-/** One reputation level of a tribe. The ids run on through all tribes, a tribe's first is level 1. */
+/** One reputation level of a tribe. The ids run on through all tribes, a tribe's first is level 0. */
 @ResourceType(name = "TribalReputationLevelExcelConfigData.json")
 @Getter
 public class TribalReputationLevelData extends GameResource {

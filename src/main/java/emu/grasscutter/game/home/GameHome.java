@@ -440,6 +440,11 @@ public class GameHome {
             long credited = (long) player.getHomeCoin() - balanceBefore;
             if (credited <= 0) return Retcode.RET_FAIL;
             storedCoin -= (int) Math.min(credited, requested);
+            emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                    player,
+                    emu.grasscutter.game.props.WatcherTriggerType.TRIGGER_HOME_COIN,
+                    0,
+                    (int) credited);
             player.save();
             save();
             return credited >= requested ? Retcode.RET_SUCC : Retcode.RET_FAIL;

@@ -13,6 +13,7 @@ import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.BeyondGraph.*;
 import emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType;
+import emu.grasscutter.server.packet.send.PacketPlayerGameTimeNotify;
 import emu.grasscutter.utils.JsonUtils;
 import java.io.IOException;
 import java.util.*;
@@ -57,6 +58,10 @@ public final class WonderlandLogic implements GraphHost {
     private final Queue<Runnable> work = new ConcurrentLinkedQueue<>();
 
     private final AtomicBoolean working = new AtomicBoolean();
+
+    private static final long TIME_MILLIS = 5000;
+    private volatile boolean ownTime;
+    private long timeSent;
 
     private WonderlandLogic(Scene scene, WonderlandLevel level, _GraphLevelFile file) {
         this.scene = scene;
@@ -131,6 +136,28 @@ public final class WonderlandLogic implements GraphHost {
         }
     }
 
+    /** The minutes a player sees on the clock: those of the level if it has set a time, else those of the world. */
+    public static long gameMinutes(Player player) {
+        long minutes = player.getWorld().getTotalGameTimeMinutes();
+        var logic = player.getScene() == null ? null : player.getScene().getWonderlandLogic();
+        return logic == null || !logic.ownTime ? minutes : atHours(minutes, logic.machine.hours());
+    }
+
+    static long atHours(long minutes, float hours) {
+        return minutes - minutes % 1440 + (long) (hours * 60);
+    }
+
+    @Override
+    public void timeChanged(float hours, float speed) {
+        this.ownTime = true;
+        this.after(this::sendTime);
+    }
+
+    private void sendTime() {
+        this.timeSent = System.currentTimeMillis();
+        this.scene.getPlayers().forEach(player -> player.sendPacket(new PacketPlayerGameTimeNotify(player)));
+    }
+
     private void tick() {
         var players = this.scene.getPlayers().stream().filter(this::plays).toList();
         // Somebody who is moved to another place loads the scene again and is not gone
@@ -152,6 +179,8 @@ public final class WonderlandLogic implements GraphHost {
         for (var defeat = this.defeats.poll(); defeat != null; defeat = this.defeats.poll())
             this.machine.defeated(defeat.entity(), defeat.killer());
         this.machine.tick(now);
+        // The clock of the game goes on by itself, that of the level can be faster, slower or stand still
+        if (this.ownTime && now - this.timeSent >= TIME_MILLIS) this.after(this::sendTime);
         this.work();
     }
 

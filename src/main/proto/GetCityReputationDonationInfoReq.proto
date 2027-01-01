@@ -1,0 +1,8 @@
+// 7.3 CmdId 6484
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message GetCityReputationDonationInfoReq {
+  uint32 city_id = 9;
+}

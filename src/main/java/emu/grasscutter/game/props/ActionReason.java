@@ -85,6 +85,8 @@ public enum ActionReason {
     CityReputationQuest(79),
     CityReputationRequest(80),
     CityReputationExplore(81),
+    CityReputationDonation(1182),
+    FlowerLandReputation(1208),
     OffergingLevel(82),
     RoutineHost(83),
     RoutineGuest(84),

@@ -1,0 +1,9 @@
+// 7.3 CmdId 2237
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message TakeTribalReputationExploreRewardReq {
+  repeated uint32 explore_id_list = 5;
+  uint32 tribe_id = 6;
+}

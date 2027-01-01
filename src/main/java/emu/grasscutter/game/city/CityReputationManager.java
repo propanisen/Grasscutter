@@ -21,12 +21,15 @@ import java.util.*;
 import java.util.function.IntUnaryOperator;
 
 /**
- * City reputation: points from finished quest lines, levels and their rewards.
- *
- * <p>Bounties and exploration are not offered yet; the client gets them as closed.
+ * City reputation: points from finished quest lines, exploration, requests and {@link Bounties},
+ * levels and their rewards.
  */
 public final class CityReputationManager {
     private static final int REQUEST_LEVEL = 2;
+    private static final int BOUNTY_LEVEL = 2;
+
+    /** Requests of the cities and deliveries to the tribes together. */
+    static final int WEEKLY_REQUESTS = 3;
 
     private final Player player;
 
@@ -70,12 +73,54 @@ public final class CityReputationManager {
                                 .setIsOpen(true)
                                 .addAllTakenParentQuestRewardList(data.getTakenQuests())
                                 .addAllFinishedParentQuestList(finishedQuests(cityId)))
-                .setHuntInfo(CityReputationHuntInfo.newBuilder())
+                .setHuntInfo(huntInfo(cityId, data))
                 .setRequestInfo(requestInfo(cityId, data))
                 .setTotalAcceptRequestNum(acceptedThisWeek())
                 .setNextRefreshTime((int) nextWeek(ZonedDateTime.now(ServerClock.zone())).toEpochSecond())
-                .setExploreInfo(CityReputationExploreInfo.newBuilder())
+                .setExploreInfo(exploreInfo(cityId, data))
                 .build();
+    }
+
+    private CityReputationHuntInfo.Builder huntInfo(int cityId, CityReputationData data) {
+        var bounties = new Bounties(player);
+        return CityReputationHuntInfo.newBuilder()
+                .setIsOpen(data.getLevel() >= BOUNTY_LEVEL)
+                .setCurWeekFinishNum(bounties.finishedThisWeek())
+                .setHasReward(bounties.hasReward(cityId));
+    }
+
+    private CityReputationExploreInfo.Builder exploreInfo(int cityId, CityReputationData data) {
+        var areas = GameData.getReputationCityDataMap().get(cityId).getExploreAreaVec();
+        if (!Exploration.isKnown(areas)) return CityReputationExploreInfo.newBuilder();
+        return CityReputationExploreInfo.newBuilder()
+                .setIsOpen(true)
+                .setExplorePercent(Exploration.percent(Exploration.found(player), areas))
+                .addAllTakenExploreRewardList(data.getTakenExplores());
+    }
+
+    /** The items for the reached shares among the given ones, or an empty list. */
+    public List<GameItem> takeExploreRewards(int cityId, Collection<Integer> exploreIds) {
+        if (!hasReputation(cityId)) return List.of();
+        var data = data(cityId);
+        int percent =
+                Exploration.percent(
+                        Exploration.found(player),
+                        GameData.getReputationCityDataMap().get(cityId).getExploreAreaVec());
+        var open = exploreIds.stream()
+                .distinct()
+                .map(id -> GameData.getReputationExploreDataMap().get((int) id))
+                .filter(e -> e != null && e.getCityId() == cityId)
+                .filter(e -> !data.getTakenExplores().contains(e.getExploreId()))
+                .filter(e -> e.getExploreProgress() <= percent)
+                .toList();
+        var items = give(
+                open.stream().map(ReputationExploreData::getRewardId).toList(),
+                ActionReason.CityReputationQuest);
+        if (!items.isEmpty()) {
+            open.forEach(e -> data.getTakenExplores().add(e.getExploreId()));
+            player.save();
+        }
+        return items;
     }
 
     private CityReputationRequestInfo.Builder requestInfo(int cityId, CityReputationData data) {
@@ -127,7 +172,7 @@ public final class CityReputationManager {
     }
 
     /** The weekly limit counts the requests of all cities. */
-    private int acceptedThisWeek() {
+    int acceptedThisWeek() {
         return GameData.getReputationCityDataMap().keySet().stream()
                 .map(this::data)
                 .mapToInt(d -> d.getAcceptedRequests().size() + d.getFinishedRequests().size())
@@ -178,7 +223,8 @@ public final class CityReputationManager {
         if (level == null
                 || !data.getRequests().contains(requestId)
                 || data.getFinishedRequests().contains(requestId)
-                || acceptedThisWeek() >= level.getRequestAcceptNum()) return false;
+                || acceptedThisWeek() + TribalReputationManager.donationsThisWeek(player)
+                        >= level.getRequestAcceptNum()) return false;
         var quests = player.getQuestManager();
         quests.removeMainQuest(mainQuest(request));
         if (quests.addQuest(request.getQuestId()) == null) return false;
@@ -210,6 +256,12 @@ public final class CityReputationManager {
                 data.getAcceptedRequests().remove(id);
                 data.getFinishedRequests().add(id);
                 give(List.of(request.getRewardId()), ActionReason.CityReputationRequest);
+                emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                        player,
+                        emu.grasscutter.game.props.WatcherTriggerType
+                                .TRIGGER_CITY_REPUTATION_FINISH_REQUEST,
+                        0,
+                        1);
                 player.save();
             }
         }

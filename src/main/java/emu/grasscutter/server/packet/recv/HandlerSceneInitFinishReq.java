@@ -1,9 +1,11 @@
 package emu.grasscutter.server.packet.recv;
 
+import emu.grasscutter.game.battlepass.BattlePassButton;
 import emu.grasscutter.game.beyond.BeyondLevelSystem;
 import emu.grasscutter.game.home.HomeWorld;
 import emu.grasscutter.game.player.Player.SceneLoadState;
 import emu.grasscutter.game.player.WidgetPetHelper;
+import emu.grasscutter.game.shop.CrystalShop;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.SceneInitFinishReqOuterClass.SceneInitFinishReq;
 import emu.grasscutter.server.game.GameSession;
@@ -82,6 +84,8 @@ public class HandlerSceneInitFinishReq extends PacketHandler {
 
         session.send(new PacketSceneInitFinishRsp(player));
         BeyondLevelSystem.sendLabel(player);
+        BattlePassButton.hideWhenPaid(player);
+        CrystalShop.showMoraIcon(player);
 
         player.setSceneLoadState(SceneLoadState.INIT);
 

@@ -377,6 +377,12 @@ public final class TheaterManager extends BasePlayerManager {
 
         var events = this.events(run);
         run.winAct(events.actCoins(coins(run), targets), star, this.fight.getSeconds(), this.fight.scores());
+        if (!run.isArcana())
+            emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                    this.player,
+                    emu.grasscutter.game.props.WatcherTriggerType.TRIGGER_ROLE_COMBAT_FINISH_ROUND,
+                    run.getWonLevels().size(),
+                    1);
         if (run.isArcana()) {
             info.setNoCandidateReason(NBMAFDLIACA.NBMAFDLIACA_CANDIDATE_AVATAR_NUM_ZERO);
         } else if (!run.isFinished()) {

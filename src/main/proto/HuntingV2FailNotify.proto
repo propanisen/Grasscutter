@@ -1,0 +1,20 @@
+// 7.3 CmdId 4269
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum HuntingV2FailReason {
+  HuntingV2FailReason_NONE = 0;
+  HuntingV2FailReason_GIVEUP = 1;
+  HuntingV2FailReason_TIMEOUT = 2;
+  HuntingV2FailReason_LEAVE_REGION = 3;
+  HuntingV2FailReason_LEAVE_SCENE = 4;
+  HuntingV2FailReason_CROSS_WEEK = 5;
+  HuntingV2FailReason_AVATAR_DIE = 6;
+}
+
+message HuntingV2FailNotify {
+  uint32 monster_config_id = 1;
+  uint32 region_id = 2;
+  HuntingV2FailReason reason = 12;
+}

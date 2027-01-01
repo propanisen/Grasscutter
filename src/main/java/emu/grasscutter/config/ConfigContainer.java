@@ -549,6 +549,7 @@ public class ConfigContainer {
         public boolean mapFogEnabled = true;
 
         public ArtifactShopOptions artifactShop = new ArtifactShopOptions();
+        public GiftShopOptions giftShop = new GiftShopOptions();
         public boolean staminaUsage = true;
         public boolean energyUsage = true;
         public boolean fishhookTeleport = true;
@@ -575,6 +576,26 @@ public class ConfigContainer {
 
             /** Keep build material full instead of reserving it for standing creatures. */
             public boolean unlimitedMaterial = false;
+        }
+
+        /** What the shop in the Paimon menu sells beyond the original goods. */
+        public static class GiftShopOptions {
+            /** Rare items for Primogems (Server/gift_shop.json) and the Blessing for Mora. */
+            public boolean enabled = true;
+
+            /** Sells the six packs of Genesis Crystals under "Crystal Top-Up". */
+            public boolean crystals = true;
+
+            /** Mora for the packs of 60, 300, 980, 1980, 3280 and 6480 crystals. 0 is free. */
+            public int[] crystalCostMora = {2000, 10000, 30000, 60000, 100000, 200000};
+
+            /** Primogems for one rare item, when the list names no other price. */
+            public int pricePrimogems = 1000;
+
+            public int blessingCostMora = 10000;
+
+            /** Primogems on each of the 30 days. The original game gives 90. */
+            public int blessingDailyPrimogems = 90;
         }
 
         /**

@@ -28,6 +28,14 @@ final class ExploreClaims {
         return shared.contains(point) || byPlayer.getOrDefault(uid, Set.of()).contains(point);
     }
 
+    /** Everything that is used up in the world of this player. */
+    synchronized Set<Integer> of(int uid) {
+        load();
+        var points = new HashSet<>(shared);
+        points.addAll(byPlayer.getOrDefault(uid, Set.of()));
+        return points;
+    }
+
     /** False if the point was used up before. */
     synchronized boolean add(int uid, int point) {
         if (contains(uid, point)) return false;

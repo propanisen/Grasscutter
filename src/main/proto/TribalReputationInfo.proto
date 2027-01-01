@@ -7,6 +7,7 @@ message TribalReputationInfo {
   TribalReputationExploreInfo explore_info = 1731;
   TribalReputationHuntInfo hunt_info = 1549;
   TribalReputationQuestInfo quest_info = 405;
+  TribalReputationDonationInfo donation_info = 1305;
   uint32 level = 10;
   uint32 exp = 1;
   uint32 next_refresh_time = 14;
@@ -21,7 +22,13 @@ message TribalReputationExploreInfo {
   bool is_open = 12;
 }
 
+message TribalReputationDonationInfo {
+  uint32 total_donation_num = 13;
+  bool is_open = 12;
+}
+
 message TribalReputationHuntInfo {
+  uint32 cur_week_finish_num = 7;
   bool is_open = 1;
 }
 

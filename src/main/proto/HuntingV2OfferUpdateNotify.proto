@@ -1,0 +1,14 @@
+// 7.3 CmdId 8742
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HuntingV2OfferBrief {
+  uint32 region_id = 12;
+  uint32 tribe_id = 3;
+  uint32 bundle_id = 6;
+}
+
+message HuntingV2OfferUpdateNotify {
+  repeated HuntingV2OfferBrief offer_list = 2;
+}

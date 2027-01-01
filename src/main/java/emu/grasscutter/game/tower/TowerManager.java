@@ -1038,6 +1038,13 @@ public class TowerManager extends BasePlayerManager {
 
         Map<Integer, TowerLevelRecord> recordMap = this.getRecordMap();
         int currentFloorId = getTowerData().currentFloorId;
+        var before = recordMap.get(currentFloorId);
+        emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                player,
+                emu.grasscutter.game.props.WatcherTriggerType
+                        .TRIGGER_TOWER_STARS_NUM_CROSS_BP_SCHEDULE,
+                0,
+                stars - (before == null ? 0 : before.getLevelStars(getCurrentLevelId())));
         if (!recordMap.containsKey(currentFloorId)) {
             recordMap.put(
                     currentFloorId,

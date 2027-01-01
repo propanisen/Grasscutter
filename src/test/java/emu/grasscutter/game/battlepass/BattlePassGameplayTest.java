@@ -259,7 +259,7 @@ class BattlePassGameplayTest {
     }
 
     @Test
-    void spendingOriginalResinCreditsItsMissionOnlyForSuccessfulPayments() {
+    void resinCountsWhenPaidAndWhenTheServerTakesNone() {
         var options = GAME_OPTIONS.resinOptions;
         boolean previous = options.resinUsage;
         var definitions = GameData.getBattlePassMissionDataMap();
@@ -284,14 +284,73 @@ class BattlePassGameplayTest {
             assertFalse(player.getResinManager().useResin(61));
             options.resinUsage = false;
             assertTrue(player.getResinManager().useResin(20));
-            assertEquals(List.of(new Trigger(TRIGGER_COST_MATERIAL, 106, 20)), player.triggers);
+            // With resin switched off nothing is taken, but the mission still has to end.
+            assertEquals(60, player.getProperty(PlayerProperty.PROP_PLAYER_RESIN));
+            var spent = new Trigger(TRIGGER_COST_MATERIAL, 106, 20);
+            assertEquals(List.of(spent, spent), player.triggers);
             assertEquals(
-                    20, player.getBattlePassManager().loadMissionById(resin.getId()).getProgress());
+                    40, player.getBattlePassManager().loadMissionById(resin.getId()).getProgress());
         } finally {
             options.resinUsage = previous;
             if (original == null) definitions.remove(resin.getId());
             else definitions.put(resin.getId(), original);
         }
+    }
+
+    /** The tasks of the game data that a player can do for good, without an event. */
+    @Test
+    void everyTaskOfTheGameDataHasATrigger() {
+        for (var name :
+                List.of(
+                        "TRIGGER_FINISH_BLOSSOM_PROGRESS",
+                        "TRIGGER_CITY_REPUTATION_FINISH_REQUEST",
+                        "TRIGGER_HOME_COIN",
+                        "TRIGGER_FURNITURE_MAKE",
+                        "TRIGGER_HOME_LIMITED_SHOP_BUY",
+                        "TRIGGER_WEEKLY_BOSS_KILL",
+                        "TRIGGER_GCG_FINISH_OPTIONAL_WEEK_CHALLENGE",
+                        "TRIGGER_ANY_RANK_LEVEL_RELIQUARY_UPGRADE_LEVEL",
+                        "TRIGGER_ROLE_COMBAT_FINISH_ROUND",
+                        "TRIGGER_TOWER_STARS_NUM_CROSS_BP_SCHEDULE"))
+            assertEquals(name, WatcherTriggerType.getTypeByName(name).name());
+    }
+
+    @Test
+    void theParameterNamesWhatCounts() {
+        var definitions = GameData.getBattlePassMissionDataMap();
+        var mission =
+                JsonUtils.decode(
+                        """
+                        {"id":40401,"scheduleId":%d,"addPoint":1200,"progress":30,
+                        "refreshType":"BATTLE_PASS_MISSION_REFRESH_SCHEDULE",
+                        "triggerConfig":{"triggerType":"TRIGGER_ANY_RANK_LEVEL_RELIQUARY_UPGRADE_LEVEL",
+                        "paramList":["5","","",""]}}
+                        """
+                                .formatted(SafeBattlePassSchedule.SCHEDULE_ID),
+                        BattlePassMissionData.class);
+        mission.onLoad();
+        var original = definitions.put(mission.getId(), mission);
+        try {
+            var player = new RecordingPlayer();
+            player.missionSystem = new BattlePassSystem(null);
+            var type = TRIGGER_ANY_RANK_LEVEL_RELIQUARY_UPGRADE_LEVEL;
+            BattlePassSystem.count(player, type, 4, 12);
+            assertFalse(player.getBattlePassManager().hasMission(40401));
+            BattlePassSystem.count(player, type, 5, 12);
+            BattlePassSystem.count(player, type, 5, 0);
+            assertEquals(
+                    12, player.getBattlePassManager().loadMissionById(40401).getProgress());
+        } finally {
+            if (original == null) definitions.remove(40401);
+            else definitions.put(40401, original);
+        }
+    }
+
+    @Test
+    void ordinaryDomainsCount() {
+        assertTrue(
+                emu.grasscutter.game.dungeons.enums.DungeonType.DUNGEON_DAILY_FIGHT
+                        .isCountsToBattlepass());
     }
 
     private static BattlePassMissionData seasonMission(int id, int scheduleId) {

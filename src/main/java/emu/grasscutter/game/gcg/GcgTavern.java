@@ -253,6 +253,7 @@ final class GcgTavern {
     static void onWon(Player player, GcgSystem.Level level, GCGSettleNotify.Builder result) {
         if (level.type() == GCGLevelType.GCG_LEVEL_TYPE_WEEK) {
             var won = new LinkedHashMap<Integer, Integer>();
+            var beaten = new boolean[1];
             GcgCollection.change(
                     player,
                     record -> {
@@ -260,12 +261,20 @@ final class GcgTavern {
                             if (guest.id != level.configId() || guest.beaten) continue;
                             guest.beaten = true;
                             record.guestsBeaten++;
+                            beaten[0] = true;
                             won.putAll(rewards(record));
                             won.forEach(
                                     (item, count) ->
                                             record.weekRewards.merge(item, count, Integer::sum));
                         }
                     });
+            if (beaten[0])
+                emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                        player,
+                        emu.grasscutter.game.props.WatcherTriggerType
+                                .TRIGGER_GCG_FINISH_OPTIONAL_WEEK_CHALLENGE,
+                        0,
+                        1);
             if (won.isEmpty()) return;
             var items = new ArrayList<GameItem>();
             won.forEach(

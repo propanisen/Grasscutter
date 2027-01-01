@@ -154,6 +154,7 @@ public class ShopSystem extends BaseGameSystem {
                                 .mapToInt(e -> e.getValue().size())
                                 .sum());
         this.artifactShop.install(getShopData());
+        GiftShop.install(getShopData());
     }
 
     public GameServer getServer() {

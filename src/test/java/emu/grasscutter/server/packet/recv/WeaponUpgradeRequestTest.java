@@ -211,6 +211,14 @@ final class WeaponUpgradeRequestTest {
     }
 
     @Test
+    void relicAnswerNamesTheOldBonusesBeforeTheNewOnes() {
+        // The client reads the new bonuses from field 1 and the old ones from field 7; the other
+        // way round it shows every improvement as a loss.
+        assertEquals(1, ReliquaryUpgradeRsp.CUR_APPEND_PROP_LIST_FIELD_NUMBER);
+        assertEquals(7, ReliquaryUpgradeRsp.OLD_APPEND_PROP_LIST_FIELD_NUMBER);
+    }
+
+    @Test
     void cappedRelicKeepsTheEntireEnhancementOrder() throws Exception {
         var relic = relic(TARGET, 21);
         var food = relic(FOOD, 1);

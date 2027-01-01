@@ -11,7 +11,7 @@ public class PacketPlayerGameTimeNotify extends BasePacket {
 
         PlayerGameTimeNotify proto =
                 PlayerGameTimeNotify.newBuilder()
-                        .setGameTime((int) player.getWorld().getTotalGameTimeMinutes())
+                        .setGameTime((int) emu.grasscutter.game.beyond.WonderlandLogic.gameMinutes(player))
                         .setUid(player.getUid())
                         .build();
 

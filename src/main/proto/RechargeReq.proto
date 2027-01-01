@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ShopCardProduct.proto";
+import "ShopMcoinProduct.proto";
+
+// 7.3 dump. The other products (Battle Pass, packages) are left out: they are not sold here.
+message RechargeReq {
+  ShopMcoinProduct mcoin_product = 3;
+  ShopCardProduct card_product = 11;
+}

@@ -7,7 +7,7 @@ import emu.grasscutter.data.excels.dungeon.*;
 import emu.grasscutter.data.excels.world.WorldLevelData;
 import emu.grasscutter.game.activity.trialavatar.TrialAvatarActivityHandler;
 import emu.grasscutter.game.dungeons.dungeon_results.BaseDungeonResult;
-import emu.grasscutter.game.dungeons.enums.DungeonPassConditionType;
+import emu.grasscutter.game.dungeons.enums.*;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.Player.SceneLoadState;
@@ -534,6 +534,11 @@ public final class DungeonManager {
                         p.getBattlePassManager()
                                 .triggerMission(WatcherTriggerType.TRIGGER_FINISH_DUNGEON);
                     }
+                    if (successfully
+                            && dungeonData.getType() == DungeonType.DUNGEON_BOSS
+                            && dungeonData.getSubType() == DungeonSubType.DUNGEON_SUB_BOSS)
+                        emu.grasscutter.game.battlepass.BattlePassSystem.count(
+                                p, WatcherTriggerType.TRIGGER_WEEKLY_BOSS_KILL, 0, 1);
                 });
         var future =
                 scene.getScriptManager()

@@ -109,6 +109,19 @@ public class AvatarData extends GameResource {
         return curveData.getCurveInfos().getOrDefault(growCurve, 1f);
     }
 
+    /** The name of the ConfigAvatar file with the abilities; mostly the end of the icon's name. */
+    static String configName(int id, String iconName) {
+        return switch (id) {
+            // The TPS travelers share the icons of the travelers.
+            case TPS_TRAVELER_MALE -> "AetherShadow";
+            case TPS_TRAVELER_FEMALE -> "LumineShadow";
+            // ConfigAvatar_MannequinBoy/Girl exist too, but have no abilities.
+            case 10000117 -> "LittleIdolBoy";
+            case 10000118 -> "LittleIdolGirl";
+            default -> iconName;
+        };
+    }
+
     @Override
     public void onLoad() {
         this.skillDepot = GameData.getAvatarSkillDepotDataMap().get(this.skillDepotId);
@@ -184,15 +197,7 @@ public class AvatarData extends GameResource {
     public void buildEmbryo() {
         var split = this.iconName.split("_");
         if (split.length > 0) {
-            // The TPS travelers share the travelers' icons (UI_AvatarIcon_PlayerBoy/PlayerGirl),
-            // but
-            // their abilities are in ConfigAvatar_AetherShadow/LumineShadow.
-            this.name =
-                    switch (this.id) {
-                        case TPS_TRAVELER_MALE -> "AetherShadow";
-                        case TPS_TRAVELER_FEMALE -> "LumineShadow";
-                        default -> split[split.length - 1];
-                    };
+            this.name = configName(this.id, split[split.length - 1]);
 
             var info = GameData.getAbilityEmbryoInfo().get(this.name);
             if (info != null) {

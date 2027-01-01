@@ -1,0 +1,9 @@
+// 7.3 CmdId 1140
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HuntingV2GiveUpReq {
+  uint32 region_id = 11;
+  uint32 city_id = 14;
+}

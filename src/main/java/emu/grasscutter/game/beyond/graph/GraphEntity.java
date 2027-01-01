@@ -369,9 +369,10 @@ public final class GraphEntity {
                         .setStartPosition(position)
                         .setVector3(position)
                         .setVector4(position)
-                        .setVector6(position)
+                        // What comes on top of the start, the game adds both
+                        .setVector6(_GraphVector.getDefaultInstance())
                         .setRotation7(rotation)
-                        .setRotation8(rotation);
+                        .setRotation8(GraphTurn.of(Vec.ZERO).describe());
         this.motions.values().forEach(motion -> info.addMoverList(motion.describe(sceneTime)));
         return info.build();
     }

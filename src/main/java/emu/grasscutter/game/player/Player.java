@@ -409,7 +409,17 @@ public class Player implements PlayerHook, FieldFetch {
     private Map<Integer, emu.grasscutter.game.city.CityReputationData> cityReputation;
 
     @Getter @Setter
+    private emu.grasscutter.game.city.BountyData bounties;
+
+    @Getter @Setter
     private Map<Integer, emu.grasscutter.game.city.CityReputationData> tribalReputation;
+
+    @Getter @Setter
+    private emu.grasscutter.game.city.TribalDonationData tribalDonations;
+
+    /** The weekly quests of Nod-Krai and Snezhnaya, by the name of the series. */
+    @Getter @Setter
+    private Map<String, emu.grasscutter.game.city.WeeklyStoryData> weeklyStories;
 
     @Getter private float phlogistonValue = 100.0f; // 燃素值
 
@@ -1303,12 +1313,17 @@ public class Player implements PlayerHook, FieldFetch {
                         GameDay.startOfDay(now.toInstant().getEpochSecond())));
     }
 
+    /** At most 180 days can be stored. */
+    public boolean canExtendMoonCard() {
+        return getMoonCardRemainDays() <= 150;
+    }
+
     public boolean rechargeMoonCard() {
         var bag = this.getInventory();
         synchronized (bag) {
             Date now = new Date();
             int remaining = moonCardDaysRemaining(now);
-            if (remaining > 150 || !bag.addItem(203, 300, ActionReason.BlessingRedeemReward)) {
+            if (!canExtendMoonCard() || !bag.addItem(203, 300, ActionReason.BlessingRedeemReward)) {
                 return false;
             }
             if (remaining == 0) {
@@ -1339,14 +1354,15 @@ public class Player implements PlayerHook, FieldFetch {
                 return;
             }
             Date today = moonCardDay(now);
+            int primogems = Math.max(1, GAME_OPTIONS.giftShop.blessingDailyPrimogems);
             if (moonCardGetTimes == null) moonCardGetTimes = new HashSet<>();
             if (moonCardGetTimes.contains(today)
-                    || !bag.addItem(201, 90, ActionReason.BlessingRedeemReward)) {
+                    || !bag.addItem(201, primogems, ActionReason.BlessingRedeemReward)) {
                 return;
             }
             moonCardGetTimes.add(today);
             this.save();
-            this.sendPacket(new PacketCardProductRewardNotify(remaining));
+            this.sendPacket(new PacketCardProductRewardNotify(remaining, primogems));
         }
     }
 
@@ -1824,6 +1840,8 @@ public class Player implements PlayerHook, FieldFetch {
         SnezhnayaFrigid.onTick(this);
         AreaWeather.onTick(this);
         emu.grasscutter.game.quest.ArrivalSteps.onTick(this);
+        emu.grasscutter.game.city.Bounties.onTick(this);
+        emu.grasscutter.game.city.TribalBounties.onTick(this);
         emu.grasscutter.game.gcg.GcgSystem.onTick(this);
 
         // Settles an Arlecchino burst whose damage frame never arrived - a cast that hit
@@ -1890,6 +1908,7 @@ public class Player implements PlayerHook, FieldFetch {
 
         if (GameDay.crossedWeeklyReset(this.getLastDailyReset(), currentTime)) {
             this.getBattlePassManager().resetWeeklyMissions();
+            this.getQuestManager().queueWeeklyStories();
         }
         this.getBattlePassManager().triggerMission(WatcherTriggerType.TRIGGER_LOGIN);
 
@@ -2200,12 +2219,16 @@ public class Player implements PlayerHook, FieldFetch {
         session.send(new PacketStoreWeightLimitNotify());
         new emu.grasscutter.game.city.CityReputationManager(this).sendLevels();
         new emu.grasscutter.game.city.TribalReputationManager(this).sendLevels();
+        new emu.grasscutter.game.city.TribalBounties(this).sendAccepted();
         session.send(
                 FishingManager.packet(
                         PacketOpcodes.PlayerFishingDataNotify,
                         PlayerFishingDataNotify.newBuilder().setLastFishRodId(this.lastFishRodId)));
         session.send(new PacketPlayerStoreNotify(this));
+        if (emu.grasscutter.game.shop.CrystalShop.isKnownClient(this))
+            session.send(new PacketPlayerRechargeDataNotify(this));
         new ReliquarySystem(this, 0).sendFilter();
+        emu.grasscutter.game.beyond.BeyondAvatarSystem.followTraveler(this, false);
         session.send(new PacketAvatarDataNotify(this));
         session.send(new PacketCraftingAvatarDataNotify());
         session.send(new PacketAvatarWeaponSkinDataNotify(this));
@@ -2325,6 +2348,8 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public void onLogout() {
+        emu.grasscutter.game.city.Bounties.onLogout(this);
+        emu.grasscutter.game.city.TribalBounties.onLogout(this);
         emu.grasscutter.game.beyond.BeyondEditorFiles.close(this.getUid());
         emu.grasscutter.game.beyond.BeyondWebKeys.close(this.getUid());
         try {

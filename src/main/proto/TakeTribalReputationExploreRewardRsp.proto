@@ -1,0 +1,13 @@
+// 7.3 CmdId 28980
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+message TakeTribalReputationExploreRewardRsp {
+  repeated uint32 explore_id_list = 14;
+  repeated ItemParam item_list = 7;
+  uint32 tribe_id = 10;
+  int32 retcode = 5;
+}

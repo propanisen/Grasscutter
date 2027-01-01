@@ -16,6 +16,12 @@ public class MainQuestData {
     /** The chapter in the quest menu; {@code series} often names something else. */
     @lombok.Getter private int chapterId;
     private QuestType type;
+    private String showType;
+
+    /** Never shown to the player: the quest only waits for something and ends on its own. */
+    public boolean isHidden() {
+        return "QUEST_HIDDEN".equals(showType);
+    }
 
     private long titleTextMapHash;
     private int[] suggestTrackMainQuestList;

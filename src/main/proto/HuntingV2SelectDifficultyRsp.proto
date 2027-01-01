@@ -1,0 +1,10 @@
+// 7.3 CmdId 1532
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HuntingV2SelectDifficultyRsp {
+  int32 retcode = 5;
+  uint32 group_id = 3;
+  uint32 difficulty_level = 9;
+}

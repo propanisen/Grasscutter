@@ -1,0 +1,23 @@
+// 7.3 CmdId 24822
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message ReputationSnezInfo {
+  enum State {
+    NONE = 0;
+    DAMESELETTE_LEAVE = 1;
+    NO_AVAILABLE_TASK = 2;
+  }
+
+  repeated uint32 finished_task_list = 14;
+  uint32 uid = 2;
+  uint32 current_stage_id = 11;
+  uint32 cur_task_id = 13;
+  State state = 5;
+  uint32 next_refresh_time = 9;
+}
+
+message ReputationSnezDataNotify {
+  ReputationSnezInfo info = 11;
+}

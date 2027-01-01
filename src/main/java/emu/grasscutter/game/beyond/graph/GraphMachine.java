@@ -378,7 +378,8 @@ public final class GraphMachine {
     private int day;
     private float timeSpeed = 1;
 
-    float hours() {
+    /** The time of day in the level. */
+    public float hours() {
         return this.hours;
     }
 

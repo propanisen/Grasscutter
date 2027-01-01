@@ -20,7 +20,10 @@ public class HandlerGetCityReputationInfoReq extends PacketHandler {
 
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
-        int cityId = cityId(payload);
+        send(session, cityId(payload));
+    }
+
+    static void send(GameSession session, int cityId) {
         var rsp = GetCityReputationInfoRsp.newBuilder().setCityId(cityId);
         if (CityReputationManager.hasReputation(cityId)) {
             rsp.setCityReputationInfo(new CityReputationManager(session.getPlayer()).info(cityId));

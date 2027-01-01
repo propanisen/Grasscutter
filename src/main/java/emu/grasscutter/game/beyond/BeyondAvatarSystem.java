@@ -4,8 +4,10 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.google.protobuf.InvalidProtocolBufferException;
 import emu.grasscutter.Grasscutter;
+import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.props.ElementType;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo;
 import emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail;
@@ -16,6 +18,7 @@ import emu.grasscutter.utils.FileUtils;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.util.*;
+import javax.annotation.Nullable;
 
 /** Local Beyond character preference and the resource pack's starter mannequin outfits. */
 public final class BeyondAvatarSystem {
@@ -114,8 +117,50 @@ public final class BeyondAvatarSystem {
         }
     }
 
+    /** Manekin and Manekina. */
+    public static boolean isFigure(int avatarId) {
+        return avatarId == 10000117 || avatarId == 10000118;
+    }
+
+    /**
+     * Outside the Wonderland the figures fight with the element the Traveler has. Without one they
+     * have neither an Elemental Skill nor a Burst.
+     */
+    public static void followElement(Player player, ElementType element, boolean notify) {
+        if (element == null || element.getDepotIndex() <= 0) return;
+        for (int id : new int[] {10000117, 10000118}) {
+            var figure = player.getAvatars().getAvatarById(id);
+            if (figure != null && figure.changeElement(element, notify)) figure.save();
+        }
+    }
+
+    /** The place of the skill depot with this element, or -1. */
+    public static int depotIndex(@Nullable List<Integer> depots, ElementType element) {
+        if (depots == null) return -1;
+        for (int i = 0; i < depots.size(); i++) {
+            var depot = GameData.getAvatarSkillDepotDataMap().get((int) depots.get(i));
+            if (depot != null && depot.getElementType() == element) return i;
+        }
+        return -1;
+    }
+
+    /** The same for figures that were made before, or while another element was on. */
+    public static void followTraveler(Player player, boolean notify) {
+        followElement(player, travelerElement(player), notify);
+    }
+
+    /** The Traveler's element; the skill depot knows it when it was never stored. */
+    private static ElementType travelerElement(Player player) {
+        var element = player.getMainCharacterElement();
+        if (element != null && element.getDepotIndex() > 0) return element;
+        var traveler = player.getAvatars().getAvatarById(player.getMainCharacterId());
+        return traveler == null || traveler.getSkillDepot() == null
+                ? null
+                : traveler.getSkillDepot().getElementType();
+    }
+
     public static _BeyondCostumeSetInfo outfit(Avatar avatar) {
-        if (avatar.getAvatarId() != 10000117 && avatar.getAvatarId() != 10000118) return null;
+        if (!isFigure(avatar.getAvatarId())) return null;
         var definition = Definitions.DATA.get(avatar.getAvatarId());
         if (definition == null) return null;
         if (avatar.getBeyondCostumeSet() != null) {
@@ -200,7 +245,7 @@ public final class BeyondAvatarSystem {
      * makes it the character used in Miliastra halls.
      */
     public static Retcode createAvatar(
-            Player player, int avatarId, @javax.annotation.Nullable _BeyondCostumeSetInfo outfit) {
+            Player player, int avatarId, @Nullable _BeyondCostumeSetInfo outfit) {
         if (checkCreate(avatarId) != Retcode.RET_SUCC) return Retcode.RET_CAN_NOT_FIND_AVATAR;
         var avatar = player.getAvatars().getAvatarById(avatarId);
         if (avatar == null) {
@@ -212,6 +257,7 @@ public final class BeyondAvatarSystem {
             emu.grasscutter.Grasscutter.getLogger()
                     .info("Miliastra outfit of {} not valid, starter outfit kept", player.getUid());
         }
+        followTraveler(player, true);
         player.setBeyondAvatarGuid(avatar.getGuid());
         player.setBeyondAvatarId(avatarId);
         unlockMiliastra(player);

@@ -15,6 +15,10 @@ public class CityReputationData {
 
     private Set<Integer> takenLevels = new TreeSet<>();
     private Set<Integer> takenQuests = new TreeSet<>();
+    private Set<Integer> takenExplores = new TreeSet<>();
+
+    /** Tribes only: their levels start at 0. Older saves counted them from 1. */
+    private boolean countedFromZero;
 
     /** When the requests below were offered: the start of that week in epoch seconds. */
     private long requestWeek;

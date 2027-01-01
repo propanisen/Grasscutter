@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+message OrderFinishNotify {
+  repeated ItemParam item_list = 6;
+  string product_id = 13;
+  uint32 card_product_remain_days = 10;
+}

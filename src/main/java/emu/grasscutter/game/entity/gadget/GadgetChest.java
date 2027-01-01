@@ -583,7 +583,7 @@ public class GadgetChest extends GadgetContent {
         SceneBossChest bossChest = sceneGadget.boss_chest;
         if (bossChest != null) {
             List<Integer> uids = captureBossClaimants();
-            builder.setBossChest(
+            var chest =
                     BossChestInfoOuterClass.BossChestInfo.newBuilder()
                             .setMonsterConfigId(bossChest.monster_config_id)
                             .setResin(bossChest.resin)
@@ -591,8 +591,18 @@ public class GadgetChest extends GadgetContent {
                             .addAllRemainUidList(
                                     uids.stream()
                                             .filter(uid -> !claimedBossUids.contains(uid))
-                                            .toList())
-                            .build());
+                                            .toList());
+            var dungeon = getGadget().getScene().getDungeonManager();
+            if (dungeon != null) {
+                for (var player : getGadget().getScene().getPlayers()) {
+                    if (!uids.contains(player.getUid())) continue;
+                    var discount =
+                            emu.grasscutter.game.dungeons.WeeklyBossDiscount.info(
+                                    player, dungeon.getDungeonData());
+                    if (discount != null) chest.putUidDiscountMap(player.getUid(), discount);
+                }
+            }
+            builder.setBossChest(chest);
         }
     }
 

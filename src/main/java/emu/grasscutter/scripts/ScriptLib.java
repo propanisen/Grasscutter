@@ -1164,10 +1164,16 @@ public class ScriptLib {
         return quest.getState().getValue();
     }
 
-    public int GetHuntingMonsterExtraSuiteIndexVec() {
-        logger.warn("[LUA] Call unimplemented GetHuntingMonsterExtraSuiteIndexVec");
-
-        return 0;
+    /** The extra suites of this place for the enemy of the bounty; 0 for none. */
+    public LuaValue GetHuntingMonsterExtraSuiteIndexVec() {
+        var suites =
+                emu.grasscutter.game.city.Bounties.extraSuites(
+                        getSceneScriptManager().getScene().getWorld().getHost());
+        if (suites.isEmpty()) return LuaValue.valueOf(0);
+        var result = new LuaTable();
+        for (int i = 0; i < suites.size(); i++)
+            result.set(i + 1, LuaValue.valueOf(suites.get(i)));
+        return result;
     }
 
     public int GetLanternRiteValue() {
@@ -1613,10 +1619,13 @@ public class ScriptLib {
                 && event.param1 == 157001;
     }
 
+    /** A bounty place asks for its enemies; only the one that is being hunted gets them. */
     public int RefreshHuntingClueGroup() {
-        logger.warn("[LUA] Call unimplemented RefreshHuntingClueGroup");
-
-        return 0;
+        var group = getCurrentGroup().orElse(null);
+        return group != null
+                        && emu.grasscutter.game.city.Bounties.fill(getSceneScriptManager(), group)
+                ? 0
+                : 1;
     }
 
     public int RemoveEntityByConfigId(int groupId, int entityType, int configId) {

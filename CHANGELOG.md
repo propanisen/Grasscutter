@@ -11,9 +11,38 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 ## Unreleased
 
 ### Added
+- **Wonderland figures fight in Teyvat:** Manekin and Manekina have their Elemental Skill and Burst
+  in all seven elements and can change weapons. They follow the element of the Traveler.
+- **New Wonderland "Starfall Run":** an obstacle run over floating islands with twelve stars, moving
+  plates and three checkpoints. Needs the current resource pack.
+- **Genesis Crystals for Mora:** "Crystal Top-Up" sells all six packs with one click (PC only).
+- **Blessing of the Welkin Moon for Mora:** 10,000 Mora for 30 days, in the recommended goods (PC
+  only) and in the gift shop. `blessingDailyPrimogems` sets the Primogems per day.
+- **Gift shop:** about 140 rare items of past events for 1,000 Primogems each: gliders, weapon looks,
+  instruments, name cards and small companions. What you own is no longer listed. Needs the current
+  resource pack. See [setup.md](docs/setup.md#gift-shop-and-crystals).
 - **Server time zone:** `serverTimeZone`, for example `UTC+1` for Europe. Commissions, shops,
   bosses, the Spiral Abyss, theater, card game, fishing and teapot now all change at 4:00 there.
   Some of them followed the clock of the computer before. See [setup.md](docs/setup.md).
+- **City reputation, bounties:** three offers per city, three finished ones per week in all cities
+  together, from reputation level 2. Find the clues with Elemental Sight, then defeat the target
+  within ten minutes. Tested in Mondstadt; Liyue, Inazuma, Sumeru and Fontaine are not tested yet.
+- **City reputation, exploration:** the exploration progress of a city counts, and its rewards can be
+  claimed. The map shows the progress per area, up to Nod-Krai. The scene scripts name the points of
+  each chest and oculus up to Sumeru; for Fontaine, Natlan and Nod-Krai they are calculated from the
+  chests and oculi in the resource pack, so the percentage can differ from the original. Needs the
+  current resource pack. The rewards are tested in Mondstadt, the percentage on the map in Mondstadt,
+  Fontaine, Natlan and Nod-Krai.
+- **Tribes of Natlan:** each tribe has its own bounties, deliveries of goods and exploration
+  rewards, next to its quests and levels. Tested with one tribe; the ten minutes of a bounty running
+  out and the change of the week are not tested yet.
+- **Reputation in Nod-Krai and Snezhnaya:** the Selenic Chronicles and the Secret Tsarist Assignment
+  open one quest a week and pay their rewards. The first quest of both is played in the game, the
+  later ones and the change of the week are not.
+- **Merchants' discount:** general goods and souvenirs cost 10 % less with enough reputation. Tested
+  in Mondstadt, not yet in Natlan, Nod-Krai and Snezhnaya.
+- **New world quests in Snezhnaya:** "Looming Shadows" goes on after "A Special Selection", parts I to
+  VI (only the start of part I tested). Needs the current resource pack.
 - **Archive:** shows how often an enemy was defeated. Every variant of an enemy counts for its entry;
   most did not before. Hunted animals, and picked up critters and landed fish (these two not tested
   in the game yet), are added to the archive too.
@@ -38,6 +67,25 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   in Inazuma could not be won, and the time in the Aranara dreams did not change (not tested in the
   game yet).
 - **Sumeru:** solved seed puzzles are remembered (not tested in the game yet).
+- **Battle Pass:** the tasks of the current season are shown, and every task counts
+  now, Original Resin with `resinUsage` off too. Not tested in the game yet: the tasks for bounties, the
+  theater, the tavern guests and the salesman in a friend's teapot. Tasks with stages also pay the
+  items they show.
+- **Battle Pass:** the "unlock" button disappears when the pass is already paid, for example with
+  `battlePassPaidForAll` (PC only). Item 1201 unlocks the paid pass; it did nothing before (the item
+  is not tested in the game yet).
+- **Fragile and Transient Resin:** with `resinUsage` off the game says that you cannot hold more resin
+  instead of an unknown error.
+- **Weekly bosses:** the first three rewards of a week cost 30 Original Resin instead of 60 (the
+  display in the game not checked yet).
+- **Wonderlands:** objects that move stood twice as far away as they should, so moving platforms were
+  not where the game drew them. Things on a moving platform can be collected now.
+- **Shops:** goods with a limit could only be bought half as often as they should, because every
+  purchase was taken off twice.
+- **Reward multiplier:** the daily Primogems of the Blessing are no longer multiplied, they have their
+  own setting.
+- **Artifacts:** the enhancement screen showed the bonus values the wrong way round, as if the
+  artifact got weaker.
 - **Server start:** faster after a reboot of the computer, the scripts are read once instead of twice.
 
 ## v7.3.0-17 (2026-12-30)

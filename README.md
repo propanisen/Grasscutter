@@ -47,7 +47,7 @@ on PC and on Android. These parts are not complete yet:
 | Story Quests, Hangout Events, Tribal Chronicles | All can be opened; only a few are played in the game so far. |
 | Domains | Many newer ones are not playable, among them 124 of the 300 Artifact, Talent and Weapon levels. |
 | Spiral Abyss | Only the first chamber is tested. |
-| Battle Pass, achievements | Many missions and achievements do not count yet. |
+| Battle Pass, achievements | Battle Pass tasks count. Many achievements do not count yet. |
 | Card game | Lessons, duels, own decks and the Cat's Tail work, also with autoplay; no duels between players yet. |
 | Imaginarium Theater | Can be played from the first act to the credits; two seasons are tested, audience support is missing. |
 | Miliastra Wonderland | Halls, outfits, wishes, own Wonderlands and the [level editor](docs/level-editor.md) work; many logic nodes of the editor are missing. |

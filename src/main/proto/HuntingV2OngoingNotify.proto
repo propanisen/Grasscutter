@@ -1,0 +1,10 @@
+// 7.3 CmdId 8758
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HuntingV2OngoingNotify {
+  uint32 region_id = 5;
+  uint32 monster_config_id = 12;
+  uint32 fail_time = 7;
+}

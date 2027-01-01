@@ -243,6 +243,23 @@ for one player with the command `battlepass paid on`.
 The `battlepass planmode` and `battlepass planflags` commands switch details of the reward plans
 without a rebuild, to test new ideas for the window.
 
+### Gift shop and crystals
+
+The shop in the Paimon menu sells Genesis Crystals and the Blessing of the Welkin Moon for Mora, and
+rare items of past events for Primogems. The settings are in `server.game.gameOptions.giftShop`:
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Rare items and the Blessing |
+| `crystals` | `true` | Packs of Genesis Crystals (PC only) |
+| `crystalCostMora` | `[2000, 10000, 30000, 60000, 100000, 200000]` | Price of the six packs, `0` is free |
+| `pricePrimogems` | `1000` | Price of a rare item |
+| `blessingCostMora` | `10000` | Price of the Blessing for 30 days |
+| `blessingDailyPrimogems` | `90` | Primogems per day, for example `10000`. `rates.rewards` does not change it. |
+
+The rare items are listed in `Server/gift_shop.json` of the resource pack. An item with its own price
+gets `"primogems"` there. The game reads the Mora prices once, so restart the game after a change.
+
 ### Feedback and community buttons
 
 The game's feedback button opens the server's own page at `/feedback`, and the community button

@@ -1,0 +1,14 @@
+// 7.3 CmdId 28157
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HuntingPair.proto";
+import "Vector.proto";
+
+message HuntingStartNotify {
+  Vector clue_position = 7;
+  HuntingPair hunting_pair = 9;
+  uint32 fail_time = 8;
+  bool is_final = 13;
+}

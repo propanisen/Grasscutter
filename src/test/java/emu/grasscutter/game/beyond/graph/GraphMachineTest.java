@@ -845,6 +845,19 @@ final class GraphMachineTest {
         assertEquals(0f, move.getStartPosition().getY(), 0.01f);
     }
 
+    /** The game adds the second place and rotation to the first, so only one of them may be set. */
+    @Test
+    void aMovingObjectIsNotSentTwiceAsFarAway() {
+        var entity = new GraphEntity(5, GraphEntity.OBJECT, new Reference(0, 1), 1);
+        entity.setPosition(new Vec(3, 40, 13));
+        entity.setRotation(new Vec(0, 30, 0));
+        var move = entity.describeMotions(0);
+        assertEquals(40f, move.getStartPosition().getY());
+        assertEquals(0f, move.getVector6().getY());
+        assertNotEquals(move.getRotation7(), move.getRotation8());
+        assertEquals(GraphTurn.of(Vec.ZERO).describe(), move.getRotation8());
+    }
+
     @Test
     void aNodeStartsWhatIsSetUpAtTheObject() {
         var d = new Draft();

@@ -176,6 +176,47 @@ class BattlePassRewardClaimTest {
         assertEquals(0, pass.getPoint());
     }
 
+    @Test
+    void missionItemsComeOnceTogetherWithThePointsAndWaitForRoomInTheBag() throws Exception {
+        var player = new RecordingPlayer();
+        withRewardData(() -> {
+            int id = 888020;
+            var missions = GameData.getBattlePassMissionDataMap();
+            var data =
+                    new Gson()
+                            .fromJson(
+                                    """
+                                    {"id":%d,"scheduleId":%d,"addPoint":100,"progress":1,"rewardId":%d,
+                                    "refreshType":"BATTLE_PASS_MISSION_REFRESH_SCHEDULE"}
+                                    """
+                                            .formatted(
+                                                    id,
+                                                    SafeBattlePassSchedule.getScheduleId(),
+                                                    NORMAL_REWARD),
+                                    emu.grasscutter.data.excels.BattlePassMissionData.class);
+            var old = missions.put(id, data);
+            try {
+                int before = player.pass.getPoint();
+                var mission = player.pass.loadMissionById(id);
+                mission.setStatus(
+                        emu.grasscutter.game.props.BattlePassMissionStatus
+                                .MISSION_STATUS_FINISHED);
+
+                player.pass.takeMissionPoint(List.of(id));
+                assertEquals(before, player.pass.getPoint());
+
+                player.inventory.accepts = true;
+                player.pass.takeMissionPoint(List.of(id));
+                player.pass.takeMissionPoint(List.of(id));
+                assertEquals(before + 100, player.pass.getPoint());
+                assertEquals(
+                        List.of(List.of(MATERIAL), List.of(MATERIAL)), player.inventory.attempts);
+            } finally {
+                restore(missions, id, old);
+            }
+        });
+    }
+
     private static BattlePassRewardTakeOption option(int id, int choice) {
         return BattlePassRewardTakeOption.newBuilder()
                 .setOptionIdx(choice)

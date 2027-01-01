@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message ProductPriceTier {
+  string price_tier = 7;
+  string product_id = 1;
+}

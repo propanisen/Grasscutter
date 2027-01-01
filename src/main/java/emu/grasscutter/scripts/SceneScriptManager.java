@@ -711,7 +711,7 @@ public class SceneScriptManager {
      * inside the load path therefore re-entered the load for the group being loaded, and every
      * monster and chest in it was created twice.
      */
-    private SceneGroup findGroupById(int groupId) {
+    public SceneGroup findGroupMetadata(int groupId) {
         for (var block : getBlocks().values()) {
             this.getScene().loadBlock(block);
             if (block.groups == null) continue;
@@ -732,7 +732,7 @@ public class SceneScriptManager {
             return QuestAreaMonsterFilter.of(
                     this.scene.getId(),
                     this.scene.getPlayers(),
-                    id -> this.groupMetaCache.computeIfAbsent(id, this::findGroupById),
+                    id -> this.groupMetaCache.computeIfAbsent(id, this::findGroupMetadata),
                     Configuration.GAME_OPTIONS.questing.monsterFreeRadius);
         } catch (RuntimeException e) {
             Grasscutter.getLogger().debug("Quest area lookup failed for group {}", group.id, e);
@@ -774,7 +774,7 @@ public class SceneScriptManager {
             if (instance != null) {
                 cachedSceneGroupsInstances.put(groupId, instance);
                 this.cachedSceneGroupsInstances.get(groupId).setCached(false);
-                this.cachedSceneGroupsInstances.get(groupId).setLuaGroup(findGroupById(groupId));
+                this.cachedSceneGroupsInstances.get(groupId).setLuaGroup(findGroupMetadata(groupId));
             }
         }
 
@@ -958,6 +958,7 @@ public class SceneScriptManager {
         boolean dungeon = scene.getSceneType() == SceneType.SCENE_DUNGEON;
         return suite.sceneGadgets.stream()
                 .filter(m -> !stage || TheaterManager.isOnStage(m))
+                .filter(m -> !emu.grasscutter.game.city.TribalBounties.keepsBoardAway(scene, group.id, m))
                 .filter(m -> {
                     var entity = scene.getEntityByConfigId(m.config_id, group.id);
                     // Many oculi are oneoff without persistent, as a gather point or as the
@@ -1003,6 +1004,7 @@ public class SceneScriptManager {
         var group = groupInstance.getLuaGroup();
         // The stage scripts list samples of every boss; the acts bring their own enemies.
         if (TheaterManager.isStage(scene.getId())) return List.of();
+        if (emu.grasscutter.game.city.TribalBounties.keepsEnemiesAway(group.id)) return List.of();
         var questArea =
                 questAreaApplies ? this.questAreaFor(group) : QuestAreaMonsterFilter.none();
         return suite.sceneMonsters.stream()

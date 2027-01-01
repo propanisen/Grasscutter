@@ -31,34 +31,34 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 old_append_prop_list = 1;</code>
+     * <code>repeated uint32 old_append_prop_list = 7;</code>
      * @return A list containing the oldAppendPropList.
      */
     java.util.List<java.lang.Integer> getOldAppendPropListList();
     /**
-     * <code>repeated uint32 old_append_prop_list = 1;</code>
+     * <code>repeated uint32 old_append_prop_list = 7;</code>
      * @return The count of oldAppendPropList.
      */
     int getOldAppendPropListCount();
     /**
-     * <code>repeated uint32 old_append_prop_list = 1;</code>
+     * <code>repeated uint32 old_append_prop_list = 7;</code>
      * @param index The index of the element to return.
      * @return The oldAppendPropList at the given index.
      */
     int getOldAppendPropList(int index);
 
     /**
-     * <code>repeated uint32 cur_append_prop_list = 7;</code>
+     * <code>repeated uint32 cur_append_prop_list = 1;</code>
      * @return A list containing the curAppendPropList.
      */
     java.util.List<java.lang.Integer> getCurAppendPropListList();
     /**
-     * <code>repeated uint32 cur_append_prop_list = 7;</code>
+     * <code>repeated uint32 cur_append_prop_list = 1;</code>
      * @return The count of curAppendPropList.
      */
     int getCurAppendPropListCount();
     /**
-     * <code>repeated uint32 cur_append_prop_list = 7;</code>
+     * <code>repeated uint32 cur_append_prop_list = 1;</code>
      * @param index The index of the element to return.
      * @return The curAppendPropList at the given index.
      */
@@ -138,12 +138,12 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.ReliquaryUpgradeRspOuterClass.ReliquaryUpgradeRsp.class, emu.grasscutter.net.proto.ReliquaryUpgradeRspOuterClass.ReliquaryUpgradeRsp.Builder.class);
     }
 
-    public static final int OLD_APPEND_PROP_LIST_FIELD_NUMBER = 1;
+    public static final int OLD_APPEND_PROP_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList oldAppendPropList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 old_append_prop_list = 1;</code>
+     * <code>repeated uint32 old_append_prop_list = 7;</code>
      * @return A list containing the oldAppendPropList.
      */
     @java.lang.Override
@@ -152,14 +152,14 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
       return oldAppendPropList_;
     }
     /**
-     * <code>repeated uint32 old_append_prop_list = 1;</code>
+     * <code>repeated uint32 old_append_prop_list = 7;</code>
      * @return The count of oldAppendPropList.
      */
     public int getOldAppendPropListCount() {
       return oldAppendPropList_.size();
     }
     /**
-     * <code>repeated uint32 old_append_prop_list = 1;</code>
+     * <code>repeated uint32 old_append_prop_list = 7;</code>
      * @param index The index of the element to return.
      * @return The oldAppendPropList at the given index.
      */
@@ -168,12 +168,12 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
     }
     private int oldAppendPropListMemoizedSerializedSize = -1;
 
-    public static final int CUR_APPEND_PROP_LIST_FIELD_NUMBER = 7;
+    public static final int CUR_APPEND_PROP_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList curAppendPropList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 cur_append_prop_list = 7;</code>
+     * <code>repeated uint32 cur_append_prop_list = 1;</code>
      * @return A list containing the curAppendPropList.
      */
     @java.lang.Override
@@ -182,14 +182,14 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
       return curAppendPropList_;
     }
     /**
-     * <code>repeated uint32 cur_append_prop_list = 7;</code>
+     * <code>repeated uint32 cur_append_prop_list = 1;</code>
      * @return The count of curAppendPropList.
      */
     public int getCurAppendPropListCount() {
       return curAppendPropList_.size();
     }
     /**
-     * <code>repeated uint32 cur_append_prop_list = 7;</code>
+     * <code>repeated uint32 cur_append_prop_list = 1;</code>
      * @param index The index of the element to return.
      * @return The curAppendPropList at the given index.
      */
@@ -268,12 +268,12 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getOldAppendPropListList().size() > 0) {
+      if (getCurAppendPropListList().size() > 0) {
         output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(oldAppendPropListMemoizedSerializedSize);
+        output.writeUInt32NoTag(curAppendPropListMemoizedSerializedSize);
       }
-      for (int i = 0; i < oldAppendPropList_.size(); i++) {
-        output.writeUInt32NoTag(oldAppendPropList_.getInt(i));
+      for (int i = 0; i < curAppendPropList_.size(); i++) {
+        output.writeUInt32NoTag(curAppendPropList_.getInt(i));
       }
       if (targetReliquaryGuid_ != 0L) {
         output.writeUInt64(2, targetReliquaryGuid_);
@@ -281,12 +281,12 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
       if (retcode_ != 0) {
         output.writeInt32(3, retcode_);
       }
-      if (getCurAppendPropListList().size() > 0) {
+      if (getOldAppendPropListList().size() > 0) {
         output.writeUInt32NoTag(58);
-        output.writeUInt32NoTag(curAppendPropListMemoizedSerializedSize);
+        output.writeUInt32NoTag(oldAppendPropListMemoizedSerializedSize);
       }
-      for (int i = 0; i < curAppendPropList_.size(); i++) {
-        output.writeUInt32NoTag(curAppendPropList_.getInt(i));
+      for (int i = 0; i < oldAppendPropList_.size(); i++) {
+        output.writeUInt32NoTag(oldAppendPropList_.getInt(i));
       }
       if (oldLevel_ != 0) {
         output.writeUInt32(9, oldLevel_);
@@ -303,28 +303,6 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < oldAppendPropList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(oldAppendPropList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getOldAppendPropListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        oldAppendPropListMemoizedSerializedSize = dataSize;
-      }
-      if (targetReliquaryGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, targetReliquaryGuid_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
-      {
-        int dataSize = 0;
         for (int i = 0; i < curAppendPropList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(curAppendPropList_.getInt(i));
@@ -336,6 +314,28 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
               .computeInt32SizeNoTag(dataSize);
         }
         curAppendPropListMemoizedSerializedSize = dataSize;
+      }
+      if (targetReliquaryGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(2, targetReliquaryGuid_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, retcode_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < oldAppendPropList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(oldAppendPropList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getOldAppendPropListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        oldAppendPropListMemoizedSerializedSize = dataSize;
       }
       if (oldLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -688,16 +688,16 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
                 break;
               case 8: {
                 int v = input.readUInt32();
-                ensureOldAppendPropListIsMutable();
-                oldAppendPropList_.addInt(v);
+                ensureCurAppendPropListIsMutable();
+                curAppendPropList_.addInt(v);
                 break;
               } // case 8
               case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureOldAppendPropListIsMutable();
+                ensureCurAppendPropListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  oldAppendPropList_.addInt(input.readUInt32());
+                  curAppendPropList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -714,16 +714,16 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
               } // case 24
               case 56: {
                 int v = input.readUInt32();
-                ensureCurAppendPropListIsMutable();
-                curAppendPropList_.addInt(v);
+                ensureOldAppendPropListIsMutable();
+                oldAppendPropList_.addInt(v);
                 break;
               } // case 56
               case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureCurAppendPropListIsMutable();
+                ensureOldAppendPropListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  curAppendPropList_.addInt(input.readUInt32());
+                  oldAppendPropList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -768,7 +768,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 old_append_prop_list = 1;</code>
+       * <code>repeated uint32 old_append_prop_list = 7;</code>
        * @return A list containing the oldAppendPropList.
        */
       public java.util.List<java.lang.Integer>
@@ -777,14 +777,14 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return oldAppendPropList_;
       }
       /**
-       * <code>repeated uint32 old_append_prop_list = 1;</code>
+       * <code>repeated uint32 old_append_prop_list = 7;</code>
        * @return The count of oldAppendPropList.
        */
       public int getOldAppendPropListCount() {
         return oldAppendPropList_.size();
       }
       /**
-       * <code>repeated uint32 old_append_prop_list = 1;</code>
+       * <code>repeated uint32 old_append_prop_list = 7;</code>
        * @param index The index of the element to return.
        * @return The oldAppendPropList at the given index.
        */
@@ -792,7 +792,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return oldAppendPropList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 old_append_prop_list = 1;</code>
+       * <code>repeated uint32 old_append_prop_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The oldAppendPropList to set.
        * @return This builder for chaining.
@@ -807,7 +807,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 old_append_prop_list = 1;</code>
+       * <code>repeated uint32 old_append_prop_list = 7;</code>
        * @param value The oldAppendPropList to add.
        * @return This builder for chaining.
        */
@@ -820,7 +820,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 old_append_prop_list = 1;</code>
+       * <code>repeated uint32 old_append_prop_list = 7;</code>
        * @param values The oldAppendPropList to add.
        * @return This builder for chaining.
        */
@@ -834,7 +834,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 old_append_prop_list = 1;</code>
+       * <code>repeated uint32 old_append_prop_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearOldAppendPropList() {
@@ -852,7 +852,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 cur_append_prop_list = 7;</code>
+       * <code>repeated uint32 cur_append_prop_list = 1;</code>
        * @return A list containing the curAppendPropList.
        */
       public java.util.List<java.lang.Integer>
@@ -861,14 +861,14 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return curAppendPropList_;
       }
       /**
-       * <code>repeated uint32 cur_append_prop_list = 7;</code>
+       * <code>repeated uint32 cur_append_prop_list = 1;</code>
        * @return The count of curAppendPropList.
        */
       public int getCurAppendPropListCount() {
         return curAppendPropList_.size();
       }
       /**
-       * <code>repeated uint32 cur_append_prop_list = 7;</code>
+       * <code>repeated uint32 cur_append_prop_list = 1;</code>
        * @param index The index of the element to return.
        * @return The curAppendPropList at the given index.
        */
@@ -876,7 +876,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return curAppendPropList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 cur_append_prop_list = 7;</code>
+       * <code>repeated uint32 cur_append_prop_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The curAppendPropList to set.
        * @return This builder for chaining.
@@ -891,7 +891,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 cur_append_prop_list = 7;</code>
+       * <code>repeated uint32 cur_append_prop_list = 1;</code>
        * @param value The curAppendPropList to add.
        * @return This builder for chaining.
        */
@@ -904,7 +904,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 cur_append_prop_list = 7;</code>
+       * <code>repeated uint32 cur_append_prop_list = 1;</code>
        * @param values The curAppendPropList to add.
        * @return This builder for chaining.
        */
@@ -918,7 +918,7 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 cur_append_prop_list = 7;</code>
+       * <code>repeated uint32 cur_append_prop_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurAppendPropList() {
@@ -1154,8 +1154,8 @@ public final class ReliquaryUpgradeRspOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031ReliquaryUpgradeRsp.proto\"\276\001\n\023Reliquar" +
-      "yUpgradeRsp\022\034\n\024old_append_prop_list\030\001 \003(" +
-      "\r\022\034\n\024cur_append_prop_list\030\007 \003(\r\022\025\n\rpower" +
+      "yUpgradeRsp\022\034\n\024old_append_prop_list\030\007 \003(" +
+      "\r\022\034\n\024cur_append_prop_list\030\001 \003(\r\022\025\n\rpower" +
       "_up_rate\030\016 \001(\r\022\021\n\told_level\030\t \001(\r\022\021\n\tcur" +
       "_level\030\n \001(\r\022\017\n\007retcode\030\003 \001(\005\022\035\n\025target_" +
       "reliquary_guid\030\002 \001(\004B\033\n\031emu.grasscutter." +

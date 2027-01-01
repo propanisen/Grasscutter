@@ -430,6 +430,8 @@ public class EntityGadget extends EntityBaseGadget {
             SilentErrors.note(ignored);
         }
 
+        if (emu.grasscutter.game.city.Bounties.onGadget(player, this)) return;
+
         boolean shouldDelete =
                 this.getContent() != null && this.getContent().onInteract(player, interactReq);
         if (!(this.getContent()

@@ -1079,6 +1079,29 @@ public final class DatabaseHelper {
         DatabaseHelper.saveGameAsync(instance);
     }
 
+    /** What the player has taken from these groups for good: group id to config ids. */
+    public static Map<Integer, Set<Integer>> collectedInGroups(int uid, Set<Integer> groups) {
+        var result = new java.util.HashMap<Integer, Set<Integer>>();
+        var fields = new org.bson.Document("groupId", 1)
+                .append("deadEntities", 1)
+                .append("scriptDestroyedGadgets", 1);
+        for (var group :
+                DatabaseManager.getGameDatabase()
+                        .getCollection("group_instances")
+                        .find(new org.bson.Document("ownerUid", uid))
+                        .projection(fields)) {
+            int id = group.getInteger("groupId", 0);
+            if (!groups.contains(id)) continue;
+            var configs = new java.util.HashSet<Integer>();
+            for (var field : List.of("deadEntities", "scriptDestroyedGadgets")) {
+                var list = group.getList(field, Integer.class);
+                if (list != null) configs.addAll(list);
+            }
+            result.put(id, configs);
+        }
+        return result;
+    }
+
     public static SceneGroupInstance loadGroupInstance(int groupId, Player owner) {
         return DatabaseManager.getGameDatastore()
                 .find(SceneGroupInstance.class)

@@ -101,6 +101,7 @@ public enum QuestContent implements QuestTrigger {
     QUEST_CONTENT_FINISH_ANY_FOOD_COOK(-4),
     QUEST_CONTENT_GCG_LEVEL_WIN(-6),
     QUEST_CONTENT_GCG_GUIDE_PROGRESS(-7),
+    QUEST_CONTENT_TIME_VAR_PASS_REFRESH_POLICY(-8),
     QUEST_CONTENT_UNKNOWN(9999);
 
     private final int value;

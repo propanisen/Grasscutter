@@ -123,6 +123,16 @@ public class BattlePassManager extends BasePlayerDataManager {
         this.paid = paid;
     }
 
+    /** Unlocks the paid rewards and shows it. Returns false when they are unlocked already. */
+    public synchronized boolean unlockPaid() {
+        if (this.isPaid()) return false;
+        this.paid = true;
+        this.save();
+        this.player.sendPacket(new PacketBattlePassCurScheduleUpdateNotify(this.player));
+        BattlePassButton.hideWhenPaid(this.player);
+        return true;
+    }
+
     public int getSelectedPlan() {
         return this.selectedPlan > 0 ? this.selectedPlan : 1;
     }
@@ -157,7 +167,7 @@ public class BattlePassManager extends BasePlayerDataManager {
     }
 
     // Handlers
-    public void takeMissionPoint(List<Integer> missionIdList) {
+    public synchronized void takeMissionPoint(List<Integer> missionIdList) {
         // Obvious exploit check
         if (missionIdList.size() > GameData.getBattlePassMissionDataMap().size()) {
             return;
@@ -182,6 +192,15 @@ public class BattlePassManager extends BasePlayerDataManager {
 
             // Take reward
             if (mission.getStatus() == BattlePassMissionStatus.MISSION_STATUS_FINISHED) {
+                if (data.getRewardId() > 0) {
+                    var items = buildRewardItems(data.getRewardId(), 0);
+                    // With a full bag the mission can be claimed again later.
+                    if (!items.isEmpty()
+                            && !getPlayer()
+                                    .getInventory()
+                                    .addItems(items, ActionReason.BattlePassLevelReward)
+                                    .allAccepted()) continue;
+                }
                 this.addPointsDirectly(data.getAddPoint(), data.isCycleRefresh());
                 mission.setStatus(BattlePassMissionStatus.MISSION_STATUS_POINT_TAKEN);
 

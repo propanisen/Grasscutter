@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ProductPriceTier.proto";
+
+message PlayerRechargeDataNotify {
+  repeated ProductPriceTier product_price_tier_list = 15;
+  uint32 card_product_remain_days = 14;
+}

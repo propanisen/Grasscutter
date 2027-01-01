@@ -3,6 +3,7 @@ package emu.grasscutter.command.commands;
 import emu.grasscutter.command.Command;
 import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
+import emu.grasscutter.game.battlepass.BattlePassButton;
 import emu.grasscutter.game.battlepass.BattlePassManager;
 import emu.grasscutter.game.battlepass.SafeBattlePassSchedule;
 import emu.grasscutter.game.player.Player;
@@ -246,6 +247,7 @@ public final class BattlePassCommand implements CommandHandler {
             player.sendPacket(new PacketBattlePassCurScheduleUpdateNotify(player));
             player.sendPacket(new PacketBeyondBattlePassAllDataNotify(player));
             player.sendPacket(new PacketBeyondBattlePassCurScheduleUpdateNotify(player));
+            BattlePassButton.hideWhenPaid(player);
             CommandOutput.sendMessage(
                     sender,
                     "Pearl BP paid set to "

@@ -10,8 +10,8 @@ import java.time.Instant;
 
 /** Builds the compatibility schedule with generated protobuf classes only. */
 public final class SafeBattlePassSchedule {
-    /** The season of game version 7.2. The client draws the pass from its own data for it. */
-    public static final int SCHEDULE_ID = 7200;
+    /** The season of game version 7.3. The client draws the pass from its own data for it. */
+    public static final int SCHEDULE_ID = 7300;
 
     /** Level bands of ten levels each; the client wants one plan option per band. */
     public static final int LEVEL_BANDS = 5;

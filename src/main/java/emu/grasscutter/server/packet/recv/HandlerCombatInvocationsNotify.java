@@ -302,14 +302,22 @@ public class HandlerCombatInvocationsNotify extends PacketHandler {
             throws InvalidProtocolBufferException {
         var move = _InterpolateMoveInfo.parseFrom(entry.getCombatData());
         var entity = player.getScene().getEntityById(move.getEntityId());
-        // With a reference the position is relative to a moving object.
         if (entity == null
                 || !move.hasPos()
-                || move.getRefId() != 0
                 || player.getSceneLoadState() == Player.SceneLoadState.LOADING) return;
-        entity.move(thousandths(move.getPos()), thousandths(move.getRot()));
+        if (move.getRefId() != 0 && !move.hasWorldPos()) return;
+        entity.move(placeOf(move), rotationOf(move));
         entity.setLastMoveSceneTimeMs(move.getSceneTime());
         entity.setMotionState(move.getState());
+    }
+
+    /** On a moving object pos is relative to it, the place in the world comes on its own. */
+    static Position placeOf(_InterpolateMoveInfo move) {
+        return thousandths(move.getRefId() != 0 ? move.getWorldPos() : move.getPos());
+    }
+
+    static Position rotationOf(_InterpolateMoveInfo move) {
+        return thousandths(move.getRefId() != 0 ? move.getWorldRot() : move.getRot());
     }
 
     private static Position thousandths(Vector3Int value) {

@@ -78,6 +78,13 @@ public final class RestoredAcceptConditions {
      */
     static final String FISHING_QUEST = "/quests/fishing_quest_accept_conditions.json";
 
+    /**
+     * In the resource pack: the steps of the quests new in 7.x, whose data has no start conditions at
+     * all, with them and with the actions the steps begin with. {@link PlaceholderOrderChain} only
+     * guessed them by the steps' order, which ran into the branches for players who come back.
+     */
+    static final String NEW_QUESTS = "Server/new_quest_steps.json";
+
     private RestoredAcceptConditions() {}
 
     /** Applies the table to the loaded quest data; returns how many steps were restored. */
@@ -98,6 +105,7 @@ public final class RestoredAcceptConditions {
                 + replace(read(STORY_QUESTS))
                 + replace(read(HANGOUTS))
                 + replace(read(FISHING_QUEST))
+                + replace(readPack(NEW_QUESTS, Entry.class))
                 + worldQuestStarts(FileUtils.getResourcePath(WorldQuestStarts.FILE));
     }
 
@@ -237,6 +245,18 @@ public final class RestoredAcceptConditions {
         }
         Grasscutter.getLogger().debug("Set the start conditions of {} hangout and Story Quest steps.", replaced);
         return replaced;
+    }
+
+    /** An older resource pack does not have the file. */
+    static <T> List<T> readPack(String name, Class<T> type) {
+        var file = FileUtils.getResourcePath(name);
+        if (!Files.isRegularFile(file)) return List.of();
+        try (var in = Files.newBufferedReader(file)) {
+            return JsonUtils.loadToList(in, type);
+        } catch (Exception e) {
+            Grasscutter.getLogger().error("Could not read " + file, e);
+            return List.of();
+        }
     }
 
     static List<Entry> read(String resource) {

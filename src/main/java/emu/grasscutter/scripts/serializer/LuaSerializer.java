@@ -135,6 +135,16 @@ public class LuaSerializer implements Serializer {
     public <T> T serialize(Class<T> type, @Nullable Field field, LuaTable table) {
         T object = null;
 
+        // Only named numbers, such as the start values of a gadget's abilities.
+        if (type == Map.class) {
+            var numbers = new HashMap<String, Float>();
+            for (LuaValue key : table.keys()) {
+                var number = table.get(key);
+                if (number.isnumber()) numbers.put(key.tojstring(), number.tofloat());
+            }
+            return (T) numbers;
+        }
+
         if (type == List.class) {
             try {
                 Class<?> listType = getListType(type, field);

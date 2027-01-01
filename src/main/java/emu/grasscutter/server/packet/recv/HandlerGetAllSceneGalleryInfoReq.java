@@ -13,6 +13,6 @@ public class HandlerGetAllSceneGalleryInfoReq extends PacketHandler {
         session.send(
                 LeyLineChallengeCombat.active(player)
                         ? LeyLineChallengeCombat.galleries(player)
-                        : new BasePacket(PacketOpcodes.GetAllSceneGalleryInfoRsp));
+                        : player.getScene().getGalleries().list());
     }
 }

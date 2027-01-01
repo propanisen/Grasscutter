@@ -2042,6 +2042,8 @@ public final class PacketOpcodes {
     public static final int GalleryBounceConjuringHitNotify = 0; // 7.2 CmdId unknown (7.1: 6308)
     // public static final int AEHJNEBDJEE = -714;
     public static final int GalleryStartNotify = 7523; // 7.1: 20814
+    public static final int GadgetCurveMoveNotify = 7327; // no name in the client
+    public static final int PlayerEnterCurveNotify = 8612; // no name in the client
     public static final int IrodoriMasterGallerySettleNotify = 0; // 7.2 CmdId unknown (7.1: 21059)
     // public static final int PANAJDFIMJF = -715;
     // public static final int ODPGOEBODJO = -716;

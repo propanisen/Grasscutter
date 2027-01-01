@@ -23,7 +23,7 @@ public class AbilityModifier implements Serializable {
 
     @SerializedName(
             value = "onAdded",
-            alternate = {"KCICDEJLIJD", "EHNPMFJPEAI"})
+            alternate = {"KCICDEJLIJD", "EHNPMFJPEAI", "NDJFACCPAGC"})
     public AbilityModifierAction[] onAdded;
 
     @SerializedName(
@@ -31,7 +31,9 @@ public class AbilityModifier implements Serializable {
             alternate = {"PBDDACFFPOE", "HLCGGKIJAGM"})
     public AbilityModifierAction[] onThinkInterval;
 
-    @SerializedName(value = "onRemoved", alternate = "HCAONLNGFGO")
+    @SerializedName(
+            value = "onRemoved",
+            alternate = {"HCAONLNGFGO", "MMEPDPBJHMB"})
     public AbilityModifierAction[] onRemoved;
 
     @SerializedName(value = "onBeingHit", alternate = "MGGKNJPGHPG")
@@ -205,6 +207,7 @@ public class AbilityModifier implements Serializable {
             ModifyAvatarSkillCD,
             ModifyVehicleSkillCD,
             PlayEmoSync,
+            @SerializedName(value = "Predicated", alternate = "DIECJHJAMLF")
             Predicated,
             PushDvalinS01Process,
             PushInterActionByConfigPath,
@@ -434,7 +437,9 @@ public class AbilityModifier implements Serializable {
         public String srcTarget, dstTarget;
         public String srcKey, dstKey;
 
-        @SerializedName(value = "targetPredicates", alternate = "KNABHPHLAAB")
+        @SerializedName(
+                value = "targetPredicates",
+                alternate = {"KNABHPHLAAB", "MKAKLFHKJHI"})
         public List<Map<String, Object>> targetPredicates;
 
         public Map<String, Object> otherTargets;
@@ -467,17 +472,28 @@ public class AbilityModifier implements Serializable {
 
         public int summonTag;
 
+        /** ChangeGadgetState: the new state, where the data does not call it {@code value}. */
+        @SerializedName("state")
+        public DynamicFloat newState;
+
+        /** ChangeGadgetState: the states it only works in. */
+        @SerializedName(value = "fromStates", alternate = "PLNNNJAHCBP")
+        public int[] fromStates;
+
         public AbilityModifierAction[] actions;
 
         /** Which gadget an action is about, where it does not carry a flat gadgetID. */
         public static class GadgetInfo {
             public int configID;
+            public int topLimit;
         }
 
         @SerializedName(value = "successActions", alternate = "NCEBCLBNOFG")
         public AbilityModifierAction[] successActions;
 
-        @SerializedName(value = "failActions", alternate = "JINAOHPNJKC")
+        @SerializedName(
+                value = "failActions",
+                alternate = {"JINAOHPNJKC", "ONAJJJKDOOF"})
         public AbilityModifierAction[] failActions;
 
         public DropType dropType = DropType.LevelControl;
@@ -522,7 +538,7 @@ public class AbilityModifier implements Serializable {
         /** ServerLuaTriggerEvent: speaks for the reported object instead of the ability's owner. */
         public boolean isTarget;
 
-        @SerializedName("CallParamList")
+        @SerializedName(value = "callParamList", alternate = "CallParamList")
         public int[] callParamList;
 
         public String content;

@@ -71,11 +71,20 @@ public class AbilityLocalIdGenerator {
      * on every modifier and shift every id after the first one off the client's.
      */
     public void initializeMixinsLocalIds(
-            AbilityMixinData[] mixins, Map<Integer, AbilityMixinData> localIdToAction) {
+            AbilityMixinData[] mixins,
+            Map<Integer, AbilityMixinData> localIdToMixin,
+            Map<Integer, AbilityModifierAction> localIdToAction) {
         if (mixins == null) return;
         for (var mixin : mixins) {
             var id = GetLocalId();
-            localIdToAction.put((int) id, mixin);
+            localIdToMixin.put((int) id, mixin);
+            if (mixin.type == AbilityMixinData.Type.WidgetMpSupportMixin) {
+                // The client counts the actions on from the mixin's own number, as recorded with
+                // a button that has one action, one that has two and one in fourth place.
+                this.initializeActionLocalIds(mixin.succActions, localIdToAction, true);
+                this.initializeActionLocalIds(mixin.failActions, localIdToAction, true);
+                this.actionIndex = 0;
+            }
 
             this.mixinIndex++;
         }

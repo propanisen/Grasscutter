@@ -54,21 +54,8 @@ public class PacketPlayerLoginRsp extends BasePacket {
             info = RegionHandler.regionInfoOf(client.name());
         }
 
-        var resources = info.getResVersionConfig().toBuilder();
-        if (client.resources() != 0) resources.setVersion(client.resources());
-
         PlayerLoginRsp p =
-                PlayerLoginRsp.newBuilder()
-                        // The client compares these with its own. With other numbers it stops here
-                        // and never tells its account library who is playing.
-                        .setGameBiz("hk4e_global")
-                        .setClientDataVersion(client.data())
-                        .setClientSilenceDataVersion(client.silenceData())
-                        .setClientMd5(info.getClientDataMd5())
-                        .setClientSilenceMd5(info.getClientSilenceDataMd5())
-                        .setClientVersionSuffix(info.getClientVersionSuffix())
-                        .setClientSilenceVersionSuffix(info.getClientSilenceVersionSuffix())
-                        .setResVersionConfig(resources)
+                versionsOf(info).toBuilder()
                         // The editor of Miliastra Wonderland only starts a test play when the program
                         // next to the game has exactly this version.
                         .setBeyondSandboxVersion(
@@ -76,5 +63,23 @@ public class PacketPlayerLoginRsp extends BasePacket {
                         .build();
 
         this.setData(p.toByteArray());
+    }
+
+    /**
+     * The versions of the region data the client was started with, and nothing else. The client
+     * compares both: other numbers, even its own ones where the region data named none, read as
+     * "the game was updated, log in again".
+     */
+    static PlayerLoginRsp versionsOf(RegionInfo info) {
+        return PlayerLoginRsp.newBuilder()
+                .setGameBiz("hk4e_global")
+                .setClientDataVersion(info.getClientDataVersion())
+                .setClientSilenceDataVersion(info.getClientSilenceDataVersion())
+                .setClientMd5(info.getClientDataMd5())
+                .setClientSilenceMd5(info.getClientSilenceDataMd5())
+                .setClientVersionSuffix(info.getClientVersionSuffix())
+                .setClientSilenceVersionSuffix(info.getClientSilenceVersionSuffix())
+                .setResVersionConfig(info.getResVersionConfig())
+                .build();
     }
 }

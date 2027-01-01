@@ -142,6 +142,16 @@ public final class TeamManager extends BasePlayerDataManager {
             }
         }
 
+        if (scene != null) {
+            for (String skill : scene.getGalleries().abilities(getPlayer().getUid(), true)) {
+                abilityControlBlock.addAbilityEmbryoList(
+                        AbilityEmbryoOuterClass.AbilityEmbryo.newBuilder()
+                                .setAbilityId(++embryoId)
+                                .setAbilityNameHash(Utils.abilityHash(skill))
+                                .setAbilityOverrideNameHash(GameConstants.DEFAULT_ABILITY_NAME));
+            }
+        }
+
         // Widget follower pets (Endora / Mini Seelie) and other dynamic team abilities
         if (this.teamAbilityEmbryos != null) {
             for (String skill : this.teamAbilityEmbryos) {

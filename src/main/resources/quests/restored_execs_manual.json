@@ -36,5 +36,9 @@
 {"subId":7615901,"beginExec":[{"type":"QUEST_EXEC_ADD_SCENE_TEMP_RES","param":["3","5","190"],"param_str":""}]},
 {"subId":7615905,"beginExec":[{"type":"QUEST_EXEC_UNLOCK_POINT","param":["3","1998"],"param_str":""},{"type":"QUEST_EXEC_REGISTER_DYNAMIC_GROUP","param":["3","133004198"],"param_str":""}]},
 {"subId":7615906,"beginExec":[{"type":"QUEST_EXEC_REFRESH_GROUP_SUITE","param":["20354","220354001,1"],"param_str":""}]},
-{"subId":7615907,"beginExec":[{"type":"QUEST_EXEC_REFRESH_GROUP_SUITE","param":["20354","220354001,2"],"param_str":""}]}
+{"subId":7615907,"beginExec":[{"type":"QUEST_EXEC_REFRESH_GROUP_SUITE","param":["20354","220354001,2"],"param_str":""}]},
+{"subId":7612205,"beginExec":[{"type":"QUEST_EXEC_UNLOCK_POINT","param":["3","1823"],"param_str":""}]},
+{"subId":7612202,"beginExec":[{"type":"QUEST_EXEC_LOCK_DUNGEON_MIRROR_AVATAR_TEAM","param":["10527;10528","1","1","1","1298"],"param_str":""}]},
+{"subId":7469503,"beginExec":[{"type":"QUEST_EXEC_LOCK_DUNGEON_MIRROR_AVATAR_TEAM","param":["1087,1031","1","1","1","1018"],"param_str":""}]},
+{"subId":7726205,"beginExec":[{"type":"QUEST_EXEC_LOCK_DUNGEON_MIRROR_AVATAR_TEAM","param":["237","1","1","1","1372"],"param_str":""}]}
 ]

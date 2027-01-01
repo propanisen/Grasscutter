@@ -564,6 +564,9 @@ public final class GameData {
             new Int2ObjectOpenHashMap<>();
 
     @Getter
+    private static final Int2ObjectMap<GalleryData> galleryDataMap = new Int2ObjectOpenHashMap<>();
+
+    @Getter
     private static final Int2ObjectMap<MusicGameBasicData> musicGameBasicDataMap =
             new Int2ObjectOpenHashMap<>();
 

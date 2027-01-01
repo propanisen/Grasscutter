@@ -31,10 +31,15 @@ public class AbilityData {
     public AbilityModifierAction[] onFieldEnter;
     public AbilityModifierAction[] onExit;
     public AbilityModifierAction[] onAttach;
+    @SerializedName(value = "onDetach", alternate = "FOJPBCNDLNE")
     public AbilityModifierAction[] onDetach;
+
     public AbilityModifierAction[] onAvatarIn;
     public AbilityModifierAction[] onAvatarOut;
+
+    @SerializedName(value = "onTriggerAvatarRay", alternate = "ANNJHJODHLH")
     public AbilityModifierAction[] onTriggerAvatarRay;
+
     public AbilityModifierAction[] onVehicleIn;
     public AbilityModifierAction[] onVehicleOut;
 
@@ -143,7 +148,7 @@ public class AbilityData {
             generator.modifierIndex = 0;
             generator.configIndex = 0;
 
-            generator.initializeMixinsLocalIds(abilityMixins, localIdToMixin);
+            generator.initializeMixinsLocalIds(abilityMixins, localIdToMixin, localIdToAction);
         }
     }
 
@@ -216,7 +221,7 @@ public class AbilityData {
                 mixinGenerator.configIndex = 0;
 
                 mixinGenerator.initializeMixinsLocalIds(
-                        abilityModifier.modifierMixins, localIdToMixin);
+                        abilityModifier.modifierMixins, localIdToMixin, localIdToAction);
             }
 
             modifierIndex++;

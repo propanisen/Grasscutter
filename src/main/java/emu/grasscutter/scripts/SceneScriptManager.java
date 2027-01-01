@@ -1592,6 +1592,8 @@ public class SceneScriptManager {
         entity.setRouteConfig(BaseRoute.fromSceneGadget(g));
         entity.setMetaGadget(g);
         entity.buildContent();
+        if (g.server_global_value_config != null)
+            g.server_global_value_config.forEach(entity::setServerGlobalValue);
 
         return entity;
     }

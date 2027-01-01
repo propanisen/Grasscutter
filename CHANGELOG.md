@@ -34,7 +34,8 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   current resource pack. The rewards are tested in Mondstadt, the percentage on the map in Mondstadt,
   Fontaine, Natlan and Nod-Krai.
 - **Tribes of Natlan:** each tribe has its own bounties, deliveries of goods and exploration
-  rewards, next to its quests and levels. Tested with two tribes, the change of the week too.
+  rewards, next to its quests and levels. Levels and level rewards are tested with all six tribes, the rest
+  and the change of the week with two.
 - **Reputation in Nod-Krai and Snezhnaya:** the Selenic Chronicles and the Secret Tsarist Assignment
   open one quest a week and pay their rewards. The first quests and the change of the week are
   tested in the game, most of the later quests are not.
@@ -49,6 +50,12 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   in the game yet).
 
 ### Fixed
+- **Login:** "The game has been updated. Please log in again" came at every login on servers without
+  the optional Windows hotfix data, with new and existing accounts. Broken since v7.3.0-17.
+- **Quest domains of 7.3:** the training with the frog bombs (quest 7036) can be played to its end.
+  Needs the current resource pack.
+- **Abilities of 7.3:** the abilities of objects, monsters and characters are those of the released
+  game version; part of them was older or missing. Needs the current resource pack.
 - **Domains:** Fane of Panjvahe, Somalata Inland Sea and Purification Spring can be completed; all
   36 one-time domains now have their challenge. Needs the current resource pack.
 - **Domains:** the device that starts the challenge is back on the next visit. It stayed away

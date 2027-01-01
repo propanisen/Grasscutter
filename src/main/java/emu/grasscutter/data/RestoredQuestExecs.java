@@ -61,7 +61,11 @@ public final class RestoredQuestExecs {
     /** Applies the table to the loaded quest data; returns how many lists were restored. */
     public static int apply() {
         int restored =
-                apply(read(RESOURCE)) + apply(read(MANUAL)) + apply(read(FROM_SCRIPTS));
+                apply(read(RESOURCE))
+                        + apply(read(MANUAL))
+                        + apply(read(FROM_SCRIPTS))
+                        + apply(RestoredAcceptConditions.readPack(
+                                RestoredAcceptConditions.NEW_QUESTS, Entry.class));
         Grasscutter.getLogger().debug("Restored actions of {} quest step lists.", restored);
         return restored;
     }

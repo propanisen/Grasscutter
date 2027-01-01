@@ -1,6 +1,6 @@
 package emu.grasscutter.scripts.data;
 
-import java.util.List;
+import java.util.*;
 import lombok.*;
 
 @ToString
@@ -59,6 +59,9 @@ public class SceneGadget extends SceneObject {
     public int fishing_id;
 
     public List<Integer> fishing_areas;
+
+    /** Values its abilities start with, in place of those in the gadget's own config. */
+    public Map<String, Float> server_global_value_config;
 
     public void setIsOneoff(boolean isOneoff) {
         this.isOneoff = isOneoff;

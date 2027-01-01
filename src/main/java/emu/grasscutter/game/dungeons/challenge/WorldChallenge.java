@@ -232,6 +232,14 @@ public class WorldChallenge {
         return score.incrementAndGet();
     }
 
+    /** What a script counts itself, in place of a trigger. */
+    public void addProgress(int count) {
+        if (!inProgress()) return;
+        int reached = score.addAndGet(count);
+        getScene().broadcastPacket(new PacketChallengeDataNotify(this, 1, reached));
+        if (reached >= goal) done();
+    }
+
     public int getGuardEntityHpPercent() {
         if (guardEntity == null) {
             Grasscutter.getLogger()

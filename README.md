@@ -9,9 +9,6 @@ fix where possible.
 > [!NOTE]
 > **We have moved.** This is the new home of the project. The address is the same as before, so
 > your update script and GCLauncher keep working and there is nothing you need to do.
->
-> Thank you to everyone who downloaded it, reported a bug or left a star. Stars could not move
-> along. If you still like the project, I would be happy about a new one.
 
 > [!WARNING]
 > 7.3 support is still in progress and many things are missing or broken. See what works below.

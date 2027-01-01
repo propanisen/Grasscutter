@@ -2206,9 +2206,20 @@ public class ScriptLib {
     }
 
     public int StartGallery(int galleryId) {
-        logger.warn("[LUA] Call unimplemented StartGallery with {}", galleryId);
+        logger.debug("[LUA] Call StartGallery with {}", galleryId);
 
-        return 0;
+        return getSceneScriptManager().getScene().getGalleries().start(galleryId) ? 0 : 1;
+    }
+
+    /** Everybody here when the list names nobody. */
+    public int AttachGalleryAbilityGroup(LuaTable uids, int galleryId, int index) {
+        logger.debug("[LUA] Call AttachGalleryAbilityGroup with {} {}", galleryId, index);
+
+        var scene = getSceneScriptManager().getScene();
+        var players = new ArrayList<Integer>();
+        for (int i = 1; i <= uids.length(); i++) players.add(uids.get(i).toint());
+        if (players.isEmpty()) scene.getPlayers().forEach(p -> players.add(p.getUid()));
+        return scene.getGalleries().pick(galleryId, players, index) ? 0 : 1;
     }
 
     public int StartHomeGallery(int galleryId, int uid) {
@@ -2266,10 +2277,14 @@ public class ScriptLib {
         return 0;
     }
 
-    public int StopGallery(int galleryId, boolean var2) {
-        logger.warn("[LUA] Call unimplemented StopGallery with {} {}", galleryId, var2);
+    public int StopGallery(int galleryId, boolean isFail) {
+        logger.debug("[LUA] Call StopGallery with {} {}", galleryId, isFail);
 
-        return 0;
+        return getSceneScriptManager().getScene().getGalleries().stop(galleryId, isFail) ? 0 : 1;
+    }
+
+    public boolean IsGalleryStart(int galleryId) {
+        return getSceneScriptManager().getScene().getGalleries().isRunning(galleryId);
     }
 
     public int StopPlatform(int configId) {
@@ -3253,6 +3268,37 @@ public class ScriptLib {
         var challenge = runningChallenge(challengeIndex);
         if (challenge == null) return 1;
         challenge.changeTime(seconds, true);
+        return 0;
+    }
+
+    public int AddChallengeProgress(int challengeIndex, int count) {
+        var challenge = runningChallenge(challengeIndex);
+        if (challenge == null) return 1;
+        challenge.addProgress(count);
+        return 0;
+    }
+
+    /** Sends one of the group's gadgets along a curve of the client's scene, speed in m/s. */
+    public int MoveGadgetOnCurve(int configId, int curveId, float speed, int from) {
+        logger.debug("[LUA] Call MoveGadgetOnCurve with {} {} {} {}", configId, curveId, speed, from);
+
+        var scene = getSceneScriptManager().getScene();
+        if (!(scene.getEntityByConfigId(configId, getCurrentGroup().get().id)
+                instanceof EntityGadget gadget)) return 1;
+        CurveMovement.send(scene, gadget, curveId, speed, from);
+        return 0;
+    }
+
+    /** Takes a player onto a curve. The client knows the kind of ride by its template. */
+    public int EnterCurve(
+            int uid, int curveId, int from, int kind, boolean mounted, float speed, int template) {
+        logger.debug(
+                "[LUA] Call EnterCurve with {} {} {} {} {} {} {}",
+                uid, curveId, from, kind, mounted, speed, template);
+
+        var player = playerHere(uid);
+        if (player == null) return 1;
+        CurveMovement.enter(player, curveId, from, mounted, speed, template);
         return 0;
     }
 

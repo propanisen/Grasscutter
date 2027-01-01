@@ -18,6 +18,8 @@ public class AbilityMixinData implements Serializable {
         KOANNHKDPII,
         /** Speeds Snezhnaya's cold up or slows it down by {@code ratio}, see SnezhnayaFrigid. */
         DKNKIHOPIFC,
+        /** What an object does once a player has pressed its button. */
+        WidgetMpSupportMixin,
         AttachToGadgetStateMixin,
         AttachToStateIDMixin,
         SetGadgetStateV2,
@@ -136,6 +138,8 @@ public class AbilityMixinData implements Serializable {
 
     @SerializedName("succActions")
     public AbilityModifierAction[] succActions;
+
+    public AbilityModifierAction[] failActions;
 
     /** DoActionOnVehicleInteractPostMixin: runs once the player is on the vehicle. */
     @SerializedName("onVehicleIn")

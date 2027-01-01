@@ -550,6 +550,16 @@ public class EntityAvatar extends GameEntity {
             }
         }
 
+        if (this.getScene() != null) {
+            for (String skill : this.getScene().getGalleries().abilities(getPlayer().getUid(), false)) {
+                abilityControlBlock.addAbilityEmbryoList(
+                        AbilityEmbryo.newBuilder()
+                                .setAbilityId(++embryoId)
+                                .setAbilityNameHash(Utils.abilityHash(skill))
+                                .setAbilityOverrideNameHash(GameConstants.DEFAULT_ABILITY_NAME));
+            }
+        }
+
         try {
             embryoId =
                     emu.grasscutter.game.ability.IceTravelerAbilityHelper.appendSkillUpgradeEmbryos(

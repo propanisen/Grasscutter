@@ -17,6 +17,7 @@ import emu.grasscutter.game.ability.ArlecchinoBoLUtil;
 import emu.grasscutter.game.ability.ArlecchinoBurstBoL;
 import emu.grasscutter.game.ability.PartyReviveHelper;
 import emu.grasscutter.game.avatar.Avatar;
+import emu.grasscutter.game.ability.actions.ActionKillGadget;
 import emu.grasscutter.game.dungeons.DungeonManager;
 import emu.grasscutter.game.dungeons.DungeonSettleListener;
 import emu.grasscutter.game.dungeons.challenge.WorldChallenge;
@@ -94,6 +95,7 @@ public class Scene {
     private transient emu.grasscutter.game.dailytask.DailyTaskGroupLifecycle.State dailyTaskGroups;
 
     @Getter private final BlossomManager blossomManager;
+    @Getter private final SceneGalleries galleries = new SceneGalleries(this);
     private final HashSet<Integer> unlockedForces;
     private final LongSupplier sceneTimeSource;
     private long lastSceneTimeNanos;
@@ -793,6 +795,7 @@ public class Scene {
 
         this.broadcastPacket(
                 new PacketLifeStateChangeNotify(attackerId, target, LifeState.LIFE_DEAD));
+        if (target instanceof EntityGadget) ActionKillGadget.onDeath(target);
 
         // Barbara C6: send LIFE_DEAD first so the character goes down, then immediately revive to
         // full HP,
@@ -920,6 +923,7 @@ public class Scene {
 
         this.scriptManager.checkRegions();
         this.scriptManager.getSealBattleManager().onTick();
+        this.galleries.onTick();
 
         if (challenge != null) {
             challenge.onCheckTimeOut();

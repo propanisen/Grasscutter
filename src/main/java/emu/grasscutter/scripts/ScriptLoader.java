@@ -122,6 +122,7 @@ public class ScriptLoader {
         addConstants(ctx, "RouteType", "OneWay", "Reciprocate", "Loop");
         addConstants(ctx, "KeepRotType", "KEEP_ROT_NONE", "KEEP_ROT_X", "KEEP_ROT_XY");
         addConstants(ctx, "RouteRecordMode", "Reach", "Prereach");
+        addConstants(ctx, "CurveKind", "defaultCurveKind", "OceanCurrent");
 
         ctx.globals.set(
                 "EventType",

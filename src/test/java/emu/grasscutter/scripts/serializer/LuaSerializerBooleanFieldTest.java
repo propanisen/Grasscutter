@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import emu.grasscutter.scripts.data.SceneGadget;
 import emu.grasscutter.scripts.data.SceneGroup;
+import java.util.Map;
 import org.junit.jupiter.api.Test;
 import org.luaj.vm2.LuaTable;
 import org.luaj.vm2.LuaValue;
@@ -41,5 +42,19 @@ class LuaSerializerBooleanFieldTest {
         assertTrue(group.is_replaceable.value);
         assertTrue(group.is_replaceable.new_bin_only);
         assertEquals(3, group.is_replaceable.version);
+    }
+
+    /** A training device of a quest domain holds its number of phantoms this way. */
+    @Test
+    void parsesNamedStartValues() {
+        var values = new LuaTable();
+        values.set("SGV_Count", LuaValue.valueOf(3));
+        values.set("SGV_Speed", LuaValue.valueOf(0.5));
+        values.set("note", LuaValue.valueOf("text"));
+        var lua = new LuaTable();
+        lua.set("server_global_value_config", values);
+
+        var gadget = new LuaSerializer().toObject(SceneGadget.class, lua);
+        assertEquals(Map.of("SGV_Count", 3f, "SGV_Speed", 0.5f), gadget.server_global_value_config);
     }
 }

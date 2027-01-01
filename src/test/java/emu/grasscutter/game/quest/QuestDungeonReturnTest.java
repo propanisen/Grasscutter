@@ -43,6 +43,26 @@ class QuestDungeonReturnTest {
         return QuestDungeonReturn.enteringStepToRepeat(List.of(enter, hidden, guarded));
     }
 
+    private GameQuest marked(int id, int scene, QuestState state) {
+        var quest = new GameQuest(main, GSON.fromJson(
+                "{\"subId\":" + id + ",\"mainId\":7036,\"acceptCond\":[],\"finishCond\":[],\"failCond\":[],\"guide\":{\"guideScene\":" + scene + "}}", QuestData.class));
+        quest.setState(state);
+        return quest;
+    }
+
+    /** The training of quest 7036 ends in scene 20398, the next talk is at the harbour. */
+    @Test
+    void aFinishedQuestCopyIsLeftOnlyWhenTheQuestGoesOnElsewhere() {
+        var training = marked(703604, 20398, QuestState.QUEST_STATE_FINISHED);
+        var harbour = marked(703642, 3, QuestState.QUEST_STATE_UNFINISHED);
+        var inside = marked(703699, 20398, QuestState.QUEST_STATE_UNFINISHED);
+        var unmarked = marked(703698, 0, QuestState.QUEST_STATE_UNFINISHED);
+        assertTrue(QuestDungeonReturn.goesOnElsewhere(List.of(training, harbour), 7036, 20398));
+        assertFalse(QuestDungeonReturn.goesOnElsewhere(List.of(training), 7036, 20398));
+        assertFalse(QuestDungeonReturn.goesOnElsewhere(List.of(training, harbour, inside), 7036, 20398));
+        assertFalse(QuestDungeonReturn.goesOnElsewhere(List.of(training, harbour, unmarked), 7036, 20398));
+    }
+
     @Test
     void leavingDuringTheHiddenStepRepeatsEntering() {
         assertSame(enter, find());

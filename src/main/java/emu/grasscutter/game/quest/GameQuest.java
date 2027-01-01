@@ -333,6 +333,7 @@ public class GameQuest {
         this.finishTime = Utils.getCurrentSeconds();
         AmberFlightExamSupport.stopWithQuest(this);
         RazorWolfQuestSupport.onQuestFinished(this);
+        QuestDungeonReturn.onStepFinished(this);
 
         this.notifyQuestListUpdate();
 

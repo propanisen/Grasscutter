@@ -3,10 +3,12 @@ package emu.grasscutter.game.quest;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.game.dungeons.enums.DungeonType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.enums.QuestState;
+import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.SceneDummyPoints;
 import java.util.Collection;
 import java.util.Comparator;
@@ -29,6 +31,8 @@ public final class QuestDungeonReturn {
                     QuestContent.QUEST_CONTENT_ENTER_MY_WORLD,
                     QuestContent.QUEST_CONTENT_ENTER_MY_WORLD_SCENE,
                     QuestContent.QUEST_CONTENT_LEAVE_SCENE);
+
+    private static final int SECONDS_BEFORE_LEAVING = 4;
 
     private QuestDungeonReturn() {}
 
@@ -65,6 +69,59 @@ public final class QuestDungeonReturn {
                 || (stealth.getState() == QuestState.QUEST_STATE_FAILED
                         && caught.getState() == QuestState.QUEST_STATE_UNFINISHED)) return entering;
         return null;
+    }
+
+    /**
+     * A copy of the open world made for a quest has no end of its own: when the quest goes on
+     * somewhere else, the player is brought out after a moment.
+     */
+    static void onStepFinished(GameQuest step) {
+        var main = step.getMainQuest();
+        var player = main == null ? null : main.getOwner();
+        var scene = player == null ? null : player.getScene();
+        if (scene == null || !isQuestCopy(scene) || Grasscutter.getGameServer() == null) return;
+        if (guideScene(step) != scene.getId()) return;
+        Grasscutter.getGameServer()
+                .getScheduler()
+                .scheduleDelayedTask(
+                        () -> {
+                            if (player.getScene() != scene
+                                    || scene.getHost() != player
+                                    || !goesOnElsewhere(
+                                            player.getQuestManager().getActiveMainQuests().stream()
+                                                    .flatMap(q -> q.getChildQuests().values().stream())
+                                                    .toList(),
+                                            main.getParentQuestId(),
+                                            scene.getId())) return;
+                            Grasscutter.getGameServer().getDungeonSystem().exitDungeon(player);
+                        },
+                        SECONDS_BEFORE_LEAVING);
+    }
+
+    private static boolean isQuestCopy(Scene scene) {
+        var dungeon = scene.getDungeonManager();
+        return dungeon != null
+                && dungeon.getDungeonData() != null
+                && dungeon.getDungeonData().getType() == DungeonType.DUNGEON_BIGWORLD_MIRROR;
+    }
+
+    /** Whether the quest has running steps, all with a marker elsewhere, and no other needs the scene. */
+    static boolean goesOnElsewhere(Collection<GameQuest> steps, int mainQuest, int sceneId) {
+        boolean goesOn = false;
+        for (var step : steps) {
+            if (step.getState() != QuestState.QUEST_STATE_UNFINISHED) continue;
+            int guide = guideScene(step);
+            if (guide == sceneId) return false;
+            if (step.getMainQuestId() != mainQuest) continue;
+            if (guide <= 0) return false;
+            goesOn = true;
+        }
+        return goesOn;
+    }
+
+    private static int guideScene(GameQuest step) {
+        var guide = step.getQuestData() == null ? null : step.getQuestData().getGuide();
+        return guide == null ? 0 : guide.getGuideScene();
     }
 
     /** Called on the quest event thread after the player arrived in their own open world. */

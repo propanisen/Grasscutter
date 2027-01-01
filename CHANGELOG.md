@@ -8,6 +8,16 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 7.2.0. The other releases and the history before are in
 [Grasscutter-old](https://github.com/propanisen/Grasscutter-old).
 
+## Unreleased
+
+### Fixed
+- **Quest domains of 7.3:** the frog bombs of the training in quest 7036 never went off, so the
+  training could not be finished. Needs the current resource pack.
+- **Quest domains of 7.3:** when the quest goes on outside, you are brought out after a few seconds
+  (not tested in the game yet).
+- **Domains:** 20 doors led back to Mondstadt, most of them of quests of 7.3. You are in front of the
+  door again now (not tested in the game yet).
+
 ## v7.3.0-18 (2027-01-01)
 
 ### Added

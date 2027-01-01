@@ -355,8 +355,9 @@ public final class DungeonSystem extends BaseGameSystem {
                 } else {
                     entry = GameData.getScenePointEntryById(prevScene, scene.getPrevScenePoint());
                 }
-                if (entry != null && entry.getPointData().getTranPos() != null) {
-                    prevPos.set(entry.getPointData().getTranPos());
+                // Twenty doors have no place to arrive at: then it is in front of the door.
+                if (entry != null && entry.getPointData().getTeleportDestination() != null) {
+                    prevPos.set(entry.getPointData().getTeleportDestination());
                 }
             }
             if (!dungeonManager.isEnded() && !dungeonManager.isFinishedSuccessfully()) {

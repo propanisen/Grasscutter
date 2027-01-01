@@ -7,9 +7,12 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.*;
+import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
+import emu.grasscutter.net.proto.OrderFinishNotifyOuterClass.OrderFinishNotify;
 import emu.grasscutter.net.proto.RechargeReqOuterClass.RechargeReq;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.ShopOuterClass.Shop;
+import emu.grasscutter.server.packet.send.PacketOrderFinishNotify;
 import emu.grasscutter.server.packet.send.PacketWindy;
 import emu.grasscutter.utils.JsonUtils;
 import java.nio.file.*;
@@ -174,5 +177,17 @@ final class GiftShopTest {
             GAME_OPTIONS.giftShop.blessingDailyPrimogems = before;
             GAME_OPTIONS.rates.rewards = rate;
         }
+    }
+
+    @Test
+    void everyPurchaseHasItsOwnNumber() throws Exception {
+        var item = ItemParam.newBuilder().setItemId(203).setCount(60).build();
+        var numbers = new HashSet<Integer>();
+        for (int i = 0; i < 3; i++) {
+            var notify = new PacketOrderFinishNotify(CrystalShop.BLESSING, item, 30);
+            numbers.add(OrderFinishNotify.parseFrom(notify.getData()).getOrderId());
+        }
+        assertEquals(3, numbers.size());
+        assertFalse(numbers.contains(0));
     }
 }

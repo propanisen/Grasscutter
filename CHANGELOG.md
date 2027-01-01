@@ -15,8 +15,8 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   training could not be finished. Needs the current resource pack.
 - **Quest domains of 7.3:** when the quest goes on outside, you are brought out after a few seconds
   (not tested in the game yet).
-- **Crystals and Blessing for Mora:** the window after a purchase opened twice, and with a controller
-  it could not be closed (not tested in the game yet).
+- **Crystals and Blessing for Mora:** the window after a purchase opened twice, could not be closed
+  with a controller, and did not open any more after the first purchase.
 - **Domains:** 20 doors led back to Mondstadt, most of them of quests of 7.3. You are in front of the
   door again now (not tested in the game yet).
 
@@ -95,7 +95,7 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 - **Quests:** hidden steps that wait for the same thing as the step in the quest log go on at its
   marker, and steps that play in a domain missing from the resource pack are skipped.
 - **Blessing of the Welkin Moon:** the daily Primogems also arrive at 4:00 for players who are online
-  at that time (not tested in the game yet, only at login). It was midnight of the server before.
+  at that time. It was midnight of the server before.
 - **World quests:** about a dozen steps went no further after their talk, for example in the hidden
   Natlan and Snezhnaya quests.
 - **Challenges in the open world:** scripts can add time, successes and failures. Some challenges

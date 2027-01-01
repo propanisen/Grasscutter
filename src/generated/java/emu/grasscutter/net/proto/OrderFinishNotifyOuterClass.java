@@ -71,6 +71,12 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
      * @return The cardProductRemainDays.
      */
     int getCardProductRemainDays();
+
+    /**
+     * <code>uint32 order_id = 8;</code>
+     * @return The orderId.
+     */
+    int getOrderId();
   }
   /**
    * Protobuf type {@code OrderFinishNotify}
@@ -207,6 +213,17 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
       return cardProductRemainDays_;
     }
 
+    public static final int ORDER_ID_FIELD_NUMBER = 8;
+    private int orderId_ = 0;
+    /**
+     * <code>uint32 order_id = 8;</code>
+     * @return The orderId.
+     */
+    @java.lang.Override
+    public int getOrderId() {
+      return orderId_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -223,6 +240,9 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
                         throws java.io.IOException {
       for (int i = 0; i < itemList_.size(); i++) {
         output.writeMessage(6, itemList_.get(i));
+      }
+      if (orderId_ != 0) {
+        output.writeUInt32(8, orderId_);
       }
       if (cardProductRemainDays_ != 0) {
         output.writeUInt32(10, cardProductRemainDays_);
@@ -243,6 +263,10 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
             }
             size += 1 * count;
           }
+      if (orderId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, orderId_);
+      }
       if (cardProductRemainDays_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, cardProductRemainDays_);
@@ -280,6 +304,8 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
           .equals(other.getProductId())) return false;
       if (getCardProductRemainDays()
           != other.getCardProductRemainDays()) return false;
+      if (getOrderId()
+          != other.getOrderId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -299,6 +325,8 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
       hash = (53 * hash) + getProductId().hashCode();
       hash = (37 * hash) + CARD_PRODUCT_REMAIN_DAYS_FIELD_NUMBER;
       hash = (53 * hash) + getCardProductRemainDays();
+      hash = (37 * hash) + ORDER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOrderId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -439,6 +467,7 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
         bitField0_ = (bitField0_ & ~0x00000001);
         productId_ = "";
         cardProductRemainDays_ = 0;
+        orderId_ = 0;
         return this;
       }
 
@@ -491,6 +520,9 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.cardProductRemainDays_ = cardProductRemainDays_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.orderId_ = orderId_;
+        }
       }
 
       @java.lang.Override
@@ -539,6 +571,9 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
         if (other.getCardProductRemainDays() != 0) {
           setCardProductRemainDays(other.getCardProductRemainDays());
         }
+        if (other.getOrderId() != 0) {
+          setOrderId(other.getOrderId());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -576,6 +611,11 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
                 }
                 break;
               } // case 50
+              case 64: {
+                orderId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 64
               case 80: {
                 cardProductRemainDays_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -941,6 +981,38 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
+      private int orderId_ ;
+      /**
+       * <code>uint32 order_id = 8;</code>
+       * @return The orderId.
+       */
+      @java.lang.Override
+      public int getOrderId() {
+        return orderId_;
+      }
+      /**
+       * <code>uint32 order_id = 8;</code>
+       * @param value The orderId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrderId(int value) {
+
+        orderId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 order_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOrderId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        orderId_ = 0;
+        onChanged();
+        return this;
+      }
+
       // @@protoc_insertion_point(builder_scope:OrderFinishNotify)
     }
 
@@ -1007,10 +1079,11 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027OrderFinishNotify.proto\032\017ItemParam.pro" +
-      "to\"h\n\021OrderFinishNotify\022\035\n\titem_list\030\006 \003" +
+      "to\"z\n\021OrderFinishNotify\022\035\n\titem_list\030\006 \003" +
       "(\0132\n.ItemParam\022\022\n\nproduct_id\030\r \001(\t\022 \n\030ca" +
-      "rd_product_remain_days\030\n \001(\rB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "rd_product_remain_days\030\n \001(\r\022\020\n\010order_id" +
+      "\030\010 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1022,7 +1095,7 @@ public final class OrderFinishNotifyOuterClass extends com.google.protobuf.Gener
     internal_static_OrderFinishNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_OrderFinishNotify_descriptor,
-        new java.lang.String[] { "ItemList", "ProductId", "CardProductRemainDays", });
+        new java.lang.String[] { "ItemList", "ProductId", "CardProductRemainDays", "OrderId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

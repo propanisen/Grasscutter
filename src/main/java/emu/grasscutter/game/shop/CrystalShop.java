@@ -197,6 +197,8 @@ public final class CrystalShop {
     }
 
     private static void finish(Player player, String productId, int crystals) {
+        // The client waits for this answer with the controller switched off.
+        player.sendPacket(new PacketRechargeRsp(productId, Retcode.RET_ORDER_FINISHED));
         player.sendPacket(
                 new PacketOrderFinishNotify(
                         productId,

@@ -171,4 +171,16 @@ class ArrivalStepsTest {
         assertNull(ArrivalSteps.sharedGoal(other, List.of(other, shown), this.index));
         assertNull(ArrivalSteps.sharedGoal(hidden, List.of(hidden), this.index));
     }
+
+    @Test
+    void aStepPlayedAgainGetsItsSignalOncePerStart() {
+        assertEquals(1, ArrivalSteps.missing(1, 0));
+        assertEquals(0, ArrivalSteps.missing(1, 2));
+        var quest = new GameQuest();
+        quest.setStartTime(100);
+        assertTrue(quest.firstArrivalSinceStart());
+        assertFalse(quest.firstArrivalSinceStart());
+        quest.setStartTime(200);
+        assertTrue(quest.firstArrivalSinceStart());
+    }
 }

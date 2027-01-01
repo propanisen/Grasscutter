@@ -22,6 +22,7 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   current resource pack.
 - **Archon Quests of 7.x:** the copy of the world that several chapters are set in could not be
   entered (dungeon 1345 and three more). Needs the current resource pack.
+- **Quests:** a step that ends at its marker ends there again when you play it a second time.
 - **Domains:** 20 doors led back to Mondstadt, most of them of quests of 7.3. You are in front of the
   door again now (not tested in the game yet).
 

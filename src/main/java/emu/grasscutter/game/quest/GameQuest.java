@@ -61,6 +61,8 @@ public class GameQuest {
 
     /** Whether a step that had started before is being set up again. */
     private transient boolean rewinding;
+    // The start for which the signal of the marker went out, see ArrivalSteps.
+    private transient long arrivalSentFor = -1;
 
     public void start() {
         if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getBeginExec())) return;
@@ -276,6 +278,13 @@ public class GameQuest {
                 getOwner().getPlayerProgress().resetCurrentProgress(String.valueOf(params[0]));
             }
         }
+    }
+
+    /** True once for every start of the step. */
+    boolean firstArrivalSinceStart() {
+        if (arrivalSentFor == startTime) return false;
+        arrivalSentFor = startTime;
+        return true;
     }
 
     public boolean isRetiredWithParent() {

@@ -314,6 +314,10 @@ public final class ArrivalSteps {
         return groups;
     }
 
+    static int missing(int needed, int counted) {
+        return Math.max(0, needed - Math.max(0, counted));
+    }
+
     /** Once a second for every player. */
     public static void onTick(Player player) {
         var scene = player.getScene();
@@ -331,7 +335,7 @@ public final class ArrivalSteps {
                     || quest.getMainQuest().isFinished()
                     || Utils.getCurrentSeconds() - quest.getStartTime() < MIN_SECONDS) continue;
             if (enemiesLeft(player, goal)) continue;
-            send(player, goal);
+            send(player, goal, quest);
         }
     }
 
@@ -348,12 +352,17 @@ public final class ArrivalSteps {
                                                 <= ENEMY_RANGE);
     }
 
-    private static void send(Player player, Goal goal) {
+    /**
+     * A step that is played again still has the count of the first time, which alone does not end it.
+     * So the event goes out once per start, with nothing added to the count.
+     */
+    private static void send(Player player, Goal goal, GameQuest quest) {
         var progress = player.getPlayerProgress();
+        boolean first = quest.firstArrivalSinceStart();
         for (var notify : goal.notifies().entrySet()) {
             var name = notify.getKey();
-            int open = notify.getValue() - Math.max(0, progress.getCurrentProgress(name));
-            if (open <= 0) continue; // sent before; the step waits for something else
+            int open = missing(notify.getValue(), progress.getCurrentProgress(name));
+            if (open == 0 && !first) continue; // the step waits for something else
             Grasscutter.getLogger()
                     .info(
                             "Quest step {} of uid {}: marker reached, sending the missing notify"
@@ -361,7 +370,7 @@ public final class ArrivalSteps {
                             goal.step(),
                             player.getUid(),
                             name);
-            progress.addToCurrentProgress(name, open);
+            if (open > 0) progress.addToCurrentProgress(name, open);
             var quests = player.getQuestManager();
             quests.queueEvent(QuestCond.QUEST_COND_LUA_NOTIFY, name, 0);
             quests.queueEvent(QuestContent.QUEST_CONTENT_LUA_NOTIFY, name, 0);

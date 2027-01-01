@@ -39,6 +39,7 @@ import emu.grasscutter.game.managers.mapmark.*;
 import emu.grasscutter.game.managers.stamina.StaminaManager;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.game.quest.ForcedQuests;
+import emu.grasscutter.game.quest.QuestDungeonReturn;
 import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.shop.ShopLimit;
@@ -2203,6 +2204,7 @@ public class Player implements PlayerHook, FieldFetch {
                             : ScriptLoader.getSceneMeta(originScene).config.born_pos);
         }
 
+        var roomRewind = QuestDungeonReturn.prepareRoomLogin(this);
         World world = new World(this);
         world.addPlayer(this);
 
@@ -2212,7 +2214,7 @@ public class Player implements PlayerHook, FieldFetch {
 
         this.doDailyReset();
 
-        getQuestManager().onLogin();
+        getQuestManager().onLogin(roomRewind);
         // Needs the quests: Ascension Quests cap the World Level.
         this.updateWorldLevel();
 

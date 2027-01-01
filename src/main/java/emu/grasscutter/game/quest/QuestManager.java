@@ -512,6 +512,10 @@ public final class QuestManager extends BasePlayerManager {
     }
 
     public void onLogin() {
+        onLogin(null);
+    }
+
+    public void onLogin(GameQuest roomRewind) {
         this.retryPendingCompletionRewards();
         if (this.isQuestingEnabled()) {
             // The sweep is what fills a fresh quest log at login; see questing.triggerAllOnLogin.
@@ -525,7 +529,13 @@ public final class QuestManager extends BasePlayerManager {
         List<GameQuest> activeSubs = new ArrayList<>(activeQuests.size());
         for (GameMainQuest quest : activeQuests) {
             try {
-                List<Position> rewindPos = quest.resumeOnLogin(); // <pos, rotation>
+                List<Position> rewindPos = null;
+                if (roomRewind != null && roomRewind.getMainQuest() == quest) {
+                    // The authored return point was already selected before creating the world.
+                    quest.rewindTo(roomRewind, false);
+                } else {
+                    rewindPos = quest.resumeOnLogin(); // <pos, rotation>
+                }
                 var activeQuest = quest.getActiveQuests();
                 if (rewindPos != null) {
                     getPlayer().getPosition().set(rewindPos.get(0));

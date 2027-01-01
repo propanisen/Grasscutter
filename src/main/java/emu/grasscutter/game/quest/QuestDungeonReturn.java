@@ -1,10 +1,13 @@
 package emu.grasscutter.game.quest;
 
 import emu.grasscutter.Grasscutter;
+import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.enums.QuestState;
+import emu.grasscutter.game.world.SceneDummyPoints;
 import java.util.Collection;
 import java.util.Comparator;
 import java.util.Objects;
@@ -28,6 +31,41 @@ public final class QuestDungeonReturn {
                     QuestContent.QUEST_CONTENT_LEAVE_SCENE);
 
     private QuestDungeonReturn() {}
+
+    /** The cathedral stealth room cannot keep its temporary state across a login. */
+    @Nullable public static GameQuest prepareRoomLogin(Player player) {
+        if (!QuestManager.isQuestingActive() || player.getSceneId() != 1005) return null;
+        var entering = interruptedLyreEntry(player.getQuestManager().getMainQuestById(375));
+        if (entering == null) return null;
+
+        // Use the same authored transmission that being caught by a guard uses.
+        var data = GameData.getTeleportDataMap().get(37504);
+        if (data == null || data.getTransmit_points() == null) return null;
+        for (var point : data.getTransmit_points()) {
+            if (point == null || point.getPoint_id() != 1 || point.getScene_id() != 1008)
+                continue;
+            var position = new SceneDummyPoints().resolve(point.getScene_id(), point.getPos());
+            if (position == null || !GameData.getSceneDataMap().containsKey(point.getScene_id()))
+                return null;
+            player.setSceneId(point.getScene_id());
+            player.getPosition().set(position);
+            return entering;
+        }
+        return null;
+    }
+
+    @Nullable static GameQuest interruptedLyreEntry(GameMainQuest main) {
+        if (main == null || main.getParentQuestId() != 375 || main.isFinished()) return null;
+        var entering = main.getChildQuestById(37502);
+        var stealth = main.getChildQuestById(37503);
+        var caught = main.getChildQuestById(37504);
+        if (entering == null || stealth == null || caught == null
+                || entering.getState() != QuestState.QUEST_STATE_FINISHED) return null;
+        if (stealth.getState() == QuestState.QUEST_STATE_UNFINISHED
+                || (stealth.getState() == QuestState.QUEST_STATE_FAILED
+                        && caught.getState() == QuestState.QUEST_STATE_UNFINISHED)) return entering;
+        return null;
+    }
 
     /** Called on the quest event thread after the player arrived in their own open world. */
     static void onOpenWorld(QuestManager quests) {

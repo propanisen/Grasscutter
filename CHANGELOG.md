@@ -52,8 +52,9 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 ### Fixed
 - **Login:** "The game has been updated. Please log in again" came at every login on servers without
   the optional Windows hotfix data, with new and existing accounts. Broken since v7.3.0-17.
-- **Quest domains of 7.3:** the training with the frog bombs (quest 7036) can be played to its end.
-  Needs the current resource pack.
+- **Quest domains of 7.3:** both trainings (quests 7036 and 77262) can be played to their end. In the
+  second one the shots to dodge are missing, it ends after 30 seconds. Needs the current resource
+  pack.
 - **Abilities of 7.3:** the abilities of objects, monsters and characters are those of the released
   game version; part of them was older or missing. Needs the current resource pack.
 - **Domains:** Fane of Panjvahe, Somalata Inland Sea and Purification Spring can be completed; all

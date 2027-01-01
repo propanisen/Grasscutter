@@ -185,24 +185,10 @@ remain with the distribution.
 
 ## Credits
 
-This server continues **AstaPS** by MeChen618 and its contributors, which is based on the original
-**Grasscutter**; reference projects were **LunaGC** and **HunkyMeow**. Protocol definitions are
-sourced from **Shizuki♡**.
-
-The rules and cards of the card game come from **genius-invokation** by Piovium Labs and its
-contributors, under the GNU AGPL v3 or later (packages `@gi-tcg/core` and `@gi-tcg/data`). They run
-in the V8 engine through **Javet** (Apache License 2.0). How `rules.js` is built, with a list of
-everything inside, is in [tools/card-game-rules](tools/card-game-rules/README.md).
-
-The client patch, [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal),
-continues work by [capyb2222](https://github.com/capyb2222/animegamepatch),
-[KitsukiDev](https://github.com/KitsukiDev/hk4e-patch-universal),
-[oureveryday](https://github.com/oureveryday/) and the original hk4e-patch by
-[xeondev](https://git.xeondev.com/reversedrooms/hk4e-patch).
-
-The history up to v7.3.0-13, with every author, is kept in
-[Grasscutter-old](https://github.com/propanisen/Grasscutter-old), and so are the older releases.
-The first commit of this repository names the authors whose work it carries.
+- **Server:** continues AstaPS by MeChen618 and contributors, based on the original Grasscutter.
+  References: LunaGC and HunkyMeow. Protocol definitions: Shizuki♡.
+- **Card game:** genius-invokation by Piovium Labs and contributors (AGPL-3.0 or later), run with
+  Javet (Apache-2.0). [Details](tools/card-game-rules/README.md)
 
 ---
 

@@ -29,6 +29,8 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
   as soon as you got there, now you have to win them. Needs the current resource pack.
 - **World Quests:** twelve fights, most of them against the Fatui, ended as soon as you got there. The
   enemies come with the step now and have to be beaten. Needs the current resource pack.
+- **Enemies:** a whole group of enemies sometimes did not appear, mostly shortly after the server
+  started. A fight of a quest could not be won then.
 - **Snezhnaya:** near Old Kitezhgrad the whole view turned black after a few seconds and stayed black
   in other regions too. Needs the current resource pack.
 - **Domains:** 20 doors led back to Mondstadt, most of them of quests of 7.3. You are in front of the

@@ -98,15 +98,23 @@ public class AbilityData {
         return modifiers == null ? 0 : modifiers.size();
     }
 
-    private boolean _initialized = false;
+    private volatile boolean _initialized = false;
 
+    /**
+     * Scenes load their groups on several threads, and all entities share this data. Whoever comes
+     * second has to wait, half-prepared data made the monsters of a whole group fail to appear.
+     */
     public void initialize() {
         if (_initialized) return;
-        _initialized = true;
 
-        initializeMixins();
-        initializeModifiers();
-        initializeActions();
+        synchronized (this) {
+            if (_initialized) return;
+
+            initializeMixins();
+            initializeModifiers();
+            initializeActions();
+            _initialized = true;
+        }
     }
 
     private void initializeActions() {

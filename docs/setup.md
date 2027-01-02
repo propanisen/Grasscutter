@@ -175,6 +175,7 @@ starting with Venti, together with the standard and beginner banners. Switch it 
   "enabled": true,
   "start": "",
   "weeks": 1,
+  "hours": 0,
   "loop": true,
   "chronicle": true,
   "weaponBanners": false
@@ -184,7 +185,12 @@ starting with Venti, together with the standard and beginner banners. Switch it 
 The banners come from `Banners.rotation.json` in the server jar, which then takes the place of
 `Banners.json`. Banners with the same `beginTime` form one phase, such as a character banner and
 its weapon banner. The phases keep the order of their `beginTime`; the
-dates themselves no longer matter. From `start` on, each phase runs for `weeks` weeks. Leave
+dates themselves no longer matter. From `start` on, each phase runs for `weeks` weeks plus
+`hours` hours. Either can be omitted or set to zero. For example, `hours: 84` with no weeks
+gives a three-and-a-half-day phase, and `weeks: 1, hours: 24` gives eight days. Non-positive
+values contribute nothing; if both are absent or non-positive the duration is one week, as before.
+These are elapsed hours, independent of daylight saving time. Changing a duration in an existing
+rotation recalculates the current phase from the saved start time. Leave
 `start` empty and the server fills in the day it first runs with the rotation on (04:00 UTC), so
 a new server always begins with the first banner; or set a time such as `2026-12-02T04:00:00Z`. After the
 last phase the rotation starts over, or with `loop: false` it stays on the last phase. The

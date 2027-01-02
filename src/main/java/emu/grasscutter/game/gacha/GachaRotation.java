@@ -10,8 +10,8 @@ import java.util.TreeSet;
  *
  * <p>Event banners that start at the same {@code beginTime} form one phase, as a character banner
  * and its weapon banner do. The phases keep the order of their {@code beginTime}; their dates only
- * give that order. From {@link BannerRotationOptions#start} on, each phase runs for {@link
- * BannerRotationOptions#weeks} weeks, the same for every player. After the last phase the rotation
+ * give that order. From {@link BannerRotationOptions#start} on, each phase runs for the configured
+ * weeks plus hours (one week by default), the same for every player. After the last phase the rotation
  * starts over, or stays on the last phase when {@link BannerRotationOptions#loop} is off.
  */
 final class GachaRotation {
@@ -101,6 +101,8 @@ final class GachaRotation {
     }
 
     private static long period(BannerRotationOptions options) {
-        return Math.max(1, options.weeks) * WEEK;
+        long duration =
+                Math.max(0, options.weeks) * WEEK + Math.max(0, options.hours) * 3600L;
+        return duration > 0 ? duration : WEEK;
     }
 }

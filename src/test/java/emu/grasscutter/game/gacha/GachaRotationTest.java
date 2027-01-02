@@ -55,6 +55,52 @@ class GachaRotationTest {
     }
 
     @Test
+    void durationCanBeWeeksHoursOrBoth() {
+        GachaRotation.load(List.of(venti, ventiWeapons, klee));
+        assertDuration("{\"weeks\":2}", 2 * WEEK);
+        assertDuration("{\"hours\":84}", 84L * 3600);
+        assertDuration("{\"weeks\":0,\"hours\":24}", 24L * 3600);
+        assertDuration("{\"weeks\":1,\"hours\":24}", WEEK + 24L * 3600);
+    }
+
+    @Test
+    void missingAndNonPositiveDurationsKeepTheOneWeekDefault() {
+        GachaRotation.load(List.of(venti, ventiWeapons, klee));
+        assertDuration("{}", WEEK);
+        assertDuration("{\"weeks\":0,\"hours\":0}", WEEK);
+        assertDuration("{\"weeks\":-1}", WEEK);
+        assertDuration("{\"weeks\":1,\"hours\":-24}", WEEK);
+        assertDuration("{\"weeks\":-1,\"hours\":84}", 84L * 3600);
+    }
+
+    @Test
+    void aLargeDurationDoesNotOverflowAnInt() {
+        GachaRotation.load(List.of(venti, klee));
+        var options = options(true);
+        options.weeks = Integer.MAX_VALUE;
+        options.hours = Integer.MAX_VALUE;
+        assertTrue(GachaRotation.isActive(venti, options, START + WEEK));
+        assertEquals(Integer.MAX_VALUE, GachaRotation.window(options, START)[1]);
+    }
+
+    private void assertDuration(String json, long duration) {
+        var options = GSON.fromJson(json, BannerRotationOptions.class);
+        options.enabled = true;
+        options.start = Instant.ofEpochSecond(START).toString();
+        assertTrue(GachaRotation.isActive(ventiWeapons, options, START + duration - 1));
+        assertFalse(GachaRotation.isActive(klee, options, START + duration - 1));
+        assertTrue(GachaRotation.isActive(klee, options, START + duration));
+        assertFalse(GachaRotation.isActive(venti, options, START + duration));
+        assertArrayEquals(
+                new int[] {(int) (START + duration), (int) (START + 2 * duration - 1)},
+                GachaRotation.window(options, START + duration));
+        assertTrue(GachaRotation.isActive(venti, options, START + 2 * duration));
+        options.loop = false;
+        assertTrue(GachaRotation.isActive(klee, options, START + 2 * duration));
+        assertEquals(Integer.MAX_VALUE, GachaRotation.window(options, START + duration)[1]);
+    }
+
+    @Test
     void onlyEventBannersWithADateRotateAndOnlyWhenSwitchedOn() {
         assertTrue(GachaRotation.rotates(venti, options(true)));
         assertTrue(GachaRotation.rotates(ventiWeapons, options(true)));

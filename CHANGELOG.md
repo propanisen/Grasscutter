@@ -6,7 +6,7 @@ are listed under **Unreleased**.
 
 The list starts with v7.3.0-13, together with v7.2.0-31.3, the last release for game version 7.2.0.
 
-## Unreleased
+## v7.3.0-19 (2027-01-02)
 
 ### Added
 - **Banner rotation:** `hours` sets the length of a phase in hours, alone or on top of `weeks`, for

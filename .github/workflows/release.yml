@@ -73,9 +73,8 @@ jobs:
 
           **Updating an existing install:** stop the server and run \`./ServerUpdate.sh\` (Windows:
           \`ServerUpdate.cmd\`) in the server folder. It keeps \`config.json\`, your changed \`data/\`
-          files and the database, backs up the old files and updates the resource pack. Coming from
-          v7.3.0-7 or older, download \`ServerUpdate.sh\` or \`ServerUpdate.cmd\` from this release
-          into the server folder first. Details: [Updating](https://github.com/propanisen/Grasscutter/blob/main/docs/setup.md#updating).
+          files and the database, backs up the old files and updates the resource pack.
+          Details: [Updating](https://github.com/propanisen/Grasscutter/blob/main/docs/setup.md#updating).
 
           You also need Java 21, MongoDB and the resource pack from
           [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource) in \`resources/\`.

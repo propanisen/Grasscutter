@@ -111,13 +111,7 @@ You need Java 21, MongoDB, the resource pack and a patched 7.3.0 game client.
 
 **Updating:** stop the server and run `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`). It
 fetches the newest release, backs up the old files, keeps `config.json`, your changed `data/` files
-and the database, and updates the resource pack.
-
-> [!IMPORTANT]
-> **Coming from v7.3.0-7 or older?** Your server folder has no update script yet, and `git pull`
-> does not bring it (a server from the release zip is not a git folder). Get it once with the
-> one-line command in [Updating](docs/setup.md#first-time-coming-from-v730-7-or-older), then run
-> it. `start.sh` is now called `ServerStart.sh`.
+and the database, and updates the resource pack. Details: [Updating](docs/setup.md#updating).
 
 **Coming from 7.2.0?** Accounts and save data carry over: back up the database, replace the jar
 and the start scripts, keep the rest. Step by step, with going back:

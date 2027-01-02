@@ -27,7 +27,7 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 - **Quests:** a step that ends at its marker ends there again when you play it a second time.
 - **Legend Quests:** the Mountain King attacked before his step had started. Two more fights ended
   as soon as you got there, now you have to win them. Needs the current resource pack.
-- **World Quests:** twelve fights, most of them against the Fatui, ended as soon as you got there. The
+- **World Quests:** eleven fights, most of them against the Fatui, ended as soon as you got there. The
   enemies come with the step now and have to be beaten. Needs the current resource pack.
 - **Enemies:** a whole group of enemies sometimes did not appear, mostly shortly after the server
   started. A fight of a quest could not be won then.

@@ -10,12 +10,15 @@ import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.ServerClock;
 import java.io.IOException;
 import java.nio.file.Files;
+import java.time.*;
+import java.time.temporal.ChronoUnit;
 import java.util.*;
 
 /**
  * Serves one Spiral Abyss rotation at a time.
  *
- * <p>By default the server advances one schedule per day (at {@link #ROTATION_HOUR}) and loops
+ * <p>When rotation is enabled, the default cadence advances one schedule per day (at
+ * {@link #ROTATION_HOUR}) and loops
  * through every schedule in the excel. A schedule names twelve floors, each floor three chambers,
  * each chamber a dungeon, and each dungeon a scene; if that scene has no group scripts the chamber
  * opens onto an empty room. {@link #getPlayableSchedules()} still reports which ones can actually
@@ -24,6 +27,10 @@ import java.util.*;
 public class TowerSystem extends BaseGameSystem {
     /** Schedule ids already reported as missing, so each is named once rather than per lookup. */
     private static final java.util.Set<Integer> MISSING_SCHEDULES_REPORTED =
+            java.util.concurrent.ConcurrentHashMap.newKeySet();
+
+    /** Invalid reset options already reported, to avoid logging on every request. */
+    private static final Set<String> INVALID_RESET_OPTIONS_REPORTED =
             java.util.concurrent.ConcurrentHashMap.newKeySet();
 
     /** Daily rotation rolls over at this hour (server local time). */
@@ -203,6 +210,11 @@ public class TowerSystem extends BaseGameSystem {
     }
 
     ScheduleWindow getScheduleWindow(Date now) {
+        var period = configuredPeriod(now);
+        return period == null ? nativeScheduleWindow(now) : period.window();
+    }
+
+    private ScheduleWindow nativeScheduleWindow(Date now) {
         if (!isRotating() && towerScheduleConfig != null) {
             var start = towerScheduleConfig.getScheduleStartTime();
             var end = towerScheduleConfig.getNextScheduleChangeTime();
@@ -223,6 +235,112 @@ public class TowerSystem extends BaseGameSystem {
 
         var start = periodStart(now);
         return new ScheduleWindow(start.getTime(), periodEnd(start).getTime());
+    }
+
+    private record ResetPeriod(ScheduleWindow window, long ordinal) {}
+
+    private static ResetPeriod invalidReset(String reason) {
+        if (INVALID_RESET_OPTIONS_REPORTED.add(reason)) {
+            Grasscutter.getLogger()
+                    .warn("Invalid tower reset configuration ({}); using native cadence.", reason);
+        }
+        return null;
+    }
+
+    /**
+     * A single period drives both the reset window and the optional layout rotation. Weeks and
+     * months follow the local calendar; hours are elapsed time from the anchor instant.
+     */
+    private ResetPeriod configuredPeriod(Date now) {
+        var options = GAME_OPTIONS.tower;
+        var unit =
+                options.resetUnit == null ? "" : options.resetUnit.trim().toLowerCase(Locale.ROOT);
+        if (unit.isEmpty()) return null;
+        int interval = options.resetInterval;
+        if (interval <= 0) return invalidReset("resetInterval must be positive");
+
+        var defaultAnchor =
+                switch (unit) {
+                    case "months" -> LocalDateTime.of(1970, 1, MONTHLY_RESET_DAY, ROTATION_HOUR, 0);
+                    case "weeks" -> LocalDateTime.of(1970, 1, 5, ROTATION_HOUR, 0);
+                    case "hours" -> LocalDateTime.of(1970, 1, 1, ROTATION_HOUR, 0);
+                    default -> null;
+                };
+        if (defaultAnchor == null) return invalidReset("unknown resetUnit");
+
+        try {
+            var anchor =
+                    options.resetStart == null || options.resetStart.isBlank()
+                            ? defaultAnchor
+                            : LocalDateTime.parse(options.resetStart.trim());
+            if (anchor.getNano() != 0) return invalidReset("resetStart must use whole seconds");
+            var zone = ServerClock.zone();
+            var anchorInstant = anchor.atZone(zone).toInstant();
+            var instant = now.toInstant();
+            // A future start activates the custom cadence at that boundary, not on restart.
+            if (anchorInstant.isAfter(instant)) {
+                if (!supportedWindow(
+                        anchorInstant, resetBoundary(anchor, unit, interval, 1, zone))) {
+                    return invalidReset("reset window outside supported timestamp range");
+                }
+                var nativeWindow = nativeScheduleWindow(now);
+                var activation = Date.from(anchorInstant);
+                if (nativeWindow.startTime().before(activation)
+                        && nativeWindow.endTime().after(activation)) {
+                    nativeWindow = new ScheduleWindow(nativeWindow.startTime(), activation);
+                }
+                return new ResetPeriod(nativeWindow, periodOrdinal(periodStart(now)));
+            }
+
+            var localNow = instant.atZone(zone).toLocalDateTime();
+            long ordinal =
+                    switch (unit) {
+                        case "months" ->
+                                Math.floorDiv(
+                                        ChronoUnit.MONTHS.between(
+                                                YearMonth.from(anchor), YearMonth.from(localNow)),
+                                        interval);
+                        case "weeks" ->
+                                Math.floorDiv(
+                                        ChronoUnit.DAYS.between(
+                                                anchor.toLocalDate(), localNow.toLocalDate()),
+                                        7L * interval);
+                        default ->
+                                Math.floorDiv(
+                                        Duration.between(anchorInstant, instant).getSeconds(),
+                                        3600L * interval);
+                    };
+
+            var start = resetBoundary(anchor, unit, interval, ordinal, zone);
+            if (start.isAfter(instant)) {
+                start = resetBoundary(anchor, unit, interval, --ordinal, zone);
+            }
+            var end = resetBoundary(anchor, unit, interval, ordinal + 1, zone);
+            if (!supportedWindow(start, end)) {
+                return invalidReset("reset window outside supported timestamp range");
+            }
+            return new ResetPeriod(new ScheduleWindow(Date.from(start), Date.from(end)), ordinal);
+        } catch (DateTimeException | ArithmeticException e) {
+            return invalidReset("malformed resetStart or out-of-range reset interval");
+        }
+    }
+
+    /** Schedule timestamps are passed to the client as 32-bit epoch seconds. */
+    private static boolean supportedWindow(Instant start, Instant end) {
+        return start.isBefore(end)
+                && start.getEpochSecond() >= 0
+                && end.getEpochSecond() <= Integer.MAX_VALUE;
+    }
+
+    /** Calculate each boundary from the original anchor, never from a clamped or shifted date. */
+    private static Instant resetBoundary(
+            LocalDateTime anchor, String unit, int interval, long ordinal, ZoneId zone) {
+        long offset = Math.multiplyExact(ordinal, (long) interval);
+        return switch (unit) {
+            case "months" -> anchor.plusMonths(offset).atZone(zone).toInstant();
+            case "weeks" -> anchor.plusWeeks(offset).atZone(zone).toInstant();
+            default -> anchor.atZone(zone).toInstant().plusSeconds(Math.multiplyExact(offset, 3600L));
+        };
     }
 
     /** Longest TowerSchedule.json window still taken as one period (a bit over a month). */
@@ -264,6 +382,10 @@ public class TowerSystem extends BaseGameSystem {
     // endregion
 
     public TowerScheduleData getCurrentTowerScheduleData() {
+        return getCurrentTowerScheduleData(new Date());
+    }
+
+    TowerScheduleData getCurrentTowerScheduleData(Date now) {
         // A pinned id is served as asked, playable or not - that is what pinning is for.
         int pinned = GAME_OPTIONS.tower.scheduleId;
         if (pinned > 0) {
@@ -276,8 +398,9 @@ public class TowerSystem extends BaseGameSystem {
         if (isRotating()) {
             var pool = getRotationPool();
             if (!pool.isEmpty()) {
-                int index =
-                        (int) Math.floorMod(periodOrdinal(periodStart(new Date())), pool.size());
+                var period = configuredPeriod(now);
+                long ordinal = period == null ? periodOrdinal(periodStart(now)) : period.ordinal();
+                int index = Math.floorMod(ordinal, pool.size());
                 var data = GameData.getTowerScheduleDataMap().get(pool.get(index).intValue());
                 if (data != null) return data;
             }

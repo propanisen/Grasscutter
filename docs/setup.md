@@ -151,10 +151,45 @@ example `4` and `8`; `0` uses `rates.rewards`.
 
 ### Server time zone
 
-Daily, weekly and monthly changes (commissions, shops, bosses, Spiral Abyss, Imaginarium Theater,
-card game, teapot) happen at 4:00. `server.game.gameOptions.serverTimeZone` says in which time zone
+By default, daily, weekly and monthly changes (commissions, shops, bosses, Spiral Abyss,
+Imaginarium Theater, card game, teapot) happen at 4:00. `server.game.gameOptions.serverTimeZone` says in which time zone
 (default `Asia/Shanghai`): for example `UTC+1` for Europe, `UTC-5` for America, or a name with
 daylight saving time such as `Europe/Berlin`. Countdowns in the game follow it.
+
+### Spiral Abyss reset
+
+The default reset cadence is unchanged: the chosen (pinned or newest playable) schedule resets
+on its resource-defined window or, otherwise, the 16th of each month at 04:00. Automatic rotation
+(`tower.rotate: true`, without a pinned schedule) changes the layout daily at 04:00.
+
+To override the cadence, set the following fields in `server.game.gameOptions.tower`, for example:
+
+```json
+"resetUnit": "weeks",
+"resetInterval": 2,
+"resetStart": "2027-01-04T04:00"
+```
+
+This resets every two weeks on Monday at 04:00 in `serverTimeZone`. With rotation enabled, the
+next playable layout is selected at each reset. A pinned schedule stays pinned; otherwise
+`rotate: false` keeps the newest playable layout.
+
+Use `"months"`, `"weeks"` or `"hours"` for `resetUnit` and a positive whole number for
+`resetInterval`. Months and weeks follow the local calendar; a monthly anchor on the 31st
+uses the last day of a shorter month without drifting in subsequent months. Hours are elapsed
+time (84 hours is 3.5 days), so a 24-hour interval can move by an hour on the local clock
+after a daylight saving transition. Calendar gaps move forward by the gap; repeated local
+times use the earlier offset.
+
+The optional `resetStart` is the first reset, written as an ISO local date and time in
+`serverTimeZone`. Before a future start, native cadence remains active; at the start the
+configured cadence takes over (rotating layouts begin at the first entry of the rotation pool).
+An empty start uses a fixed anchor at 04:00: January 16, 1970 for months, Monday January 5,
+1970 for weeks, or January 1, 1970 for hours. This keeps the phase stable across restarts.
+An empty unit keeps the native cadence; malformed or out-of-range settings also fall back
+to native with a warning. The custom window must fit the supported 32-bit timestamp range.
+An active custom cadence overrides resource-defined windows. Changing an established interval,
+anchor or time zone can begin a new progress period immediately.
 
 ### Story Keys
 

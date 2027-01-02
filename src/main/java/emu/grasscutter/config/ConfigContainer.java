@@ -741,7 +741,7 @@ public class ConfigContainer {
 
         public static class TowerOptions {
             /**
-             * Which rotation to serve, or 0 to rotate on the 1st and the 16th like the game does.
+             * Which rotation to serve, or 0 for automatic selection.
              *
              * <p>Only rotations this server can actually build are ever chosen: a rotation whose
              * floors point at dungeon scenes with no group scripts would open onto empty rooms, so
@@ -750,12 +750,21 @@ public class ConfigContainer {
             public int scheduleId = 0;
 
             /**
-             * Cycle through rotations on the 1st and the 16th instead of always serving the newest.
+             * Cycle through rotations at each reset instead of always serving the newest.
              *
              * <p>Off by default: the newest rotation this server can build is the closest it gets
              * to the live game, and rotating only ever moves backwards from it.
              */
             public boolean rotate = false;
+
+            /** Reset unit: "months", "weeks", "hours", or empty for the native cadence. */
+            public String resetUnit = "";
+
+            /** Number of reset units in each period. */
+            public int resetInterval = 1;
+
+            /** First reset in serverTimeZone (ISO local date and time); empty uses a fixed anchor. */
+            public String resetStart = "";
 
             /** How many of the newest playable rotations to cycle through. 0 uses every one. */
             public int rotationPool = 12;

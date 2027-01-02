@@ -22,8 +22,7 @@ The list starts with v7.3.0-13, together with v7.2.0-31.3, the last release for 
 ### Fixed
 - **Quest domains of 7.3:** the frog bombs of the training in quest 7036 never went off, so the
   training could not be finished. Needs the current resource pack.
-- **Quest domains of 7.3:** when the quest goes on outside, you are brought out after a few seconds
-  (not tested in the game yet).
+- **Quest domains of 7.3:** when the quest goes on outside, you are brought out after a few seconds.
 - **Crystals and Blessing for Mora:** the window after a purchase opened twice, could not be closed
   with a controller, and did not open any more after the first purchase.
 - **Archon Quests:** many scenes of the newer chapters play now instead of being skipped. Steps that

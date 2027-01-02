@@ -6,10 +6,6 @@ The focus is **the story**: quests, cutscenes and the world should work from the
 progress is kept across sessions. Bugs found while playing are fixed here, with a test for each
 fix where possible.
 
-> [!NOTE]
-> **We have moved.** This is the new home of the project. The address is the same as before, so
-> your update script and GCLauncher keep working and there is nothing you need to do.
-
 > [!WARNING]
 > 7.3 support is still in progress and many things are missing or broken. See what works below.
 

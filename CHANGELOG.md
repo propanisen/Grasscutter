@@ -4,19 +4,18 @@ Changes per release of Grasscutter. Release tags are `v<game version>-N`, for ex
 `v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
 are listed under **Unreleased**.
 
-This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last release for game version
-7.2.0. The other releases and the history before are in
-[Grasscutter-old](https://github.com/propanisen/Grasscutter-old).
+The list starts with v7.3.0-13, together with v7.2.0-31.3, the last release for game version 7.2.0.
 
 ## Unreleased
 
 ### Added
 - **Banner rotation:** `hours` sets the length of a phase in hours, alone or on top of `weeks`, for
   example 84 for three and a half days. See [setup.md](docs/setup.md#wish-banners) (not tested in the
-  game yet).
+  game yet). Added by @snidlin in [#9](https://github.com/propanisen/Grasscutter/pull/9).
 - **Spiral Abyss:** `tower.resetUnit`, `resetInterval` and `resetStart` set how often the Abyss resets,
   in months, weeks or hours. Without them nothing changes. See
-  [setup.md](docs/setup.md#spiral-abyss-reset) (not tested in the game yet).
+  [setup.md](docs/setup.md#spiral-abyss-reset) (not tested in the game yet). Added by @snidlin in
+  [#10](https://github.com/propanisen/Grasscutter/pull/10).
 
 ### Fixed
 - **Quest domains of 7.3:** the frog bombs of the training in quest 7036 never went off, so the

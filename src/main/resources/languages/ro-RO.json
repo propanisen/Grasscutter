@@ -131,6 +131,7 @@
       "invalid": "UID invalid.",
       "exists": "Un cont cu acest nume de utilizator și/sau UID există deja.",
       "create": "Cont creat cu UID %s.",
+      "create_no_uid": "Contul %s a fost creat. Primește UID-ul la prima conectare.",
       "delete": "Cont șters.",
       "no_account": "Contul nu a fost găsit.",
       "description": "Modificați conturile de utilizator"

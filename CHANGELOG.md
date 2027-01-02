@@ -10,12 +10,14 @@ The list starts with v7.3.0-13, together with v7.2.0-31.3, the last release for 
 
 ### Added
 - **Banner rotation:** `hours` sets the length of a phase in hours, alone or on top of `weeks`, for
-  example 84 for three and a half days. See [setup.md](docs/setup.md#wish-banners) (not tested in the
-  game yet). Added by @snidlin in [#9](https://github.com/propanisen/Grasscutter/pull/9).
+  example 84 for three and a half days. See [setup.md](docs/setup.md#wish-banners). Added by @snidlin in [#9](https://github.com/propanisen/Grasscutter/pull/9).
 - **Spiral Abyss:** `tower.resetUnit`, `resetInterval` and `resetStart` set how often the Abyss resets,
   in months, weeks or hours. Without them nothing changes. See
-  [setup.md](docs/setup.md#spiral-abyss-reset) (not tested in the game yet). Added by @snidlin in
+  [setup.md](docs/setup.md#spiral-abyss-reset). Added by @snidlin in
   [#10](https://github.com/propanisen/Grasscutter/pull/10).
+- **Updating:** the server adds every option your `config.json` does not have yet at the first start,
+  also those of earlier releases. They change nothing until you edit them. Your own settings stay, and
+  the file before is kept as `config.json.old`.
 
 ### Fixed
 - **Quest domains of 7.3:** the frog bombs of the training in quest 7036 never went off, so the
@@ -40,6 +42,10 @@ The list starts with v7.3.0-13, together with v7.2.0-31.3, the last release for 
   started. A fight of a quest could not be won then.
 - **Snezhnaya:** near Old Kitezhgrad the whole view turned black after a few seconds and stayed black
   in other regions too. Needs the current resource pack.
+- **First server start:** two red error lines are gone that were no real errors. Thai server texts are
+  loaded now, their file comes in two parts.
+- **Console:** `account create` without a UID said "UID 0". It now says that the account gets its UID
+  at the first login.
 - **Domains:** 20 doors led back to Mondstadt, most of them of quests of 7.3. You are in front of the
   door again now (not tested in the game yet).
 

@@ -131,6 +131,7 @@
       "invalid": "無效的 UID。",
       "exists": "帳號已存在。",
       "create": "已建立帳號，UID 為 %s。",
+      "create_no_uid": "已建立帳號 %s。首次登入時會分配 UID。",
       "delete": "帳號已刪除。",
       "no_account": "帳號不存在。",
       "description": "建立或刪除帳號。"

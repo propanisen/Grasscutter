@@ -490,7 +490,9 @@ It asks GitHub for the newest release and does the rest:
 the pack (`resources/Server/`). With an older pack they are missing, so replace a pack from a zip by
 hand at every update. The old copies in `data/` can be deleted; the server names them at the start.
 
-`config.json`, the database, `plugins/` and keys are never touched. `./ServerUpdate.sh --check`
+The script never touches `config.json`, the database, `plugins/` and keys. When a release has new
+options, the server adds them to `config.json` at its next start, with values that change nothing,
+and keeps the file before as `config.json.old`. `./ServerUpdate.sh --check`
 (Windows: `ServerUpdate.cmd -Check`) only says whether a newer release exists; `--yes` (`-Yes`)
 skips the questions. To go back, copy the files from the backup folder into the server folder.
 

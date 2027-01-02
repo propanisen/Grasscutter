@@ -131,6 +131,7 @@
       "invalid": "无效的 UID。",
       "exists": "具有此用户名和/或 UID 的账号已存在。",
       "create": "已创建 UID 为 %s 的账号。",
+      "create_no_uid": "已创建账号 %s。首次登录时会分配 UID。",
       "delete": "账号已删除。",
       "no_account": "账号不存在。",
       "description": "创建或删除账号"

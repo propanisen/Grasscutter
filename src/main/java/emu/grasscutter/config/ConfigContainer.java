@@ -8,6 +8,8 @@ import com.google.gson.annotations.SerializedName;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.utils.*;
 import emu.grasscutter.utils.logging.SilentErrors;
+import java.io.IOException;
+import java.nio.file.StandardCopyOption;
 import java.util.*;
 import lombok.NoArgsConstructor;
 
@@ -40,9 +42,10 @@ public class ConfigContainer {
      * Version 18 - 'gameOptions.mapFogEnabled' controls exploration fog (enabled by default).
      * Version 19 - 'server.logging' chooses the log mode and areas at startup.
      * Version 20 - 'gameOptions.storyKeys' keeps every player's Story Keys filled up.
+     * Version 21 - 'bannerRotation.hours', 'tower.resetUnit', 'resetInterval' and 'resetStart'.
      */
-    private static int version() {
-        return 20;
+    static int version() {
+        return 21;
     }
 
     /**
@@ -134,6 +137,15 @@ public class ConfigContainer {
         var latest = version();
 
         if (existing == latest && !oldTexts) return;
+
+        try { // The file is written anew below: keep the one before.
+            var file = Grasscutter.configFile.toPath().toAbsolutePath();
+            java.nio.file.Files.copy(
+                    file, file.resolveSibling("config.json.old"), StandardCopyOption.REPLACE_EXISTING);
+        } catch (IOException exception) {
+            Grasscutter.getLogger().warn("No copy of config.json was made, it is not updated.", exception);
+            return;
+        }
 
         // Create a new configuration instance.
         var updated = new ConfigContainer();

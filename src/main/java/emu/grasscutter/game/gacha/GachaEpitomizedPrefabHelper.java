@@ -6,6 +6,7 @@ package emu.grasscutter.game.gacha;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.DataLoader;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.utils.FileUtils;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import java.util.List;
@@ -43,6 +44,8 @@ public class GachaEpitomizedPrefabHelper {
     public static synchronized void load() {
         SKINS.clear();
         try {
+            // The file is optional, so a server without it is no error.
+            if (FileUtils.getDataPathTsjJsonTsv("GachaEpitomizedPrefabMap", false) == null) return;
             List<PrefabEntry> entries =
                     DataLoader.loadTableToList("GachaEpitomizedPrefabMap", PrefabEntry.class);
             if (entries == null || entries.isEmpty()) {

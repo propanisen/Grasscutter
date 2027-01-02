@@ -131,6 +131,7 @@
       "invalid": "Błędne UID gracza.",
       "exists": "Konto o tej nazwie użytkownika i/lub UID już istnieje.",
       "create": "Stworzono konto z UID %s.",
+      "create_no_uid": "Stworzono konto %s. Otrzyma UID przy pierwszym logowaniu.",
       "delete": "Konto zostało usunięte.",
       "no_account": "Nie znaleziono konta.",
       "description": "Twórz lub usuń konta."

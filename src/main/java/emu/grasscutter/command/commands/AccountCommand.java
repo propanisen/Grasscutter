@@ -276,9 +276,12 @@ public final class AccountCommand implements CommandHandler {
         if (passwordHash != null) account.setPassword(passwordHash);
         // New console-created accounts use the same default permissions as autoCreate.
         account.save();
+        int reserved = account.getReservedPlayerUid();
         CommandOutput.sendMessage(
                 sender,
-                translate(sender, "commands.account.create", account.getReservedPlayerUid()));
+                reserved > 0
+                        ? translate(sender, "commands.account.create", reserved)
+                        : translate(sender, "commands.account.create_no_uid", username));
     }
 
     private String hashPassword(Player sender, String password) {

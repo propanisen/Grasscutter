@@ -131,6 +131,7 @@
       "invalid": "UID invalide.",
       "exists": "Un compte avec ce nom d'utilisateur et/ou UID existe déjà.",
       "create": "Compte créé avec l'UID %s.",
+      "create_no_uid": "Compte %s créé. Il reçoit son UID à la première connexion.",
       "delete": "Compte supprimé.",
       "no_account": "Compte introuvable.",
       "description": "Modifie les comptes utilisateurs"

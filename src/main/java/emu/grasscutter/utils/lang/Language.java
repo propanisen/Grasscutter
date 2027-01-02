@@ -24,7 +24,7 @@ import lombok.EqualsAndHashCode;
 public final class Language {
     private static final Map<String, Language> cachedLanguages = new ConcurrentHashMap<>();
     // Bumped so the caches written before names were filled in are thrown away once.
-    private static final int TEXTMAP_CACHE_VERSION = 0x9CCACE07;
+    private static final int TEXTMAP_CACHE_VERSION = 0x9CCACE08;
     private static final Pattern textMapKeyValueRegex = Pattern.compile("\"(\\d+)\": \"(.+)\"");
     private static final Path TEXTMAP_CACHE_PATH = getCachePath("TextMap/TextMapCache.bin");
     private static boolean scannedTextmaps =
@@ -238,12 +238,31 @@ public final class Language {
         return new LanguageStreamDescription(actualLanguageCode, file);
     }
 
+    /** The files of a text map: one, or for Thai the parts {@code TextMapTH_1.json} and so on. */
+    static List<Path> textMapFiles(Path folder, String language) {
+        Path whole = folder.resolve("TextMap" + language + ".json");
+        List<Path> parts = new ArrayList<>();
+        if (!Files.exists(whole)) {
+            for (int i = 1; ; i++) {
+                Path part = folder.resolve("TextMap" + language + "_" + i + ".json");
+                if (!Files.exists(part)) break;
+                parts.add(part);
+            }
+        }
+        return parts.isEmpty() ? List.of(whole) : parts;
+    }
+
     private static Int2ObjectMap<String> loadTextMapFile(String language, IntSet nameHashes) {
         Int2ObjectMap<String> output = new Int2ObjectOpenHashMap<>();
-        try (BufferedReader file =
-                Files.newBufferedReader(
-                        getResourcePath("TextMap/TextMap" + language + ".json"),
-                        StandardCharsets.UTF_8)) {
+        for (Path path : textMapFiles(getResourcePath("TextMap"), language)) {
+            output.putAll(loadTextMapFile(path, language, nameHashes));
+        }
+        return output;
+    }
+
+    static Int2ObjectMap<String> loadTextMapFile(Path path, String language, IntSet nameHashes) {
+        Int2ObjectMap<String> output = new Int2ObjectOpenHashMap<>();
+        try (BufferedReader file = Files.newBufferedReader(path, StandardCharsets.UTF_8)) {
             Matcher matcher = textMapKeyValueRegex.matcher("");
             return new Int2ObjectOpenHashMap<>(
                     file.lines()
@@ -313,7 +332,7 @@ public final class Language {
                         new BufferedInputStream(
                                 Files.newInputStream(TEXTMAP_CACHE_PATH), 0x100000))) {
             final int fileVersion = file.readInt();
-            if (fileVersion != TEXTMAP_CACHE_VERSION) throw new Exception("Invalid cache version");
+            if (fileVersion != TEXTMAP_CACHE_VERSION) return null; // written by an older server
             return (Int2ObjectMap<TextStrings>) file.readObject();
         }
     }
@@ -390,8 +409,11 @@ public final class Language {
                 if (textmapsModified < cacheModified) {
                     // Try loading from cache
                     Grasscutter.getLogger().debug("Loading cached 'TextMaps'...");
-                    textMapStrings = loadTextMapsCache();
-                    return;
+                    var cached = loadTextMapsCache();
+                    if (cached != null) {
+                        textMapStrings = cached;
+                        return;
+                    }
                 }
             } catch (NoSuchFileException ignored) {
                 // Cache doesn't exist, generate it.

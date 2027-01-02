@@ -15,8 +15,10 @@ import emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord;
 import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.packet.send.PacketTowerAllDataRsp;
 import emu.grasscutter.utils.JsonUtils;
+import emu.grasscutter.utils.ServerClock;
 import java.lang.reflect.Field;
 import java.time.Instant;
+import java.time.LocalDateTime;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.IdentityHashMap;
@@ -41,6 +43,9 @@ public final class TowerScheduleAvailabilityTest {
     private static final List<Integer> SCHEDULE_FLOORS = List.of(2009, 2010, 2011, 2012);
     private final Map<Map<Integer, ?>, Map<Integer, ?>> originalResources = new IdentityHashMap<>();
     private int originalScheduleId;
+    private String originalResetUnit;
+    private int originalResetInterval;
+    private String originalResetStart;
     private boolean originalRotate;
     private boolean originalSkipEntranceFloors;
 
@@ -49,6 +54,12 @@ public final class TowerScheduleAvailabilityTest {
         originalScheduleId = GAME_OPTIONS.tower.scheduleId;
         originalRotate = GAME_OPTIONS.tower.rotate;
         originalSkipEntranceFloors = GAME_OPTIONS.tower.skipEntranceFloors;
+        originalResetUnit = GAME_OPTIONS.tower.resetUnit;
+        originalResetInterval = GAME_OPTIONS.tower.resetInterval;
+        originalResetStart = GAME_OPTIONS.tower.resetStart;
+        GAME_OPTIONS.tower.resetUnit = "";
+        GAME_OPTIONS.tower.resetInterval = 1;
+        GAME_OPTIONS.tower.resetStart = "";
         GAME_OPTIONS.tower.scheduleId = SCHEDULE_ID;
         GAME_OPTIONS.tower.rotate = false;
         GAME_OPTIONS.tower.skipEntranceFloors = true;
@@ -94,6 +105,9 @@ public final class TowerScheduleAvailabilityTest {
         GAME_OPTIONS.tower.scheduleId = originalScheduleId;
         GAME_OPTIONS.tower.rotate = originalRotate;
         GAME_OPTIONS.tower.skipEntranceFloors = originalSkipEntranceFloors;
+        GAME_OPTIONS.tower.resetUnit = originalResetUnit;
+        GAME_OPTIONS.tower.resetInterval = originalResetInterval;
+        GAME_OPTIONS.tower.resetStart = originalResetStart;
     }
 
     @ParameterizedTest
@@ -231,14 +245,18 @@ public final class TowerScheduleAvailabilityTest {
         assertTrue(manager.canEnterScheduleFloor());
     }
 
-    @Test
-    void aNewMonthlyPeriodWipesMoonFloorProgressButKeepsTheCorridor() throws Exception {
+    @ParameterizedTest
+    @ValueSource(strings = {"", "months", "weeks", "hours"})
+    void aNewPeriodWipesMoonFloorProgressButKeepsTheCorridor(String resetUnit) throws Exception {
+        GAME_OPTIONS.tower.resetUnit = resetUnit;
         var system = system(schedule("schedules"));
         var player = player(system);
         var data = player.getTowerData();
         data.lastScheduleId = SCHEDULE_ID;
         long current = system.getScheduleWindow().startTime().getTime() / 1000;
-        data.lastPeriodStart = current - 31L * 24 * 60 * 60;
+        data.lastPeriodStart =
+                system.getScheduleWindow(Date.from(Instant.ofEpochSecond(current - 1)))
+                        .startTime().getTime() / 1000;
         data.recordMap = new HashMap<>();
         var corridor = new TowerLevelRecord(1008);
         for (int level = 801; level <= 803; level++) corridor.setLevelStars(level, 3);
@@ -257,6 +275,8 @@ public final class TowerScheduleAvailabilityTest {
         records.get(2009).setLevelStars(901, 2);
         manager.getRecordMap();
         assertEquals(2, records.get(2009).getStarCount());
+        assertEquals(2, new TowerManager(player).getRecordMap().get(2009).getStarCount());
+        assertEquals(1, player.saves);
     }
 
     @Test
@@ -320,6 +340,69 @@ public final class TowerScheduleAvailabilityTest {
             for (int pool : new int[] {0, 1, 12}) {
                 GAME_OPTIONS.tower.rotationPool = pool;
                 assertEquals(45, system.getCurrentTowerScheduleData().getScheduleId());
+            }
+        } finally {
+            GAME_OPTIONS.tower.rotationPool = originalPool;
+        }
+    }
+
+    @Test
+    void rotatingLayoutAdvancesOncePerConfiguredPeriodAndPinStillWins() throws Exception {
+        var first = schedule("schedules");
+        var second = JsonUtils.decode(
+                "{\"scheduleId\":46,\"entranceFloorId\":[1001,1002,1003,1004,1005,1006,1007,1008],"
+                        + "\"schedules\":[{\"floorList\":[2009,2010,2011,2012]}]}",
+                TowerScheduleData.class);
+        second.onLoad();
+        var system = system(first);
+        GameData.getTowerScheduleDataMap().put(second.getId(), second);
+        @SuppressWarnings("unchecked")
+        var scenes = (Map<Integer, Boolean>) field(TowerSystem.class, "scriptedScenes").get(system);
+        for (int index = 1; index <= 12; index++) scenes.put(5000 + index, true);
+
+        GAME_OPTIONS.tower.scheduleId = 0;
+        GAME_OPTIONS.tower.rotate = true;
+        GAME_OPTIONS.tower.resetStart = "2027-01-04T04:00";
+        var anchor = LocalDateTime.parse(GAME_OPTIONS.tower.resetStart);
+        var zone = ServerClock.zone();
+        int originalPool = GAME_OPTIONS.tower.rotationPool;
+        try {
+            GAME_OPTIONS.tower.rotationPool = 0;
+            for (String unit : List.of("months", "weeks", "hours")) {
+                GAME_OPTIONS.tower.resetUnit = unit;
+                GAME_OPTIONS.tower.resetInterval = 2;
+                var begin = anchor.atZone(zone).toInstant();
+                var next =
+                        switch (unit) {
+                            case "months" -> anchor.plusMonths(2).atZone(zone).toInstant();
+                            case "weeks" -> anchor.plusWeeks(2).atZone(zone).toInstant();
+                            default -> begin.plusSeconds(7200);
+                        };
+                var third =
+                        switch (unit) {
+                            case "months" -> anchor.plusMonths(4).atZone(zone).toInstant();
+                            case "weeks" -> anchor.plusWeeks(4).atZone(zone).toInstant();
+                            default -> begin.plusSeconds(14400);
+                        };
+                assertEquals(
+                        45, system.getCurrentTowerScheduleData(Date.from(begin)).getScheduleId());
+                assertEquals(
+                        45,
+                        system.getCurrentTowerScheduleData(Date.from(next.minusSeconds(1)))
+                                .getScheduleId());
+                assertEquals(
+                        46, system.getCurrentTowerScheduleData(Date.from(next)).getScheduleId());
+                assertEquals(
+                        45, system.getCurrentTowerScheduleData(Date.from(third)).getScheduleId());
+                assertEquals(Date.from(next), system.getScheduleWindow(Date.from(begin)).endTime());
+                assertEquals(Date.from(next), system.getScheduleWindow(Date.from(next)).startTime());
+                GAME_OPTIONS.tower.scheduleId = 45;
+                assertEquals(45, system.getCurrentTowerScheduleData(Date.from(next)).getScheduleId());
+                GAME_OPTIONS.tower.scheduleId = 0;
+                GAME_OPTIONS.tower.rotate = false;
+                assertEquals(46, system.getCurrentTowerScheduleData(Date.from(begin)).getScheduleId());
+                assertEquals(46, system.getCurrentTowerScheduleData(Date.from(third)).getScheduleId());
+                GAME_OPTIONS.tower.rotate = true;
             }
         } finally {
             GAME_OPTIONS.tower.rotationPool = originalPool;

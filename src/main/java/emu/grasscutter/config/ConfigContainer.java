@@ -898,8 +898,11 @@ public class ConfigContainer {
          */
         public String start = "";
 
-        /** How many weeks each banner runs. */
-        public int weeks = 1;
+        /** Whole weeks of each phase. If neither weeks nor hours is positive, use one week. */
+        public int weeks = 0;
+
+        /** Additional hours of each phase (may also be used without weeks). */
+        public int hours = 0;
 
         /** Start over after the last banner; off stays on the last one. */
         public boolean loop = true;

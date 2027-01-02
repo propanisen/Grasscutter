@@ -25,6 +25,8 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 - **Archon Quests of 7.x:** the copy of the world that several chapters are set in could not be
   entered (dungeon 1345 and three more). Needs the current resource pack.
 - **Quests:** a step that ends at its marker ends there again when you play it a second time.
+- **Legend Quests:** the Mountain King attacked before his step had started. Two more fights ended
+  as soon as you got there, now you have to win them. Needs the current resource pack.
 - **Snezhnaya:** near Old Kitezhgrad the whole view turned black after a few seconds and stayed black
   in other regions too. Needs the current resource pack.
 - **Domains:** 20 doors led back to Mondstadt, most of them of quests of 7.3. You are in front of the

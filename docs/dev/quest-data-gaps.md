@@ -103,6 +103,8 @@ What the server does with them (`UnplayableQuests`):
   as it starts, as if the player had just done it, and the chat says which step was skipped and
   why. The story goes on, but the skipped parts (talks, cutscenes, fights, domains) are not
   played. Steps that were already running are skipped at the next login.
+- **Steps in `Server/quest_skips.json`** of the resource pack are skipped the same way. Their scripts
+  are there, but they could not be finished in the game yet. Take a step out to play it again.
 - **World quests that matter to nothing else are not offered.** A broken world quest stays if
   another quest waits for it, if it unlocks something (an area, a waypoint, an open state,
   gliding) or if its reward holds a weapon, namecard, gadget, furnishing blueprint, outfit or

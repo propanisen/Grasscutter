@@ -450,4 +450,25 @@ class UnplayableQuestsTest {
                         INDEX, steps, types, UnplayableQuestsTest::dungeonScene, m -> false);
         assertNull(table.reason(7612204));
     }
+
+    @Test
+    void listedStepsAreSkippedToo(@org.junit.jupiter.api.io.TempDir java.nio.file.Path folder)
+            throws Exception {
+        var file = folder.resolve("quest_skips.json");
+        java.nio.file.Files.writeString(
+                file, "[{\"missing\":\"the talk partner\",\"steps\":[703606,999]}]");
+        var table =
+                new UnplayableQuests(
+                        new Int2ObjectOpenHashMap<>(),
+                        new IntOpenHashSet(),
+                        new IntOpenHashSet(),
+                        new Int2ObjectOpenHashMap<>());
+        table.addListed(
+                UnplayableQuests.readListed(file),
+                id -> id == 703606 ? step(703606, 7036, "") : null);
+        assertEquals("the talk partner is missing", table.reason(703606));
+        assertTrue(table.isBroken(7036));
+        assertNull(table.reason(999));
+        assertTrue(UnplayableQuests.readListed(folder.resolve("none.json")).isEmpty());
+    }
 }

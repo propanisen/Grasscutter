@@ -20,6 +20,8 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 - **Archon Quests:** many scenes of the newer chapters play now instead of being skipped. Steps that
   ask for a fight or a device end when you have done that, no longer when you get there. Needs the
   current resource pack.
+- **Archon Quests:** 24 steps that cannot be finished yet are skipped, 10 of them in Irminsul
+  (quest 6036). Needs the current resource pack.
 - **Archon Quests of 7.x:** the copy of the world that several chapters are set in could not be
   entered (dungeon 1345 and three more). Needs the current resource pack.
 - **Quests:** a step that ends at its marker ends there again when you play it a second time.

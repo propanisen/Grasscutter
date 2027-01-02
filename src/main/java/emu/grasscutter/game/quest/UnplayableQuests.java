@@ -10,7 +10,12 @@ import emu.grasscutter.game.inventory.MaterialType;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.talk.exec.ExecNotifyGroupLuaTalkFinish;
 import emu.grasscutter.scripts.SceneScriptIndex;
+import emu.grasscutter.utils.FileUtils;
+import emu.grasscutter.utils.JsonUtils;
 import it.unimi.dsi.fastutil.ints.*;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.*;
 import java.util.function.BiPredicate;
 import java.util.function.IntFunction;
@@ -93,6 +98,8 @@ public final class UnplayableQuests {
                     QuestContent.QUEST_CONTENT_UNLOCK_TRANS_POINT,
                     QuestContent.QUEST_CONTENT_GAME_TIME_TICK);
 
+    static final String FILE = "Server/quest_skips.json";
+
     private static volatile UnplayableQuests current;
 
     private final Int2ObjectMap<String> stepReasons;
@@ -126,6 +133,31 @@ public final class UnplayableQuests {
         return table;
     }
 
+    /** Steps of {@link #FILE}: their scripts are there, but they cannot be finished yet. */
+    record Listed(String missing, List<Integer> steps) {}
+
+    static List<Listed> readListed(Path file) {
+        if (!Files.isRegularFile(file)) return List.of();
+        try (var in = Files.newBufferedReader(file)) {
+            return JsonUtils.loadToList(in, Listed.class);
+        } catch (IOException | RuntimeException e) {
+            Grasscutter.getLogger().error("Could not read the quest steps to skip in {}", file, e);
+            return List.of();
+        }
+    }
+
+    /** Adds the listed steps; a reason found in the data stays. */
+    void addListed(List<Listed> listed, IntFunction<QuestData> steps) {
+        for (var entry : listed) {
+            for (int id : entry.steps()) {
+                var step = steps.apply(id);
+                if (step == null) continue;
+                stepReasons.putIfAbsent(id, entry.missing() + " is missing");
+                brokenMains.add(step.getMainId());
+            }
+        }
+    }
+
     /** Replaces the table, for tests. */
     static void use(UnplayableQuests table) {
         current = table;
@@ -143,6 +175,7 @@ public final class UnplayableQuests {
                         UnplayableQuests::dungeonScene,
                         // The weekly quests follow each other: one left out would end the series.
                         main -> hasSpecialReward(main) || WeeklyStories.concerns(main));
+        table.addListed(readListed(FileUtils.getResourcePath(FILE)), GameData.getQuestDataMap()::get);
         Grasscutter.getLogger()
                 .info(
                         "Quests without scene scripts: {} steps in {} main quests; {} unimportant"

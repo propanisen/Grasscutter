@@ -10,6 +10,14 @@ This repository starts with v7.3.0-13, together with v7.2.0-31.3, the last relea
 
 ## Unreleased
 
+### Added
+- **Banner rotation:** `hours` sets the length of a phase in hours, alone or on top of `weeks`, for
+  example 84 for three and a half days. See [setup.md](docs/setup.md#wish-banners) (not tested in the
+  game yet).
+- **Spiral Abyss:** `tower.resetUnit`, `resetInterval` and `resetStart` set how often the Abyss resets,
+  in months, weeks or hours. Without them nothing changes. See
+  [setup.md](docs/setup.md#spiral-abyss-reset) (not tested in the game yet).
+
 ### Fixed
 - **Quest domains of 7.3:** the frog bombs of the training in quest 7036 never went off, so the
   training could not be finished. Needs the current resource pack.

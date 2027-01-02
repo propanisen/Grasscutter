@@ -33,7 +33,7 @@ because they do not work yet are listed in [status.md](status.md) instead.
 | What | Official game | Here | Setting |
 | --- | --- | --- | --- |
 | Banners | A new event banner every three weeks, plus the standard and weapon banners. | One permanent Chronicle banner. | `data/Banners.json` |
-| Banner rotation | A new event banner every three weeks. | A new character banner every week, off by default, without the weapon banners; the Chronicle banner stays as an extra tab. | `bannerRotation`, see [setup.md](setup.md#wish-banners) |
+| Banner rotation | A new event banner every three weeks. | A new character banner every week (the length can be set in weeks and hours), off by default, without the weapon banners; the Chronicle banner stays as an extra tab. | `bannerRotation`, see [setup.md](setup.md#wish-banners) |
 
 **Chronicle banner** (*晨风之诗*): every 5-star character and weapon up to 7.3 can be picked as the
 Epitomized Path target. It costs Intertwined Fates, bought in the shop with Primogems.

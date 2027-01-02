@@ -189,7 +189,8 @@ An empty start uses a fixed anchor at 04:00: January 16, 1970 for months, Monday
 An empty unit keeps the native cadence; malformed or out-of-range settings also fall back
 to native with a warning. The custom window must fit the supported 32-bit timestamp range.
 An active custom cadence overrides resource-defined windows. Changing an established interval,
-anchor or time zone can begin a new progress period immediately.
+anchor or time zone can begin a new progress period immediately. A reset also applies to players who
+are in the Abyss at that moment, so avoid very short intervals.
 
 ### Story Keys
 
